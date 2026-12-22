@@ -1,133 +1,34 @@
-class MarathonQuizEngine {
-  constructor(baseUrl, mode = "random") {
-    this.baseUrl = baseUrl;
-    this.mode = mode; // "random" অথবা "sequential"
-    this.storageKey = `bg_marathon_${mode}_v1`;
-    this.batchSize = 3; // একবারে ৩টি অধ্যায় লোড হবে
-    this.prefetchThreshold = 15; // ১৫টি প্রশ্ন বাকি থাকতেই পরের ব্যাচ লোড হবে
-
-    this.queue = [];
-    this.chapterFiles = [];
-    this.fetchedPointer = 0;
-    this.isFetching = false;
-    this.totalBankQuestions = 0;
-
-    this.state = this.loadState();
-  }
-
-  loadState() {
-    const saved = localStorage.getItem(this.storageKey);
-    if (saved) return JSON.parse(saved);
-    return {
-      chapterOrder: [],
-      answeredIds: [],
-      correct: 0,
-      wrong: 0
-    };
-  }
-
-  saveState() {
-    localStorage.setItem(this.storageKey, JSON.stringify(this.state));
-  }
-
-  resetProgress() {
-    localStorage.removeItem(this.storageKey);
-    this.state = { chapterOrder: [], answeredIds: [], correct: 0, wrong: 0 };
-    this.queue = [];
-    this.fetchedPointer = 0;
-  }
-
-  shuffle(arr) {
-    const a = [...arr];
-    for (let i = a.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [a[i], a[j]] = [a[j], a[i]];
-    }
-    return a;
-  }
-
-  // ১) ইঞ্জিন শুরু করা (অটো-রিজিউম সহ)
-  async init() {
-    const res = await fetch(this.baseUrl + "index.json");
-    const data = await res.json();
-
-    this.totalBankQuestions = data.chapters.reduce((sum, ch) => sum + ch.count, 0);
-    const allFiles = data.chapters.map(ch => ch.file);
-
-    // নতুন সেশন হলে অধ্যায়ের ক্রম তৈরি, পুরাতন হলে সেভ করা ক্রম বজায় রাখা
-    if (this.state.chapterOrder.length === 0) {
-      this.state.chapterOrder = this.mode === "random" ? this.shuffle(allFiles) : allFiles;
-      this.saveState();
-    } else {
-      // ভবিষ্যতে নতুন অধ্যায় যোগ করলে সেগুলোও শেষে অটো যুক্ত হয়ে যাবে
-      const existing = new Set(this.state.chapterOrder);
-      const newlyAdded = allFiles.filter(f => !existing.has(f));
-      if (newlyAdded.length) {
-        this.state.chapterOrder.push(...newlyAdded);
-        this.saveState();
-      }
-    }
-
-    this.chapterFiles = this.state.chapterOrder;
-    await this.loadNextBatch();
-  }
-
-  // ২) পরের ব্যাচ ব্যাকগ্রাউন্ডে লোড করা (আগে উত্তর দেওয়া প্রশ্ন বাদ দিয়ে)
-  async loadNextBatch() {
-    if (this.isFetching || this.fetchedPointer >= this.chapterFiles.length) return;
-    this.isFetching = true;
-
-    try {
-      const answeredSet = new Set(this.state.answeredIds);
-
-      // যতক্ষণ না নতুন উত্তর না-দেওয়া প্রশ্ন পাওয়া যাচ্ছে বা সব ফাইল শেষ হচ্ছে
-      while (this.queue.length < this.prefetchThreshold && this.fetchedPointer < this.chapterFiles.length) {
-        const nextFiles = this.chapterFiles.slice(this.fetchedPointer, this.fetchedPointer + this.batchSize);
-        this.fetchedPointer += nextFiles.length;
-
-        const batches = await Promise.all(
-          nextFiles.map(file => fetch(this.baseUrl + file).then(r => r.json()))
-        );
-
-        let fresh = batches.flat().filter(q => !answeredSet.has(q.id));
-        if (this.mode === "random") fresh = this.shuffle(fresh);
-        this.queue.push(...fresh);
-      }
-    } finally {
-      this.isFetching = false;
-    }
-  }
-
-  // ৩) পরবর্তী প্রশ্ন নেওয়া (শেষ না হওয়া পর্যন্ত চলতেই থাকবে)
-  async getNextQuestion() {
-    if (this.queue.length <= this.prefetchThreshold && this.fetchedPointer < this.chapterFiles.length) {
-      this.loadNextBatch(); // ইউজারকে না থামিয়ে ব্যাকগ্রাউন্ডে লোড
-    }
-
-    if (this.queue.length === 0 && this.fetchedPointer < this.chapterFiles.length) {
-      await this.loadNextBatch();
-    }
-
-    return this.queue.shift() || null; // null মানে সব ৩,৫০০+ প্রশ্ন শেষ!
-  }
-
-  // ৪) উত্তর রেকর্ড করা
-  recordAnswer(questionId, isCorrect) {
-    if (!this.state.answeredIds.includes(questionId)) {
-      this.state.answeredIds.push(questionId);
-      if (isCorrect) this.state.correct++;
-      else this.state.wrong++;
-      this.saveState();
-    }
-  }
-
-  // ৫) লাইভ প্রোগ্রেস (যেমন: 412 / 3500)
-  getProgress() {
-    return {
-      answered: this.state.answeredIds.length,
-      total: this.totalBankQuestions,
-      correct: this.state.correct,
-      wrong: this.state.wrong
-    };
-  }
+{
+  "subject": "বাংলা ব্যাকরণ",
+  "edition": "Standard v1.0",
+  "updated": "2026-12-22",
+  "total_chapters": 25,
+  "total_questions": 2660,
+  "chapters": [
+    { "ch": 1, "part": "ভাষা ও ব্যাকরণ", "title": "ভাষা ও বাংলা ভাষার উদ্ভব ও ক্রমবিকাশ", "file": "ch01_bhasha_udbhob.json", "count": 50 },
+    { "ch": 2, "part": "ভাষা ও ব্যাকরণ", "title": "বাংলা ভাষার রীতি ও বিভাজন", "file": "ch02_riti_upobhasha.json", "count": 45 },
+    { "ch": 3, "part": "ভাষা ও ব্যাকরণ", "title": "বাংলা ব্যাকরণ, ইতিহাস ও আলোচ্য বিষয়", "file": "ch03_byakoron_alochyo.json", "count": 45 },
+    { "ch": 4, "part": "ধ্বনিতত্ত্ব", "title": "বাগ্‌যন্ত্র, ধ্বনি ও বাংলা বর্ণমালা", "file": "ch04_dhoni_bornomala.json", "count": 90 },
+    { "ch": 5, "part": "ধ্বনিতত্ত্ব", "title": "ধ্বনির পরিবর্তন ও প্রমিত উচ্চারণবিধি", "file": "ch05_dhoni_poriborton_uccharon.json", "count": 80 },
+    { "ch": 6, "part": "ধ্বনিতত্ত্ব", "title": "ণ-ত্ব ও ষ-ত্ব বিধান", "file": "ch06_notto_sotto.json", "count": 55 },
+    { "ch": 7, "part": "ধ্বনিতত্ত্ব", "title": "সন্ধি", "file": "ch07_sondhi.json", "count": 140 },
+    { "ch": 8, "part": "ধ্বনিতত্ত্ব", "title": "বাংলা বানান ও প্রমিত বানানের নিয়ম", "file": "ch08_banan.json", "count": 150 },
+    { "ch": 9, "part": "রূপতত্ত্ব", "title": "শব্দ, শব্দের শ্রেণিবিভাগ, দ্বিরুক্তি ও সংখ্যাবাচক শব্দ", "file": "ch09_shobdo_dwirukti_songkha.json", "count": 170 },
+    { "ch": 10, "part": "রূপতত্ত্ব", "title": "উপসর্গ", "file": "ch10_uposorgo.json", "count": 70 },
+    { "ch": 11, "part": "রূপতত্ত্ব", "title": "প্রকৃতি ও প্রত্যয়", "file": "ch11_prokriti_prottoy.json", "count": 140 },
+    { "ch": 12, "part": "রূপতত্ত্ব", "title": "সমাস", "file": "ch12_somas.json", "count": 160 },
+    { "ch": 13, "part": "রূপতত্ত্ব", "title": "পদ প্রকরণ (পুরাতন ও নতুন সমন্বয়)", "file": "ch13_pod_prokoron.json", "count": 100 },
+    { "ch": 14, "part": "রূপতত্ত্ব", "title": "ধাতু, ক্রিয়ার কাল, ভাব ও পুরুষ", "file": "ch14_dhatu_kal_bhab.json", "count": 80 },
+    { "ch": 15, "part": "রূপতত্ত্ব", "title": "লিঙ্গ, বচন ও পদাশ্রিত নির্দেশক", "file": "ch15_lingo_bochon_nirdeshok.json", "count": 80 },
+    { "ch": 16, "part": "রূপতত্ত্ব", "title": "কারক, বিভক্তি ও সম্বন্ধ-সম্বোধন পদ", "file": "ch16_karok_bivokti.json", "count": 140 },
+    { "ch": 17, "part": "বাক্যতত্ত্ব", "title": "বাক্য প্রকরণ, গঠন, বর্গ ও রূপান্তর", "file": "ch17_bakko_borgo.json", "count": 80 },
+    { "ch": 18, "part": "বাক্যতত্ত্ব", "title": "বাচ্য ও বাচ্য পরিবর্তন", "file": "ch18_baccho.json", "count": 45 },
+    { "ch": 19, "part": "বাক্যতত্ত্ব", "title": "উক্তি ও উক্তি পরিবর্তন", "file": "ch19_ukti.json", "count": 40 },
+    { "ch": 20, "part": "বাক্যতত্ত্ব", "title": "যতি বা বিরামচিহ্ন", "file": "ch20_biramchinho.json", "count": 45 },
+    { "ch": 21, "part": "বাক্যতত্ত্ব", "title": "বাক্য শুদ্ধি ও প্রয়োগ-অপপ্রয়োগ", "file": "ch21_bakko_shuddhi.json", "count": 120 },
+    { "ch": 22, "part": "অর্থতত্ত্ব ও মুখস্থ", "title": "বাগর্থ ও সমোচ্চারিত ভিন্নার্থক শব্দ", "file": "ch22_bagortho_shobdojor.json", "count": 75 },
+    { "ch": 23, "part": "অর্থতত্ত্ব ও মুখস্থ", "title": "সমার্থক (প্রতিশব্দ) ও বিপরীতার্থক শব্দ", "file": "ch23_somarthok_biporit.json", "count": 260 },
+    { "ch": 24, "part": "অর্থতত্ত্ব ও মুখস্থ", "title": "এক কথায় প্রকাশ ও বাগধারা", "file": "ch24_ekkothay_bagdhara.json", "count": 280 },
+    { "ch": 25, "part": "অর্থতত্ত্ব ও মুখস্থ", "title": "পারিভাষিক শব্দ ও মৌলিক ছন্দ-অলংকার", "file": "ch25_paribhasha_chondo.json", "count": 120 }
+  ]
 }
