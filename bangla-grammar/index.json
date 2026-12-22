@@ -1,0 +1,133 @@
+class MarathonQuizEngine {
+  constructor(baseUrl, mode = "random") {
+    this.baseUrl = baseUrl;
+    this.mode = mode; // "random" অথবা "sequential"
+    this.storageKey = `bg_marathon_${mode}_v1`;
+    this.batchSize = 3; // একবারে ৩টি অধ্যায় লোড হবে
+    this.prefetchThreshold = 15; // ১৫টি প্রশ্ন বাকি থাকতেই পরের ব্যাচ লোড হবে
+
+    this.queue = [];
+    this.chapterFiles = [];
+    this.fetchedPointer = 0;
+    this.isFetching = false;
+    this.totalBankQuestions = 0;
+
+    this.state = this.loadState();
+  }
+
+  loadState() {
+    const saved = localStorage.getItem(this.storageKey);
+    if (saved) return JSON.parse(saved);
+    return {
+      chapterOrder: [],
+      answeredIds: [],
+      correct: 0,
+      wrong: 0
+    };
+  }
+
+  saveState() {
+    localStorage.setItem(this.storageKey, JSON.stringify(this.state));
+  }
+
+  resetProgress() {
+    localStorage.removeItem(this.storageKey);
+    this.state = { chapterOrder: [], answeredIds: [], correct: 0, wrong: 0 };
+    this.queue = [];
+    this.fetchedPointer = 0;
+  }
+
+  shuffle(arr) {
+    const a = [...arr];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  // ১) ইঞ্জিন শুরু করা (অটো-রিজিউম সহ)
+  async init() {
+    const res = await fetch(this.baseUrl + "index.json");
+    const data = await res.json();
+
+    this.totalBankQuestions = data.chapters.reduce((sum, ch) => sum + ch.count, 0);
+    const allFiles = data.chapters.map(ch => ch.file);
+
+    // নতুন সেশন হলে অধ্যায়ের ক্রম তৈরি, পুরাতন হলে সেভ করা ক্রম বজায় রাখা
+    if (this.state.chapterOrder.length === 0) {
+      this.state.chapterOrder = this.mode === "random" ? this.shuffle(allFiles) : allFiles;
+      this.saveState();
+    } else {
+      // ভবিষ্যতে নতুন অধ্যায় যোগ করলে সেগুলোও শেষে অটো যুক্ত হয়ে যাবে
+      const existing = new Set(this.state.chapterOrder);
+      const newlyAdded = allFiles.filter(f => !existing.has(f));
+      if (newlyAdded.length) {
+        this.state.chapterOrder.push(...newlyAdded);
+        this.saveState();
+      }
+    }
+
+    this.chapterFiles = this.state.chapterOrder;
+    await this.loadNextBatch();
+  }
+
+  // ২) পরের ব্যাচ ব্যাকগ্রাউন্ডে লোড করা (আগে উত্তর দেওয়া প্রশ্ন বাদ দিয়ে)
+  async loadNextBatch() {
+    if (this.isFetching || this.fetchedPointer >= this.chapterFiles.length) return;
+    this.isFetching = true;
+
+    try {
+      const answeredSet = new Set(this.state.answeredIds);
+
+      // যতক্ষণ না নতুন উত্তর না-দেওয়া প্রশ্ন পাওয়া যাচ্ছে বা সব ফাইল শেষ হচ্ছে
+      while (this.queue.length < this.prefetchThreshold && this.fetchedPointer < this.chapterFiles.length) {
+        const nextFiles = this.chapterFiles.slice(this.fetchedPointer, this.fetchedPointer + this.batchSize);
+        this.fetchedPointer += nextFiles.length;
+
+        const batches = await Promise.all(
+          nextFiles.map(file => fetch(this.baseUrl + file).then(r => r.json()))
+        );
+
+        let fresh = batches.flat().filter(q => !answeredSet.has(q.id));
+        if (this.mode === "random") fresh = this.shuffle(fresh);
+        this.queue.push(...fresh);
+      }
+    } finally {
+      this.isFetching = false;
+    }
+  }
+
+  // ৩) পরবর্তী প্রশ্ন নেওয়া (শেষ না হওয়া পর্যন্ত চলতেই থাকবে)
+  async getNextQuestion() {
+    if (this.queue.length <= this.prefetchThreshold && this.fetchedPointer < this.chapterFiles.length) {
+      this.loadNextBatch(); // ইউজারকে না থামিয়ে ব্যাকগ্রাউন্ডে লোড
+    }
+
+    if (this.queue.length === 0 && this.fetchedPointer < this.chapterFiles.length) {
+      await this.loadNextBatch();
+    }
+
+    return this.queue.shift() || null; // null মানে সব ৩,৫০০+ প্রশ্ন শেষ!
+  }
+
+  // ৪) উত্তর রেকর্ড করা
+  recordAnswer(questionId, isCorrect) {
+    if (!this.state.answeredIds.includes(questionId)) {
+      this.state.answeredIds.push(questionId);
+      if (isCorrect) this.state.correct++;
+      else this.state.wrong++;
+      this.saveState();
+    }
+  }
+
+  // ৫) লাইভ প্রোগ্রেস (যেমন: 412 / 3500)
+  getProgress() {
+    return {
+      answered: this.state.answeredIds.length,
+      total: this.totalBankQuestions,
+      correct: this.state.correct,
+      wrong: this.state.wrong
+    };
+  }
+}
