@@ -1,0 +1,131 @@
+{
+  "subject": "বাংলা সাহিত্য",
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "প্রাচীন যুগ, যুগবিভাগ ও চর্যাপদ",
+      "file": "ch01_prachin_charyapad.json",
+      "count": 84,
+      "ready": true
+    },
+    {
+      "ch": 2,
+      "title": "অন্ধকার যুগ, শ্রীকৃষ্ণকীর্তন, বৈষ্ণব পদাবলি ও জীবনী সাহিত্য",
+      "file": "ch02_moddho_boishnob.json",
+      "count": 56,
+      "ready": true
+    },
+    {
+      "ch": 3,
+      "title": "মঙ্গলকাব্য ও অনুবাদ সাহিত্য",
+      "file": "ch03_mongol_onubad.json",
+      "count": 70,
+      "ready": true
+    },
+    {
+      "ch": 4,
+      "title": "রোমান্টিক প্রণয়োপাখ্যান, আরাকান রাজসভা ও পুথি সাহিত্য",
+      "file": "ch04_arakan_puthi.json",
+      "count": 50,
+      "ready": true
+    },
+    {
+      "ch": 5,
+      "title": "লোকসাহিত্য, ময়মনসিংহ গীতিকা ও নাথসাহিত্য",
+      "file": "ch05_lokosahitto.json",
+      "count": 50,
+      "ready": true
+    },
+    {
+      "ch": 6,
+      "title": "আধুনিক যুগের সূচনা, ফোর্ট উইলিয়াম কলেজ ও রামমোহন রায়",
+      "file": "ch06_fort_william.json",
+      "count": 50,
+      "ready": true
+    },
+    {
+      "ch": 7,
+      "title": "বিদ্যাসাগর, মাইকেল মধুসূদন ও বঙ্কিমচন্দ্র",
+      "file": "ch07_vidyasagar_michael_bankim.json",
+      "count": 70,
+      "ready": true
+    },
+    {
+      "ch": 8,
+      "title": "১৯শ শতকের অন্যান্য প্রধান সাহিত্যিক",
+      "file": "ch08_19th_century_others.json",
+      "count": 120,
+      "ready": true
+    },
+    {
+      "ch": 9,
+      "title": "রবীন্দ্রনাথ ঠাকুর",
+      "file": "ch09_rabindranath.json",
+      "count": 90,
+      "ready": true
+    },
+    {
+      "ch": 10,
+      "title": "কাজী নজরুল ইসলাম",
+      "file": "ch10_nazrul.json",
+      "count": 70,
+      "ready": true
+    },
+    {
+      "ch": 11,
+      "title": "শরৎচন্দ্র, জসীমউদ্‌দীন, বেগম রোকেয়া ও প্রমথ চৌধুরী",
+      "file": "ch11_sarat_jasim_rokeya.json",
+      "count": 62,
+      "ready": true
+    },
+    {
+      "ch": 12,
+      "title": "কল্লোল যুগ ও ত্রিশের পঞ্চপাণ্ডব",
+      "file": "ch12_ponchopandob.json",
+      "count": 50,
+      "ready": true
+    },
+    {
+      "ch": 13,
+      "title": "আধুনিক ও বাংলাদেশের প্রধান সাহিত্যিক",
+      "file": "ch13_modern_writers.json",
+      "count": 157,
+      "ready": true
+    },
+    {
+      "ch": 14,
+      "title": "ভাষা আন্দোলন ও মুক্তিযুদ্ধভিত্তিক সাহিত্য",
+      "file": "ch14_bhasha_muktijuddho.json",
+      "count": 100,
+      "ready": true
+    },
+    {
+      "ch": 15,
+      "title": "পত্র-পত্রিকা, ছদ্মনাম, উপাধি ও সাহিত্য প্রতিষ্ঠান",
+      "file": "ch15_potrika_upadhi.json",
+      "count": 116,
+      "ready": true
+    },
+    {
+      "ch": 16,
+      "title": "বিখ্যাত পঙ্‌ক্তি, উক্তি ও স্মরণীয় চরিত্র",
+      "file": "ch16_pongkti_choritro.json",
+      "count": 64,
+      "ready": true
+    },
+    {
+      "ch": 17,
+      "title": "সাহিত্যের রূপ ও রীতি এবং একই নামের ভিন্ন রচনা",
+      "file": "ch17_rup_riti_confusing.json",
+      "count": 92,
+      "ready": true
+    },
+    {
+      "ch": 18,
+      "title": "বাংলা একাডেমি (২০২৪–২০২৬), জুলাই সাহিত্য, অনুবাদ ও আত্মজীবনী",
+      "file": "ch18_bangla_academy_recent.json",
+      "count": 76,
+      "ready": true
+    }
+  ]
+}
