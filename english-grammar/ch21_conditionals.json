@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en21_001",
+    "q": "If you heat pure ice above zero degrees Celsius, it _____.",
+    "options": [
+      "melts",
+      "will melted",
+      "had melted",
+      "would melt"
+    ],
+    "ans": 0,
+    "exp": "Rule (Zero Conditional): বৈজ্ঞানিক সত্য, প্রকৃতির নিয়ম বা সর্বদা সত্য ফলাফল বোঝাতে উভয় Clause-ই Present Simple হয় ('If + Present Simple, Present Simple': 'If you heat..., it melts')।"
+  },
+  {
+    "id": "en21_002",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "If the humidity rose above ninety percent, the dehumidifier switches on.",
+      "If the humidity rises above ninety percent, the warehouse dehumidifier switches on automatically.",
+      "If the humidity rises above ninety percent, the dehumidifier would switch on.",
+      "If the humidity will rise above ninety percent, the dehumidifier switches on."
+    ],
+    "ans": 1,
+    "exp": "Rule: নিয়মিত বা স্বয়ংক্রিয় অভ্যাসে ('switches on automatically') Zero Conditional (Present Simple + Present Simple) বসে। If-Clause-এ 'will' বসালে ভুল হয়।"
+  },
+  {
+    "id": "en21_003",
+    "q": "If the monsoon tide _____ above the danger mark tonight, officials will evacuate the char islands.",
+    "options": [
+      "will rise",
+      "had risen",
+      "rises",
+      "rose"
+    ],
+    "ans": 2,
+    "exp": "Rule (1st Conditional): বাস্তব ও সম্ভাব্য ভবিষ্যৎ শর্তে 'If + Present Simple ('rises'), Subject + will/can/may + V1 ('will evacuate')'। If-Clause-এ কখনোই ভবিষ্যতের 'will' বসে না!"
+  },
+  {
+    "id": "en21_004",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "If you noticed a gas odor near the stove, turn off the valve immediately.",
+      "If you will notice a gas odor near the stove, turn off the valve immediately.",
+      "If you notice a gas odor near the stove, you turned off the valve immediately.",
+      "If you notice a gas odor near the stove, turn off the main cylinder valve immediately."
+    ],
+    "ans": 3,
+    "exp": "Rule: 1st Conditional-এর Main Clause-এ 'will'-এর বদলে Imperative Command ('turn off...'), 'can/may/must/should' বসতে পারে, আর If-Clause থাকে Present Simple ('notice')।"
+  },
+  {
+    "id": "en21_005",
+    "q": "If you _____ reviewing the ledger, please lock it in the steel cabinet.",
+    "options": [
+      "have finished",
+      "will have finished",
+      "finished tomorrow",
+      "had finished"
+    ],
+    "ans": 0,
+    "exp": "Advanced 1st Conditional Rule! ভবিষ্যতে কোনো কাজ সম্পন্ন হওয়ার শর্ত বোঝাতে If-Clause-এ Present Simple ছাড়াও Present Perfect ('have finished') সম্পূর্ণ শুদ্ধ — কিন্তু 'will have finished' কখনোই বসে না!"
+  },
+  {
+    "id": "en21_006",
+    "q": "If you _____ to Rajshahi tomorrow morning, could you deliver these sealed vials?",
+    "options": [
+      "will be driving",
+      "are driving",
+      "had driven",
+      "drove"
+    ],
+    "ans": 1,
+    "exp": "Rule: বর্তমানের চলমান অবস্থা বা পূর্বনির্ধারিত ভবিষ্যৎ পরিকল্পনার শর্ত বোঝাতে If-Clause-এ Present Continuous ('If you are driving...') সম্পূর্ণ প্রমিত ('will be driving' নয়)।"
+  },
+  {
+    "id": "en21_007",
+    "q": "In \"If you will kindly sign this clearance voucher, we can release the cargo,\" why IS 'will' acceptable inside the if-clause?",
+    "options": [
+      "Because 'kindly' requires future tense",
+      "Because 'can' is a past modal",
+      "Because 'will' here expresses polite willingness or cooperation rather than future tense",
+      "Because future 'will' is always allowed in first conditionals"
+    ],
+    "ans": 2,
+    "exp": "High-Level Modern Exception! সাধারণ ভবিষ্যতে If-Clause-এ 'will' বসে না; কিন্তু ভদ্র অনুরোধ বা সম্মতি (willingness: 'If you will kindly wait / sign') অথবা জেদ (insistence: 'If you will keep smoking') বোঝাতে If-Clause-এ 'will' সম্পূর্ণ শুদ্ধ!"
+  },
+  {
+    "id": "en21_008",
+    "q": "If you _____ keep interrupting the witness, the magistrate will adjourn the hearing.",
+    "options": [
+      "had",
+      "were to",
+      "would have",
+      "will"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'If you will keep + V-ing' (= তুমি যদি জেদ ধরে এ কাজ করতেই থাকো) — এখানে 'will' ভবিষ্যৎ নয় বরং জেদ/অবাধ্যতা প্রকাশ করছে; তাই পরের অংশ 'will adjourn'-এর সাথে এটি সম্পূর্ণ শুদ্ধ।"
+  },
+  {
+    "id": "en21_009",
+    "q": "If the ferry _____ delayed by fog, phone the depot manager.",
+    "options": [
+      "should be",
+      "had been",
+      "would be",
+      "will be"
+    ],
+    "ans": 0,
+    "exp": "Rule ('If + S + should + V1'): 1st Conditional-এ ঘটনাটি ঘটার সম্ভাবনা কম কিন্তু তবুও যদি ঘটে ('by any chance') বোঝাতে If-Clause-এ 'should + V1' ('If the ferry should be delayed') বসে!"
+  },
+  {
+    "id": "en21_010",
+    "q": "If you _____ see Dr. Alam at the book fair, give him my regards.",
+    "options": [
+      "will happen to",
+      "happen to",
+      "happened to tomorrow",
+      "had happened to"
+    ],
+    "ans": 1,
+    "exp": "Rule: আকস্মিক বা দৈবক্রমে ঘটার শর্ত বোঝাতে 1st Conditional-এ 'If + Subject + happen to + V1' (বা 'should happen to + V1') বসে; If-Clause-এ 'will happen to' বা 'happened tomorrow' অশুদ্ধ।"
+  },
+  {
+    "id": "en21_011",
+    "q": "Unless the municipality _____ the drainage pumps before June, monsoon floods will submerge the avenue.",
+    "options": [
+      "repaired",
+      "will repair",
+      "repairs",
+      "does not repair"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Unless' = 'If ... not' (নিজেই নেতিবাচক); তাই এর পর 'not' বসালে Double Negative ভুল হয় এবং 1st Conditional-এ ভবিষ্যৎ শর্ত বোঝাতে Present Simple ('repairs') বসে।"
+  },
+  {
+    "id": "en21_012",
+    "q": "If it rains heavily overnight, the clay pitch _____ unplayable tomorrow morning.",
+    "options": [
+      "had been",
+      "was",
+      "would be",
+      "will be"
+    ],
+    "ans": 3,
+    "exp": "Rule (1st Conditional): If-Clause Present Simple ('rains') এবং ভবিষ্যৎ সময় ('tomorrow morning') থাকায় Main Clause-এ 'will be' বসবে। 'would be' কেবল 2nd Conditional-এ বসে।"
+  },
+  {
+    "id": "en21_013",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "If the fog clears before eight, we may catch the express hydrofoil.",
+      "If the fog will clear before eight, we may catch the express hydrofoil.",
+      "If the fog cleared before eight, we may catch the express hydrofoil.",
+      "If the fog clears before eight, we might have caught the hydrofoil."
+    ],
+    "ans": 0,
+    "exp": "Rule: 1st Conditional-এর ফলাফলে অনিশ্চয়তা/সম্ভাবনা বোঝাতে 'will'-এর পরিবর্তে 'may / might / can' বসে ('If the fog clears..., we may catch...')।"
+  },
+  {
+    "id": "en21_014",
+    "q": "If a metal wire is cooled sharply, it _____ slightly.",
+    "options": [
+      "contracted",
+      "contracts",
+      "would contract",
+      "would have contracted"
+    ],
+    "ans": 1,
+    "exp": "Rule (Zero Conditional): পদার্থবিজ্ঞানের সর্বজনীন ও চিরন্তন সত্য (ধাতু ঠান্ডা করলে সংকুচিত হয়) বোঝাতে উভয় Clause-ই Present Simple হয় ('is cooled ... contracts')।"
+  },
+  {
+    "id": "en21_015",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "If they submitted the revised blueprint by Tuesday, the board will approve the tender.",
+      "If they will submit the revised blueprint by Tuesday, the board approves the tender.",
+      "If they submit the revised blueprint by Tuesday, the board will approve the tender.",
+      "If they had submitted the revised blueprint by Tuesday, the board will approve it."
+    ],
+    "ans": 2,
+    "exp": "Rule: 1st Conditional-এ শর্ত Clause 'Present Simple' ('submit') এবং ফলাফল Clause 'will + V1' ('will approve') — Tense-এর এই সমন্বয় অপরিহার্য।"
+  },
+  {
+    "id": "en21_016",
+    "q": "If the alarm _____ off while I am downstairs, check the control panel first.",
+    "options": [
+      "went",
+      "will go",
+      "would go",
+      "goes"
+    ],
+    "ans": 3,
+    "exp": "Rule: Main Clause-এ Imperative ('check the control panel') থাকায় এটি 1st/Zero Conditional; তাই Singular Subject 'the alarm'-এর সাথে Present Simple ('goes') বসবে ('will go' ভুল)।"
+  },
+  {
+    "id": "en21_017",
+    "q": "If we don't leave for Kamalapur right now, we _____ the Suborna Express.",
+    "options": [
+      "will miss",
+      "would have missed",
+      "would miss",
+      "missed"
+    ],
+    "ans": 0,
+    "exp": "Rule (1st Conditional): বাস্তব ও সম্ভাব্য বর্তমান/ভবিষ্যৎ শর্ত ('If we don't leave right now') থাকায় Main Clause-এ 'will + V1' ('will miss') বসবে; 'would miss' কাল্পনিক 2nd Conditional-এ বসে।"
+  },
+  {
+    "id": "en21_018",
+    "q": "If she _____ enough funding this fiscal year, she plans to open a coastal eye clinic.",
+    "options": [
+      "secured",
+      "secures",
+      "had secured",
+      "will secure"
+    ],
+    "ans": 1,
+    "exp": "Rule (1st Conditional): Main Clause-এ বাস্তব বর্তমান পরিকল্পনা ('plans to open') এবং 'this fiscal year' থাকায় If-Clause-এ Present Simple ('secures') বসবে ('will secure' ভুল)।"
+  },
+  {
+    "id": "en21_019",
+    "q": "If you mix blue and yellow pigments together, you _____ green.",
+    "options": [
+      "would get",
+      "would have got",
+      "get",
+      "got"
+    ],
+    "ans": 2,
+    "exp": "Rule (Zero Conditional): রঙের মিশ্রণের মতো চিরন্তন ও সর্বদা সত্য বৈজ্ঞানিক নিয়ম বোঝাতে উভয় Clause-ই Present Simple ('mix ... get') হয়; 'would get' বা 'got' এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en21_020",
+    "q": "If anyone _____ while I am lecturing, ask them to leave a written note.",
+    "options": [
+      "had called",
+      "will call",
+      "called",
+      "calls"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'anyone' Indefinite Singular Pronoun হওয়ায় Present Simple-এ '-s' যুক্ত 'calls' বসবে এবং Main Clause Imperative ('ask them...') হওয়ায় এটি 1st Conditional ('will call' ভুল)।"
+  },
+  {
+    "id": "en21_021",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "If you trespass onto the protected reserve again, the rangers will confiscate your boat.",
+      "If you will trespass onto the protected reserve again, the rangers confiscate your boat.",
+      "If you trespassed onto the protected reserve again, the rangers will confiscate your boat.",
+      "If you had trespassed onto the protected reserve, the rangers will confiscate it."
+    ],
+    "ans": 0,
+    "exp": "Rule (1st Conditional Warning): বাস্তব ভবিষ্যৎ সতর্কবার্তা বা হুমকি বোঝাতে 'If + Present Simple ('trespass'), Subject + will + V1 ('will confiscate')' ব্যবহৃত হয়; অন্য অপশনগুলোতে Tense অমিল।"
+  },
+  {
+    "id": "en21_022",
+    "q": "Provided that the laboratory _____ the purity test today, the shipment can sail tomorrow.",
+    "options": [
+      "will pass",
+      "passes",
+      "had passed",
+      "passed"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Provided that' (= only if) 1st Conditional-এ Present Simple ('passes') গ্রহণ করে, যদিও ভবিষ্যতের ('can sail tomorrow') কথা বলা হচ্ছে।"
+  },
+  {
+    "id": "en21_023",
+    "q": "If you _____ finished reading the archival file, kindly return it to counter two.",
+    "options": [
+      "would have",
+      "will have",
+      "have",
+      "had"
+    ],
+    "ans": 2,
+    "exp": "Rule: কাজ সম্পন্ন হওয়ার শর্তে 1st Conditional-এ Present Perfect ('If you have finished...') + Imperative ('kindly return...') সম্পূর্ণ প্রমিত।"
+  },
+  {
+    "id": "en21_024",
+    "q": "If the ferry _____ already left when we reach the jetty, we shall wait for the noon vessel.",
+    "options": [
+      "would have",
+      "will have",
+      "had",
+      "has"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'If + Present Perfect ('has already left')' + Future ('shall wait') — ভবিষ্যৎ প্রেক্ষাপটে শর্তাধীন Clause-এ কখনোই 'will have' বসে না, বরং Present Perfect 'has' বসে!"
+  },
+  {
+    "id": "en21_025",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "If the river keeps rising at this rate, the lower road is going to flood by midnight.",
+      "If the river kept rising at this rate, the lower road is going to flood.",
+      "If the river had kept rising, the lower road is going to flood by midnight.",
+      "If the river will keep rising at this rate, the lower road is going to flood."
+    ],
+    "ans": 0,
+    "exp": "Rule: 1st Conditional-এর Main Clause-এ বর্তমান স্পষ্ট আলামতের ভিত্তিতে ভবিষ্যদ্বাণী করতে 'will'-এর বদলে 'be going to' ('is going to flood') সম্পূর্ণ শুদ্ধ।"
+  },
+  {
+    "id": "en21_026",
+    "q": "If a candidate _____ to attach the verified transcript, the application is automatically disqualified.",
+    "options": [
+      "failed",
+      "fails",
+      "had failed",
+      "will fail"
+    ],
+    "ans": 1,
+    "exp": "Rule (Zero Conditional for Official Rules): প্রাতিষ্ঠানিক স্থায়ী নিয়ম ('is automatically disqualified') বোঝাতে উভয় অংশই Present Simple ('fails ... is disqualified') হয়।"
+  },
+  {
+    "id": "en21_027",
+    "q": "If I _____ fluent in Japanese, I would apply for the Kyoto robotics fellowship.",
+    "options": [
+      "have been",
+      "will be",
+      "were",
+      "am"
+    ],
+    "ans": 2,
+    "exp": "Rule (2nd Conditional): বর্তমান বা ভবিষ্যতের অবাস্তব/কাল্পনিক শর্তে 'If + Past Simple (be-এর ক্ষেত্রে প্রমিত রূপ 'were'), Subject + would/could/might + V1'। তাই 'If I were fluent, ... would apply' সঠিক।"
+  },
+  {
+    "id": "en21_028",
+    "q": "If the town _____ a modern cold-storage hub, mango growers would lose far less produce.",
+    "options": [
+      "has",
+      "would have",
+      "will have",
+      "had"
+    ],
+    "ans": 3,
+    "exp": "Rule: Main Clause-এ 'would lose' (would + V1) থাকায় এটি 2nd Conditional; তাই If-Clause-এ Past Simple ('had') বসবে। If-Clause-এ কখনোই 'would have' বসে না!"
+  },
+  {
+    "id": "en21_029",
+    "q": "What _____ you do if you unexpectedly found an unrecorded Mughal coin in your garden?",
+    "options": [
+      "would",
+      "will",
+      "did",
+      "had"
+    ],
+    "ans": 0,
+    "exp": "Rule (2nd Conditional Question): If-Clause-এ Past Simple ('found') থাকায় বর্তমান/ভবিষ্যতের কাল্পনিক প্রশ্ন করতে Main Clause-এ 'What would you do...?' ('will' নয়) বসবে।"
+  },
+  {
+    "id": "en21_030",
+    "q": "If the library stayed open until midnight, evening commuters _____ finish their research comfortably.",
+    "options": [
+      "may have",
+      "could",
+      "will",
+      "can"
+    ],
+    "ans": 1,
+    "exp": "Rule: 2nd Conditional-এ কাল্পনিক সামর্থ্য বোঝাতে 'would'-এর পরিবর্তে Past Modal 'could + V1' ('could finish') বসে; Present Modal 'can / will' কেবল 1st Conditional-এ বসে।"
+  },
+  {
+    "id": "en21_031",
+    "q": "If the volcano _____ erupt next decade, regional aviation would halt for weeks.",
+    "options": [
+      "will",
+      "had",
+      "were to",
+      "was to have"
+    ],
+    "ans": 2,
+    "exp": "Rule (Formal 2nd Conditional): ভবিষ্যতের অত্যন্ত কম সম্ভাবনাময় কাল্পনিক শর্ত বোঝাতে 'If + Subject + were to + V1, Subject + would + V1' ('If the volcano were to erupt, ... would halt') ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en21_032",
+    "q": "In modern English, how is \"If he was taller, he would join the rowing crew\" evaluated compared with \"If he were taller...\"?",
+    "options": [
+      "Both require 'will join' in the main clause",
+      "'Were' is grammatically outdated and wrong",
+      "'Was' is strictly required in formal academic exams",
+      "'Were' is standard in formal writing and exams, while 'was' is common in informal speech"
+    ],
+    "ans": 3,
+    "exp": "Modern UK/US Usage Rule: আনুষ্ঠানিক লেখা, প্রমিত পরীক্ষা এবং 'If I were you' বাগধারায় সর্বদা Past Subjunctive 'were' সঠিক। তবে অনানুষ্ঠানিক কথ্য ইংরেজিতে 'I/he/she/it'-এর সাথে 'was'-ও শোনা যায়।"
+  },
+  {
+    "id": "en21_033",
+    "q": "If the mechanic _____ the worn brake pads last Tuesday, the van would not have skidded.",
+    "options": [
+      "had replaced",
+      "would have replaced",
+      "replaced",
+      "has replaced"
+    ],
+    "ans": 0,
+    "exp": "Rule (3rd Conditional): অতীতের অবাস্তব/অপূর্ণ শর্তে 'If + Past Perfect ('had replaced'), Subject + would/could/might + have + V3 ('would not have skidded')'। কখনোই If-Clause-এ 'would have' বসে না!"
+  },
+  {
+    "id": "en21_034",
+    "q": "If the river ferry had departed ten minutes earlier, it _____ the sudden squall.",
+    "options": [
+      "will have escaped",
+      "would have escaped",
+      "would escape",
+      "escaped"
+    ],
+    "ans": 1,
+    "exp": "Rule (3rd Conditional): If-Clause-এ Past Perfect ('had departed') থাকায় Main Clause-এ 'would / could / might + have + V3' ('would have escaped') বসবে।"
+  },
+  {
+    "id": "en21_035",
+    "q": "Spot the classic exam error in: \"If he would have checked the tide chart, the trawler would not have run aground.\"",
+    "options": [
+      "'would not have run' should be 'will not run'",
+      "'run aground' should be 'ran aground'",
+      "'would have checked' in the if-clause must be 'had checked'",
+      "'tide chart' needs a plural verb"
+    ],
+    "ans": 2,
+    "exp": "Golden Exam Trap! আমেরিকান কথ্য ভাষায় কখনো ভুল করে 'If he would have...' শোনা গেলেও প্রমিত ব্রিটিশ ও আমেরিকান ব্যাকরণে 3rd Conditional-এর If-Clause-এ কখনোই 'would have' বসে না — অবশ্যই Past Perfect ('had checked') বসাতে হয়!"
+  },
+  {
+    "id": "en21_036",
+    "q": "If the manuscript _____ in a humid cellar, its ink would not have faded.",
+    "options": [
+      "was not stored",
+      "would not be stored",
+      "has not been stored",
+      "had not been stored"
+    ],
+    "ans": 3,
+    "exp": "Rule (3rd Conditional Passive): 'the manuscript' কর্মের শিকার (Passive) এবং পরের অংশ 'would not have faded' (3rd Conditional) হওয়ায় If-Clause-এ Past Perfect Passive ('had not been stored') সঠিক।"
+  },
+  {
+    "id": "en21_037",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "If the scouts had carried flares, the helicopter might have spotted them before dark.",
+      "If the scouts have carried flares, the helicopter might have spotted them.",
+      "If the scouts carried flares, the helicopter might have spotted them before dark.",
+      "If the scouts had carried flares, the helicopter may spot them before dark."
+    ],
+    "ans": 0,
+    "exp": "Rule: অতীতের অনিশ্চিত সম্ভাব্য ফলাফল বোঝাতে 3rd Conditional-এর Main Clause-এ 'would have'-এর বদলে 'might have / could have + V3' বসে এবং If-Clause অবশ্যই Past Perfect ('had carried') হয়।"
+  },
+  {
+    "id": "en21_038",
+    "q": "Which of the following is a mixed conditional sentence?",
+    "options": [
+      "If she had accepted the Munich fellowship in 2022, she would have lived in Germany then.",
+      "If she had accepted the Munich fellowship in 2022, she would be living in Germany now.",
+      "If she accepted the Munich fellowship now, she would move to Germany.",
+      "If she accepts the Munich fellowship, she will live in Germany."
+    ],
+    "ans": 1,
+    "exp": "Rule (Mixed Conditional Type A — Past -> Present): অতীতের একটি অবাস্তব শর্ত ('had accepted in 2022')-এর বর্তমান ফলাফল ('now') বোঝাতে 'If + Past Perfect, Subject + would/could + V1 (বা would be + V-ing)' বসে!"
+  },
+  {
+    "id": "en21_039",
+    "q": "If I had saved my bonus last year, I _____ worried about rent today.",
+    "options": [
+      "am not",
+      "will not be",
+      "would not be",
+      "would not have been today"
+    ],
+    "ans": 2,
+    "exp": "Rule (Mixed Conditional): If-Clause অতীতের ('had saved last year') কিন্তু Main Clause-এ বর্তমান সময়সূচক 'today' রয়েছে! তাই 'would not have been' নয়, বরং Present Result-এর জন্য 'would not be' সঠিক।"
+  },
+  {
+    "id": "en21_040",
+    "q": "If he _____ afraid of heights, he would have climbed the watchtower with us yesterday.",
+    "options": [
+      "has not been",
+      "is not",
+      "will not be",
+      "were not"
+    ],
+    "ans": 3,
+    "exp": "Rule (Mixed Conditional Type B — General State -> Past Result): তার উচ্চতার ভয় একটি বর্তমান/স্থায়ী বৈশিষ্ট্য ('If he were not afraid of heights' — 2nd Conditional if-clause), যার প্রভাব গতকালের ঘটনায় পড়েছিল ('would have climbed yesterday' — 3rd Conditional result)!"
+  },
+  {
+    "id": "en21_041",
+    "q": "If Nadia spoke fluent French, she _____ the Geneva internship last autumn.",
+    "options": [
+      "would have secured",
+      "secured",
+      "would secure yesterday",
+      "will have secured"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'If Nadia spoke fluent French' (বর্তমান/স্থায়ী দক্ষতা) + 'last autumn' (অতীত ফলাফল) → Main Clause-এ 3rd Conditional রূপ 'would have secured' বসবে!"
+  },
+  {
+    "id": "en21_042",
+    "q": "If the municipality had dredged the canal in 2020, this neighborhood _____ ankle-deep in water right now.",
+    "options": [
+      "would not have been",
+      "would not be",
+      "is not",
+      "will not be"
+    ],
+    "ans": 1,
+    "exp": "Rule (Mixed Conditional): অতীতের অবাস্তব শর্ত ('had dredged in 2020')-এর বর্তমান ফলাফল ('right now') বোঝাতে 'would not have been' নয়, বরং 'would not be' একমাত্র সঠিক উত্তর।"
+  },
+  {
+    "id": "en21_043",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "If I know his current address, I would visit him.",
+      "If I had known his current address, I would visit him last week.",
+      "If I knew his current address, I would visit him; if I had known it last week, I would have visited him.",
+      "If I knew his address last week, I would visit him now."
+    ],
+    "ans": 2,
+    "exp": "Rule: বর্তমান অবাস্তব শর্ত = 'knew ... would visit' (2nd); অতীত অবাস্তব শর্ত = 'had known ... would have visited' (3rd)। প্রথম বাক্যে দুটিই নিখুঁতভাবে সমন্বিত।"
+  },
+  {
+    "id": "en21_044",
+    "q": "If we _____ a faster boat right now, we could reach Saint Martin's Island before sunset.",
+    "options": [
+      "had had",
+      "would have",
+      "have",
+      "had"
+    ],
+    "ans": 3,
+    "exp": "Rule (2nd Conditional): 'right now' + 'could reach' (could + V1) থাকায় If-Clause-এ Past Simple ('had') বসবে। 'had had' 3rd Conditional-এ বসত।"
+  },
+  {
+    "id": "en21_045",
+    "q": "If we _____ a faster boat yesterday, we would have reached the island before sunset.",
+    "options": [
+      "had had",
+      "had",
+      "would have had",
+      "have had"
+    ],
+    "ans": 0,
+    "exp": "Classic Exam Trap! 3rd Conditional-এ মূল Verb-টি নিজেই 'have' হলে Past Perfect রূপ হয় 'had (auxiliary) + had (V3)' = 'had had' ('If we had had a faster boat yesterday...')!"
+  },
+  {
+    "id": "en21_046",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "If the referee had checked the replay, he could spot the offside yesterday.",
+      "If the referee had checked the replay, he could have spotted the offside.",
+      "If the referee checked the replay, he could have spotted the offside yesterday.",
+      "If the referee would have checked the replay, he could have spotted it."
+    ],
+    "ans": 1,
+    "exp": "Rule: 3rd Conditional-এ Past Perfect ('had checked') + 'could have + V3' ('could have spotted') অতীতের সম্ভাব্য কিন্তু না-ঘটা সামর্থ্য প্রকাশ করে।"
+  },
+  {
+    "id": "en21_047",
+    "q": "If I _____ you, I would read the fine print before signing that lease.",
+    "options": [
+      "had been",
+      "am",
+      "were",
+      "would be"
+    ],
+    "ans": 2,
+    "exp": "Rule (2nd Conditional Advice): অন্যকে উপদেশ দেওয়ার স্থায়ী প্রমিত বাগধারা হলো 'If I were you, I would + V1' — আনুষ্ঠানিক ও পরীক্ষার ইংরেজিতে এখানে সর্বদা Past Subjunctive 'were' বসে।"
+  },
+  {
+    "id": "en21_048",
+    "q": "If the bridge _____ completed last winter, commuters would be saving two hours every day now.",
+    "options": [
+      "would be",
+      "has been",
+      "was",
+      "had been"
+    ],
+    "ans": 3,
+    "exp": "Rule (Mixed Conditional Passive): 'last winter' (অতীত Passive শর্ত: 'had been completed') + 'every day now' (বর্তমান ফলাফল: 'would be saving')।"
+  },
+  {
+    "id": "en21_049",
+    "q": "If she _____ so stubborn by nature, she would have apologized to the panel yesterday.",
+    "options": [
+      "weren't",
+      "won't be",
+      "hasn't been",
+      "isn't"
+    ],
+    "ans": 0,
+    "exp": "Rule (Mixed Conditional — Permanent Trait -> Past Result): 'by nature' তার স্থায়ী/বর্তমান স্বভাব বোঝাচ্ছে ('If she weren't so stubborn'), আর 'yesterday' অতীত ফলাফল ('would have apologized')।"
+  },
+  {
+    "id": "en21_050",
+    "q": "If it _____ pouring so heavily right now, we would be strolling along the riverbank.",
+    "options": [
+      "had not been",
+      "were not",
+      "will not be",
+      "is not"
+    ],
+    "ans": 1,
+    "exp": "Rule (2nd Conditional Continuous): বর্তমান চলমান বাস্তবতার বিপরীত কল্পনা ('right now') বোঝাতে 'If + Past Continuous ('were not pouring'), would be + V-ing ('would be strolling')' বসে।"
+  },
+  {
+    "id": "en21_051",
+    "q": "If the watchman _____ asleep at midnight, the intruder would never have climbed the gate.",
+    "options": [
+      "is not",
+      "would not have been",
+      "had not been",
+      "were not"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'at midnight' (অতীতের নির্দিষ্ট ঘটনা) + 'would never have climbed' (3rd Conditional) → If-Clause-এ Past Perfect ('had not been') বসবে।"
+  },
+  {
+    "id": "en21_052",
+    "q": "Choose the accurate conditional meaning 'He didn't train enough, so he didn't qualify'.",
+    "options": [
+      "If he had trained harder, he would qualify now.",
+      "If he trains harder, he will qualify.",
+      "If he trained harder, he would qualify.",
+      "If he had trained harder, he would have qualified."
+    ],
+    "ans": 3,
+    "exp": "Rule: অতীতের দুটি বাস্তব ঘটনা ('didn't train ... didn't qualify')-এর বিপরীত কল্পনা প্রকাশ করতে সর্বদা 3rd Conditional ('If + Past Perfect, would have + V3') ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en21_053",
+    "q": "Choose the accurate conditional meaning 'She doesn't own a car, so she commutes by metro'.",
+    "options": [
+      "If she owned a car, she would not commute by metro.",
+      "If she had owned a car, she would not have commuted by metro.",
+      "If she owns a car, she will not commute by metro.",
+      "If she owned a car, she will not commute by metro."
+    ],
+    "ans": 0,
+    "exp": "Rule: বর্তমান বাস্তবতার ('doesn't own ... commutes') বিপরীত কল্পনা প্রকাশ করতে 2nd Conditional ('If + Past Simple ('owned'), would not + V1 ('would not commute')') বসে।"
+  },
+  {
+    "id": "en21_054",
+    "q": "If the power _____ failed during the surgery, the hospital's solar inverter would have kicked in instantly.",
+    "options": [
+      "did",
+      "had",
+      "has",
+      "would have"
+    ],
+    "ans": 1,
+    "exp": "Rule (3rd Conditional): If-Clause-এ 'failed' (V3) এবং Main Clause-এ 'would have kicked in' থাকায় Past Perfect Auxiliary 'had' একমাত্র সঠিক উত্তর ('would have' If-Clause-এ ভুল)।"
+  },
+  {
+    "id": "en21_055",
+    "q": "If I could travel back to nineteenth-century Dhaka, I _____ the bustling riverfront at Sadarghat.",
+    "options": [
+      "will sketch",
+      "would have sketched",
+      "would sketch",
+      "sketched"
+    ],
+    "ans": 2,
+    "exp": "Rule (2nd Conditional): 'If I could travel' (Past Modal 'could' = অবাস্তব কল্পনা) থাকায় Main Clause-এ 'would + V1' ('would sketch') বসবে; 'will sketch' 1st Conditional-এ বসে।"
+  },
+  {
+    "id": "en21_056",
+    "q": "If the farmer _____ the early cyclone alert last autumn, he could have harvested his paddy in time.",
+    "options": [
+      "heeds",
+      "heeded",
+      "would heed",
+      "had heeded"
+    ],
+    "ans": 3,
+    "exp": "Rule (3rd Conditional): অতীতের সময় ('last autumn') ও Main Clause-এ 'could have harvested' থাকায় If-Clause-এ Past Perfect ('had heeded') বসবে; Past Simple 'heeded' এখানে ভুল।"
+  },
+  {
+    "id": "en21_057",
+    "q": "If you _____ told me you were vegetarian, I would have prepared mushroom curry instead.",
+    "options": [
+      "had",
+      "have",
+      "would have",
+      "were"
+    ],
+    "ans": 0,
+    "exp": "Rule (3rd Conditional): If-Clause-এ 'told' (V3) এবং Main Clause-এ 'would have prepared' থাকায় Past Perfect Auxiliary 'had' ('If you had told me') একমাত্র সঠিক উত্তর।"
+  },
+  {
+    "id": "en21_058",
+    "q": "If the coastal rail link were already operational, freight costs _____ thirty percent lower today.",
+    "options": [
+      "would have been",
+      "would be",
+      "were",
+      "will be"
+    ],
+    "ans": 1,
+    "exp": "Rule (2nd Conditional): 'If ... were already operational' (বর্তমান অবাস্তব অবস্থা) এবং 'today' থাকায় Main Clause-এ 'would + V1' ('would be') বসবে ('will be / would have been' ভুল)।"
+  },
+  {
+    "id": "en21_059",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "If you lowered the studio lighting, the portrait will look far more natural.",
+      "If you had lowered the studio lighting, the portrait might look natural yesterday.",
+      "If you lowered the studio lighting, the portrait might look far more natural.",
+      "If you lower the studio lighting, the portrait might have looked natural."
+    ],
+    "ans": 2,
+    "exp": "Rule: 2nd Conditional-এ কাল্পনিক কিন্তু কম-নিশ্চিত ফলাফল বোঝাতে 'might + V1' ('If you lowered..., the portrait might look...') সম্পূর্ণ প্রমিত ও ব্যাকরণগতভাবে শুদ্ধ।"
+  },
+  {
+    "id": "en21_060",
+    "q": "If the archives _____ digitized five years ago, scholars worldwide would have instant access to them now.",
+    "options": [
+      "were",
+      "would be",
+      "have been",
+      "had been"
+    ],
+    "ans": 3,
+    "exp": "Rule (Mixed Conditional Passive): 'five years ago' (অতীত Passive শর্ত: 'had been digitized') + 'now' (বর্তমান ফলাফল: 'would have instant access')। তাই 'had been' সঠিক।"
+  },
+  {
+    "id": "en21_061",
+    "q": "If we hadn't taken that shortcut through the bamboo grove, we _____ lost in the dark right now.",
+    "options": [
+      "would not be",
+      "are not",
+      "will not be",
+      "would not have been"
+    ],
+    "ans": 0,
+    "exp": "Rule (Mixed Conditional): 'hadn't taken' (অতীত শর্ত) + 'right now' (বর্তমান ফলাফল) → 'would not be' সঠিক ('would not have been' অতীত ফলাফলের জন্য বসে)।"
+  },
+  {
+    "id": "en21_062",
+    "q": "If Dr. Karim were not such a meticulous editor, three statistical errors _____ into the published journal last month.",
+    "options": [
+      "would slip",
+      "would have slipped",
+      "will have slipped",
+      "slipped"
+    ],
+    "ans": 1,
+    "exp": "Rule (Mixed Conditional Type B): স্থায়ী বর্তমান গুণ ('were not such a meticulous editor') + অতীত ফলাফল ('last month') → 'would have slipped' সঠিক।"
+  },
+  {
+    "id": "en21_063",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "If the pilot would not have spotted the crosswind shear, the landing had been perilous.",
+      "If the pilot did not spot the crosswind shear, the landing would have been perilous.",
+      "If the pilot had not spotted the crosswind shear, the landing would have been perilous.",
+      "If the pilot had not spotted the crosswind shear, the landing would be perilous yesterday."
+    ],
+    "ans": 2,
+    "exp": "Rule: 3rd Conditional-এর প্রমিত সূত্র: 'If + Past Perfect ('had not spotted'), would have + V3 ('would have been')'। বাকি তিনটি বাক্যে Tense-এর সমন্বয় ভুল।"
+  },
+  {
+    "id": "en21_064",
+    "q": "If everyone on the block _____ rainwater during monsoon, the summer water table would recover steadily.",
+    "options": [
+      "harvests",
+      "would harvest",
+      "had harvested",
+      "harvested"
+    ],
+    "ans": 3,
+    "exp": "Rule (2nd Conditional): Main Clause-এ 'would recover' (would + V1) থাকায় এটি কাল্পনিক 2nd Conditional; তাই If-Clause-এ Past Simple ('harvested') বসবে ('would harvest' ভুল)।"
+  },
+  {
+    "id": "en21_065",
+    "q": "If the customs officer hadn't opened the false bottom, the smuggled coins _____ undetected.",
+    "options": [
+      "would have passed",
+      "passed",
+      "would pass",
+      "will have passed"
+    ],
+    "ans": 0,
+    "exp": "Rule (3rd Conditional): If-Clause-এ Past Perfect ('hadn't opened') থাকায় অতীতের অবাস্তব ফলাফল বোঝাতে Main Clause-এ 'would have + V3' ('would have passed') বসবে।"
+  },
+  {
+    "id": "en21_066",
+    "q": "If I had known how steep the Bandarbans trail was, I _____ sturdier hiking boots.",
+    "options": [
+      "would pack",
+      "would have packed",
+      "packed",
+      "will have packed"
+    ],
+    "ans": 1,
+    "exp": "Rule (3rd Conditional): If-Clause-এ Past Perfect ('had known') থাকায় অতীতের অপূর্ণ কাজের অনুশোচনা বোঝাতে Main Clause-এ 'would have + V3' ('would have packed') বসবে।"
+  },
+  {
+    "id": "en21_067",
+    "q": "If you _____ more careful with your spectacles, you wouldn't have broken two pairs this year.",
+    "options": [
+      "are",
+      "will be",
+      "were",
+      "have been"
+    ],
+    "ans": 2,
+    "exp": "Rule (Mixed Conditional Type B): বর্তমান/সাধারণ স্বভাব ('If you were more careful' — 2nd Conditional) + এ বছর ঘটে যাওয়া অতীত ফলাফল ('wouldn't have broken two pairs' — 3rd Conditional)।"
+  },
+  {
+    "id": "en21_068",
+    "q": "If the northern sluice gates _____ opened at dawn, the eastern paddy fields would not have flooded.",
+    "options": [
+      "would be",
+      "have been",
+      "were",
+      "had been"
+    ],
+    "ans": 3,
+    "exp": "Rule (3rd Conditional Passive): 'sluice gates' কর্মের শিকার (Passive) এবং পরের অংশ 'would not have flooded' (3rd Conditional) হওয়ায় Past Perfect Passive 'had been' সঠিক।"
+  },
+  {
+    "id": "en21_069",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Should any discrepancy arise during the audit, notify the chief treasurer immediately.",
+      "Will any discrepancy arise during the audit, notify the chief treasurer immediately.",
+      "Does any discrepancy arise during the audit, notify the chief treasurer immediately.",
+      "Should any discrepancy arises during the audit, notify the chief treasurer immediately."
+    ],
+    "ans": 0,
+    "exp": "Rule (Inverted 1st Conditional): 'If + Subject + should + V1' থেকে 'If' বাদ দিলে 'Should + Subject + V1 (Base Form)' হয় ('Should any discrepancy arise...'). 'Should' Modal হওয়ায় 'arises' ভুল এবং 'Will/Does' এভাবে Conditional Inversion করে না।"
+  },
+  {
+    "id": "en21_070",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Was the ferry authority to add a night route, rural trade would flourish.",
+      "Were the ferry authority to add a night route, rural trade would flourish.",
+      "Were to the ferry authority add a night route, rural trade would flourish.",
+      "Were the ferry authority add a night route, rural trade would flourish."
+    ],
+    "ans": 1,
+    "exp": "Rule (Inverted 2nd Conditional): 'If + S + were to + V1' → 'If' বাদ দিয়ে 'Were + S + to + V1' ('Were the ferry authority to add...'). মনে রাখুন: Inverted 2nd Conditional-এ কখনোই 'Was' বসে না, সর্বদা 'Were' বসে!"
+  },
+  {
+    "id": "en21_071",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Was I in your position, I would negotiate for flexible research hours.",
+      "Did I be in your position, I would negotiate for flexible research hours.",
+      "Were I in your position, I would negotiate for flexible research hours.",
+      "Would I be in your position, I would negotiate for flexible research hours."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'If I were in your position' → 'If' বাদ দিয়ে 'Were I in your position' (Inversion)। 'Was I' বা 'Would I be' Conditional হিসেবে অশুদ্ধ।"
+  },
+  {
+    "id": "en21_072",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Did the lighthouse keeper fall asleep, the cargo ship would have struck the reef.",
+      "Had fallen asleep the lighthouse keeper, the cargo ship would have struck the reef.",
+      "If had the lighthouse keeper fallen asleep, the ship would have struck the reef.",
+      "Had the lighthouse keeper fallen asleep, the cargo ship would have struck the reef."
+    ],
+    "ans": 3,
+    "exp": "Rule (Inverted 3rd Conditional): 'If + S + had + V3' → 'If' বাদ দিয়ে 'Had + S + V3' ('Had the lighthouse keeper fallen asleep...'). 'If' ও Inversion একসাথে ('If had...') কখনো বসে না!"
+  },
+  {
+    "id": "en21_073",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Had the paramedics not arrived within ten minutes, the patient would not have survived.",
+      "Hadn't the paramedics arrived within ten minutes, the patient would not have survived.",
+      "Not had the paramedics arrived within ten minutes, the patient would not have survived.",
+      "Didn't the paramedics arrive within ten minutes, the patient would not have survived."
+    ],
+    "ans": 0,
+    "exp": "Crucial High-Level Trap! Inverted Conditional নেতিবাচক হলে কখনোই Contraction ('Hadn't / Weren't / Shouldn't') দিয়ে শুরু করা যায় না! সর্বদা আলাদা করে 'Had + Subject + not + V3' ('Had the paramedics not arrived...') লিখতে হয়!"
+  },
+  {
+    "id": "en21_074",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Was it not for her timely intervention, the cooperative would collapse.",
+      "Were it not for her timely intervention, the cooperative would collapse.",
+      "Weren't it for her timely intervention, the cooperative would collapse.",
+      "Not were it for her timely intervention, the cooperative would collapse."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'If it were not for...' (= তার সাহায্য না থাকলে) Inverted রূপে সর্বদা 'Were it not for + Noun Phrase' হয় — 'Weren't it for' বা 'Was it not for' প্রমিত ইংরেজিতে ভুল!"
+  },
+  {
+    "id": "en21_075",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Had it not being for the mangrove belt, the tidal surge would have leveled the village.",
+      "Hadn't it been for the mangrove belt, the tidal surge would have leveled the village.",
+      "Had it not been for the mangrove belt, the tidal surge would have leveled the village.",
+      "Were it not been for the mangrove belt, the tidal surge would have leveled the village."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'If it had not been for + Noun Phrase' → Inverted রূপ: 'Had it not been for + Noun Phrase, Subject + would have + V3'। Contraction 'Hadn't it' ভুল!"
+  },
+  {
+    "id": "en21_076",
+    "q": "_____ the timely warning from the weather station, dozens of boats would have capsized.",
+    "options": [
+      "Provided",
+      "Except that",
+      "Unless",
+      "But for"
+    ],
+    "ans": 3,
+    "exp": "Rule ('But for' + Noun Phrase): 'But for + Noun Phrase' (= ...-এর অনুপস্থিতিতে / ... না থাকলে) একটি সংক্ষিপ্ত Conditional Preposition যা 2nd বা 3rd Conditional-এর Main Clause ('would / would have + V3')-এর সাথে বসে!"
+  },
+  {
+    "id": "en21_077",
+    "q": "Without your calm mediation last night, the two unions _____ reached a truce.",
+    "options": [
+      "would never have",
+      "never",
+      "will never have",
+      "did not have"
+    ],
+    "ans": 0,
+    "exp": "Rule (Implied Conditional 'Without'): 'Without + Noun Phrase' (= If it had not been for...) অতীতের ('last night') অবাস্তব ফলাফলে 3rd Conditional ('would never have reached') নেয়!"
+  },
+  {
+    "id": "en21_078",
+    "q": "She followed the dosage chart strictly; otherwise, the medication _____ severe side effects.",
+    "options": [
+      "had triggered",
+      "would have triggered",
+      "will trigger",
+      "triggered yesterday"
+    ],
+    "ans": 1,
+    "exp": "Rule (Implied Conditional 'Otherwise'): 'otherwise' (= if she had not done so) আগে উল্লিখিত অতীত কাজের ('followed') বিপরীত শর্ত নির্দেশ করায় পরের অংশে 3rd Conditional ('would have triggered') বসে!"
+  },
+  {
+    "id": "en21_079",
+    "q": "Pack your thermal layers tonight; otherwise, you _____ in the northern hills tomorrow.",
+    "options": [
+      "would have frozen",
+      "froze",
+      "will freeze",
+      "had frozen"
+    ],
+    "ans": 2,
+    "exp": "Rule: বর্তমান নির্দেশ ('Pack...') + ভবিষ্যৎ সময় ('tomorrow') → 'otherwise' এখানে 1st Conditional ('if you don't pack')-এর কাজ করছে; তাই Future Simple 'will freeze' সঠিক।"
+  },
+  {
+    "id": "en21_080",
+    "q": "Which sentence is INCORRECT?",
+    "options": [
+      "Unless you leave within five minutes, you will miss the ferry.",
+      "Do not open the vault unless the supervisor is present.",
+      "If he hadn't missed the ferry, he would have been on time.",
+      "Unless he had missed the ferry, he would have been on time."
+    ],
+    "ans": 3,
+    "exp": "Advanced Conditional Rule! বাস্তব শর্তে ('1st / Zero Conditional') 'Unless' = 'If ... not' সম্পূর্ণ শুদ্ধ। কিন্তু অবাস্তব 2nd বা 3rd Conditional-এ (বিশেষত যেখানে কারণটি ইতিমধ্যেই ঘটে গেছে: 'had missed') 'Unless' ব্যবহার করা যায় না — সেখানে 'If ... not' ('If he hadn't missed') ব্যবহার করতে হয়!"
+  },
+  {
+    "id": "en21_081",
+    "q": "_____ you could speak directly to Rabindranath for ten minutes, what single question would you ask?",
+    "options": [
+      "Supposing",
+      "Unless",
+      "In case of",
+      "Provided that will"
+    ],
+    "ans": 0,
+    "exp": "Rule: কাল্পনিক 2nd Conditional প্রশ্ন শুরু করতে 'If'-এর বদলে 'Suppose (that) / Supposing (that)' ('Supposing you could speak...') সম্পূর্ণ প্রমিত। ('In case of' কেবল Noun নেয়।)"
+  },
+  {
+    "id": "en21_082",
+    "q": "Let us buy two extra lanterns _____ the coastal storm knocks out the grid tonight.",
+    "options": [
+      "had",
+      "in case",
+      "but for",
+      "unless"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'in case' (= এই আশঙ্কায় যে / পূর্বসতর্কতা হিসেবে) দিয়ে বিপদ ঘটার আগেই প্রস্তুতি নেওয়া বোঝায়। ('if' বসালে অর্থ হতো 'বিদ্যুৎ চলে গেলে তখন লণ্ঠন কিনব', যা পূর্বসতর্কতা নয়।)"
+  },
+  {
+    "id": "en21_083",
+    "q": "_____ a sudden fire alarm, use the concrete stairwell rather than the elevator.",
+    "options": [
+      "Unless",
+      "In case",
+      "In case of",
+      "If"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'a sudden fire alarm' একটি Noun Phrase (কোনো Verb নেই); তাই Conjunction 'In case / If / Unless' বসবে না — Prepositional Phrase 'In case of + Noun' ('In case of a sudden fire alarm') একমাত্র সঠিক উত্তর।"
+  },
+  {
+    "id": "en21_084",
+    "q": "You may use the university's darkroom _____ you replenish any chemicals you finish.",
+    "options": [
+      "without",
+      "but for",
+      "in case of",
+      "on condition that"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'on condition that / provided that / as long as' (= এই শর্তে যে) পূর্ণ Clause ('you replenish...') গ্রহণ করে এবং শর্তসাপেক্ষ অনুমতি বোঝায়। বাকি তিনটি Preposition।"
+  },
+  {
+    "id": "en21_085",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Even if the budget is trimmed by ten percent, the rural clinic will stay open.",
+      "Even if the budget will be trimmed by ten percent, the clinic will stay open.",
+      "Even though the budget would be trimmed tomorrow, the clinic stays open.",
+      "Even if the budget were trimmed by ten percent, the clinic will stay open."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Even if' + Present Simple ('is trimmed') + 'will stay open' (1st Conditional); অথবা 'Even if' + Past Simple ('were trimmed') + 'would stay open' (2nd Conditional)। প্রথম বাক্যে Tense সমন্বয় নিখুঁত।"
+  },
+  {
+    "id": "en21_086",
+    "q": "_____ the northern bridge closes for emergency maintenance before Eid?",
+    "options": [
+      "What had",
+      "What if",
+      "What provided",
+      "What unless"
+    ],
+    "ans": 1,
+    "exp": "Rule: সম্ভাব্য বা কাল্পনিক পরিস্থিতি নিয়ে উদ্বেগ বা প্রশ্ন করতে প্রমিত Idiomatic Conditional হলো 'What if + Present Simple / Past Simple?' ('What if the bridge closes...?')।"
+  },
+  {
+    "id": "en21_087",
+    "q": "Assuming that the wind _____ steady, the solar ferry will reach Barishal in four hours.",
+    "options": [
+      "will hold",
+      "held",
+      "holds",
+      "had held"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Assuming (that) / Given (that)' Conditional Conjunction হিসেবে 1st Conditional-এ ভবিষ্যৎ শর্তের জন্য Present Simple ('holds') নেয় ('will hold' বা 'held' অশুদ্ধ)।"
+  },
+  {
+    "id": "en21_088",
+    "q": "Only if every safety gauge reads green _____ the operator start the turbine.",
+    "options": [
+      "does may",
+      "the operator may",
+      "is",
+      "may"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Only if' Inversion): 'Only if + Subordinate Clause' বাক্যের শুরুতে বসলে পরের MAIN Clause-এ Inversion বাধ্যতামূলক ('may the operator start...')! (যদি 'Only if' বাক্যের মাঝখানে থাকে, তবে Inversion হয় না।)"
+  },
+  {
+    "id": "en21_089",
+    "q": "The operator may start the turbine only if every safety gauge _____ green.",
+    "options": [
+      "reads",
+      "read yesterday",
+      "does read",
+      "will read"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'only if' বাক্যের মাঝখানে থাকলে কোনো Inversion হয় না এবং 1st Conditional-এর নিয়মে Singular Subject 'every safety gauge'-এর সাথে Present Simple ('reads') বসে।"
+  },
+  {
+    "id": "en21_090",
+    "q": "The coastal forest will shield nearby villages _____ illegal logging is strictly curbed.",
+    "options": [
+      "but for",
+      "as long as",
+      "unless not",
+      "in case of"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'as long as / so long as' (= যতক্ষণ পর্যন্ত / এই শর্তে যে) একটি Subordinating Conditional Conjunction যা পূর্ণ Clause ('illegal logging is strictly curbed') গ্রহণ করে।"
+  },
+  {
+    "id": "en21_091",
+    "q": "Identify the conditional meaning of the imperative sentence: \"Give him an inch, and he will take a mile.\"",
+    "options": [
+      "Had you given him an inch, he would have taken a mile.",
+      "Even if you gave him an inch, he would not take a mile.",
+      "If you give him an inch, he will take a mile.",
+      "Unless you give him an inch, he will take a mile."
+    ],
+    "ans": 2,
+    "exp": "Rule (Coordinated Imperative Conditional): 'Imperative + , and + Future' সর্বদা 1st Conditional ('If you + V1, ... will + V1') অর্থ প্রকাশ করে। (বিপরীতে 'Imperative + , or + Future' মানে 'If you do not... / Unless...'।)"
+  },
+  {
+    "id": "en21_092",
+    "q": "Identify the conditional meaning of the warning: \"Lock the archive tightly, or dampness will ruin the manuscripts.\"",
+    "options": [
+      "Even if you lock the archive tightly, dampness will still ruin them.",
+      "If you lock the archive tightly, dampness will ruin the manuscripts.",
+      "Had you locked the archive tightly, dampness would have ruined them.",
+      "If you do not lock the archive tightly, dampness will ruin the manuscripts."
+    ],
+    "ans": 3,
+    "exp": "Rule (Imperative + 'or' Conditional): 'Imperative + , or + Future Warning' সবসময় নেতিবাচক শর্ত ('If you do not... / Unless...') প্রকাশ করে ('If you do not lock the archive tightly, dampness will ruin the manuscripts')।"
+  },
+  {
+    "id": "en21_093",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Seal the specimen jar tightly, or moisture will ruin the slides.",
+      "Seal the specimen jar tightly, and moisture will ruin the slides.",
+      "Leave the specimen jar open, or moisture will ruin the slides.",
+      "Do not seal the specimen jar, or moisture will not ruin the slides."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Seal the jar tightly, or moisture will ruin the slides' = 'If you do not seal the jar tightly, moisture will ruin the slides' — এখানে Imperative + ', or' সম্পূর্ণ যুক্তিসঙ্গত ও প্রমিত।"
+  },
+  {
+    "id": "en21_094",
+    "q": "_____ the committee approves the extra stipend, the fieldwork begins on Sunday.",
+    "options": [
+      "If or not",
+      "Whether or not",
+      "Unless or not",
+      "Had or not"
+    ],
+    "ans": 1,
+    "exp": "Rule: দুটি বিপরীত শর্তেই একই ফলাফল ঘটবে ('অনুমোদন করুক বা না করুক') বোঝাতে কেবল 'Whether or not' বসে — কখনোই 'If or not' বা 'Unless or not' বসে না।"
+  },
+  {
+    "id": "en21_095",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Are the archival scans complete? If yes, upload them; if no, finish them by Friday.",
+      "Are the archival scans complete? Unless so, upload them; if not, finish them.",
+      "Are the archival scans complete? If so, upload them; if not, finish them by Friday.",
+      "Are the archival scans complete? If that, upload them; if not that, finish them."
+    ],
+    "ans": 2,
+    "exp": "Rule (Pro-Form Conditionals): আগের প্রশ্নের ইতিবাচক শর্ত বোঝাতে প্রমিত ইংরেজিতে 'If so' (= যদি তাই হয়) এবং নেতিবাচক শর্ত বোঝাতে 'If not' (= যদি না হয়) বসে — 'If yes / If no' অপ্রমিত!"
+  },
+  {
+    "id": "en21_096",
+    "q": "If _____ at room temperature, this vaccine loses effectiveness within six hours.",
+    "options": [
+      "leaving",
+      "leave",
+      "to leave",
+      "left"
+    ],
+    "ans": 3,
+    "exp": "Rule (Reduced Passive Conditional): 'If [it is] left at room temperature' — Subject ('this vaccine') ও 'be' Verb উহ্য রেখে সরাসরি Past Participle ('left') বসে। ('leaving' Active হওয়ায় ভুল।)"
+  },
+  {
+    "id": "en21_097",
+    "q": "Unless _____ in writing, oral agreements carry no weight in this tribunal.",
+    "options": [
+      "confirmed",
+      "confirming",
+      "to confirm",
+      "confirm"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Unless [they are] confirmed in writing' — 'oral agreements' নিজে কিছু confirm করতে পারে না (Passive), তাই Past Participle 'confirmed' সঠিক।"
+  },
+  {
+    "id": "en21_098",
+    "q": "Should the shipment _____ arrive by Thursday, cancel the standby truck.",
+    "options": [
+      "doesn't",
+      "not",
+      "won't",
+      "didn't"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'If the shipment should not arrive' → Inverted Negative রূপ হলো 'Should + Subject + not + V1' ('Should the shipment not arrive...') — Contraction 'Shouldn't' বা 'doesn't' বসে না!"
+  },
+  {
+    "id": "en21_099",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "In the event that a cyclone, move to higher ground; in the event of power fails, use lanterns.",
+      "In the event of power fails, use solar lanterns.",
+      "In the event of a cyclone, move to higher ground; in the event that power fails, use solar lanterns.",
+      "In the event that a cyclone occurs, so move to higher ground."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'In the event of + Noun Phrase' ('In the event of a cyclone') এবং 'In the event that + Full Clause' ('In the event that power fails') — প্রথম বাক্যে দুটিই নিখুঁতভাবে ব্যবহৃত।"
+  },
+  {
+    "id": "en21_100",
+    "q": "If it _____ for Dr. Sen's rapid diagnosis, my uncle would not be alive today.",
+    "options": [
+      "will not be",
+      "has not been",
+      "is not",
+      "had not been"
+    ],
+    "ans": 3,
+    "exp": "Rule (Mixed Conditional Idiom): অতীতের একটি সাহায্য ('rapid diagnosis') না থাকলে আজকের বর্তমান অবস্থা ('would not be alive today') অন্যরকম হতো → 'If it had not been for + Noun Phrase' সঠিক।"
+  },
+  {
+    "id": "en21_101",
+    "q": "If it _____ for this embankment, the town would flood every monsoon.",
+    "options": [
+      "were not",
+      "had not been",
+      "will not be",
+      "is not"
+    ],
+    "ans": 0,
+    "exp": "Rule (2nd Conditional Idiom): বর্তমান/নিয়মিত বাস্তবতার ('every monsoon ... would flood') বিপরীতে কল্পনা করতে 'If it were not for + Noun Phrase' ('If it were not for this embankment') বসে।"
+  },
+  {
+    "id": "en21_102",
+    "q": "_____ you require any further clarification, our Dhaka desk remains at your disposal.",
+    "options": [
+      "Would",
+      "Should",
+      "Did",
+      "Might"
+    ],
+    "ans": 1,
+    "exp": "Rule: আনুষ্ঠানিক চিঠি ও ইমেইলে 'If you should require...' সংক্ষিপ্ত হয়ে 'Should you require...' (Inverted 1st Conditional) হয়। 'Would you require' কখনোই 'If'-এর বিকল্প নয়!"
+  },
+  {
+    "id": "en21_103",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Were the council banning single-use plastics, urban drains will clear dramatically.",
+      "Was the council to ban single-use plastics, urban drains would clear.",
+      "Were the council to ban single-use plastics, urban drains would clear dramatically.",
+      "If were the council to ban single-use plastics, urban drains would clear."
+    ],
+    "ans": 2,
+    "exp": "Rule (Inverted 2nd Conditional): 'Were + Subject + to + V1, Subject + would + V1' ('Were the council to ban..., urban drains would clear') — এখানে 'If' থাকবে না, 'Was' হবে না এবং Main Clause-এ 'would' বসবে।"
+  },
+  {
+    "id": "en21_104",
+    "q": "_____ properly, this alluvial soil can yield three distinct harvests a year.",
+    "options": [
+      "To irrigating",
+      "Irrigating",
+      "Having irrigate",
+      "Irrigated"
+    ],
+    "ans": 3,
+    "exp": "Rule (Participle as Implied Conditional): 'Irrigated properly' = 'If it is irrigated properly' — মাটি নিজে সেচ দেয় না (Passive), তাই Past Participle 'Irrigated' দিয়ে সংক্ষিপ্ত শর্ত প্রকাশ করা হয়েছে।"
+  },
+  {
+    "id": "en21_105",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "If you would wait in the lobby for two minutes, the dean will see you shortly.",
+      "If it would rain tomorrow, the picnic will be canceled.",
+      "If I would be taller, I would play basketball.",
+      "If you would have waited in the lobby yesterday, the dean would have seen you."
+    ],
+    "ans": 0,
+    "exp": "Crucial Nuance! সাধারণ 2nd/3rd Conditional-এ If-Clause-এ 'would' ভুল (বাকি তিনটি বাক্য অশুদ্ধ); কিন্তু প্রথম বাক্যে 'If you would wait...' (= আপনি যদি দয়া করে অপেক্ষা করেন) ভদ্র অনুরোধ (polite willingness) বোঝানোয় সম্পূর্ণ প্রমিত!"
+  },
+  {
+    "id": "en21_106",
+    "q": "_____ he not left his compass behind, he would have found the northern pass easily.",
+    "options": [
+      "Were",
+      "Had",
+      "Should",
+      "Did"
+    ],
+    "ans": 1,
+    "exp": "Rule (Negative Inverted 3rd Conditional): 'left' (V3) এবং পরের অংশে 'would have found' থাকায় 'If he had not left' সংক্ষিপ্ত হয়ে 'Had he not left' হবে। ('Were/Should' V3 নেয় না।)"
+  },
+  {
+    "id": "en21_107",
+    "q": "We booked an extra bus _____ the main coach breaks down.",
+    "options": [
+      "but for",
+      "unless",
+      "in case",
+      "had"
+    ],
+    "ans": 2,
+    "exp": "Rule: পূর্বসতর্কতা ('booked an extra bus') বোঝাতে 'in case + Present Simple' ('in case the main coach breaks down') বসে। বিপরীতে 'unless' নেতিবাচক শর্ত এবং 'but for' কেবল Noun Phrase নেয়।"
+  },
+  {
+    "id": "en21_108",
+    "q": "_____ you were offered a tenured chair abroad, would you relocate permanently?",
+    "options": [
+      "Despite",
+      "But for",
+      "Unless",
+      "Suppose"
+    ],
+    "ans": 3,
+    "exp": "Rule: 2nd Conditional কাল্পনিক প্রশ্ন ('would you relocate?') শুরু করতে 'If'-এর বিকল্প হিসেবে 'Suppose / Supposing' ('Suppose you were offered...') ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en21_109",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Given that the ferry holds only forty passengers, we should arrive an hour early.",
+      "Given of the ferry holds only forty passengers, we should arrive early.",
+      "Given that the ferry holding only forty passengers, we should arrive early.",
+      "Given that if the ferry holds only forty passengers, we arrive early."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Given that + Full Clause' (= যেহেতু এই বাস্তব তথ্যটি জানা আছে) একটি প্রমিত আধুনিক শর্ত/যুক্তি-সূচক কাঠামো। 'Given that if' Redundant ভুল।"
+  },
+  {
+    "id": "en21_110",
+    "q": "Even if the antique loom _____ repaired today, we still could not finish the shawl by Friday.",
+    "options": [
+      "is",
+      "were",
+      "has been",
+      "will be"
+    ],
+    "ans": 1,
+    "exp": "Rule (2nd Conditional Passive): Main Clause-এ 'could not finish' (Past Modal = 2nd Conditional) থাকায় If-Clause-এ অবাস্তব Passive শর্ত হিসেবে 'were repaired' বসবে।"
+  },
+  {
+    "id": "en21_111",
+    "q": "Had the coastal radar station been upgraded in 2018, the fleet _____ far less damage during the 2020 storm.",
+    "options": [
+      "will have suffered",
+      "would suffer",
+      "would have suffered",
+      "suffered"
+    ],
+    "ans": 2,
+    "exp": "Rule (Inverted 3rd Conditional): 'Had ... been upgraded in 2018' (Past Perfect Passive) + 'during the 2020 storm' (অতীত ফলাফল) → 'would have suffered' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en21_112",
+    "q": "If we don't protect the wetland reedbeds now, migratory cranes _____ returning here within a decade.",
+    "options": [
+      "would have stopped",
+      "would stop",
+      "stopped",
+      "will stop"
+    ],
+    "ans": 3,
+    "exp": "Rule (1st Conditional): বাস্তব ভবিষ্যৎ সতর্কতা ('If we don't protect ... now' + 'within a decade') থাকায় Main Clause-এ Future Simple 'will stop' বসবে ('would stop' কাল্পনিক 2nd Conditional-এ বসে)।"
+  }
+]

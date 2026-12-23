@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en28_001",
+    "q": "What is the synonym of 'ABATE'?",
+    "options": [
+      "Subside",
+      "Accelerate",
+      "Intensify",
+      "Provoke"
+    ],
+    "ans": 0,
+    "exp": "Synonym ('Abate'): 'abate' = তীব্রতা, ঝড়, ব্যথা বা প্রকোপ কমে আসা বা প্রশমিত হওয়া। এর সঠিক সমার্থক শব্দ হলো 'Subside / Diminish / Wane'। বিপরীত শব্দ: 'Intensify / Escalate / Aggravate'।"
+  },
+  {
+    "id": "en28_002",
+    "q": "What is the synonym of 'ACRIMONIOUS'?",
+    "options": [
+      "Lenient",
+      "Bitter",
+      "Cordial",
+      "Serene"
+    ],
+    "ans": 1,
+    "exp": "Synonym ('Acrimonious'): 'acrimonious' = তিক্ত, বিদ্বেষপূর্ণ ও কটুভাষী ('an acrimonious debate')। এর নিখুঁত সমার্থক শব্দ 'Bitter / Caustic / Rancorous'। বিপরীতে 'Cordial' = আন্তরিক।"
+  },
+  {
+    "id": "en28_003",
+    "q": "What is the synonym of 'ALACRITY'?",
+    "options": [
+      "Reluctance",
+      "Sluggishness",
+      "Eagerness",
+      "Apathy"
+    ],
+    "ans": 2,
+    "exp": "Synonym ('Alacrity'): 'alacrity' = প্রাণবন্ত আগ্রহ, তৎপরতা ও সানন্দ উদ্দীপনা ('accepted with alacrity')। সমার্থক: 'Eagerness / Readiness / Promptness'। বিপরীত: 'Reluctance / Apathy'।"
+  },
+  {
+    "id": "en28_004",
+    "q": "What is the synonym of 'AMELIORATE'?",
+    "options": [
+      "Dismantle",
+      "Worsen",
+      "Stagnate",
+      "Improve"
+    ],
+    "ans": 3,
+    "exp": "Synonym ('Ameliorate'): ল্যাটিন 'melior' (অধিকতর ভালো) থেকে 'ameliorate' = খারাপ বা দুর্বিষহ অবস্থার উন্নতি সাধন করা ('ameliorate poverty')। সমার্থক: 'Improve / Mitigate / Enhance'। বিপরীত: 'Aggravate / Exacerbate'।"
+  },
+  {
+    "id": "en28_005",
+    "q": "What is the synonym of 'ANOMALY'?",
+    "options": [
+      "Irregularity",
+      "Symmetry",
+      "Conformity",
+      "Routine"
+    ],
+    "ans": 0,
+    "exp": "Synonym ('Anomaly'): গ্রিক 'an-' (না) + 'homalos' (সমান) থেকে 'anomaly' = স্বাভাবিক নিয়মের ব্যতিক্রম বা অসঙ্গতি ('a statistical anomaly')। সমার্থক: 'Irregularity / Aberration / Deviation'।"
+  },
+  {
+    "id": "en28_006",
+    "q": "What is the synonym of 'ASSUAGE'?",
+    "options": [
+      "Agitate",
+      "Soothe",
+      "Amplify",
+      "Inflame"
+    ],
+    "ans": 1,
+    "exp": "Synonym ('Assuage'): 'assuage' = তীব্র যন্ত্রণা, ভয়, ক্ষোভ বা ক্ষুধা প্রশমিত ও লাঘব করা ('assuage fears')। সমার্থক: 'Soothe / Alleviate / Mollify / Placate'। বিপরীত: 'Inflame / Aggravate'।"
+  },
+  {
+    "id": "en28_007",
+    "q": "What is the synonym of 'AUDACIOUS'?",
+    "options": [
+      "Timid",
+      "Meek",
+      "Bold",
+      "Cautious"
+    ],
+    "ans": 2,
+    "exp": "Synonym ('Audacious'): 'audacious' = দুঃসাহসী, নির্ভীক বা স্পর্ধিত ('an audacious rescue plan')। সমার্থক: 'Bold / Daring / Intrepid / Brazen'। বিপরীত: 'Timid / Cautious / Diffident'।"
+  },
+  {
+    "id": "en28_008",
+    "q": "What is the synonym of 'AUSTERE'?",
+    "options": [
+      "Ornate",
+      "Lavish",
+      "Indulgent",
+      "Severe"
+    ],
+    "ans": 3,
+    "exp": "Synonym ('Austere'): 'austere' = কঠোর, অনাড়ম্বর, বাহুল্যবর্জিত ও সংযমী ('an austere lifestyle / austere courtroom')। সমার্থক: 'Severe / Spartan / Ascetic / Stark'। বিপরীত: 'Lavish / Ornate'।"
+  },
+  {
+    "id": "en28_009",
+    "q": "What is the synonym of 'BENEVOLENT'?",
+    "options": [
+      "Charitable",
+      "Vindictive",
+      "Malevolent",
+      "Callous"
+    ],
+    "ans": 0,
+    "exp": "Synonym ('Benevolent'): ল্যাটিন 'bene' (ভালো) + 'volens' (ইচ্ছুক) = 'benevolent' (দয়ালু, পরোপকারী ও কল্যাণকামী)। সমার্থক: 'Charitable / Altruistic / Magnanimous'। বিপরীত: 'Malevolent / Callous'।"
+  },
+  {
+    "id": "en28_010",
+    "q": "What is the synonym of 'CANDID'?",
+    "options": [
+      "Evasive",
+      "Frank",
+      "Deceptive",
+      "Guarded"
+    ],
+    "ans": 1,
+    "exp": "Synonym ('Candid'): 'candid' = অকপট, স্পষ্টভাষী ও ছলনামুক্ত ('a candid assessment')। সমার্থক: 'Frank / Forthright / Outspoken / Sincere'। বিপরীত: 'Deceptive / Evasive / Disingenuous'।"
+  },
+  {
+    "id": "en28_011",
+    "q": "What is the synonym of 'CAPRICIOUS'?",
+    "options": [
+      "Predictable",
+      "Methodical",
+      "Fickle",
+      "Steadfast"
+    ],
+    "ans": 2,
+    "exp": "Synonym ('Capricious'): 'capricious' = খামখেয়ালি, অস্থিরমতি ও আকস্মিকভাবে মেজাজ বদলায় এমন ('capricious monsoon weather')। সমার্থক: 'Fickle / Whimsical / Mercurial / Erratic'। বিপরীত: 'Steadfast / Consistent'।"
+  },
+  {
+    "id": "en28_012",
+    "q": "What is the synonym of 'CASTIGATE'?",
+    "options": [
+      "Extol",
+      "Acclaim",
+      "Laud",
+      "Reprimand"
+    ],
+    "ans": 3,
+    "exp": "Synonym ('Castigate'): 'castigate' = কঠোরভাবে তিরস্কার, ভর্ৎসনা বা সমালোচনা করা ('castigate corrupt officials')। সমার্থক: 'Reprimand / Rebuke / Chastise / Censure'। বিপরীত: 'Extol / Laud / Praise'।"
+  },
+  {
+    "id": "en28_013",
+    "q": "What is the synonym of 'CLANDESTINE'?",
+    "options": [
+      "Secret",
+      "Transparent",
+      "Overt",
+      "Public"
+    ],
+    "ans": 0,
+    "exp": "Synonym ('Clandestine'): 'clandestine' = গোপনে বা লুকিয়ে পরিচালিত (বিশেষত নিষিদ্ধ বা সংবেদনশীল কাজ: 'clandestine meeting')। সমার্থক: 'Secret / Covert / Surreptitious / Furtive'। বিপরীত: 'Overt / Open'।"
+  },
+  {
+    "id": "en28_014",
+    "q": "What is the synonym of 'COGENT'?",
+    "options": [
+      "Flawed",
+      "Convincing",
+      "Feeble",
+      "Vague"
+    ],
+    "ans": 1,
+    "exp": "Synonym ('Cogent'): 'cogent' = জোরালো, যুক্তিনিষ্ঠ ও অকাট্যভাবে বিশ্বাসযোগ্য ('a cogent legal argument')। সমার্থক: 'Convincing / Compelling / Persuasive / Trenchant'। বিপরীত: 'Feeble / Specious'।"
+  },
+  {
+    "id": "en28_015",
+    "q": "What is the synonym of 'CORROBORATE'?",
+    "options": [
+      "Refute",
+      "Undermine",
+      "Confirm",
+      "Contradict"
+    ],
+    "ans": 2,
+    "exp": "Synonym ('Corroborate'): 'corroborate' = নতুন সাক্ষ্য বা প্রমাণের মাধ্যমে পূর্বের বক্তব্যকে সমর্থন ও নিশ্চিত করা ('corroborate a testimony')। সমার্থক: 'Confirm / Substantiate / Verify'। বিপরীত: 'Refute / Contradict'।"
+  },
+  {
+    "id": "en28_016",
+    "q": "What is the synonym of 'CREDIBLE'?",
+    "options": [
+      "Absurd",
+      "Dubious",
+      "Implausible",
+      "Believable"
+    ],
+    "ans": 3,
+    "exp": "Synonym ('Credible'): ল্যাটিন 'credere' (বিশ্বাস করা) থেকে 'credible' = বিশ্বাসযোগ্য ও গ্রহণযোগ্য ('credible evidence')। সমার্থক: 'Believable / Plausible / Reliable'। বিপরীত: 'Implausible / Dubious'।"
+  },
+  {
+    "id": "en28_017",
+    "q": "What is the synonym of 'DELETERIOUS'?",
+    "options": [
+      "Harmful",
+      "Harmless",
+      "Salubrious",
+      "Beneficial"
+    ],
+    "ans": 0,
+    "exp": "Synonym ('Deleterious'): 'deleterious' = শরীর, মন বা পরিবেশের জন্য মারাত্মক ক্ষতিকর ('deleterious effects of lead')। সমার্থক: 'Harmful / Detrimental / Pernicious / Injurious'। বিপরীত: 'Beneficial / Salubrious'।"
+  },
+  {
+    "id": "en28_018",
+    "q": "What is the synonym of 'DIDACTIC'?",
+    "options": [
+      "Aimless",
+      "Instructive",
+      "Ambiguous",
+      "Frivolous"
+    ],
+    "ans": 1,
+    "exp": "Synonym ('Didactic'): গ্রিক 'didaskein' (শেখানো) থেকে 'didactic' = শিক্ষামূলক বা নীতিউপদেশপূর্ণ ('a didactic fable')। সমার্থক: 'Instructive / Educational / Edifying'।"
+  },
+  {
+    "id": "en28_019",
+    "q": "What is the synonym of 'DIFFIDENT'?",
+    "options": [
+      "Assertive",
+      "Confident",
+      "Shy",
+      "Arrogant"
+    ],
+    "ans": 2,
+    "exp": "Synonym ('Diffident'): ল্যাটিন 'dis-' (অভাব) + 'fidere' (আস্থা) = 'diffident' (আত্মবিশ্বাসহীন, লাজুক ও কুণ্ঠিত)। সমার্থক: 'Shy / Timid / Bashful / Hesitant'। বিপরীত: 'Confident / Assertive'।"
+  },
+  {
+    "id": "en28_020",
+    "q": "What is the synonym of 'DISSEMINATE'?",
+    "options": [
+      "Suppress",
+      "Conceal",
+      "Hoard",
+      "Spread"
+    ],
+    "ans": 3,
+    "exp": "Synonym ('Disseminate'): ল্যাটিন 'semen' (বীজ) থেকে 'disseminate' = বীজ ছড়ানোর মতো তথ্য, জ্ঞান বা বার্তা ব্যাপকভাবে প্রচার ও ছড়িয়ে দেওয়া ('disseminate cyclone alerts')। সমার্থক: 'Spread / Circulate / Propagate'।"
+  },
+  {
+    "id": "en28_021",
+    "q": "What is the synonym of 'ECLECTIC'?",
+    "options": [
+      "Diverse",
+      "Narrow",
+      "Uniform",
+      "Homogeneous"
+    ],
+    "ans": 0,
+    "exp": "Synonym ('Eclectic'): 'eclectic' = বিভিন্ন উৎস, ধারা বা রীতি থেকে সেরা উপাদান বেছে নেওয়া ('an eclectic music collection')। সমার্থক: 'Diverse / Varied / Wide-ranging'। বিপরীত: 'Uniform / Homogeneous'।"
+  },
+  {
+    "id": "en28_022",
+    "q": "What is the synonym of 'ENIGMATIC'?",
+    "options": [
+      "Lucid",
+      "Mysterious",
+      "Obvious",
+      "Explicit"
+    ],
+    "ans": 1,
+    "exp": "Synonym ('Enigmatic'): 'enigma' (ধাঁধা) থেকে 'enigmatic' = রহস্যময়, দুর্বোধ্য ও ধাঁধাপূর্ণ ('an enigmatic smile')। সমার্থক: 'Mysterious / Cryptic / Inscrutable / Puzzling'। বিপরীত: 'Obvious / Lucid / Explicit'।"
+  },
+  {
+    "id": "en28_023",
+    "q": "What is the synonym of 'EQUIVOCAL'?",
+    "options": [
+      "Unmistakable",
+      "Certain",
+      "Ambiguous",
+      "Definite"
+    ],
+    "ans": 2,
+    "exp": "Synonym ('Equivocal'): 'equi' (সমান) + 'vox' (কণ্ঠ/অর্থ) = 'equivocal' (দ্ব্যর্থবোধক, অস্পষ্ট বা ইচ্ছাকৃতভাবে ধোঁয়াশাপূর্ণ উত্তর)। সমার্থক: 'Ambiguous / Vague / Evasive'। বিপরীত: 'Unequivocal / Definite'।"
+  },
+  {
+    "id": "en28_024",
+    "q": "What is the synonym of 'ERUDITE'?",
+    "options": [
+      "Ignorant",
+      "Illiterate",
+      "Uninformed",
+      "Scholarly"
+    ],
+    "ans": 3,
+    "exp": "Synonym ('Erudite'): 'erudite' = গভীর পাণ্ডিত্যপূর্ণ ও বহুশাস্ত্রবিদ ('an erudite historian')। সমার্থক: 'Scholarly / Learned / Knowledgeable / Cultured'। বিপরীত: 'Ignorant / Unlettered'।"
+  },
+  {
+    "id": "en28_025",
+    "q": "What is the synonym of 'EXACERBATE'?",
+    "options": [
+      "Worsen",
+      "Alleviate",
+      "Pacify",
+      "Resolve"
+    ],
+    "ans": 0,
+    "exp": "Synonym ('Exacerbate'): 'exacerbate' = বিদ্যমান কোনো সংকট, রোগ বা তিক্ততাকে আরও চরমে ও খারাপ অবস্থায় নিয়ে যাওয়া ('exacerbate river erosion')। সমার্থক: 'Worsen / Aggravate / Intensify'। বিপরীত: 'Alleviate / Mitigate'।"
+  },
+  {
+    "id": "en28_026",
+    "q": "What is the synonym of 'FASTIDIOUS'?",
+    "options": [
+      "Indifferent",
+      "Fussy",
+      "Careless",
+      "Sloppy"
+    ],
+    "ans": 1,
+    "exp": "Synonym ('Fastidious'): 'fastidious' = খুঁতখুঁতে, অতি-সতর্ক ও সহজে সন্তুষ্ট হয় না এমন ('fastidious about cleanliness')। সমার্থক: 'Fussy / Meticulous / Punctilious / Particular'। বিপরীত: 'Sloppy / Careless'।"
+  },
+  {
+    "id": "en28_027",
+    "q": "What is the synonym of 'GARRULOUS'?",
+    "options": [
+      "Taciturn",
+      "Laconic",
+      "Talkative",
+      "Reticent"
+    ],
+    "ans": 2,
+    "exp": "Synonym ('Garrulous'): 'garrulous' = বাচাল, বিশেষত তুচ্ছ বিষয়ে অনর্গল কথা বলে এমন ('a garrulous traveler')। সমার্থক: 'Talkative / Loquacious / Voluble'। বিপরীত: 'Taciturn / Reticent / Laconic'।"
+  },
+  {
+    "id": "en28_028",
+    "q": "What is the synonym of 'GREGARIOUS'?",
+    "options": [
+      "Aloof",
+      "Solitary",
+      "Reclusive",
+      "Sociable"
+    ],
+    "ans": 3,
+    "exp": "Synonym ('Gregarious'): ল্যাটিন 'grex' (দল/ঝাঁক) থেকে 'gregarious' = মিশুক, সঙ্গপ্রিয় ও সামাজিক ('a gregarious host')। সমার্থক: 'Sociable / Convivial / Outgoing'। বিপরীত: 'Reclusive / Solitary / Introverted'।"
+  },
+  {
+    "id": "en28_029",
+    "q": "What is the synonym of 'HACKNEYED'?",
+    "options": [
+      "Overused",
+      "Novel",
+      "Original",
+      "Fresh"
+    ],
+    "ans": 0,
+    "exp": "Synonym ('Hackneyed'): 'hackneyed' = বারবার ব্যবহারের ফলে জীর্ণ, একঘেয়ে ও মৌলিকত্বহীন ('a hackneyed slogan')। সমার্থক: 'Overused / Trite / Banal / Cliched'। বিপরীত: 'Original / Novel / Innovative'।"
+  },
+  {
+    "id": "en28_030",
+    "q": "What is the synonym of 'IMPETUOUS'?",
+    "options": [
+      "Deliberate",
+      "Rash",
+      "Prudent",
+      "Measured"
+    ],
+    "ans": 1,
+    "exp": "Synonym ('Impetuous'): 'impetuous' = হঠকারী, আবেগতাড়িত হয়ে না ভেবেই হঠাৎ কাজ করে এমন ('an impetuous resignation')। সমার্থক: 'Rash / Impulsive / Hasty / Precipitate'। বিপরীত: 'Prudent / Cautious / Deliberate'।"
+  },
+  {
+    "id": "en28_031",
+    "q": "What is the synonym of 'INTRANSIGENT'?",
+    "options": [
+      "Yielding",
+      "Compliant",
+      "Stubborn",
+      "Flexible"
+    ],
+    "ans": 2,
+    "exp": "Synonym ('Intransigent'): 'intransigent' = আপসহীন, অনমনীয় ও নিজ অবস্থান থেকে একচুলও নড়তে নারাজ ('intransigent negotiators')। সমার্থক: 'Stubborn / Uncompromising / Obdurate / Obstinate'। বিপরীত: 'Flexible / Amenable'।"
+  },
+  {
+    "id": "en28_032",
+    "q": "What is the synonym of 'LACONIC'?",
+    "options": [
+      "Wordy",
+      "Verbose",
+      "Rambling",
+      "Brief"
+    ],
+    "ans": 3,
+    "exp": "Synonym ('Laconic'): প্রাচীন স্পার্টার অঞ্চল 'Laconia'-র মানুষের সংক্ষিপ্ত ভাষণরীতি থেকে 'laconic' = অতি অল্প কথায় তীক্ষ্ণ ও সংক্ষিপ্ত ('a laconic reply')। সমার্থক: 'Brief / Terse / Concise / Succinct'। বিপরীত: 'Verbose / Prolix'।"
+  },
+  {
+    "id": "en28_033",
+    "q": "What is the synonym of 'LETHARGIC'?",
+    "options": [
+      "Sluggish",
+      "Energetic",
+      "Vigorous",
+      "Brisk"
+    ],
+    "ans": 0,
+    "exp": "Synonym ('Lethargic'): 'lethargic' = আলস্যগ্রস্ত, নিস্তেজ ও প্রাণশক্তিহীন ('feeling lethargic in humid heat')। সমার্থক: 'Sluggish / Torpid / Listless / Languid'। বিপরীত: 'Energetic / Vigorous / Alert'।"
+  },
+  {
+    "id": "en28_034",
+    "q": "What is the synonym of 'LUCID'?",
+    "options": [
+      "Obscure",
+      "Clear",
+      "Murky",
+      "Confusing"
+    ],
+    "ans": 1,
+    "exp": "Synonym ('Lucid'): ল্যাটিন 'lux' (আলো) থেকে 'lucid' = প্রাঞ্জল, স্বচ্ছ ও সহজেই বোধগম্য ('a lucid explanation of grammar')। সমার্থক: 'Clear / Pellucid / Limpid / Coherent'। বিপরীত: 'Obscure / Murky / Convoluted'।"
+  },
+  {
+    "id": "en28_035",
+    "q": "What is the synonym of 'MAGNANIMOUS'?",
+    "options": [
+      "Petty",
+      "Stingy",
+      "Generous",
+      "Vindictive"
+    ],
+    "ans": 2,
+    "exp": "Synonym ('Magnanimous'): ল্যাটিন 'magnus' (মহান) + 'animus' (আত্মা/হৃদয়) = 'magnanimous' (উদারমনা ও ক্ষমাশীল, বিশেষত প্রতিপক্ষের প্রতি)। সমার্থক: 'Generous / Noble / Benevolent'। বিপরীত: 'Petty / Vindictive'।"
+  },
+  {
+    "id": "en28_036",
+    "q": "What is the synonym of 'MITIGATE'?",
+    "options": [
+      "Compound",
+      "Heighten",
+      "Aggravate",
+      "Lessen"
+    ],
+    "ans": 3,
+    "exp": "Synonym ('Mitigate'): 'mitigate' = ক্ষতির মাত্রা, ঝুঁকি বা কষ্ট কমিয়ে আনা বা প্রশমিত করা ('mitigate cyclone damage')। সমার্থক: 'Lessen / Alleviate / Reduce / Temper'। বিপরীত: 'Aggravate / Exacerbate'।"
+  },
+  {
+    "id": "en28_037",
+    "q": "What is the synonym of 'OBSEQUIOUS'?",
+    "options": [
+      "Servile",
+      "Domineering",
+      "Defiant",
+      "Independent"
+    ],
+    "ans": 0,
+    "exp": "Synonym ('Obsequious'): 'obsequious' = অতিরিক্ত চাটুকার, তোষামোদকারী ও দাসসুলভ বিনয়ী ('obsequious flatterers')। সমার্থক: 'Servile / Sycophantic / Fawning / Subservient'। বিপরীত: 'Defiant / Assertive'।"
+  },
+  {
+    "id": "en28_038",
+    "q": "What is the synonym of 'OSTENTATIOUS'?",
+    "options": [
+      "Modest",
+      "Showy",
+      "Plain",
+      "Unassuming"
+    ],
+    "ans": 1,
+    "exp": "Synonym ('Ostentatious'): 'ostentatious' = লোকদেখানো আড়ম্বরপূর্ণ ও জাঁকজমক প্রদর্শনকারী ('an ostentatious mansion')। সমার্থক: 'Showy / Pretentious / Flamboyant / Gaudy'। বিপরীত: 'Modest / Unassuming / Understated'।"
+  },
+  {
+    "id": "en28_039",
+    "q": "What is the synonym of 'PERNICIOUS'?",
+    "options": [
+      "Benign",
+      "Helpful",
+      "Destructive",
+      "Wholesome"
+    ],
+    "ans": 2,
+    "exp": "Synonym ('Pernicious'): 'pernicious' = ধীরে ধীরে কিন্তু মারাত্মক ধ্বংসাত্মক ও ক্ষতিকর ('the pernicious influence of rumor')। সমার্থক: 'Destructive / Deleterious / Harmful / Ruinous'। বিপরীত: 'Benign / Beneficial'।"
+  },
+  {
+    "id": "en28_040",
+    "q": "What is the synonym of 'PRAGMATIC'?",
+    "options": [
+      "Impractical",
+      "Idealistic",
+      "Utopian",
+      "Practical"
+    ],
+    "ans": 3,
+    "exp": "Synonym ('Pragmatic'): 'pragmatic' = তত্ত্বকথার বদলে বাস্তব পরিস্থিতি ও কার্যকর ফলাফলভিত্তিক ('a pragmatic water policy')। সমার্থক: 'Practical / Realistic / Sensible'। বিপরীত: 'Idealistic / Utopian / Quixotic'।"
+  },
+  {
+    "id": "en28_041",
+    "q": "What is the synonym of 'SANGUINE'?",
+    "options": [
+      "Optimistic",
+      "Pessimistic",
+      "Gloomy",
+      "Despondent"
+    ],
+    "ans": 0,
+    "exp": "Synonym ('Sanguine'): 'sanguine' = কঠিন পরিস্থিতিতেও আশাবাদী ও প্রফুল্ল ('sanguine about economic recovery')। (দ্রষ্টব্য: 'sanguinary' মানে কিন্তু রক্তক্ষয়ী — এ দুটির পার্থক্য মনে রাখুন!) সমার্থক: 'Optimistic / Hopeful / Buoyant'।"
+  },
+  {
+    "id": "en28_042",
+    "q": "What is the synonym of 'UBIQUITOUS'?",
+    "options": [
+      "Rare",
+      "Everywhere",
+      "Scarce",
+      "Localized"
+    ],
+    "ans": 1,
+    "exp": "Synonym ('Ubiquitous'): ল্যাটিন 'ubique' (সর্বত্র) থেকে 'ubiquitous' = সর্বত্র বিরাজমান বা সবখানেই চোখে পড়ে এমন ('smartphones have become ubiquitous')। সমার্থক: 'Everywhere / Omnipresent / Pervasive'। বিপরীত: 'Scarce / Rare'।"
+  },
+  {
+    "id": "en28_043",
+    "q": "What is the antonym of 'ABHOR'?",
+    "options": [
+      "Despise",
+      "Detest",
+      "Adore",
+      "Loathe"
+    ],
+    "ans": 2,
+    "exp": "Antonym ('Abhor'): 'abhor' = প্রচণ্ড ঘৃণা বা বিবমিষা অনুভব করা (সমার্থক: 'Detest / Loathe / Despise')। তাই এর ঠিক বিপরীত শব্দ হলো 'Adore / Cherish / Admire' (= গভীরভাবে ভালোবাসা বা শ্রদ্ধা করা)।"
+  },
+  {
+    "id": "en28_044",
+    "q": "What is the antonym of 'ADROIT'?",
+    "options": [
+      "Dexterous",
+      "Deft",
+      "Skillful",
+      "Clumsy"
+    ],
+    "ans": 3,
+    "exp": "Antonym ('Adroit'): ফরাসি 'a droit' (ডান হাতে দক্ষ) থেকে 'adroit' = অত্যন্ত নিপুণ, চতুর ও দক্ষ (সমার্থক: 'Skillful / Deft / Dexterous')। এর বিপরীত শব্দ হলো 'Clumsy / Maladroit / Inept'।"
+  },
+  {
+    "id": "en28_045",
+    "q": "What is the antonym of 'ALTRUISTIC'?",
+    "options": [
+      "Selfish",
+      "Compassionate",
+      "Selfless",
+      "Philanthropic"
+    ],
+    "ans": 0,
+    "exp": "Antonym ('Altruistic'): 'altruistic' = নিঃস্বার্থভাবে পরোপকারী ও অন্যের কল্যাণকামী। এর বিপরীত শব্দ হলো 'Selfish / Egoistic / Self-centered' (= আত্মকেন্দ্রিক ও স্বার্থপর)।"
+  },
+  {
+    "id": "en28_046",
+    "q": "What is the antonym of 'AMBIGUOUS'?",
+    "options": [
+      "Cryptic",
+      "Explicit",
+      "Equivocal",
+      "Vague"
+    ],
+    "ans": 1,
+    "exp": "Antonym ('Ambiguous'): 'ambiguous' = একাধিক অর্থবোধক ও অস্পষ্ট ('Vague / Cryptic / Equivocal')। এর বিপরীত শব্দ হলো 'Explicit / Unambiguous / Clear-cut' (= সুস্পষ্ট ও দ্ব্যর্থহীন)।"
+  },
+  {
+    "id": "en28_047",
+    "q": "What is the antonym of 'APATHY'?",
+    "options": [
+      "Indifference",
+      "Lethargy",
+      "Enthusiasm",
+      "Detachment"
+    ],
+    "ans": 2,
+    "exp": "Antonym ('Apathy'): গ্রিক 'a-' (নাই) + 'pathos' (অনুভূতি) = 'apathy' (উদাসীনতা ও অনাগ্রহ)। এর ঠিক বিপরীত শব্দ হলো 'Enthusiasm / Zeal / Passion / Ardor' (= প্রবল উৎসাহ ও উদ্দীপনা)।"
+  },
+  {
+    "id": "en28_048",
+    "q": "What is the antonym of 'ARID'?",
+    "options": [
+      "Parched",
+      "Dry",
+      "Barren",
+      "Fertile"
+    ],
+    "ans": 3,
+    "exp": "Antonym ('Arid'): 'arid' = অতিশুষ্ক, অনুর্বর ও প্রাণহীন ('arid desert' — সমার্থক: 'Barren / Parched / Dry')। এর বিপরীত শব্দ হলো 'Fertile / Lush / Humid / Fecund'।"
+  },
+  {
+    "id": "en28_049",
+    "q": "What is the antonym of 'ARTICULATE'?",
+    "options": [
+      "Incoherent",
+      "Eloquent",
+      "Fluent",
+      "Expressive"
+    ],
+    "ans": 0,
+    "exp": "Antonym ('Articulate'): 'articulate' = স্পষ্ট, গুছিয়ে ও প্রাঞ্জলভাবে মনের ভাব প্রকাশে সক্ষম ('Eloquent / Fluent')। এর বিপরীত শব্দ হলো 'Incoherent / Inarticulate / Tongue-tied' (= অসংলগ্ন বা অস্পষ্ট)।"
+  },
+  {
+    "id": "en28_050",
+    "q": "What is the antonym of 'ASCETIC'?",
+    "options": [
+      "Spartan",
+      "Hedonistic",
+      "Austere",
+      "Abstemious"
+    ],
+    "ans": 1,
+    "exp": "Antonym ('Ascetic'): 'ascetic' = কঠোর সংযমী, ভোগবিলাসত্যাগী ও সন্ন্যাসসুলভ ('Austere / Abstemious')। এর বিপরীত শব্দ হলো 'Hedonistic / Sybaritic / Self-indulgent' (= ভোগবাদী ও বিলাসী)।"
+  },
+  {
+    "id": "en28_051",
+    "q": "What is the antonym of 'BELLIGERENT'?",
+    "options": [
+      "Hostile",
+      "Combative",
+      "Peaceful",
+      "Pugnacious"
+    ],
+    "ans": 2,
+    "exp": "Antonym ('Belligerent'): ল্যাটিন 'bellum' (যুদ্ধ) থেকে 'belligerent' = যুদ্ধংদেহী, মারমুখী ও কলহপ্রিয় ('Hostile / Pugnacious / Combative')। এর বিপরীত শব্দ হলো 'Peaceful / Pacific / Conciliatory'।"
+  },
+  {
+    "id": "en28_052",
+    "q": "What is the antonym of 'CACOPHONY'?",
+    "options": [
+      "Discord",
+      "Din",
+      "Clamor",
+      "Harmony"
+    ],
+    "ans": 3,
+    "exp": "Antonym ('Cacophony'): গ্রিক 'kakos' (কদর্য) + 'phone' (শব্দ) = 'cacophony' (কর্কশ ও শ্রুতিকটু কোলাহল)। এর বিপরীত শব্দ হলো 'Harmony / Euphony / Melody' (= সুমধুর সুরসাম্য)।"
+  },
+  {
+    "id": "en28_053",
+    "q": "What is the antonym of 'CALLOUS'?",
+    "options": [
+      "Compassionate",
+      "Unfeeling",
+      "Insensitive",
+      "Heartless"
+    ],
+    "ans": 0,
+    "exp": "Antonym ('Callous'): 'callous' = নির্দয়, অনুভূতিহীন ও পাষাণহৃদয় ('Heartless / Unfeeling / Insensitive')। এর বিপরীত শব্দ হলো 'Compassionate / Empathetic / Sympathetic' (= সহানুভূতিশীল)।"
+  },
+  {
+    "id": "en28_054",
+    "q": "What is the antonym of 'CIRCUITOUS'?",
+    "options": [
+      "Tortuous",
+      "Direct",
+      "Winding",
+      "Roundabout"
+    ],
+    "ans": 1,
+    "exp": "Antonym ('Circuitous'): 'circuitous' = দীর্ঘ ঘুরপথের, আঁকাবাঁকা ও পরোক্ষ ('Roundabout / Winding / Tortuous')। এর বিপরীত শব্দ হলো 'Direct / Straightforward' (= সোজাসুজি)।"
+  },
+  {
+    "id": "en28_055",
+    "q": "What is the antonym of 'COMPLACENT'?",
+    "options": [
+      "Self-satisfied",
+      "Contented",
+      "Dissatisfied",
+      "Smug"
+    ],
+    "ans": 2,
+    "exp": "Antonym ('Complacent'): 'complacent' = নিজের অর্জনে আত্মতুষ্ট ও সম্ভাব্য বিপদ সম্পর্কে অসতর্ক ('Smug / Self-satisfied')। এর বিপরীত শব্দ হলো 'Dissatisfied / Vigilant / Anxious' (= অতৃপ্ত বা সদাসতর্ক)।"
+  },
+  {
+    "id": "en28_056",
+    "q": "What is the antonym of 'CONCISE'?",
+    "options": [
+      "Succinct",
+      "Terse",
+      "Pithy",
+      "Verbose"
+    ],
+    "ans": 3,
+    "exp": "Antonym ('Concise'): 'concise' = অল্প কথায় পূর্ণ ভাব প্রকাশকারী ও সংক্ষিপ্ত ('Succinct / Terse / Pithy')। এর বিপরীত শব্দ হলো 'Verbose / Prolix / Wordy / Long-winded' (= শব্দবহুল)।"
+  },
+  {
+    "id": "en28_057",
+    "q": "What is the antonym of 'CORDIAL'?",
+    "options": [
+      "Hostile",
+      "Affable",
+      "Genial",
+      "Warm"
+    ],
+    "ans": 0,
+    "exp": "Antonym ('Cordial'): ল্যাটিন 'cor' (হৃদয়) থেকে 'cordial' = আন্তরিক, হৃদ্যতাপূর্ণ ও বন্ধুত্বসুলভ ('Warm / Affable / Genial')। এর বিপরীত শব্দ হলো 'Hostile / Aloof / Cold / Antagonistic'।"
+  },
+  {
+    "id": "en28_058",
+    "q": "What is the antonym of 'CURSORY'?",
+    "options": [
+      "Hasty",
+      "Thorough",
+      "Perfunctory",
+      "Superficial"
+    ],
+    "ans": 1,
+    "exp": "Antonym ('Cursory'): 'cursory' = তাড়াহুড়ো করে ভাসা-ভাসা ও অমনোযোগী ('a cursory glance' — সমার্থক: 'Superficial / Hasty / Perfunctory')। এর বিপরীত শব্দ হলো 'Thorough / Meticulous / Exhaustive'।"
+  },
+  {
+    "id": "en28_059",
+    "q": "What is the antonym of 'DAUNTLESS'?",
+    "options": [
+      "Fearless",
+      "Valiant",
+      "Cowardly",
+      "Intrepid"
+    ],
+    "ans": 2,
+    "exp": "Antonym ('Dauntless'): 'dauntless' = অদম্য, নির্ভীক ও অকুতোভয় ('Fearless / Valiant / Intrepid')। এর বিপরীত শব্দ হলো 'Cowardly / Pusillanimous / Timid / Faint-hearted'।"
+  },
+  {
+    "id": "en28_060",
+    "q": "What is the antonym of 'DEARTH'?",
+    "options": [
+      "Scarcity",
+      "Shortage",
+      "Paucity",
+      "Abundance"
+    ],
+    "ans": 3,
+    "exp": "Antonym ('Dearth'): 'dearth' = তীব্র অভাব, দুষ্প্রাপ্যতা বা ঘাটতি ('Scarcity / Shortage / Paucity')। এর ঠিক বিপরীত শব্দ হলো 'Abundance / Surfeit / Plethora / Plenty' (= প্রাচুর্য)।"
+  },
+  {
+    "id": "en28_061",
+    "q": "What is the antonym of 'DESPONDENT'?",
+    "options": [
+      "Hopeful",
+      "Forlorn",
+      "Dejected",
+      "Downcast"
+    ],
+    "ans": 0,
+    "exp": "Antonym ('Despondent'): 'despondent' = গভীর হতাশাগ্রস্ত ও মনোবলহীন ('Dejected / Forlorn / Downcast')। এর বিপরীত শব্দ হলো 'Hopeful / Buoyant / Elated / Optimistic'।"
+  },
+  {
+    "id": "en28_062",
+    "q": "What is the antonym of 'DILIGENT'?",
+    "options": [
+      "Sedulous",
+      "Indolent",
+      "Industrious",
+      "Assiduous"
+    ],
+    "ans": 1,
+    "exp": "Antonym ('Diligent'): 'diligent' = নিরলস, অধ্যবসায়ী ও পরিশ্রমী ('Industrious / Assiduous / Sedulous')। এর বিপরীত শব্দ হলো 'Indolent / Slothful / Lazy / Idle' (= অলস)।"
+  },
+  {
+    "id": "en28_063",
+    "q": "What is the antonym of 'DISPARAGE'?",
+    "options": [
+      "Denigrate",
+      "Deprecate",
+      "Praise",
+      "Belittle"
+    ],
+    "ans": 2,
+    "exp": "Antonym ('Disparage'): 'disparage' = কাউকে হেয় প্রতিপন্ন করা, তুচ্ছতাচ্ছিল্য বা অবমূল্যায়ন করা ('Belittle / Denigrate / Deprecate')। এর বিপরীত শব্দ হলো 'Praise / Extol / Commend / Acclaim'।"
+  },
+  {
+    "id": "en28_064",
+    "q": "What is the antonym of 'DOCILE'?",
+    "options": [
+      "Obedient",
+      "Submissive",
+      "Tractable",
+      "Rebellious"
+    ],
+    "ans": 3,
+    "exp": "Antonym ('Docile'): ল্যাটিন 'docere' (শেখানো) থেকে 'docile' = শান্ত, বাধ্য ও সহজে বশ মানে এমন ('Obedient / Submissive / Tractable')। এর বিপরীত শব্দ হলো 'Rebellious / Recalcitrant / Unruly / Defiant'।"
+  },
+  {
+    "id": "en28_065",
+    "q": "What is the antonym of 'DORMANT'?",
+    "options": [
+      "Active",
+      "Quiescent",
+      "Latent",
+      "Inactive"
+    ],
+    "ans": 0,
+    "exp": "Antonym ('Dormant'): ল্যাটিন 'dormire' (ঘুমানো) থেকে 'dormant' = সুপ্ত, ঘুমন্ত বা সাময়িকভাবে নিষ্ক্রিয় ('a dormant volcano' — সমার্থক: 'Latent / Quiescent')। বিপরীত শব্দ: 'Active / Vibrant / Awake'।"
+  },
+  {
+    "id": "en28_066",
+    "q": "What is the antonym of 'EPHEMERAL'?",
+    "options": [
+      "Fleeting",
+      "Permanent",
+      "Evanescent",
+      "Transient"
+    ],
+    "ans": 1,
+    "exp": "Antonym ('Ephemeral'): 'ephemeral' = ক্ষণস্থায়ী ও অতি দ্রুত বিলীন হয়ে যায় এমন ('Fleeting / Transient / Evanescent')। এর বিপরীত শব্দ হলো 'Permanent / Perpetual / Enduring / Eternal'।"
+  },
+  {
+    "id": "en28_067",
+    "q": "What is the antonym of 'ESOTERIC'?",
+    "options": [
+      "Abstruse",
+      "Arcane",
+      "Commonplace",
+      "Obscure"
+    ],
+    "ans": 2,
+    "exp": "Antonym ('Esoteric'): 'esoteric' = গূঢ় ও কেবল গুটিকয়েক বিশেষজ্ঞের বোধগম্য ('Arcane / Abstruse / Recondite')। এর বিপরীত শব্দ হলো 'Commonplace / Exoteric / Accessible / Mainstream'।"
+  },
+  {
+    "id": "en28_068",
+    "q": "What is the antonym of 'EXTRANEOUS'?",
+    "options": [
+      "Unrelated",
+      "Peripheral",
+      "Superfluous",
+      "Relevant"
+    ],
+    "ans": 3,
+    "exp": "Antonym ('Extraneous'): 'extraneous' = মূল বিষয়ের সাথে অপ্রাসঙ্গিক ও বহিরাগত ('Unrelated / Peripheral / Superfluous')। এর বিপরীত শব্দ হলো 'Relevant / Pertinent / Essential / Germane'।"
+  },
+  {
+    "id": "en28_069",
+    "q": "What is the antonym of 'FRUGAL'?",
+    "options": [
+      "Extravagant",
+      "Economical",
+      "Thrifty",
+      "Sparing"
+    ],
+    "ans": 0,
+    "exp": "Antonym ('Frugal'): 'frugal' = মিতব্যয়ী, হিসাবি ও অপচয়বিমুখ ('Thrifty / Sparing / Economical')। এর বিপরীত শব্দ হলো 'Extravagant / Prodigal / Spendthrift / Lavish' (= অপব্যয়ী)।"
+  },
+  {
+    "id": "en28_070",
+    "q": "What is the antonym of 'IMPECUNIOUS'?",
+    "options": [
+      "Destitute",
+      "Affluent",
+      "Indigent",
+      "Penniless"
+    ],
+    "ans": 1,
+    "exp": "Antonym ('Impecunious'): ল্যাটিন 'pecunia' (অর্থ) থেকে 'impecunious' = নিঃস্ব, কপর্দকহীন ও দরিদ্র ('Penniless / Destitute / Indigent')। এর বিপরীত শব্দ হলো 'Affluent / Wealthy / Opulent' (= বিত্তশালী)।"
+  },
+  {
+    "id": "en28_071",
+    "q": "What is the antonym of 'INNOCUOUS'?",
+    "options": [
+      "Inoffensive",
+      "Harmless",
+      "Harmful",
+      "Benign"
+    ],
+    "ans": 2,
+    "exp": "Antonym ('Innocuous'): ল্যাটিন 'in-' (না) + 'nocere' (ক্ষতি করা) = 'innocuous' (নিরীহ ও ক্ষতিকর নয় এমন: 'Harmless / Benign')। এর বিপরীত শব্দ হলো 'Harmful / Noxious / Pernicious / Deleterious'।"
+  },
+  {
+    "id": "en28_072",
+    "q": "What is the antonym of 'INSIPID'?",
+    "options": [
+      "Tasteless",
+      "Bland",
+      "Vapid",
+      "Flavorful"
+    ],
+    "ans": 3,
+    "exp": "Antonym ('Insipid'): 'insipid' = স্বাদহীন, পানসে বা নীরস-বৈচিত্র্যহীন ('Bland / Tasteless / Vapid')। এর বিপরীত শব্দ হলো 'Flavorful / Piquant / Zesty / Lively' (= সুস্বাদু বা প্রাণবন্ত)।"
+  },
+  {
+    "id": "en28_073",
+    "q": "What is the antonym of 'LOQUACIOUS'?",
+    "options": [
+      "Taciturn",
+      "Voluble",
+      "Garrulous",
+      "Chatty"
+    ],
+    "ans": 0,
+    "exp": "Antonym ('Loquacious'): ল্যাটিন 'loqui' (কথা বলা) থেকে 'loquacious' = অতিভাষী বা বাচাল ('Garrulous / Voluble')। এর নিখুঁত বিপরীত শব্দ হলো 'Taciturn / Reticent / Reserved' (= স্বল্পভাষী)।"
+  },
+  {
+    "id": "en28_074",
+    "q": "What is the antonym of 'LUGUBRIOUS'?",
+    "options": [
+      "Gloomy",
+      "Cheerful",
+      "Mournful",
+      "Doleful"
+    ],
+    "ans": 1,
+    "exp": "Antonym ('Lugubrious'): 'lugubrious' = বিষণ্ণ, শোকাতুর ও অতিরিক্ত গুমোট ('Mournful / Doleful / Gloomy')। এর বিপরীত শব্দ হলো 'Cheerful / Jovial / Buoyant / Gleeful'।"
+  },
+  {
+    "id": "en28_075",
+    "q": "What is the antonym of 'NASCENT'?",
+    "options": [
+      "Emerging",
+      "Incipient",
+      "Mature",
+      "Budding"
+    ],
+    "ans": 2,
+    "exp": "Antonym ('Nascent'): ল্যাটিন 'nasci' (জন্ম নেওয়া) থেকে 'nascent' = সদ্যোজাত, অঙ্কুরিত বা প্রাথমিক বিকাশমান ('Emerging / Budding / Incipient')। এর বিপরীত শব্দ হলো 'Mature / Full-blown / Moribund'।"
+  },
+  {
+    "id": "en28_076",
+    "q": "What is the antonym of 'OBSTINATE'?",
+    "options": [
+      "Obdurate",
+      "Headstrong",
+      "Stubborn",
+      "Yielding"
+    ],
+    "ans": 3,
+    "exp": "Antonym ('Obstinate'): 'obstinate' = একগুঁয়ে, জেদি ও অনমনীয় ('Stubborn / Headstrong / Obdurate')। এর বিপরীত শব্দ হলো 'Yielding / Pliant / Docile / Amenable'।"
+  },
+  {
+    "id": "en28_077",
+    "q": "What is the antonym of 'OPAQUE'?",
+    "options": [
+      "Transparent",
+      "Cloudy",
+      "Murky",
+      "Impervious"
+    ],
+    "ans": 0,
+    "exp": "Antonym ('Opaque'): 'opaque' = অস্বচ্ছ (যার ভেতর দিয়ে আলো বা অর্থ ভেদ করে না: 'Cloudy / Murky')। এর বিপরীত শব্দ হলো 'Transparent / Translucent / Pellucid / Lucid'।"
+  },
+  {
+    "id": "en28_078",
+    "q": "What is the antonym of 'PENURIOUS'?",
+    "options": [
+      "Stingy",
+      "Generous",
+      "Miserly",
+      "Parsimonious"
+    ],
+    "ans": 1,
+    "exp": "Antonym ('Penurious'): 'penurious' = চরম কৃপণ অথবা অতিদরিদ্র ('Stingy / Miserly / Parsimonious')। এর বিপরীত শব্দ হলো 'Generous / Munificent / Lavish / Affluent'।"
+  },
+  {
+    "id": "en28_079",
+    "q": "What is the antonym of 'PLACID'?",
+    "options": [
+      "Calm",
+      "Tranquil",
+      "Turbulent",
+      "Serene"
+    ],
+    "ans": 2,
+    "exp": "Antonym ('Placid'): 'placid' = শান্ত, স্থির ও প্রশান্ত ('a placid lake' — সমার্থক: 'Calm / Tranquil / Serene')। এর বিপরীত শব্দ হলো 'Turbulent / Stormy / Agitated / Boisterous'।"
+  },
+  {
+    "id": "en28_080",
+    "q": "What is the antonym of 'PROLIFIC'?",
+    "options": [
+      "Fruitful",
+      "Productive",
+      "Abundant",
+      "Barren"
+    ],
+    "ans": 3,
+    "exp": "Antonym ('Prolific'): 'prolific' = অতি-উর্বর বা বিপুল সৃষ্টিক্ষম ('a prolific novelist' — সমার্থক: 'Productive / Fruitful')। এর বিপরীত শব্দ হলো 'Barren / Sterile / Unproductive / Sparse'।"
+  },
+  {
+    "id": "en28_081",
+    "q": "What is the antonym of 'RESILIENT'?",
+    "options": [
+      "Fragile",
+      "Tough",
+      "Buoyant",
+      "Elastic"
+    ],
+    "ans": 0,
+    "exp": "Antonym ('Resilient'): 'resilient' = আঘাত বা বিপর্যয় কাটিয়ে দ্রুত ঘুরে দাঁড়াতে সক্ষম ও স্থিতিস্থাপক ('Tough / Buoyant / Elastic')। এর বিপরীত শব্দ হলো 'Fragile / Brittle / Vulnerable'।"
+  },
+  {
+    "id": "en28_082",
+    "q": "What is the antonym of 'SPURIOUS'?",
+    "options": [
+      "Fake",
+      "Authentic",
+      "Bogus",
+      "Counterfeit"
+    ],
+    "ans": 1,
+    "exp": "Antonym ('Spurious'): 'spurious' = জাল, ভুয়া, কৃত্রিম বা অপ্রামাণিক ('spurious coins / spurious claim' — সমার্থক: 'Counterfeit / Bogus / Fake')। এর বিপরীত শব্দ হলো 'Authentic / Genuine / Legitimate'।"
+  },
+  {
+    "id": "en28_083",
+    "q": "Because the coastal road was washed away, the relief coordinator had to _____ a makeshift boat bridge within hours.",
+    "options": [
+      "eradicate",
+      "relinquish",
+      "improvise",
+      "exacerbate"
+    ],
+    "ans": 2,
+    "exp": "Contextual Vocabulary: মূল সড়ক ভেসে যাওয়ায় অল্প সময়ের মধ্যে তাৎক্ষণিক বিকল্প ('a makeshift boat bridge') উদ্ভাবন করতে হয়েছে — এই অর্থে 'improvise' (= উপস্থিত উপকরণ দিয়ে তাৎক্ষণিক ব্যবস্থা গড়া) একমাত্র উপযুক্ত।"
+  },
+  {
+    "id": "en28_084",
+    "q": "Although the spokesperson tried to _____ the angry commuters with vague promises, the crowd remained skeptical.",
+    "options": [
+      "estrange",
+      "incite",
+      "vilify",
+      "placate"
+    ],
+    "ans": 3,
+    "exp": "Contextual Vocabulary: ক্ষুব্ধ যাত্রীদের ('angry commuters') শান্ত করার চেষ্টা বোঝাতে 'placate' (= শান্ত করা/তুষ্ট করা; সমার্থক: 'appease / mollify') একমাত্র সঠিক; 'incite' মানে উসকে দেওয়া।"
+  },
+  {
+    "id": "en28_085",
+    "q": "Her _____ testimony dismantled every contradiction in the forged land ledger, winning praise from the magistrate.",
+    "options": [
+      "incisive",
+      "muddled",
+      "tedious",
+      "redundant"
+    ],
+    "ans": 0,
+    "exp": "Contextual Vocabulary: জাল খতিয়ানের সব অসঙ্গতি ভেঙে দেওয়া এবং বিচারকের প্রশংসা পাওয়া সাক্ষ্য অবশ্যই 'incisive' (= তীক্ষ্ণ, স্পষ্ট ও মর্মভেদী) হবে; 'muddled' (বিভ্রান্তিকর) ও 'tedious' (বিরক্তিকর) বেমানান।"
+  },
+  {
+    "id": "en28_086",
+    "q": "To avoid sounding _____, the veteran scholar answered the student's basic question with genuine warmth and patience.",
+    "options": [
+      "cordial",
+      "condescending",
+      "humble",
+      "deferential"
+    ],
+    "ans": 1,
+    "exp": "Contextual Vocabulary: 'with genuine warmth and patience'-এর বিপরীত আচরণ এড়ানো বোঝাচ্ছে — 'condescending' (= নিজেকে বড় ভেবে অন্যকে তাচ্ছিল্যসূচক করুণা দেখানো) একমাত্র নিখুঁত উত্তর।"
+  },
+  {
+    "id": "en28_087",
+    "q": "Years of unchecked industrial runoff had _____ the once-thriving estuary into a lifeless channel.",
+    "options": [
+      "embellished",
+      "fortified",
+      "degraded",
+      "rejuvenated"
+    ],
+    "ans": 2,
+    "exp": "Contextual Vocabulary: একসময়ের সমৃদ্ধ মোহনাকে প্রাণহীন খালে ('lifeless channel') পরিণত করা বোঝাতে 'degraded' (= মান নষ্ট করা/অবনতি ঘটানো) সঠিক; 'rejuvenated' মানে পুনরুজ্জীবিত করা।"
+  },
+  {
+    "id": "en28_088",
+    "q": "Rather than making _____ cuts across all hospitals, the ministry targeted only wasteful administrative overhead.",
+    "options": [
+      "judicious",
+      "prudent",
+      "selective",
+      "indiscriminate"
+    ],
+    "ans": 3,
+    "exp": "Contextual Vocabulary: 'targeted only wasteful overhead'-এর বিপরীতে 'Rather than' আছে; তাই 'indiscriminate' (= বাছবিচারহীন/নির্বিচার) একমাত্র সঠিক উত্তর।"
+  },
+  {
+    "id": "en28_089",
+    "q": "The archival ink was so _____ that scholars could still decipher every Bengal verse three centuries later.",
+    "options": [
+      "indelible",
+      "ephemeral",
+      "evanescent",
+      "fragile"
+    ],
+    "ans": 0,
+    "exp": "Contextual Vocabulary: তিন শতাব্দী পরও পড়া যাচ্ছে ('still decipher ... three centuries later') — তাই কালিটি অবশ্যই 'indelible' (= অমোচনীয়/চিরস্থায়ী); বাকি তিনটিই ক্ষণস্থায়ী বা ভঙ্গুর বোঝায়।"
+  },
+  {
+    "id": "en28_090",
+    "q": "Even during the sharpest budget dispute, Dr. Rahman's _____ temperament kept both factions talking calmly.",
+    "options": [
+      "volatile",
+      "equable",
+      "choleric",
+      "irascible"
+    ],
+    "ans": 1,
+    "exp": "Contextual Vocabulary: তীব্র বিতর্কেও উভয় পক্ষকে শান্ত রেখেছে ('kept both factions talking calmly') — তাই তাঁর স্বভাব 'equable' (= সমভাবাপন্ন, শান্ত ও স্থিরচিত্ত)। 'volatile / irascible / choleric' মানে খিটখিটে বা চট করে রেগে যাওয়া।"
+  },
+  {
+    "id": "en28_091",
+    "q": "The investigative report exposed a _____ network of middlemen who quietly inflated rural fertilizer prices.",
+    "options": [
+      "transparent",
+      "laudable",
+      "clandestine",
+      "altruistic"
+    ],
+    "ans": 2,
+    "exp": "Contextual Vocabulary: গোপনে ('quietly') দাম বাড়ানো মধ্যস্বত্বভোগীদের নেটওয়ার্ক উন্মোচন ('exposed') করা হয়েছে — তাই 'clandestine' (= গোপন ও অবৈধভাবে পরিচালিত) সঠিক।"
+  },
+  {
+    "id": "en28_092",
+    "q": "Critics dismissed the sequel as a _____ imitation that added nothing fresh to the original novella.",
+    "options": [
+      "groundbreaking",
+      "pioneering",
+      "seminal",
+      "derivative"
+    ],
+    "ans": 3,
+    "exp": "Contextual Vocabulary: 'imitation that added nothing fresh' সরাসরি মৌলিকত্বহীন অনুকরণ বোঝাচ্ছে — 'derivative' (= অন্যের রচনা থেকে ধার করা/অনুকরণমূলক) একমাত্র সঠিক; বাকি তিনটি মৌলিকত্ব বোঝায়।"
+  },
+  {
+    "id": "en28_093",
+    "q": "By preserving mangrove roots along the shoreline, engineers hope to _____ the destructive impact of tidal surges.",
+    "options": [
+      "attenuate",
+      "provoke",
+      "intensify",
+      "precipitate"
+    ],
+    "ans": 0,
+    "exp": "Contextual Vocabulary: জলোচ্ছ্বাসের ধ্বংসাত্মক প্রভাব ('destructive impact') কমানো বোঝাতে 'attenuate' (= শক্তি বা তীব্রতা হ্রাস করা; সমার্থক: 'mitigate / weaken') সঠিক।"
+  },
+  {
+    "id": "en28_094",
+    "q": "The young violinist showed _____ talent, performing complex classical ragas flawlessly before turning nine.",
+    "options": [
+      "mediocre",
+      "precocious",
+      "rudimentary",
+      "tardy"
+    ],
+    "ans": 1,
+    "exp": "Contextual Vocabulary: ৯ বছর বয়সের আগেই জটিল রাগ নিখুঁতভাবে বাজানো = অকালপক্ক বা বয়সের তুলনায় অসাধারণ প্রতিভা → 'precocious' ('a precocious child') একমাত্র নিখুঁত শব্দ।"
+  },
+  {
+    "id": "en28_095",
+    "q": "Because the witness offered only _____ rumors rather than firsthand facts, the tribunal dismissed the petition.",
+    "options": [
+      "verified",
+      "irrefutable",
+      "unsubstantiated",
+      "conclusive"
+    ],
+    "ans": 2,
+    "exp": "Contextual Vocabulary: 'rather than firsthand facts' ও 'dismissed' স্পষ্ট করছে গুজবগুলো প্রমাণহীন ছিল — 'unsubstantiated' (= প্রমাণ দ্বারা অপ্রতিষ্ঠিত/ভিত্তিহীন) একমাত্র সঠিক।"
+  },
+  {
+    "id": "en28_096",
+    "q": "A truly _____ mentor knows when to step in with guidance and when to let students learn from small mistakes.",
+    "options": [
+      "reckless",
+      "obtuse",
+      "oblivious",
+      "discerning"
+    ],
+    "ans": 3,
+    "exp": "Contextual Vocabulary: কখন সাহায্য করতে হবে আর কখন ছাড়তে হবে তা সূক্ষ্মভাবে বুঝতে পারা গুণ হলো 'discerning' (= বিচক্ষণ ও সূক্ষ্ম বিচারবুদ্ধিসম্পন্ন)। 'obtuse' মানে স্থূলবুদ্ধি।"
+  },
+  {
+    "id": "en28_097",
+    "q": "The sudden discovery of a bilingual copperplate helped linguists _____ the forgotten medieval script.",
+    "options": [
+      "decipher",
+      "obfuscate",
+      "garble",
+      "encrypt"
+    ],
+    "ans": 0,
+    "exp": "Contextual Vocabulary: দ্বিভাষিক তাম্রশাসন পাওয়ায় বিস্মৃত লিপির পাঠোদ্ধার করা সম্ভব হয়েছে — 'decipher' (= দুর্বোধ্য বা সাংকেতিক লিপির অর্থ উদ্ধার করা) সঠিক; 'obfuscate' মানে আরও অস্পষ্ট করা।"
+  },
+  {
+    "id": "en28_098",
+    "q": "His _____ spending on luxury imports soon exhausted the cooperative's emergency reserve.",
+    "options": [
+      "parsimonious",
+      "profligate",
+      "thrifty",
+      "austere"
+    ],
+    "ans": 1,
+    "exp": "Contextual Vocabulary: জরুরি তহবিল নিঃশেষ করে দেওয়া ('exhausted the reserve') ব্যয় অবশ্যই বেহিসাবি ও অপব্যয়ী — 'profligate' (= চরম অপব্যয়ী/বেপরোয়া; সমার্থক: 'prodigal / extravagant') সঠিক।"
+  },
+  {
+    "id": "en28_099",
+    "q": "Unlike her _____ twin brother who chatted with every passenger, Nadia quietly read poetry by the window.",
+    "options": [
+      "introverted",
+      "reticent",
+      "effusive",
+      "taciturn"
+    ],
+    "ans": 2,
+    "exp": "Contextual Vocabulary: নাদিয়া নীরবে কবিতা পড়ছিল ('Unlike'), আর তার ভাই সবার সাথে আড্ডা দিচ্ছিল — তাই 'effusive' (= উচ্ছ্বসিত ও অতিভাষী) একমাত্র মানানসই; বাকি তিনটি স্বল্পভাষী/অন্তর্মুখী বোঝায়।"
+  },
+  {
+    "id": "en28_100",
+    "q": "The ferry schedule remained _____ all morning because dense river mist kept shifting visibility every ten minutes.",
+    "options": [
+      "permanent",
+      "irrevocable",
+      "immutable",
+      "tentative"
+    ],
+    "ans": 3,
+    "exp": "Contextual Vocabulary: কুয়াশার কারণে ১০ মিনিট পরপর দৃশ্যমানতা বদলাচ্ছিল; তাই সময়সূচি ছিল অস্থায়ী ও পরিবর্তনশীল — 'tentative' (= পরীক্ষামূলক/অনিশ্চিত)। বাকি তিনটি অপরিবর্তনীয় বোঝায়।"
+  },
+  {
+    "id": "en28_101",
+    "q": "Overwhelmed by grief, the usually eloquent poet could offer only a few _____ words at the memorial.",
+    "options": [
+      "halting",
+      "grandiloquent",
+      "glib",
+      "voluble"
+    ],
+    "ans": 0,
+    "exp": "Contextual Vocabulary: শোকে কাতর হয়ে সাধারণত বাগ্মী কবিও থেমে থেমে কয়েকটি কথা বলতে পেরেছিলেন — 'halting' (= দ্বিধাগ্রস্ত/থেমে থেমে বলা)। 'voluble / glib' মানে অনর্গল।"
+  },
+  {
+    "id": "en28_102",
+    "q": "The new textbook aims to _____ complex macroeconomic graphs into plain language that any beginner can grasp.",
+    "options": [
+      "convolute",
+      "distill",
+      "complicate",
+      "entangle"
+    ],
+    "ans": 1,
+    "exp": "Contextual Vocabulary: জটিল অর্থনৈতিক গ্রাফকে সহজ ভাষায় সারসংক্ষেপ করা বোঝাতে 'distill' (= মূল নির্যাস বা সারমর্ম সহজ ও সংক্ষিপ্তভাবে তুলে ধরা) একমাত্র যথার্থ উত্তর।"
+  },
+  {
+    "id": "en28_103",
+    "q": "Despite three consecutive crop failures, the _____ islanders rebuilt their seed banks before the next monsoon.",
+    "options": [
+      "feckless",
+      "timorous",
+      "tenacious",
+      "apathetic"
+    ],
+    "ans": 2,
+    "exp": "Contextual Vocabulary: পরপর তিনবার ফসল নষ্ট হওয়ার পরও হাল না ছেড়ে আবার ঘুরে দাঁড়ানো মানুষরা 'tenacious' (= নাছোড়বান্দা, দৃঢ়প্রতিজ্ঞ ও অধ্যবসায়ী)। 'feckless' মানে অকর্মণ্য।"
+  },
+  {
+    "id": "en28_104",
+    "q": "The magistrate rebuked the defense lawyer for introducing _____ anecdotes that had nothing to do with the contract.",
+    "options": [
+      "germane",
+      "apropos",
+      "pertinent",
+      "irrelevant"
+    ],
+    "ans": 3,
+    "exp": "Contextual Vocabulary: 'had nothing to do with the contract' = চুক্তির সাথে কোনো সম্পর্ক নেই — তাই 'irrelevant' (= অপ্রাসঙ্গিক) সঠিক। বাকি তিনটি ('germane, pertinent, apropos') = প্রাসঙ্গিক!"
+  },
+  {
+    "id": "en28_105",
+    "q": "Because the mountain trail was shrouded in mist, the scouts proceeded with _____ caution along every ridge.",
+    "options": [
+      "scrupulous",
+      "cavalier",
+      "negligent",
+      "flippant"
+    ],
+    "ans": 0,
+    "exp": "Contextual Vocabulary: কুয়াশাচ্ছন্ন বিপজ্জনক পাহাড়ি পথে সর্বোচ্চ সতর্কতা বোঝাতে 'scrupulous' (= অতি-সতর্ক ও খুঁটিনাটি বিষয়ে সচেতন) সঠিক; 'cavalier / flippant' মানে উদাসীন বা হালকাভাবে নেওয়া।"
+  },
+  {
+    "id": "en28_106",
+    "q": "The museum's restoration team used _____ solvents that cleaned centuries of soot without harming the delicate pigment.",
+    "options": [
+      "corrosive",
+      "benign",
+      "caustic",
+      "abrasive"
+    ],
+    "ans": 1,
+    "exp": "Contextual Vocabulary: সূক্ষ্ম রঙের কোনো ক্ষতি না করে ('without harming') পরিষ্কার করতে সক্ষম দ্রাবক অবশ্যই 'benign' (= মৃদু ও অক্ষতিকর)। 'corrosive / caustic / abrasive' ক্ষয়কারী।"
+  },
+  {
+    "id": "en28_107",
+    "q": "After months of deadlock, the mediator proposed a _____ compromise that allowed both unions to save face.",
+    "options": [
+      "quixotic",
+      "intractable",
+      "pragmatic",
+      "bellicose"
+    ],
+    "ans": 2,
+    "exp": "Contextual Vocabulary: অচলাবস্থা কাটিয়ে উভয় পক্ষের সম্মান বাঁচানো সমঝোতা হলো 'pragmatic' (= বাস্তবমুখী ও কার্যকর)। 'quixotic' মানে অবাস্তব কল্পনাবিলাসী এবং 'bellicose' মানে যুদ্ধংদেহী।"
+  },
+  {
+    "id": "en28_108",
+    "q": "The novelist's _____ style—packed with three-page sentences and archaic allusions—proved daunting for casual readers.",
+    "options": [
+      "lucid",
+      "pellucid",
+      "accessible",
+      "abstruse"
+    ],
+    "ans": 3,
+    "exp": "Contextual Vocabulary: তিন পৃষ্ঠা লম্বা বাক্য ও প্রাচীন ইঙ্গিতে ভরা দুর্বোধ্য রচনাশৈলী ('daunting for casual readers') বোঝাতে 'abstruse' (= দুর্বোধ্য/দুরূহ) একমাত্র সঠিক; বাকি তিনটি স্বচ্ছ ও সহজবোধ্য।"
+  },
+  {
+    "id": "en28_109",
+    "q": "Far from being _____, the coastal fisheries report cited peer-reviewed catches from twenty-four separate landing stations.",
+    "options": [
+      "anecdotal",
+      "systematic",
+      "rigorous",
+      "empirical"
+    ],
+    "ans": 0,
+    "exp": "Contextual Vocabulary: 'Far from being...' বৈপরীত্য বোঝাচ্ছে — ২৪টি স্টেশনের বৈজ্ঞানিক তথ্যের ('peer-reviewed catches') বিপরীত হলো 'anecdotal' (= কেবল ব্যক্তিগত গল্প বা শোনা কথার ওপর ভিত্তি করে তৈরি, অবৈজ্ঞানিক)।"
+  },
+  {
+    "id": "en28_110",
+    "q": "The treasurer's _____ refusal to share the electricity invoices only deepened the board's suspicions.",
+    "options": [
+      "eager",
+      "adamant",
+      "cooperative",
+      "accommodating"
+    ],
+    "ans": 1,
+    "exp": "Contextual Vocabulary: বিল দেখাতে অনড় অস্বীকৃতি ('refusal ... deepened suspicions') বোঝাতে 'adamant' (= অটল, অনমনীয় ও একগুঁয়েভাবে দৃঢ়) সঠিক।"
+  },
+  {
+    "id": "en28_111",
+    "q": "By donating his entire book collection to the district library, the retired judge displayed rare _____.",
+    "options": [
+      "avarice",
+      "cupidity",
+      "munificence",
+      "parsimony"
+    ],
+    "ans": 2,
+    "exp": "Contextual Vocabulary: পুরো বইয়ের সংগ্রহশালা দান করা অসামান্য বদান্যতা বোঝায় — 'munificence' (= মহৎ দানশীলতা/উদারতা)। বাকি তিনটি ('parsimony, avarice, cupidity') কৃপণতা বা অর্থলোভ বোঝায়।"
+  },
+  {
+    "id": "en28_112",
+    "q": "The journalist refused to _____ the official's harsh remark, quoting the controversial sentence word for word.",
+    "options": [
+      "publicize",
+      "emphasize",
+      "broadcast",
+      "bowdlerize"
+    ],
+    "ans": 3,
+    "exp": "Contextual Vocabulary: হুবহু উদ্ধৃত করা ('quoting ... word for word')-এর বিপরীতে 'refused to...' বসেছে — 'bowdlerize' (= রচনা বা বক্তব্যের আপত্তিকর/কঠোর অংশ বাদ দিয়ে বা পাল্টে কোমল করে ফেলা; সমার্থক: 'expurgate / sanitize') নিখুঁত উত্তর!"
+  }
+]

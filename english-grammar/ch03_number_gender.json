@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "en03_001",
+    "q": "What is the correct plural form of 'alumnus'?",
+    "options": [
+      "alumni",
+      "alumnae",
+      "alumnus",
+      "alumnuses"
+    ],
+    "ans": 0,
+    "exp": "Rule: ল্যাটিন '-us' যুক্ত পুরুষবাচক Noun-এর Plural হলো '-i' ('alumnus → alumni')। আর নারীবাচক 'alumna'-এর Plural হলো 'alumnae'। আধুনিক ইংরেজিতে মিশ্র দলের জন্যও 'alumni' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en03_002",
+    "q": "Which plural form refers specifically to female former students of a college?",
+    "options": [
+      "alumni",
+      "alumnae",
+      "alumnas",
+      "alumnuses"
+    ],
+    "ans": 1,
+    "exp": "Latin Feminine Plural ('-a → -ae'): ল্যাটিন উৎসজাত 'alumna' (নারী প্রাক্তন শিক্ষার্থী)-এর Plural হলো 'alumnae'। অন্যদিকে 'alumnus' (পুরুষ) → 'alumni' (পুরুষ বা মিশ্র দল); 'alumnas' অশুদ্ধ।"
+  },
+  {
+    "id": "en03_003",
+    "q": "What is the standard plural of 'criterion'?",
+    "options": [
+      "criterions",
+      "criterias",
+      "criteria",
+      "criterium"
+    ],
+    "ans": 2,
+    "exp": "Rule: গ্রিক '-on' যুক্ত Noun-এর Plural হলো '-a' ('criterion → criteria', 'phenomenon → phenomena')। 'Criterias' সর্বদা ভুল; আর 'criteria' কখনো Singular হিসেবে ব্যবহার করা প্রমিত লেখায় অশুদ্ধ।"
+  },
+  {
+    "id": "en03_004",
+    "q": "Which word is the correct singular form of 'phenomena'?",
+    "options": [
+      "phenomenum",
+      "phenomenae",
+      "phenomen",
+      "phenomenon"
+    ],
+    "ans": 3,
+    "exp": "Greek Singular/Plural ('-on → -a'): গ্রিক উৎসজাত 'phenomenon' (একটি ঘটনা/বিস্ময়)-এর Plural হলো 'phenomena' (বহু ঘটনা)। একই ধারায়: 'criterion → criteria', 'automaton → automata'।"
+  },
+  {
+    "id": "en03_005",
+    "q": "What is the preferred plural form of 'octopus' in modern Oxford and Cambridge dictionaries?",
+    "options": [
+      "octopuses",
+      "octopodes",
+      "octopi",
+      "octopusses"
+    ],
+    "ans": 0,
+    "exp": "Modern Rule: অনেকে ভুল করে 'octopi' লেখেন, কিন্তু 'octopus' ল্যাটিন নয় বরং গ্রিক শব্দ। তাই আধুনিক ব্রিটিশ ও আমেরিকান প্রমিত অভিধানে 'octopuses' সবচেয়ে বেশি গ্রহণযোগ্য ('octopodes' বিরল)।"
+  },
+  {
+    "id": "en03_006",
+    "q": "Which plural of 'curriculum' is standard in formal academic English?",
+    "options": [
+      "curriculums",
+      "curricula",
+      "curriculum",
+      "curriculae"
+    ],
+    "ans": 1,
+    "exp": "Modern English Note: প্রমিত একাডেমিক ও পরীক্ষামূলক ইংরেজিতে ল্যাটিন plural 'curricula' সবচেয়ে প্রচলিত; তবে আধুনিক সাধারণ ইংরেজিতে 'curriculums'-ও গ্রহণযোগ্য হিসেবে অভিধানে যুক্ত হয়েছে।"
+  },
+  {
+    "id": "en03_007",
+    "q": "Identify the correct plural of 'erratum'.",
+    "options": [
+      "erratis",
+      "erratae",
+      "errata",
+      "erratums"
+    ],
+    "ans": 2,
+    "exp": "Latin Plural ('-um → -a'): 'erratum' (ছাপার ভুল/সংশোধনী)-এর প্রমিত Plural হলো 'errata'। একই নিয়মে: 'addendum → addenda', 'stratum → strata', 'datum → data', 'bacterium → bacteria'।"
+  },
+  {
+    "id": "en03_008",
+    "q": "What is the plural of 'memorandum' in traditional formal usage?",
+    "options": [
+      "memorandis",
+      "memorandae",
+      "memorandums",
+      "memoranda"
+    ],
+    "ans": 3,
+    "exp": "Rule: ল্যাটিন '-um → -a' নিয়মে 'memorandum → memoranda' (অফিস বা ব্যবসায়িক লেখায় আধুনিক 'memorandums'-ও চলে, তবে পরীক্ষায় 'memoranda' প্রথম পছন্দ)।"
+  },
+  {
+    "id": "en03_009",
+    "q": "What is the singular form of 'bacteria'?",
+    "options": [
+      "bacterium",
+      "bacterion",
+      "bacterius",
+      "bacteria"
+    ],
+    "ans": 0,
+    "exp": "Latin Singular/Plural ('-um → -a'): 'bacterium' (একটি জীবাণু)-এর Plural হলো 'bacteria' (বহু জীবাণু)। বিজ্ঞানভিত্তিক ও একাডেমিক ইংরেজিতে 'bacteria' সর্বদা Plural Verb ('bacteria are') গ্রহণ করে।"
+  },
+  {
+    "id": "en03_010",
+    "q": "Which word is the correct plural of 'datum'?",
+    "options": [
+      "datums",
+      "data",
+      "datae",
+      "datas"
+    ],
+    "ans": 1,
+    "exp": "Latin Plural ('datum → data'): ল্যাটিন 'datum' (= একটি একক তথ্য-উপাত্ত)-এর প্রমিত Plural রূপ হলো 'data'। ('datas' ও 'datae' সম্পূর্ণ অশুদ্ধ, আর আধুনিক ইংরেজিতে 'data' অনেক সময় Uncountable হিসেবেও ব্যবহৃত হয়।)"
+  },
+  {
+    "id": "en03_011",
+    "q": "How is the word 'agenda' used in modern English grammar?",
+    "options": [
+      "Without any determiner",
+      "Only as an uncountable plural noun",
+      "As a singular countable noun whose plural is 'agendas'",
+      "Strictly with a plural verb in all cases"
+    ],
+    "ans": 2,
+    "exp": "Old vs Modern Note: ঐতিহাসিকভাবে 'agenda' ছিল ল্যাটিন 'agendum'-এর Plural। কিন্তু আধুনিক ইংরেজিতে 'agenda' (আলোচ্যসূচি) একটি Singular Countable Noun ('The agenda is ready'; Plural: 'agendas')।"
+  },
+  {
+    "id": "en03_012",
+    "q": "Which plural of 'antenna' refers to the sensory organs of an insect?",
+    "options": [
+      "antenni",
+      "antennai",
+      "antennas",
+      "antennae"
+    ],
+    "ans": 3,
+    "exp": "Modern Distinction: পোকামাকড়ের শুঁড় বোঝাতে ল্যাটিন Plural 'antennae'; কিন্তু রেডিও, টিভি বা রাডারের যন্ত্রাংশ বোঝাতে ইংরেজি Plural 'antennas' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en03_013",
+    "q": "Which plural of 'index' is used in mathematics and economics?",
+    "options": [
+      "indices",
+      "indexes",
+      "indexs",
+      "indix"
+    ],
+    "ans": 0,
+    "exp": "Dual Plural Rule: গণিত বা অর্থনীতির সূচক ('price indices', 'power indices') বোঝাতে 'indices'; আর বইয়ের শেষের বর্ণানুক্রমিক নির্ঘণ্ট বোঝাতে 'indexes' বসে।"
+  },
+  {
+    "id": "en03_014",
+    "q": "What is the correct plural of 'axis'?",
+    "options": [
+      "axises",
+      "axes",
+      "axis",
+      "axi"
+    ],
+    "ans": 1,
+    "exp": "Greek Plural ('-is → -es'): গ্রিক উৎসজাত 'axis' (অক্ষরেখা)-এর Plural হলো 'axes' (উচ্চারণ: অ্যাক্সিজ)। একইভাবে: 'crisis → crises', 'basis → bases', 'analysis → analyses'। লক্ষণীয়: 'axe' (কুড়াল)-এর Plural-ও 'axes'!"
+  },
+  {
+    "id": "en03_015",
+    "q": "Choose the accurate plural form of 'oasis'.",
+    "options": [
+      "oasises",
+      "oasa",
+      "oases",
+      "oasi"
+    ],
+    "ans": 2,
+    "exp": "Greek Plural ('-is → -es'): 'oasis' (মরূদ্যান)-এর শেষে '-is' থাকায় এর প্রমিত Plural হলো 'oases' (উচ্চারণ: ওএইসিজ)। একই ধারায় 'diagnosis → diagnoses', 'parenthesis → parentheses'।"
+  },
+  {
+    "id": "en03_016",
+    "q": "What is the plural of 'ellipsis'?",
+    "options": [
+      "ellipsi",
+      "ellipsises",
+      "ellipsa",
+      "ellipses"
+    ],
+    "ans": 3,
+    "exp": "Greek Plural ('-is → -es'): 'ellipsis' (বিলোপচিহ্ন '...')-এর প্রমিত Plural হলো 'ellipses'। একই গ্রিক নিয়মে গঠিত হয়: 'synopsis → synopses', 'thesis → theses', 'hypothesis → hypotheses'।"
+  },
+  {
+    "id": "en03_017",
+    "q": "Identify the plural form of 'matrix' in scientific and mathematical contexts.",
+    "options": [
+      "matrices",
+      "matrixes",
+      "matrice",
+      "matri"
+    ],
+    "ans": 0,
+    "exp": "Latin Plural ('-ix / -ex → -ices'): গণিত ও বিজ্ঞানে 'matrix'-এর প্রমিত Plural হলো 'matrices'। একই ধারায়: 'vertex → vertices', 'vortex → vortices', 'apex → apices', 'index → indices'।"
+  },
+  {
+    "id": "en03_018",
+    "q": "What is the traditional plural of 'appendix' when referring to sections added at the end of a book?",
+    "options": [
+      "appendice",
+      "appendices",
+      "appendixes",
+      "appendici"
+    ],
+    "ans": 1,
+    "exp": "Modern Usage Note: বইয়ের পরিশিষ্ট বোঝাতে 'appendices' (formal/UK) বেশি প্রচলিত; তবে শরীরের অঙ্গ ('appendix') বোঝাতে সাধারণত 'appendixes' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en03_019",
+    "q": "Choose the correct plural of 'radius'.",
+    "options": [
+      "radies",
+      "radia",
+      "radii",
+      "radiuses"
+    ],
+    "ans": 2,
+    "exp": "Latin Plural ('-us → -i'): 'radius' (ব্যাসার্ধ)-এর প্রমিত Plural হলো 'radii' (উচ্চারণ: রেইডিআই)। একই ল্যাটিন ধারায়: 'stimulus → stimuli', 'nucleus → nuclei', 'bacillus → bacilli', 'focus → foci'।"
+  },
+  {
+    "id": "en03_020",
+    "q": "What is the plural of 'fungus'?",
+    "options": [
+      "funguses",
+      "funga",
+      "fungae",
+      "fungi"
+    ],
+    "ans": 3,
+    "exp": "Latin Plural ('fungus → fungi'): ল্যাটিন '-us → -i' নিয়মে 'fungus' (ছত্রাক)-এর প্রমিত ও বৈজ্ঞানিক Plural হলো 'fungi' (উচ্চারণ: ফানজাই/ফাংগাই); যদিও সাধারণ ইংরেজিতে 'funguses'-ও গৃহীত হয়।"
+  },
+  {
+    "id": "en03_021",
+    "q": "Select the standard plural of 'syllabus'.",
+    "options": [
+      "syllabi",
+      "syllaba",
+      "syllabis",
+      "syllabae"
+    ],
+    "ans": 0,
+    "exp": "Latin Plural ('syllabus → syllabi'): একাডেমিক ও প্রথাগত পরীক্ষার ইংরেজিতে 'syllabus'-এর প্রমিত Plural হলো 'syllabi'; তবে আধুনিক Cambridge ও Oxford অভিধানে 'syllabuses'-ও সমানভাবে শুদ্ধ ধরা হয়।"
+  },
+  {
+    "id": "en03_022",
+    "q": "What is the plural of the French loanword 'bureau'?",
+    "options": [
+      "bureauxes",
+      "bureaux",
+      "burea",
+      "bureaus"
+    ],
+    "ans": 1,
+    "exp": "Old vs Modern Note: ফরাসি '-eau → -eaux' নিয়মে ব্রিটিশ প্রথাগত বানান 'bureaux'; আমেরিকান ও আধুনিক ইংরেজিতে 'bureaus'-ও প্রমিত। (একইভাবে: plateau → plateaux/plateaus, chateau → chateaux/chateaus)।"
+  },
+  {
+    "id": "en03_023",
+    "q": "Which word is the correct plural of the French title 'monsieur'?",
+    "options": [
+      "mesdames",
+      "monsieurs",
+      "messieurs",
+      "monsieures"
+    ],
+    "ans": 2,
+    "exp": "French Plural Title: ফরাসি সম্মানসূচক উপাধি 'monsieur' (মহাশয়)-এর Plural হলো 'messieurs' (সংক্ষেপে: Messrs.)। একইভাবে নারীবাচক 'madame'-এর Plural হলো 'mesdames'।"
+  },
+  {
+    "id": "en03_024",
+    "q": "What is the plural of 'stratum'?",
+    "options": [
+      "strati",
+      "stratums",
+      "stratae",
+      "strata"
+    ],
+    "ans": 3,
+    "exp": "Latin Plural ('stratum → strata'): ল্যাটিন '-um → -a' নিয়মে 'stratum' (ভূত্বকের বা সমাজের স্তর)-এর প্রমিত Plural হলো 'strata' (যেমন: 'different social strata', 'rock strata')।"
+  },
+  {
+    "id": "en03_025",
+    "q": "Choose the plural of 'medium' when referring to mass communication channels.",
+    "options": [
+      "media",
+      "mediae",
+      "mediums",
+      "medias"
+    ],
+    "ans": 0,
+    "exp": "Dual Plural Rule: যোগাযোগ মাধ্যম বোঝাতে 'medium → media' (modern usage-এ 'media' কখনো singular হিসেবে ব্যবহৃত হলেও প্রথাগত একাডেমিক লেখায় 'media are' সঠিক); আর আধ্যাত্মিক মধ্যস্থতাকারী বা 'মাঝারি মাপ' বোঝাতে 'mediums' বসে।"
+  },
+  {
+    "id": "en03_026",
+    "q": "What is the plural of 'louse'?",
+    "options": [
+      "louse",
+      "lice",
+      "louses",
+      "licen"
+    ],
+    "ans": 1,
+    "exp": "Umlaut / Vowel-Change Plural: প্রাচীন জার্মানিক স্বরপরিবর্তনের নিয়মে 'louse' (উকুন)-এর Plural হলো 'lice'। একই ধারায় গঠিত হয়: 'mouse → mice', 'goose → geese', 'tooth → teeth', 'foot → feet'।"
+  },
+  {
+    "id": "en03_027",
+    "q": "What is the plural of 'ox'?",
+    "options": [
+      "oxes",
+      "ox",
+      "oxen",
+      "oxi"
+    ],
+    "ans": 2,
+    "exp": "Old English '-en' Plural: প্রাচীন ইংরেজি '-en' প্রত্যয় ধরে রাখা হাতেগোনা কয়েকটি ব্যতিক্রমী Plural-এর মধ্যে 'ox' (ষাঁড়) → 'oxen' অন্যতম (অন্যটি হলো 'child → children' এবং 'brother → brethren')।"
+  },
+  {
+    "id": "en03_028",
+    "q": "Which plural of 'brother' is used specifically for members of a religious order or close fellowship?",
+    "options": [
+      "brotherhood",
+      "brothers",
+      "brothrens",
+      "brethren"
+    ],
+    "ans": 3,
+    "exp": "Dual Plural Rule ('brothers' vs 'brethren'): রক্তের সম্পর্কের সহোদর ভাই বোঝাতে 'brothers' বসে; কিন্তু একই ধর্মীয় সংঘ, পেশা বা আদর্শিক ভ্রাতৃসঙ্ঘের সদস্যদের বোঝাতে 'brethren' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en03_029",
+    "q": "Which plural of 'die' is used for the small numbered cubes in board games?",
+    "options": [
+      "dice",
+      "dices",
+      "dicen",
+      "dies"
+    ],
+    "ans": 0,
+    "exp": "Dual Plural Rule ('dice' vs 'dies'): বোর্ড খেলার সংখ্যাযুক্ত ছক্কা বোঝাতে 'die → dice' (আধুনিক ইংরেজিতে 'dice' একবচনেও চলে); কিন্তু মুদ্রা বা ধাতু ছাপানোর ছাঁচ বোঝাতে 'die → dies' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en03_030",
+    "q": "What is the difference between 'cloths' and 'clothes'?",
+    "options": [
+      "There is no difference",
+      "'Cloths' means pieces of fabric; 'clothes' means garments worn",
+      "'Cloths' means garments; 'clothes' means fabric scraps",
+      "Both are always singular uncountable"
+    ],
+    "ans": 1,
+    "exp": "Dual Plural Rule ('cloths' vs 'clothes'): 'cloths' = কাপড়ের টুকরো বা মোছার কাপড় (Countable: 'cotton cloths'); বিপরীতে 'clothes' = পরিধেয় পোশাক-আশাক (সর্বদা Plural এবং Plural Verb 'are' নেয়)।"
+  },
+  {
+    "id": "en03_031",
+    "q": "What is the plural of 'formula' in advanced mathematics and chemistry?",
+    "options": [
+      "formuls",
+      "formuli",
+      "formulae",
+      "formulas"
+    ],
+    "ans": 2,
+    "exp": "Scientific vs Everyday Plural ('formulae'): উচ্চতর গণিত, পদার্থবিজ্ঞান ও রসায়নে ল্যাটিন Plural 'formulae' প্রমিত; তবে সাধারণ কথ্য ও আমেরিকান ইংরেজিতে 'formulas' ব্যাপকভাবে ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en03_032",
+    "q": "What is the plural of 'fish' when referring to different biological species?",
+    "options": [
+      "fish",
+      "fishies",
+      "fishen",
+      "fishes"
+    ],
+    "ans": 3,
+    "exp": "Rule: একই প্রজাতির অনেক মাছ বোঝাতে 'fish' (unchanged: 'three fish'); কিন্তু একাধিক ভিন্ন প্রজাতির মাছ বোঝাতে 'fishes' ব্যবহৃত হয় ('freshwater fishes of Bangladesh')।"
+  },
+  {
+    "id": "en03_033",
+    "q": "Which plural of 'staff' means wooden poles or musical notations?",
+    "options": [
+      "staves",
+      "staffs",
+      "stafes",
+      "staff"
+    ],
+    "ans": 0,
+    "exp": "Dual Plural Rule ('staffs' vs 'staves'): কর্মচারীবৃন্দ বা দপ্তর বোঝাতে 'staff' (Plural: 'staffs'); কিন্তু কাঠের লাঠি বা সংগীতের পাঁচ-রেখা স্বরলিপি বোঝাতে 'staff'-এর Plural হয় 'staves'।"
+  },
+  {
+    "id": "en03_034",
+    "q": "In modern spelling, what is the ONLY correct plural of 'roof', 'belief', and 'proof'?",
+    "options": [
+      "roof, belief, proof",
+      "roofs, beliefs, proofs",
+      "roofes, beliefes, proofes",
+      "rooves, believes, prooves"
+    ],
+    "ans": 1,
+    "exp": "Rule: '-f' যুক্ত হলেও বেশ কিছু শব্দে '-ves' না হয়ে শুধু '-s' বসে: roof → roofs, belief → beliefs, proof → proofs, chief → chiefs, cliff → cliffs, safe → safes, dwarf → dwarfs (তবে রূপকথায় Tolkien-এর প্রভাবে 'dwarves'-ও ব্যবহৃত হয়)।"
+  },
+  {
+    "id": "en03_035",
+    "q": "Which group contains nouns that have the EXACT same singular and plural form?",
+    "options": [
+      "Ox, phenomenon, oasis",
+      "Mouse, syllabus, goose",
+      "Deer, species, aircraft",
+      "Child, hero, criterion"
+    ],
+    "ans": 2,
+    "exp": "Zero-Plural Nouns: 'deer, sheep, species, aircraft, spacecraft, salmon, trout, series, offspring, headquarters' — এই Noun-গুলোর Singular ও Plural রূপ বানানে ও উচ্চারণে হুবহু এক থাকে ('a deer / five deer')।"
+  },
+  {
+    "id": "en03_036",
+    "q": "What is the correct plural form of 'species'?",
+    "options": [
+      "specieses",
+      "speci",
+      "specie",
+      "species"
+    ],
+    "ans": 3,
+    "exp": "Zero-Plural Trap ('species'): 'species' (প্রজাতি)-এর Singular ও Plural রূপ অভিন্ন ('a rare species / many species')। মনে রাখবেন: 'specie' (s ছাড়া) সম্পূর্ণ ভিন্ন একটি শব্দ, যার অর্থ ধাতব মুদ্রা!"
+  },
+  {
+    "id": "en03_037",
+    "q": "Which word refers to a military unit and has the same spelling in singular and plural?",
+    "options": [
+      "corps",
+      "corp",
+      "core",
+      "corpse"
+    ],
+    "ans": 0,
+    "exp": "Zero-Plural Trap ('corps' vs 'corpse'): সামরিক বাহিনী বা দল বোঝানো 'corps'-এর বানান Singular ও Plural-এ একই (উচ্চারণ: Singular /kɔːr/, Plural /kɔːrz/)। বিপরীতে 'corpse' মানে মৃতদেহ (Plural: 'corpses')!"
+  },
+  {
+    "id": "en03_038",
+    "q": "Choose the correct sentence using 'offspring'.",
+    "options": [
+      "An offsprings was born.",
+      "Both offspring are healthy and active.",
+      "Both offsprings are healthy and active.",
+      "The deer has two offsprings."
+    ],
+    "ans": 1,
+    "exp": "Zero-Plural Noun ('offspring'): 'offspring' (সন্তান-সন্ততি বা বংশধর)-এর Singular ও Plural রূপ অভিন্ন ('one offspring is / both offspring are')। তাই এর শেষে '-s' যোগ করে 'offsprings' লেখা মারাত্মক ভুল।"
+  },
+  {
+    "id": "en03_039",
+    "q": "Which noun looks singular but is ALWAYS used with a plural verb?",
+    "options": [
+      "Summons",
+      "Mathematics",
+      "Vermin",
+      "Measles"
+    ],
+    "ans": 2,
+    "exp": "Plural-Only Noun ('vermin'): 'vermin' (ক্ষতিকর পোকামাকড়/ইঁদুর), 'cattle, poultry, gentry, clergy, police, people' দেখতে একবচন মনে হলেও এগুলো সর্বদা Plural Verb গ্রহণ করে ('Vermin carry disease')।"
+  },
+  {
+    "id": "en03_040",
+    "q": "In the sentence \"The gentry _____ invited to the annual banquet,\" choose the right verb.",
+    "options": [
+      "was",
+      "is",
+      "has been",
+      "were"
+    ],
+    "ans": 3,
+    "exp": "Plural-Only Collective Noun ('gentry'): 'gentry' (অভিজাত শ্রেণি/ভদ্রলোকসমাজ)-এর কোনো একবচন ব্যবহার নেই; এটি সর্বদা বহুবচন হিসেবে Plural Verb ('were invited') গ্রহণ করে।"
+  },
+  {
+    "id": "en03_041",
+    "q": "When does the noun 'people' correctly take an '-s' as 'peoples'?",
+    "options": [
+      "When referring to distinct nations or ethnic groups",
+      "When referring to family members",
+      "When referring to a large crowd",
+      "Never under any circumstances"
+    ],
+    "ans": 0,
+    "exp": "Dual Usage ('people' vs 'peoples'): সাধারণভাবে 'people' (= মানুষজন/জনগণ) নিজেই Plural; কিন্তু একাধিক স্বতন্ত্র জাতি বা নৃগোষ্ঠী বোঝাতে 'peoples' বসে ('the indigenous peoples of Asia')।"
+  },
+  {
+    "id": "en03_042",
+    "q": "Choose the correct plural of the singular legal noun 'summons'.",
+    "options": [
+      "summona",
+      "summonses",
+      "summons",
+      "summon"
+    ],
+    "ans": 1,
+    "exp": "Singular-Looking-Plural Trap ('summons'): আইনি শব্দ 'summons' (আদালতের তলবপত্র)-এর শেষে '-s' থাকলেও এটি Singular Countable Noun ('a summons was served') এবং এর Plural হলো 'summonses'।"
+  },
+  {
+    "id": "en03_043",
+    "q": "Which noun refers to a cricket turn and has the same singular and plural spelling in British English?",
+    "options": [
+      "inninges",
+      "inns",
+      "innings",
+      "inning"
+    ],
+    "ans": 2,
+    "exp": "ব্রিটিশ ইংরেজিতে ক্রিকেটের ক্ষেত্রে 'an innings' (Singular) এবং 'two innings' (Plural) — দুটিতেই '-s' থাকে। (আমেরিকান বেসবলে 'inning → innings' ব্যবহৃত হয়।)"
+  },
+  {
+    "id": "en03_044",
+    "q": "Choose the accurate sentence regarding 'politics' when it refers to a person's political beliefs.",
+    "options": [
+      "A politics was discussed.",
+      "His politics is quite progressive.",
+      "Politic are changing.",
+      "His politics are quite progressive."
+    ],
+    "ans": 3,
+    "exp": "Modern Nuance: সাধারণভাবে বিষয় বোঝাতে 'Politics is interesting' (Singular); কিন্তু কারো ব্যক্তিগত রাজনৈতিক মতাদর্শ বোঝাতে Plural Verb বসে ('His politics are progressive')। একইভাবে: 'His mathematics are weak' (গণনার দক্ষতা)।"
+  },
+  {
+    "id": "en03_045",
+    "q": "Which disease name looks plural but takes a singular verb?",
+    "options": [
+      "Measles",
+      "Malaria",
+      "Asthma",
+      "Pneumonia"
+    ],
+    "ans": 0,
+    "exp": "Disease Names Ending in '-s': 'measles' (হাম), 'mumps' (মাম্পস), 'rickets', 'shingles', 'diabetes' — এসব রোগের নামের শেষে '-s' থাকলেও এগুলো একক রোগ হিসেবে সর্বদা Singular Verb ('is') নেয়।"
+  },
+  {
+    "id": "en03_046",
+    "q": "Which statement is grammatically correct about the game name 'billiards'?",
+    "options": [
+      "It always takes a plural verb like 'are'",
+      "It has no separate plural and takes a singular verb",
+      "Its plural is 'billiardses'",
+      "Its singular form is 'billiard'"
+    ],
+    "ans": 1,
+    "exp": "Game Names Ending in '-s': 'billiards, darts, dominoes, bowls, draughts' খেলার নামের শেষে '-s' থাকলেও এদের আলাদা Plural হয় না এবং এগুলো সর্বদা Singular Verb নেয় ('Billiards is a skill game')।"
+  },
+  {
+    "id": "en03_047",
+    "q": "Select the correct plural form of 'mother-in-law'.",
+    "options": [
+      "mother-in-laws",
+      "mothers-in-laws",
+      "mothers-in-law",
+      "mother-ins-law"
+    ],
+    "ans": 2,
+    "exp": "Rule: Preposition-যুক্ত Compound Noun-এর ক্ষেত্রে মূল বা প্রধান শব্দটির (head noun) সাথে '-s' যুক্ত হয়: 'mothers-in-law', 'sons-in-law', 'commanders-in-chief'।"
+  },
+  {
+    "id": "en03_048",
+    "q": "Choose the correct plural of 'passer-by'.",
+    "options": [
+      "passer-bys",
+      "passer-byes",
+      "passers-bys",
+      "passers-by"
+    ],
+    "ans": 3,
+    "exp": "Compound Noun Plural ('passers-by'): Noun + Preposition/Adverb গঠিত Compound Noun-এ মূল Noun ('passer')-এর সাথে '-s' যুক্ত হয় → 'passers-by'। একই ধারায়: 'lookers-on', 'hangers-on', 'runners-up'।"
+  },
+  {
+    "id": "en03_049",
+    "q": "What is the correct plural of 'court-martial'?",
+    "options": [
+      "courts-martial",
+      "court-martiales",
+      "court-martials",
+      "courts-martials"
+    ],
+    "ans": 0,
+    "exp": "মূল Noun 'court' (বিশেষণ 'martial' পরে বসেছে) হওয়ায় Plural হলো 'courts-martial'। একইভাবে: 'notaries public', 'attorneys general' (আমেরিকান কথ্য ভাষায় কখনো 'court-martials'-ও দেখা যায়, তবে প্রমিত পরীক্ষায় 'courts-martial' সঠিক)।"
+  },
+  {
+    "id": "en03_050",
+    "q": "Identify the correct plural of 'runner-up'.",
+    "options": [
+      "run-uppers",
+      "runners-up",
+      "runner-ups",
+      "runners-ups"
+    ],
+    "ans": 1,
+    "exp": "Compound Noun Plural ('runners-up'): 'runner-up' শব্দের প্রধান Noun অংশ হলো 'runner'; তাই বহুবচনে মূল শব্দের সাথে '-s' বসে 'runners-up' হয় ('runner-ups' প্রমিত পরীক্ষায় অশুদ্ধ)।"
+  },
+  {
+    "id": "en03_051",
+    "q": "What is the plural of 'spoonful'?",
+    "options": [
+      "spoonfules",
+      "spoonsful",
+      "spoonfuls",
+      "spoonsfuls"
+    ],
+    "ans": 2,
+    "exp": "'-ful' Compound Plural ('spoonfuls'): আধুনিক প্রমিত ইংরেজিতে পরিমাপসূচক '-ful' যুক্ত Compound Noun-এর একেবারে শেষে '-s' যোগ হয় — 'spoonfuls, handfuls, mouthfuls, cupfuls' ('spoonsful' এখন অপ্রচলিত)।"
+  },
+  {
+    "id": "en03_052",
+    "q": "Choose the correct plural of 'man-servant'.",
+    "options": [
+      "men-servant",
+      "man-servants",
+      "mans-servants",
+      "men-servants"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'man' বা 'woman' যখন পেশা বা পদবির সাথে যুক্ত হয়, তখন দুটি অংশই Plural হয়: 'men-servants', 'women doctors', 'men teachers', 'women engineers'।"
+  },
+  {
+    "id": "en03_053",
+    "q": "Select the right plural of 'woman pilot'.",
+    "options": [
+      "women pilots",
+      "womans pilots",
+      "woman pilots",
+      "women pilot"
+    ],
+    "ans": 0,
+    "exp": "Double-Plural Compound ('women pilots'): 'man' বা 'woman' পেশা বা পরিচয়সূচক Noun-এর আগে বসে লিঙ্গ নির্দেশ করলে উভয় অংশই Plural হয় → 'women pilots, men doctors' (কিন্তু 'man-eater → man-eaters')।"
+  },
+  {
+    "id": "en03_054",
+    "q": "What is the plural of 'man-eater'?",
+    "options": [
+      "men-eaters",
+      "man-eaters",
+      "mans-eater",
+      "men-eater"
+    ],
+    "ans": 1,
+    "exp": "বিশেষ ব্যতিক্রম: 'man-eater'-এ 'man' লিঙ্গ বোঝায় না বরং 'খাবার' (object) বোঝায়। তাই কেবল 'eater' plural হবে → 'man-eaters'। একইভাবে: 'woman-haters' (নারীবিদ্বেষী)।"
+  },
+  {
+    "id": "en03_055",
+    "q": "Choose the correct plural of 'forget-me-not'.",
+    "options": [
+      "forgets-me-not",
+      "forget-us-not",
+      "forget-me-nots",
+      "forget-me-not"
+    ],
+    "ans": 2,
+    "exp": "Phrase-Compound Plural ('forget-me-nots'): যেসব Compound Noun-এ কোনো প্রধান Noun থাকে না, সেগুলোর একেবারে শেষে '-s' বসে: 'forget-me-nots, merry-go-rounds, grown-ups, touch-me-nots'।"
+  },
+  {
+    "id": "en03_056",
+    "q": "What is the correct plural of 'step-son'?",
+    "options": [
+      "step-sones",
+      "steps-sons",
+      "steps-son",
+      "step-sons"
+    ],
+    "ans": 3,
+    "exp": "Compound Noun Plural ('step-sons'): 'step-son' শব্দটিতে মূল Noun হলো 'son' ('step' কেবল Modifier); তাই Plural-এ মূল Noun-এর সাথে '-s' যুক্ত হয়ে 'step-sons' হয় ('boyfriends, maid-servants')।"
+  },
+  {
+    "id": "en03_057",
+    "q": "In modern English style guides (Oxford, Chicago, AP), which plural of the abbreviation 'MP' and decade '1990' is correct?",
+    "options": [
+      "MPs and 1990s",
+      "MP's and 1990s",
+      "MP's and 1990's",
+      "MPs and 1990's"
+    ],
+    "ans": 0,
+    "exp": "Modern Punctuation Rule: বড় হাতের সংক্ষিপ্ত রূপ ও দশকের Plural-এ এখন আর apostrophe (') বসে না: 'MPs', 'PhDs', 'NGOs', '1990s'। (শুধু ছোট হাতের একক অক্ষরে বিভ্রান্তি এড়াতে apostrophe বসে: \"mind your p's and q's\", \"dot your i's\"।)"
+  },
+  {
+    "id": "en03_058",
+    "q": "What is the plural of the noun 'headquarters'?",
+    "options": [
+      "headquarter",
+      "headquarters",
+      "heads-quarter",
+      "headquarterses"
+    ],
+    "ans": 1,
+    "exp": "Zero-Plural Noun ('headquarters'): 'headquarters' (সদর দপ্তর)-এর শেষে সবসময় '-s' থাকে এবং Singular ও Plural বানান অভিন্ন ('a headquarters is / two headquarters are')। 'headquarter' হলো Verb।"
+  },
+  {
+    "id": "en03_059",
+    "q": "Choose the correct noun plural of 'photo', 'piano', and 'solo'.",
+    "options": [
+      "photoes, pianoes, soloes",
+      "photoes, pianos, soloes",
+      "photos, pianos, solos",
+      "photos, pianoes, solos"
+    ],
+    "ans": 2,
+    "exp": "Rule: '-o' দিয়ে শেষ হওয়া সংক্ষিপ্ত শব্দ ও বাদ্যযন্ত্র/বিদেশি শব্দে শুধু '-s' বসে: 'photos, pianos, solos, memos, videos, studios, kilos'। (বিপরীতে পুরোনো দেশি শব্দে '-es': 'heroes, echoes, potatoes, tomatoes, vetoes'।)"
+  },
+  {
+    "id": "en03_060",
+    "q": "Which plural group follows the '-oes' spelling rule?",
+    "options": [
+      "cellos, kimonos, memos",
+      "autos, avocados, halos",
+      "studios, radios, zeros",
+      "echoes, vetoes, embargoes"
+    ],
+    "ans": 3,
+    "exp": "'-o → -oes' Spelling Rule: ইংরেজির বেশ কিছু প্রচলিত '-o' যুক্ত Noun বহুবচনে '-es' নেয় — 'echoes, vetoes, embargoes, potatoes, tomatoes, heroes, torpedoes'। (বিপরীতে সংক্ষিপ্ত/বাদ্যযন্ত্রে শুধু '-s': 'photos, pianos')।"
+  },
+  {
+    "id": "en03_061",
+    "q": "What is the correct plural of 'outskirts' in \"He lives on the outskirts of Dhaka\"?",
+    "options": [
+      "It is always plural and has no singular",
+      "outskirt",
+      "outskirte",
+      "outskirtes"
+    ],
+    "ans": 0,
+    "exp": "Plurale Tantum ('outskirts'): 'outskirts' (শহরের উপকণ্ঠ), 'surroundings, belongings, riches, premises, goods, savings' — এগুলো সর্বদা বহুবচন রূপে থাকে এবং এদের কোনো একবচন রূপ নেই।"
+  },
+  {
+    "id": "en03_062",
+    "q": "Choose the accurate sentence using 'premises'.",
+    "options": [
+      "This premises is very large.",
+      "Smoking is strictly prohibited on the premises.",
+      "Smoking is prohibited on the premise.",
+      "A premises was rented."
+    ],
+    "ans": 1,
+    "exp": "Meaning Distinction ('premise' vs 'premises'): 'premise' (Singular) অর্থ যুক্তির ভিত্তি বা অনুমান; কিন্তু Plural 'premises' অর্থ ভবন ও সংলগ্ন প্রাঙ্গণ ('on the premises'), যা সর্বদা Plural রূপে ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en03_063",
+    "q": "What is the plural form of 'alga'?",
+    "options": [
+      "algi",
+      "algo",
+      "algae",
+      "algas"
+    ],
+    "ans": 2,
+    "exp": "Latin Plural ('alga → algae'): ল্যাটিন '-a → -ae' নিয়মে 'alga' (একটি শৈবাল)-এর প্রমিত ও বৈজ্ঞানিক Plural হলো 'algae' (উচ্চারণ: অ্যালজি বা অ্যালগি)। একই ধারায়: 'larva → larvae', 'vertebra → vertebrae'।"
+  },
+  {
+    "id": "en03_064",
+    "q": "What is the classical Greek plural of 'automaton'?",
+    "options": [
+      "automatae",
+      "automatonses",
+      "automati",
+      "automata"
+    ],
+    "ans": 3,
+    "exp": "Greek Plural ('automaton → automata'): গ্রিক '-on → -a' নিয়মে 'automaton' (স্বয়ংক্রিয় যন্ত্র/রোবট)-এর ধ্রুপদী Plural হলো 'automata' (যদিও আধুনিক সাধারণ ইংরেজিতে 'automatons'-ও ব্যবহৃত হয়)।"
+  },
+  {
+    "id": "en03_065",
+    "q": "What is the correct plural of 'Mr.' when addressing two gentlemen together?",
+    "options": [
+      "Messrs.",
+      "Mrs",
+      "Misters",
+      "Mrs."
+    ],
+    "ans": 0,
+    "exp": "Formal Plural of 'Mr.': 'Mr.' (মিস্টার)-এর আনুষ্ঠানিক বহুবচন হলো 'Messrs.' (ফরাসি 'Messieurs' থেকে আগত; যেমন: 'Messrs. Rahman and Karim')। 'Mrs.' হলো বিবাহিত নারীর উপাধি।"
+  },
+  {
+    "id": "en03_066",
+    "q": "Which usage of 'means' requires a plural verb to indicate financial resources?",
+    "options": [
+      "His means is limited.",
+      "His means are limited.",
+      "His meaning are limited.",
+      "His meanes are limited."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'means' যখন 'পদ্ধতি/উপায়' বোঝায়, তখন একবচন বা বহুবচন উভয় হতে পারে ('a means is / several means are'); কিন্তু 'আর্থিক সঙ্গতি/আয়' বোঝালে সর্বদা Plural Verb নেয় ('His means are small')।"
+  },
+  {
+    "id": "en03_067",
+    "q": "What is the feminine gender of 'wizard'?",
+    "options": [
+      "wizardess",
+      "enchantress",
+      "witch",
+      "sorcerer"
+    ],
+    "ans": 2,
+    "exp": "Gender Pair ('wizard → witch'): প্রথাগত ইংরেজি লিঙ্গজোড়ায় 'wizard' (পুরুষ জাদুকর)-এর বিপরীত Feminine রূপ হলো 'witch' (জাদুকরী)। (আর 'sorcerer'-এর Feminine হলো 'sorceress' এবং 'enchanter → enchantress')।"
+  },
+  {
+    "id": "en03_068",
+    "q": "Choose the masculine gender of 'vixen'.",
+    "options": [
+      "stag",
+      "wolf",
+      "boar",
+      "fox"
+    ],
+    "ans": 3,
+    "exp": "Animal Gender ('fox → vixen'): প্রাণিজগতের নির্দিষ্ট লিঙ্গজোড়ায় 'vixen' (স্ত্রী খেঁকশিয়াল)-এর Masculine রূপ হলো 'fox' (খেঁকশিয়াল)। (অন্যদিকে 'stag → hind', 'boar → sow', 'wolf → she-wolf')।"
+  },
+  {
+    "id": "en03_069",
+    "q": "What is the feminine counterpart of 'gander'?",
+    "options": [
+      "goose",
+      "hen",
+      "ewe",
+      "duck"
+    ],
+    "ans": 0,
+    "exp": "Bird Gender ('gander → goose'): 'gander' (পুরুষ রাজহাঁস)-এর Feminine রূপ হলো 'goose' (স্ত্রী রাজহাঁস)। একই ধারায় পাখির অন্যান্য জোড়া: 'drake → duck', 'rooster/cock → hen', 'peacock → peahen'।"
+  },
+  {
+    "id": "en03_070",
+    "q": "Identify the feminine gender of 'ram'.",
+    "options": [
+      "doe",
+      "ewe",
+      "sow",
+      "hind"
+    ],
+    "ans": 1,
+    "exp": "Animal Gender ('ram → ewe'): 'ram' (পুরুষ ভেড়া)-এর Feminine রূপ হলো 'ewe' (স্ত্রী ভেড়া; উচ্চারণ 'ইউ')। অন্যান্য গুরুত্বপূর্ণ প্রাণীর জোড়া: 'buck → doe', 'stag → hind', 'boar → sow'।"
+  },
+  {
+    "id": "en03_071",
+    "q": "What is the feminine gender of 'colt'?",
+    "options": [
+      "mare",
+      "lass",
+      "filly",
+      "heifer"
+    ],
+    "ans": 2,
+    "exp": "Horse Gender ('colt → filly'): তরুণ পুরুষ ঘোড়াকে বলে 'colt' এবং তরুণী স্ত্রী ঘোড়াকে বলে 'filly'। অন্যদিকে পূর্ণবয়স্ক পুরুষ ঘোড়া 'stallion / horse' এবং পূর্ণবয়স্ক স্ত্রী ঘোড়া হলো 'mare'।"
+  },
+  {
+    "id": "en03_072",
+    "q": "Choose the feminine gender of 'bullock' or 'steer'.",
+    "options": [
+      "cow",
+      "mare",
+      "vixen",
+      "heifer"
+    ],
+    "ans": 3,
+    "exp": "Cattle Gender ('bullock → heifer'): অল্পবয়স্ক ষাঁড় 'bullock' বা 'steer'-এর Feminine রূপ হলো 'heifer' (বকনা বাছুর)। আর পূর্ণবয়স্ক 'bull / ox'-এর Feminine রূপ হলো 'cow'।"
+  },
+  {
+    "id": "en03_073",
+    "q": "What is the feminine gender of 'earl'?",
+    "options": [
+      "countess",
+      "duchess",
+      "marchioness",
+      "baroness"
+    ],
+    "ans": 0,
+    "exp": "Nobility Titles ('earl → countess'): ব্রিটিশ অভিজাত পদবি 'earl'-এর Feminine হলো 'countess' (বিপরীতে ইউরোপীয় 'count → countess')। একইভাবে: 'duke → duchess', 'marquis → marchioness', 'baron → baroness'।"
+  },
+  {
+    "id": "en03_074",
+    "q": "Identify the masculine gender of 'nun'.",
+    "options": [
+      "abbot",
+      "monk",
+      "bishop",
+      "priest"
+    ],
+    "ans": 1,
+    "exp": "Religious Titles ('monk → nun'): 'nun' (সন্ন্যাসিনী)-এর Masculine রূপ হলো 'monk' (সন্ন্যাসী) অথবা 'friar'। (অন্যদিকে মঠাধ্যক্ষ বোঝাতে 'abbot → abbess' এবং যাজক বোঝাতে 'priest → priestess' ব্যবহৃত হয়।)"
+  },
+  {
+    "id": "en03_075",
+    "q": "What is the feminine gender of 'drone'?",
+    "options": [
+      "queen",
+      "ant",
+      "bee",
+      "wasp"
+    ],
+    "ans": 2,
+    "exp": "Insect Gender ('drone → bee'): প্রথাগত ইংরেজি ব্যাকরণে 'drone' (পুরুষ মৌমাছি)-এর বিপরীত Feminine রূপ হিসেবে 'bee' (স্ত্রী/কর্মী মৌমাছি) স্বীকৃত।"
+  },
+  {
+    "id": "en03_076",
+    "q": "Choose the feminine gender of 'hart'.",
+    "options": [
+      "doe",
+      "hind",
+      "mare",
+      "roe"
+    ],
+    "ans": 3,
+    "exp": "Deer Gender ('hart → roe'): ব্রিটিশ লাল হরিণের প্রথাগত লিঙ্গজোড়ায় 'hart' (পুরুষ হরিণ)-এর Feminine রূপ হলো 'roe' (হরিণী)। একইভাবে: 'stag → hind' এবং 'buck → doe'।"
+  },
+  {
+    "id": "en03_077",
+    "q": "What is the feminine gender of 'czar'?",
+    "options": [
+      "czarina",
+      "czarness",
+      "czari",
+      "czarette"
+    ],
+    "ans": 0,
+    "exp": "Foreign Title Gender ('czar → czarina'): রুশ সম্রাট 'czar / tsar'-এর Feminine রূপ হলো 'czarina / tsarina'। একই '-a / -ina' ধারায়: 'sultan → sultana', 'hero → heroine', 'signor → signora'।"
+  },
+  {
+    "id": "en03_078",
+    "q": "Identify the feminine gender of 'executor'.",
+    "options": [
+      "executeress",
+      "executrix",
+      "executera",
+      "executrine"
+    ],
+    "ans": 1,
+    "exp": "আইনগত ল্যাটিন '-tor → -trix' নিয়ম: 'executor' → 'executrix', 'testator' → 'testatrix', 'administrator' → 'administratrix'। (আধুনিক আইনি ইংরেজিতে নারী-পুরুষ উভয়ের জন্য '-tor' রূপটিই এখন বেশি প্রচলিত।)"
+  },
+  {
+    "id": "en03_079",
+    "q": "What is the feminine gender of 'beau'?",
+    "options": [
+      "lady",
+      "bess",
+      "belle",
+      "bride"
+    ],
+    "ans": 2,
+    "exp": "French Loanword Gender ('beau → belle'): ফরাসি উৎসজাত 'beau' (= সুদর্শন পুরুষ/প্রেমিক; উচ্চারণ 'বো')-এর Feminine রূপ হলো 'belle' (= সুন্দরী নারী; যেমন 'the belle of the ball')।"
+  },
+  {
+    "id": "en03_080",
+    "q": "Choose the masculine gender of 'spinster'.",
+    "options": [
+      "bridegroom",
+      "widower",
+      "lad",
+      "bachelor"
+    ],
+    "ans": 3,
+    "exp": "প্রথাগতভাবে 'bachelor' (অবিবাহিত পুরুষ) → 'spinster' (অবিবাহিত নারী)। Modern Note: বর্তমানে 'spinster' নেতিবাচক শোনায় বলে আধুনিক ইংরেজিতে নারী-পুরুষ উভয়ের জন্য 'single person' বা 'unmarried woman/man' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en03_081",
+    "q": "What is the masculine gender of 'lass'?",
+    "options": [
+      "lad",
+      "lord",
+      "boy",
+      "sir"
+    ],
+    "ans": 0,
+    "exp": "Gender Pair ('lad → lass'): স্কটিশ ও ব্রিটিশ ইংরেজিতে 'lass' (বালিকা/তরুণী)-এর Masculine রূপ হলো 'lad' (বালক/তরুণ)। (অন্যদিকে 'lord → lady' এবং 'sir → madam')।"
+  },
+  {
+    "id": "en03_082",
+    "q": "What is the difference between 'governess' and 'governor'?",
+    "options": [
+      "'Governor' is plural",
+      "'Governess' is a female private tutor; 'governor' is a state ruler",
+      "Both mean female ruler",
+      "Both mean school principal"
+    ],
+    "ans": 1,
+    "exp": "Meaning Trap ('governor' vs 'governess'): 'governor' অর্থ রাজ্যপাল বা শাসক, কিন্তু 'governess' অর্থ 'মহিলা গৃহশিক্ষিকা' (private female tutor)! বর্তমানে নারী রাজ্যপালকেও লিঙ্গ-নিরপেক্ষভাবে 'governor' বলা হয়।"
+  },
+  {
+    "id": "en03_083",
+    "q": "In modern inclusive English, which term replaces 'chairman'?",
+    "options": [
+      "chairlady",
+      "chairwomanly",
+      "chairperson",
+      "chairmaness"
+    ],
+    "ans": 2,
+    "exp": "Modern Inclusive Language Rule: লিঙ্গ-নিরপেক্ষ আধুনিক ইংরেজিতে 'chairman → chairperson / chair', 'spokesman → spokesperson', 'salesman → salesperson'।"
+  },
+  {
+    "id": "en03_084",
+    "q": "Which modern gender-neutral term replaces 'steward' and 'stewardess'?",
+    "options": [
+      "aero maid",
+      "air waitress",
+      "sky boy",
+      "flight attendant"
+    ],
+    "ans": 3,
+    "exp": "Inclusive Language ('flight attendant'): আধুনিক বিমান চলাচল ও প্রাতিষ্ঠানিক ইংরেজিতে 'steward / stewardess'-এর বদলে লিঙ্গ-নিরপেক্ষ পেশাগত শব্দ 'flight attendant' (বা সমষ্টিগতভাবে 'cabin crew') প্রমিত।"
+  },
+  {
+    "id": "en03_085",
+    "q": "Which modern neutral term is standard in place of 'fireman' and 'policeman'?",
+    "options": [
+      "firefighter and police officer",
+      "fireboy and copman",
+      "fireservant and constableman",
+      "firewoman and policewoman"
+    ],
+    "ans": 0,
+    "exp": "Inclusive Language ('firefighter / police officer'): আধুনিক প্রমিত ইংরেজিতে লিঙ্গ-নির্দিষ্ট '-man' বাদ দিয়ে 'fireman → firefighter', 'policeman → police officer', এবং 'postman → postal worker' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en03_086",
+    "q": "What is the modern preferred trend regarding words like 'authoress', 'poetess', and 'actress'?",
+    "options": [
+      "Replacing all nouns with 'lady'",
+      "Using neutral terms 'author', 'poet', and 'actor' for all genders",
+      "Banning the word 'actor'",
+      "Always adding '-ess' to every profession"
+    ],
+    "ans": 1,
+    "exp": "Updated Modern Rule: আধুনিক Oxford, BBC ও একাডেমিক স্টাইলে পেশাগত লিঙ্গচিহ্ন ('-ess') বাদ দিয়ে নারী-পুরুষ সবার জন্য 'author', 'poet', 'actor', 'comedian', 'doctor' ব্যবহারের প্রবণতা প্রবল।"
+  },
+  {
+    "id": "en03_087",
+    "q": "What is the modern gender-neutral replacement for 'mankind'?",
+    "options": [
+      "menfolk",
+      "mankinds",
+      "humankind",
+      "manhood"
+    ],
+    "ans": 2,
+    "exp": "Inclusive Language ('humankind'): আধুনিক একাডেমিক ও আন্তর্জাতিক ইংরেজিতে সমগ্র মানবজাতি বোঝাতে 'mankind'-এর পরিবর্তে লিঙ্গ-নিরপেক্ষ 'humankind' বা 'humanity' বেশি ব্যবহৃত ও প্রমিত।"
+  },
+  {
+    "id": "en03_088",
+    "q": "In traditional usage, how do 'fiancé' and 'fiancée' differ?",
+    "options": [
+      "'Fiancé' is French; 'fiancée' is Latin",
+      "'Fiancé' is plural; 'fiancée' is singular",
+      "They mean bride and maid",
+      "'Fiancé' is an engaged man; 'fiancée' is an engaged woman"
+    ],
+    "ans": 3,
+    "exp": "French Spelling Gender ('fiancé' vs 'fiancée'): একটি 'e' যুক্ত 'fiancé' = বাগদত্ত পুরুষ; আর দুটি 'e' যুক্ত 'fiancée' = বাগদত্তা নারী। একই ফরাসি নিয়মে 'blond' (পুরুষ) বনাম 'blonde' (নারী)।"
+  },
+  {
+    "id": "en03_089",
+    "q": "Which of the following is a 'common gender' noun?",
+    "options": [
+      "Sibling",
+      "Duchess",
+      "Widower",
+      "Nephew"
+    ],
+    "ans": 0,
+    "exp": "Common Gender ('sibling'): যে Noun দিয়ে পুরুষ ও নারী উভয়কেই সমানভাবে বোঝানো যায় তা Common Gender — যেমন 'sibling' (ভাই বা বোন), 'spouse, parent, cousin, orphan, teacher, monarch, infant'।"
+  },
+  {
+    "id": "en03_090",
+    "q": "Which noun is classified as 'neuter gender'?",
+    "options": [
+      "Vixen",
+      "Manuscript",
+      "Bridegroom",
+      "Spouse"
+    ],
+    "ans": 1,
+    "exp": "Neuter Gender ('manuscript'): প্রাণহীন বা জড় বস্তু এবং বিমূর্ত ধারণা ('manuscript, book, table, stone, honesty') সর্বদা Neuter Gender (Pronoun হিসেবে 'it' নেয়)।"
+  },
+  {
+    "id": "en03_091",
+    "q": "What is the feminine gender of 'peacock'?",
+    "options": [
+      "peafowl",
+      "peacow",
+      "peahen",
+      "peaduck"
+    ],
+    "ans": 2,
+    "exp": "Compound Gender ('peacock → peahen'): 'peacock' (পুরুষ ময়ূর)-এর Feminine রূপ হলো 'peahen' (ময়ূরী)। আর লিঙ্গ-নিরপেক্ষ Common Noun হলো 'peafowl'।"
+  },
+  {
+    "id": "en03_092",
+    "q": "Choose the feminine form of 'he-goat'.",
+    "options": [
+      "cow-goat",
+      "hen-goat",
+      "doe-goat",
+      "she-goat"
+    ],
+    "ans": 3,
+    "exp": "Compound Animal Gender ('he-goat → she-goat'): 'he-goat' (পাঁঠা)-এর Feminine রূপ হলো 'she-goat' (ছাগী)। একইভাবে 'billy-goat → nanny-goat' এবং 'tomcat → tabby/queen'।"
+  },
+  {
+    "id": "en03_093",
+    "q": "What is the masculine equivalent of 'dairymaid'?",
+    "options": [
+      "dairyman",
+      "dairylord",
+      "dairyboy",
+      "dairyfather"
+    ],
+    "ans": 0,
+    "exp": "Compound Gender ('dairyman → dairymaid'): 'dairymaid' (গোয়ালিনী)-এর Masculine রূপ হলো 'dairyman' (গোয়াল)। একই ধারায়: 'milkman → milkmaid', 'washerman → washerwoman', 'manservant → maidservant'।"
+  },
+  {
+    "id": "en03_094",
+    "q": "In literary personification, which set of nouns is traditionally treated as feminine?",
+    "options": [
+      "Time, Winter, Thunder, Ocean",
+      "Moon, Earth, Liberty, Ship",
+      "Sun, Death, War, Anger",
+      "Summer, Fear, Hammer, Chair"
+    ],
+    "ans": 1,
+    "exp": "Literary vs Modern Rule: সাহিত্যে কোমলতা/সৌন্দর্য/মাতৃত্ব বোঝাতে 'Moon, Earth, Nature, Spring, Liberty, Mercy, Ship' Feminine ধরা হয়। তবে আধুনিক সাংবাদিকতায় (BBC/AP/Economist) দেশ ও জাহাজের জন্যও 'it' ব্যবহার করা হয়!"
+  },
+  {
+    "id": "en03_095",
+    "q": "In traditional literary personification, 'Death' and 'War' are treated as —",
+    "options": [
+      "Feminine",
+      "Common",
+      "Masculine",
+      "Indefinite"
+    ],
+    "ans": 2,
+    "exp": "Literary Personification (Masculine): শক্তি, ভীষণতা, ধ্বংস বা কঠোরতা বোঝানোয় ধ্রুপদী ইংরেজি কাব্যে 'Death, War, Time, Sun, Anger, Winter, Ocean' প্রথাগতভাবে Masculine ('he/his') হিসেবে কল্পিত হয়।"
+  },
+  {
+    "id": "en03_096",
+    "q": "Which modern pronoun shift avoids saying 'he or she' when referring to an unspecified singular person like 'every student'?",
+    "options": [
+      "Plural 'we'",
+      "Neuter 'it'",
+      "Reflexive 'itself'",
+      "Singular 'they'"
+    ],
+    "ans": 3,
+    "exp": "Updated Modern Rule: আধুনিক Oxford, Merriam-Webster ও APA গাইডে অনির্দিষ্ট একক ব্যক্তির ('Every student should bring their ID') ক্ষেত্রে 'singular they' সম্পূর্ণ শুদ্ধ ও মানক হিসেবে স্বীকৃত।"
+  },
+  {
+    "id": "en03_097",
+    "q": "What is the specific collective noun for a group of lions?",
+    "options": [
+      "pride",
+      "herd",
+      "flock",
+      "pack"
+    ],
+    "ans": 0,
+    "exp": "Collective Noun ('pride'): সিংহের দলকে বলে 'a pride of lions'। অন্যান্য গুরুত্বপূর্ণ প্রাণীর দল: 'a pack of wolves/hounds', 'a herd of elephants/cattle', 'a flock of sheep/birds'।"
+  },
+  {
+    "id": "en03_098",
+    "q": "Choose the correct collective noun for a group of crows.",
+    "options": [
+      "gaggle",
+      "murder",
+      "parliament",
+      "pod"
+    ],
+    "ans": 1,
+    "exp": "Collective Noun ('murder'): কাকের ঝাঁককে ইংরেজিতে বলে 'a murder of crows'। একইভাবে পেঁচার দল 'a parliament of owls' এবং ডলফিন বা তিমির দল 'a pod of dolphins/whales'।"
+  },
+  {
+    "id": "en03_099",
+    "q": "What is a group of owls called?",
+    "options": [
+      "pride",
+      "troop",
+      "parliament",
+      "litter"
+    ],
+    "ans": 2,
+    "exp": "Collective Noun ('parliament'): পেঁচার দলকে ইংরেজিতে প্রজ্ঞার প্রতীক হিসেবে 'a parliament of owls' বলা হয়। ('a pride of lions', 'a troop of monkeys', 'a litter of puppies')।"
+  },
+  {
+    "id": "en03_100",
+    "q": "Select the right collective noun for dolphins or whales.",
+    "options": [
+      "swarm",
+      "school",
+      "colony",
+      "pod"
+    ],
+    "ans": 3,
+    "exp": "Collective Noun ('pod'): ডলফিন, তিমি বা সিলের দলকে বলে 'a pod of dolphins/whales'। বিপরীতে সাধারণ মাছের ঝাঁককে বলে 'a school / shoal of fish' এবং মৌমাছিকে 'a swarm of bees'।"
+  },
+  {
+    "id": "en03_101",
+    "q": "What is the collective noun for geese gathered on the ground?",
+    "options": [
+      "gaggle",
+      "covey",
+      "flock",
+      "flight"
+    ],
+    "ans": 0,
+    "exp": "Collective Noun ('gaggle'): মাটিতে জড়ো হওয়া রাজহাঁসের দলকে বলে 'a gaggle of geese'; তবে আকাশে V-আকৃতিতে উড়ন্ত রাজহাঁসের ঝাঁককে বলে 'a skein of geese'!"
+  },
+  {
+    "id": "en03_102",
+    "q": "A _____ of puppies slept peacefully in the basket.",
+    "options": [
+      "troop",
+      "litter",
+      "clutch",
+      "colony"
+    ],
+    "ans": 1,
+    "exp": "Collective Noun ('litter'): একই সময়ে জন্মানো কুকুরছানা, বিড়ালছানা বা শূকরছানার দলকে বলে 'a litter of puppies / kittens'। (আর একসাথে পাড়া ডিমের সমষ্টিকে বলে 'a clutch of eggs'।)"
+  },
+  {
+    "id": "en03_103",
+    "q": "Which collective noun is used for judges?",
+    "options": [
+      "troupe",
+      "choir",
+      "bench",
+      "crew"
+    ],
+    "ans": 2,
+    "exp": "Collective Noun ('bench'): বিচারকদের সমষ্টিকে বলে 'a bench of judges'। একইভাবে পেশাদার দলের নাম: 'a panel of experts', 'a board of directors', 'a choir of singers', 'a troupe of dancers'।"
+  },
+  {
+    "id": "en03_104",
+    "q": "Choose the correct collective noun for a group of islands.",
+    "options": [
+      "constellation",
+      "anthology",
+      "bouquet",
+      "archipelago"
+    ],
+    "ans": 3,
+    "exp": "Collective Noun ('archipelago'): অনেকগুলো দ্বীপের সমষ্টিকে বলে 'an archipelago of islands' (দ্বীপপুঞ্জ)। একইভাবে: 'a constellation of stars' (নক্ষত্রমণ্ডলী), 'an anthology of poems' (কবিতা সংকলন)।"
+  },
+  {
+    "id": "en03_105",
+    "q": "What is a collection of arrows called?",
+    "options": [
+      "quiver",
+      "sheaf",
+      "convoy",
+      "fleet"
+    ],
+    "ans": 0,
+    "exp": "Collective Noun ('quiver'): তীর রাখার তূণীর বা তীরের গুচ্ছকে বলে 'a quiver of arrows'। একইভাবে শস্যের আঁটি = 'a sheaf of wheat/grain' এবং ফুলের তোড়া = 'a bouquet of flowers'।"
+  },
+  {
+    "id": "en03_106",
+    "q": "Select the collective noun for a line of moving trucks or ships traveling together for protection.",
+    "options": [
+      "hive",
+      "convoy",
+      "cast",
+      "swarm"
+    ],
+    "ans": 1,
+    "exp": "Collective Noun ('convoy'): নিরাপত্তার জন্য একসাথে সারিবদ্ধভাবে চলা ট্রাক বা জাহাজের বহরকে বলে 'a convoy of trucks/ships'। ('a cast of actors', 'a crew of sailors', 'a fleet of ships')।"
+  },
+  {
+    "id": "en03_107",
+    "q": "What is the specific collective noun for bees?",
+    "options": [
+      "pack",
+      "school",
+      "swarm",
+      "herd"
+    ],
+    "ans": 2,
+    "exp": "Collective Noun ('swarm'): উড়ন্ত বা দলবদ্ধ মৌমাছি বা পঙ্গপালের ঝাঁককে বলে 'a swarm of bees / locusts' (এবং মৌচাকে থাকা মৌমাছির বসতিকে 'a hive of bees' বলা হয়)।"
+  },
+  {
+    "id": "en03_108",
+    "q": "What is a group of penguins or ants called?",
+    "options": [
+      "pride",
+      "litter",
+      "bench",
+      "colony"
+    ],
+    "ans": 3,
+    "exp": "Collective Noun ('colony'): পিঁপড়া, পেঙ্গুইন, বাদুড় বা ব্যাকটেরিয়ার সংঘবদ্ধ দলকে বলে 'a colony of ants / penguins / bats'। ('a pride of lions', 'a litter of puppies')।"
+  },
+  {
+    "id": "en03_109",
+    "q": "What is the young one of a swan called?",
+    "options": [
+      "cygnet",
+      "duckling",
+      "gosling",
+      "owlet"
+    ],
+    "ans": 0,
+    "exp": "Animal Young ('cygnet'): রাজহংসের (swan) শাবককে বলে 'cygnet'। অন্যান্য পাখির শাবক: 'goose → gosling', 'duck → duckling', 'owl → owlet', 'eagle → eaglet'।"
+  },
+  {
+    "id": "en03_110",
+    "q": "What is the young one of a deer called?",
+    "options": [
+      "joey",
+      "fawn",
+      "foal",
+      "cub"
+    ],
+    "ans": 1,
+    "exp": "Animal Young ('fawn'): হরিণের (deer) শাবককে বলে 'fawn'। অন্যান্য স্তন্যপায়ীর শাবক: 'horse → foal', 'lion/tiger/bear → cub', 'kangaroo → joey', 'cow/elephant → calf'।"
+  },
+  {
+    "id": "en03_111",
+    "q": "Identify the young one of a goat.",
+    "options": [
+      "lamb",
+      "leveret",
+      "kid",
+      "calf"
+    ],
+    "ans": 2,
+    "exp": "Animal Young ('kid'): ছাগলের (goat) শাবককে বলে 'kid'। একই ধারায়: 'sheep → lamb', 'cow/whale/elephant → calf', 'hare → leveret', 'pig → piglet'।"
+  },
+  {
+    "id": "en03_112",
+    "q": "What is the young one of a horse called?",
+    "options": [
+      "fawn",
+      "piglet",
+      "tadpole",
+      "foal"
+    ],
+    "ans": 3,
+    "exp": "Animal Young ('foal'): ঘোড়ার (horse) শাবককে সাধারণভাবে বলে 'foal' (তরুণ পুরুষ হলে 'colt' এবং তরুণী স্ত্রী হলে 'filly')। অন্যদিকে 'pig → piglet' এবং 'frog → tadpole'।"
+  },
+  {
+    "id": "en03_113",
+    "q": "Choose the young one of a hare.",
+    "options": [
+      "leveret",
+      "squab",
+      "cygnet",
+      "kitten"
+    ],
+    "ans": 0,
+    "exp": "Animal Young ('leveret'): বন্য খরগোশের (hare) শাবককে বলে 'leveret'। অন্যান্য বিরল নাম: 'pigeon → squab', 'swan → cygnet', 'deer → fawn', 'cat → kitten'।"
+  },
+  {
+    "id": "en03_114",
+    "q": "What is the sound made by a donkey called?",
+    "options": [
+      "neigh",
+      "bray",
+      "howl",
+      "bleat"
+    ],
+    "ans": 1,
+    "exp": "Animal Sound ('bray'): গাধার (donkey) ডাককে বলে 'bray'। অন্যান্য প্রাণীর ডাক: 'horse → neigh', 'sheep/goat → bleat', 'wolf → howl', 'dog → bark'।"
+  },
+  {
+    "id": "en03_115",
+    "q": "Which verb describes the sound of an elephant?",
+    "options": [
+      "roar",
+      "bellow",
+      "trumpet",
+      "grunt"
+    ],
+    "ans": 2,
+    "exp": "Animal Sound ('trumpet'): হাতির (elephant) উচ্চ গর্জনকে বলে 'trumpet'। একইভাবে: 'lion/tiger → roar', 'bull → bellow', 'pig → grunt', 'bear → growl'।"
+  },
+  {
+    "id": "en03_116",
+    "q": "What sound does an owl make?",
+    "options": [
+      "chirp",
+      "caw",
+      "coo",
+      "hoot"
+    ],
+    "ans": 3,
+    "exp": "Bird Sound ('hoot'): পেঁচার (owl) ডাককে বলে 'hoot'। অন্যান্য পাখির ডাক: 'crow → caw', 'sparrow → chirp/tweet', 'pigeon/dove → coo', 'duck → quack'।"
+  },
+  {
+    "id": "en03_117",
+    "q": "Which verb describes the sound made by a frog?",
+    "options": [
+      "croak",
+      "quack",
+      "gobble",
+      "hiss"
+    ],
+    "ans": 0,
+    "exp": "Animal Sound ('croak'): ব্যাঙের (frog) ডাককে বলে 'croak'। অন্যান্য প্রাণীর ডাক: 'snake → hiss', 'duck → quack', 'turkey → gobble', 'bee → buzz'।"
+  },
+  {
+    "id": "en03_118",
+    "q": "What is the sound made by a cow called?",
+    "options": [
+      "bray",
+      "low",
+      "neigh",
+      "buzz"
+    ],
+    "ans": 1,
+    "exp": "Animal Sound ('low'): গরুর (cow) ডাককে সাহিত্যিক ও প্রমিত ইংরেজিতে 'low' অথবা সাধারণভাবে 'moo' বলা হয়। ('donkey → bray', 'horse → neigh', 'bee → buzz')।"
+  },
+  {
+    "id": "en03_119",
+    "q": "What is the collective noun for singers performing together in a cathedral?",
+    "options": [
+      "board",
+      "troupe",
+      "choir",
+      "cast"
+    ],
+    "ans": 2,
+    "exp": "Collective Noun ('choir'): গির্জা বা সমবেত সংগীতানুষ্ঠানে একসাথে গান গাওয়া শিল্পীদের দলকে বলে 'a choir of singers'। ('a troupe of dancers', 'a cast of actors', 'a board of directors')।"
+  },
+  {
+    "id": "en03_120",
+    "q": "A _____ of stairs led to the attic.",
+    "options": [
+      "stack",
+      "pack",
+      "bunch",
+      "flight"
+    ],
+    "ans": 3,
+    "exp": "Collective Noun ('flight'): সিঁড়ির একটানা ধাপের সারি বা আকাশে উড়ন্ত পাখির ঝাঁককে বলে 'a flight of stairs / a flight of birds'। ('a stack of books/hay', 'a bunch of keys/grapes')।"
+  }
+]

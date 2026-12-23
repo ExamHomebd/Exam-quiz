@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en26_001",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Accommodation",
+      "Acomodation",
+      "Accomodation",
+      "Acommodation"
+    ],
+    "ans": 0,
+    "exp": "Spelling Rule (Double-C, Double-M): 'Ac-com-mo-da-tion' শব্দটিতে দুটি 'c' এবং দুটি 'm' থাকে ('cc' + 'mm')। প্রতিযোগিতামূলক পরীক্ষায় সবচেয়ে বেশি আসা বানান ভুলগুলোর একটি হলো একটি 'c' বা একটি 'm' বাদ দিয়ে ফেলা।"
+  },
+  {
+    "id": "en26_002",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Committe",
+      "Committee",
+      "Comittee",
+      "Commitee"
+    ],
+    "ans": 1,
+    "exp": "Spelling Rule (Triple Double Letters): 'Com-mit-tee' শব্দটিতে তিনটি জোড়া অক্ষর পরপর রয়েছে — 'mm', 'tt', এবং 'ee' (মোট ৯ অক্ষর)। যেকোনো একটি জোড়া কমলে বানান অশুদ্ধ হয়।"
+  },
+  {
+    "id": "en26_003",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Colligue",
+      "Colleage",
+      "Colleague",
+      "Coleague"
+    ],
+    "ans": 2,
+    "exp": "Spelling Rule: 'Col-league' (= সহকর্মী) = 'Col' + 'league' — এতে দুটি 'l', তারপর 'ea', এবং শেষে অনুচ্চারিত 'ue' যুক্ত '-gue' থাকে। 'Coleague' বা 'Colleage' বহুল প্রচলিত অশুদ্ধ বানান।"
+  },
+  {
+    "id": "en26_004",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Leutenant",
+      "Lietenant",
+      "Lieutinent",
+      "Lieutenant"
+    ],
+    "ans": 3,
+    "exp": "Classic Mnemonic Spelling! 'Lie-u-ten-ant' (মনে রাখার শর্টকাট: 'Lie + u + ten + ant' = মিথ্যা + তুমি + দশ + পিঁপড়া!)। যদিও ব্রিটিশ উচ্চারণ 'লেফটেন্যান্ট' এবং আমেরিকান উচ্চারণ 'লুটেন্যান্ট', বানান সর্বত্র 'Lieutenant'।"
+  },
+  {
+    "id": "en26_005",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Occurrence",
+      "Occurence",
+      "Ocurrence",
+      "Occurrance"
+    ],
+    "ans": 0,
+    "exp": "Spelling Rule (Double-C, Double-R + -ence): 'occur' শব্দের শেষ Syllable-এ শ্বাসাঘাত থাকায় '-ence' যোগ হলে শেষের 'r' দ্বিত্ব হয় ('cc' + 'rr' + '-ence' = 'Occurrence')। একইভাবে 'occurred' ও 'occurring'।"
+  },
+  {
+    "id": "en26_006",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Millenium",
+      "Millennium",
+      "Milennium",
+      "Milenium"
+    ],
+    "ans": 1,
+    "exp": "Spelling Rule (Double-L, Double-N): ল্যাটিন 'mille' (হাজার) + 'annus' (বছর) থেকে গঠিত 'Mil-len-ni-um' শব্দে দুটি 'l' এবং দুটি 'n' থাকে ('ll' + 'nn')। (এর বহুবচন 'millennia' বা 'millenniums')।"
+  },
+  {
+    "id": "en26_007",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Enterpreneur",
+      "Entreprenuer",
+      "Entrepreneur",
+      "Entrapreneur"
+    ],
+    "ans": 2,
+    "exp": "Spelling Rule (French Origin): ফরাসি উৎসজাত 'En-tre-pre-neur' শব্দে প্রথমে 'En-tre-' (নয় 'Enter-'), তারপর '-pre-', এবং শেষে '-neur' ('-nuer' নয়!)।"
+  },
+  {
+    "id": "en26_008",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Bureacracy",
+      "Burocracy",
+      "Beaurocracy",
+      "Bureaucracy"
+    ],
+    "ans": 3,
+    "exp": "Spelling Rule: ফরাসি শব্দ 'Bureau' (b-u-r-e-a-u) + গ্রিক '-cracy' মিলে 'Bu-reau-cra-cy' গঠিত। 'e-a-u' ক্রমটি মনে রাখলে 'bureau, bureaucrat, bureaucracy' কোনোটিতেই ভুল হবে না।"
+  },
+  {
+    "id": "en26_009",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Embarrassment",
+      "Imbarrassment",
+      "Embarrasment",
+      "Embarassment"
+    ],
+    "ans": 0,
+    "exp": "Spelling Rule (Double-R, Double-S): 'Em-bar-rass-ment' শব্দে দুটি 'r' এবং দুটি 's' থাকে ('rr' + 'ss')। একইভাবে 'harass' শব্দে কিন্তু একটি 'r' ও দুটি 's' থাকে ('harassment') — এ দুটির পার্থক্য পরীক্ষায় খুব আসে!"
+  },
+  {
+    "id": "en26_010",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Harrashment",
+      "Harassment",
+      "Harasment",
+      "Harrassment"
+    ],
+    "ans": 1,
+    "exp": "Crucial Contrast! 'Embarrassment'-এ দুটি 'r' ও দুটি 's' ('rr + ss'), কিন্তু 'Ha-rass-ment'-এ কেবল একটি 'r' এবং দুটি 's' ('r + ss')! অনেকেই 'embarrass'-এর সাথে গুলিয়ে ভুল করে 'rr' লিখে ফেলেন।"
+  },
+  {
+    "id": "en26_011",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Reciept",
+      "Receit",
+      "Receipt",
+      "Resceipt"
+    ],
+    "ans": 2,
+    "exp": "Spelling Rule ('i before e, except after c'): 'c'-এর পর 'ei' বসে ('receive, deceive, perceive, ceiling, receipt') এবং 'receipt'-এ অনুচ্চারিত (silent) 'p' থাকে।"
+  },
+  {
+    "id": "en26_012",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Seaze",
+      "Seeze",
+      "Sieze",
+      "Seize"
+    ],
+    "ans": 3,
+    "exp": "Rule ('i before e' Exceptions): 'seize, leisure, protein, weird, caffeine, neither, foreign, height' — এই শব্দগুলোতে 'c'-এর পরে না থাকা সত্ত্বেও 'ei' বসে। তাই 'Seize' একমাত্র শুদ্ধ বানান।"
+  },
+  {
+    "id": "en26_013",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Diarrhoea",
+      "Diarhea",
+      "Diahroea",
+      "Diarrhia"
+    ],
+    "ans": 0,
+    "exp": "Spelling Rule (UK vs US): ব্রিটিশ ইংরেজিতে 'Di-ar-rhoea' ('rr' + 'h' + 'oea') এবং আমেরিকান ইংরেজিতে 'Diarrhea' ('rr' + 'h' + 'ea') প্রমিত। বাকি অপশনগুলোতে 'r' বা 'h' বা স্বরবর্ণ ভুল।"
+  },
+  {
+    "id": "en26_014",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Hemorhage",
+      "Haemorrhage",
+      "Hemorrhidge",
+      "Haemorrage"
+    ],
+    "ans": 1,
+    "exp": "Spelling Rule: ব্রিটিশ বানান 'Haem-or-rhage' ('ae' + 'rr' + 'h') এবং আমেরিকান বানান 'Hemorrhage' ('e' + 'rr' + 'h')। দুটি 'r'-এর পর অনুচ্চারিত 'h' থাকায় এটি পরীক্ষায় খুব আসে।"
+  },
+  {
+    "id": "en26_015",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Playright",
+      "Playwrite",
+      "Playwright",
+      "Playrighter"
+    ],
+    "ans": 2,
+    "exp": "Classic Etymology Trap! 'wright' একটি প্রাচীন ইংরেজি শব্দ যার অর্থ 'কারিগর বা নির্মাতা' (যেমন: 'wheelwright, shipwright, playwright')। তাই নাট্যকারের বানান কখনোই 'Playwrite' নয়, সর্বদা 'Playwright'!"
+  },
+  {
+    "id": "en26_016",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Sovenir",
+      "Souvenier",
+      "Suvenir",
+      "Souvenir"
+    ],
+    "ans": 3,
+    "exp": "Spelling Rule (French Loanword): ফরাসি উৎসজাত 'Sou-ve-nir' (= ভ্রমণের স্মারকচিহ্ন) শব্দে প্রথমে 'Sou-', মাঝখানে '-ve-', এবং শেষে কেবল '-nir' বসে ('-nier' বা 'So-' ভুল বানান)।"
+  },
+  {
+    "id": "en26_017",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Questionnaire",
+      "Questioneer",
+      "Questionnair",
+      "Questionaire"
+    ],
+    "ans": 0,
+    "exp": "Spelling Rule (Double-N + -aire): 'Question' + '-naire' = 'Ques-tion-naire' (মাঝখানে দুটি 'n' এবং শেষে '-aire')। একইভাবে 'millionaire'-এ একটি 'n' থাকে, কিন্তু 'questionnaire'-এ দুটি 'n'!"
+  },
+  {
+    "id": "en26_018",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Millionnaire",
+      "Millionaire",
+      "Millonaire",
+      "Milionaire"
+    ],
+    "ans": 1,
+    "exp": "Crucial Contrast! 'Questionnaire'-এ দুটি 'n' ('nn'), কিন্তু 'Mil-lion-aire'-এ দুটি 'l' এবং একটি 'n' ('ll' + 'n' + '-aire')! এ দুটি বানান একসাথে মনে রাখলে পরীক্ষায় আর ভুল হবে না।"
+  },
+  {
+    "id": "en26_019",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Maintanance",
+      "Maintainence",
+      "Maintenance",
+      "Maintainance"
+    ],
+    "ans": 2,
+    "exp": "Golden Spelling Trap! মূল Verb হলো 'maintain' ('-tain'), কিন্তু Noun-এ এসে 'i' বাদ পড়ে 'Main-te-nance' ('-te-nance') হয়ে যায়! অনেকেই ভুল করে 'Maintainance' লেখেন।"
+  },
+  {
+    "id": "en26_020",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Prenunciation",
+      "Pronunciasion",
+      "Pronounciation",
+      "Pronunciation"
+    ],
+    "ans": 3,
+    "exp": "Golden Spelling Trap! মূল Verb 'pronounce' ('-nounce'), কিন্তু Noun 'Pro-nun-ci-a-tion'-এ দ্বিতীয় 'o' বাদ পড়ে '-nun-' হয়! ('Pronounciation' বহুল প্রচলিত অশুদ্ধ বানান।)"
+  },
+  {
+    "id": "en26_021",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Privilege",
+      "Priviledge",
+      "Previlige",
+      "Privilage"
+    ],
+    "ans": 0,
+    "exp": "Spelling Rule: 'Priv-i-lege' শব্দে দুটি 'i' তারপর দুটি 'e' এবং শেষে কোনো 'd' নেই ('-lege', নয় '-ledge')। 'Priviledge' ও 'Privilage' অত্যন্ত সাধারণ পরীক্ষা-ফাঁদ।"
+  },
+  {
+    "id": "en26_022",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Garantee",
+      "Guarantee",
+      "Gaurantee",
+      "Guarentee"
+    ],
+    "ans": 1,
+    "exp": "Spelling Rule: 'Gua-ran-tee' (= নিশ্চয়তা/জামিন) শব্দে শুরুতে 'Gua-' (নয় 'Gau-'), মাঝখানে '-ran-' (নয় '-ren-'), এবং শেষে দুটি 'e' ('-tee') বসে। 'Gaurantee' বহুল প্রচলিত ভুল বানান।"
+  },
+  {
+    "id": "en26_023",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Definately",
+      "Definetely",
+      "Definitely",
+      "Definitly"
+    ],
+    "ans": 2,
+    "exp": "Spelling Rule: মূল শব্দ 'finite' (f-i-n-i-t-e) মনে রাখুন! 'de' + 'finite' + 'ly' = 'Definitely'। 'Definately' ('a' দিয়ে) পৃথিবীর সবচেয়ে প্রচলিত বানান ভুলগুলোর একটি।"
+  },
+  {
+    "id": "en26_024",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Saperate",
+      "Seperete",
+      "Seperate",
+      "Separate"
+    ],
+    "ans": 3,
+    "exp": "Spelling Rule: মনে রাখার সহজ কৌশল — 'Sep-a-rate'-এর মাঝখানে 'a rat' শব্দটি আছে ('sep-a-rat-e')! অনেকেই উচ্চারণের কারণে ভুল করে 'Seperate' লেখেন, যা সম্পূর্ণ অশুদ্ধ।"
+  },
+  {
+    "id": "en26_025",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Pneumonia",
+      "Neumonia",
+      "Pnumonia",
+      "Pneumonea"
+    ],
+    "ans": 0,
+    "exp": "Spelling Rule: গ্রিক 'pneuma' (শ্বাস/বাতাস) থেকে আগত 'Pneu-mo-ni-a' শব্দে শুরুতে অনুচ্চারিত 'P', তারপর 'neu' (e-u), এবং শেষে '-nia' বসে ('Neumonia' বা '-nea' অশুদ্ধ বানান)।"
+  },
+  {
+    "id": "en26_026",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Connoiseur",
+      "Connoisseur",
+      "Connosieur",
+      "Conoisseur"
+    ],
+    "ans": 1,
+    "exp": "Spelling Rule (French Origin): শিল্প, সংগীত বা রন্ধনশিল্পের বিদগ্ধ সমঝদার = 'Con-nois-seur' — এতে দুটি 'n' ('nn'), মাঝে 'oi', দুটি 's' ('ss'), এবং শেষে '-eur' বসে।"
+  },
+  {
+    "id": "en26_027",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Rythm",
+      "Rythem",
+      "Rhythm",
+      "Rhythem"
+    ],
+    "ans": 2,
+    "exp": "Spelling Rule: 'Rhy-thm' (শুরুতে 'Rh', মাঝে 'y', শেষে '-thm' — কোনো সাধারণ vowel 'a/e/i/o/u' নেই!)। 'Rhythm has your two hips moving' স্মৃতিসূত্রটি বেশ জনপ্রিয়।"
+  },
+  {
+    "id": "en26_028",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Superintindent",
+      "Superintendant",
+      "Superentendent",
+      "Superintendent"
+    ],
+    "ans": 3,
+    "exp": "Spelling Rule ('-ent' vs '-ant'): 'Su-per-in-ten-dent' শব্দে 'ten' এবং শেষে '-dent' (উভয় জায়গাতেই 'e') বসে। বিপরীতে 'assistant' ও 'attendant'-এ '-ant' বসে।"
+  },
+  {
+    "id": "en26_029",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Supersede",
+      "Superseed",
+      "Supercede",
+      "Supersed"
+    ],
+    "ans": 0,
+    "exp": "Classic Unique Spelling Rule! ইংরেজিতে '-sede' দিয়ে শেষ হওয়া একমাত্র শব্দ হলো 'Supersede' (ল্যাটিন 'sedere' = বসা থেকে)! বাকি তিনটি শব্দ '-ceed' ('exceed, proceed, succeed') এবং অন্য সব শব্দ '-cede' ('precede, recede, concede, intercede') দিয়ে শেষ হয়!"
+  },
+  {
+    "id": "en26_030",
+    "q": "Which of the following words is misspelled?",
+    "options": [
+      "Proceed",
+      "Preceed",
+      "Succeed",
+      "Exceed"
+    ],
+    "ans": 1,
+    "exp": "Golden Spelling Rule: কেবল তিনটি Verb '-ceed' নেয় — 'Exceed, Proceed, Succeed'। কিন্তু 'পূর্বে আসা' অর্থে বানান হলো 'Precede' ('-cede'), কখনোই 'Preceed' নয়!"
+  },
+  {
+    "id": "en26_031",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Perseverence",
+      "Perserverance",
+      "Perseverance",
+      "Persiverance"
+    ],
+    "ans": 2,
+    "exp": "Spelling Rule: মূল Verb 'persevere' থেকে গঠিত 'Per-se-ver-ance' (= অধ্যবসায়) — প্রথম 'se'-এর পর কোনো 'r' বসে না ('Perserverance' ভুল) এবং শেষে '-ance' ('-ence' নয়) বসে।"
+  },
+  {
+    "id": "en26_032",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Ettiquette",
+      "Etiquete",
+      "Etiquet",
+      "Etiquette"
+    ],
+    "ans": 3,
+    "exp": "Spelling Rule (French Origin): 'Et-i-quette' (= শিষ্টাচার/আদবকায়দা) — প্রথমে একটিমাত্র 't', মাঝে 'i', এবং শেষে 'qu' + 'ette' (দুটি 't')। 'Ettiquette' মারাত্মক ভুল বানান।"
+  },
+  {
+    "id": "en26_033",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Faux pas",
+      "Fauxe pas",
+      "Fox pas",
+      "Faux pass"
+    ],
+    "ans": 0,
+    "exp": "Foreign Loanword Spelling: ফরাসি বাগধারা 'Faux pas' (= সামাজিক ভুল/অশোভন আচরণ; উচ্চারণ 'ফো পা') — প্রথম শব্দে 'x' এবং দ্বিতীয় শব্দে একটি 's' অনুচ্চারিত থাকে।"
+  },
+  {
+    "id": "en26_034",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Catastrophee",
+      "Catastrophe",
+      "Catastrophy",
+      "Catastrofe"
+    ],
+    "ans": 1,
+    "exp": "Spelling Rule: গ্রিক উৎসজাত 'Ca-tas-tro-phe' শব্দটি '-phe' দিয়ে শেষ হয় ('-phy' নয়, যদিও উচ্চারণ 'ক্যাটাস্ট্রফি')। একই পরিবারে 'apostrophe' ও 'hyperbole'।"
+  },
+  {
+    "id": "en26_035",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Ireparable",
+      "Irreperable",
+      "Irreparable",
+      "Irrepairable"
+    ],
+    "ans": 2,
+    "exp": "Spelling Trap! Verb 'repair'-এ 'ai' থাকলেও Adjective 'Ir-rep-a-ra-ble'-এ 'i' বাদ পড়ে কেবল 'a' থাকে ('Irreparable', নয় 'Irrepairable')! এবং Prefix 'ir-' + 'r' মিলে দুটি 'r' হয়।"
+  },
+  {
+    "id": "en26_036",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Consciencious",
+      "Consientious",
+      "Conscentious",
+      "Conscientious"
+    ],
+    "ans": 3,
+    "exp": "Spelling Rule: 'Con-sci-en-tious' (= বিবেকবান ও কর্তব্যনিষ্ঠ) = 'Con' + 'sci' (science-এর sci) + 'en' + 'tious' ('-tious', নয় '-cious')। বানানে 'c' বাদ পড়া বা '-cious' লেখা খুব সাধারণ ভুল।"
+  },
+  {
+    "id": "en26_037",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Noticeable",
+      "Noticable",
+      "Notiseable",
+      "Noticible"
+    ],
+    "ans": 0,
+    "exp": "Spelling Rule (Retain Silent 'e' after 'c'/'g'): '-able' যোগ করার আগে মূল শব্দ '-ce' বা '-ge' দিয়ে শেষ হলে নরম 'স/জ' উচ্চারণ ধরে রাখতে 'e' থেকে যায়: 'noticeable, serviceable, changeable, manageable, courageous'!"
+  },
+  {
+    "id": "en26_038",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Managable",
+      "Manageable",
+      "Managible",
+      "Mannageable"
+    ],
+    "ans": 1,
+    "exp": "Spelling Rule: 'manage'-এর শেষে '-ge' থাকায় '-able' যোগ করার সময় নরম 'জ' উচ্চারণ বজায় রাখতে 'e' অপরিবর্তিত থাকে ('Manageable') — 'e' বাদ দিলে বানান অশুদ্ধ হয়ে যায়!"
+  },
+  {
+    "id": "en26_039",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Superflous",
+      "Superfluos",
+      "Superfluous",
+      "Superflueous"
+    ],
+    "ans": 2,
+    "exp": "Spelling Rule: 'Su-per-flu-ous' (= বাহুল্য বা অপ্রয়োজনীয় অতিরিক্ত) — মাঝখানে '-flu-' এবং শেষে '-ous' (অর্থাৎ পরপর 'u-o-u') থাকে। 'Superflous' বহুল প্রচলিত ভুল বানান।"
+  },
+  {
+    "id": "en26_040",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Dilletante",
+      "Dilettanti",
+      "Dilletantte",
+      "Dilettante"
+    ],
+    "ans": 3,
+    "exp": "Spelling Rule (Italian Origin): 'Di-let-tan-te' (= অপেশাদার শিল্পানুরাগী) শব্দে প্রথমে একটি 'l' এবং মাঝখানে দুটি 't' থাকে ('l' + 'tt' + '-ante')। (বহুবচনে 'dilettanti' হয়।)"
+  },
+  {
+    "id": "en26_041",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Ephemeral",
+      "Ephemaral",
+      "Ephimeral",
+      "Efemeral"
+    ],
+    "ans": 0,
+    "exp": "Spelling Rule: গ্রিক উৎসজাত 'E-phem-er-al' (= ক্ষণস্থায়ী/স্বল্পায়ু) — শুরুতে 'E-ph-', তারপর পরপর দুটি 'e' ('-phem-er-') এবং শেষে '-al' বসে ('-aral' বা 'Ef-' ভুল)।"
+  },
+  {
+    "id": "en26_042",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Nuanse",
+      "Nuance",
+      "Newance",
+      "Nuence"
+    ],
+    "ans": 1,
+    "exp": "Spelling Rule: ফরাসি উৎসজাত 'Nu-ance' (= সূক্ষ্ম পার্থক্য বা ব্যঞ্জনা) — শুরুতে 'Nu-' এবং শেষে '-ance' বসে; '-ence', 'New-' বা '-anse' বসালে বানান অশুদ্ধ হয়।"
+  },
+  {
+    "id": "en26_043",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Harang",
+      "Harange",
+      "Harangue",
+      "Harrangue"
+    ],
+    "ans": 2,
+    "exp": "Spelling Rule: 'Ha-rangue' (= দীর্ঘ ও উগ্র বক্তৃতা বা ভর্ৎসনা) — এতে একটিমাত্র 'r' ('Ha-r-') এবং শেষে অনুচ্চারিত 'ue' যুক্ত '-gue' বসে ('Harrangue' বা 'Harange' অশুদ্ধ)।"
+  },
+  {
+    "id": "en26_044",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Pandemoneum",
+      "Pandamonium",
+      "Pandimonium",
+      "Pandemonium"
+    ],
+    "ans": 3,
+    "exp": "Spelling Rule: জন মিলটনের মহাকাব্য 'Paradise Lost' থেকে আগত 'Pan-de-mo-ni-um' (pan = সব + demon = অসুর + -ium) — মাঝে 'e' এবং শেষে '-ium' বসে ('-imonium' বা '-eum' ভুল)।"
+  },
+  {
+    "id": "en26_045",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Illegible",
+      "Illegable",
+      "Ilegible",
+      "Illigible"
+    ],
+    "ans": 0,
+    "exp": "Spelling Rule: 'il-' + 'legible' = 'Il-leg-i-ble' (দুটি 'l', তারপর 'e', তারপর 'i' ও '-ible')। বিপরীতে 'ineligible' (= অযোগ্য) শব্দে একটি 'l' থাকে।"
+  },
+  {
+    "id": "en26_046",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Miscelaneous",
+      "Miscellaneous",
+      "Miscellanous",
+      "Miscelleneous"
+    ],
+    "ans": 1,
+    "exp": "Spelling Rule: 'Mis-cel-la-ne-ous' (= বিবিধ/নানাবিধ) — 'sc' + দুটি 'l' ('ll') + '-aneous' ('a-n-e-o-u-s')। পরীক্ষায় অত্যন্ত জনপ্রিয় বানান।"
+  },
+  {
+    "id": "en26_047",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Bouquete",
+      "Boquet",
+      "Bouquet",
+      "Buquet"
+    ],
+    "ans": 2,
+    "exp": "Spelling Rule (French Loanword): 'Bou-quet' (= ফুলের তোড়া বা সুঘ্রাণ; উচ্চারণ 'বুকে') — শুরুতে 'Bou-' (নয় 'Bo-' বা 'Bu-') এবং শেষে অনুচ্চারিত 't' সহ '-quet' বসে।"
+  },
+  {
+    "id": "en26_048",
+    "q": "Choose the correctly spelled word.",
+    "options": [
+      "Cemetary",
+      "Cemetry",
+      "Cematary",
+      "Cemetery"
+    ],
+    "ans": 3,
+    "exp": "Spelling Trap! 'Cem-e-ter-y' (= কবরস্থান) শব্দটিতে পরপর তিনটি 'e' রয়েছে ('e-e-e') এবং কোনো 'a' নেই! 'Cemetary' ও 'Cemetry' অত্যন্ত প্রচলিত ভুল বানান।"
+  },
+  {
+    "id": "en26_049",
+    "q": "The college _____ reminded every student that honesty is a core _____ of civic life.",
+    "options": [
+      "principal, principle",
+      "principle, principal",
+      "principle, principle",
+      "principal, principal"
+    ],
+    "ans": 0,
+    "exp": "Exam Classic Pair! 'principal' = প্রধান / অধ্যক্ষ / মূলধন (Noun বা Adjective — মনে রাখুন শেষে 'pal' = বন্ধু/ব্যক্তি); আর 'principle' = নীতি / আদর্শ / সূত্র (কেবল Noun — শেষে '-le' = rule!)।"
+  },
+  {
+    "id": "en26_050",
+    "q": "Please order extra _____ envelopes before the ferry remains _____ at the jetty.",
+    "options": [
+      "stationary, stationary",
+      "stationery, stationary",
+      "stationary, stationery",
+      "stationery, stationery"
+    ],
+    "ans": 1,
+    "exp": "Exam Classic Pair! 'stationery' (e-r-y → 'e' for Envelope / pEn) = লেখার সরঞ্জাম (কাগজ, কলম, খাম); আর 'stationary' (a-r-y → 'a' for stAnding still) = স্থির / নিশ্চল!"
+  },
+  {
+    "id": "en26_051",
+    "q": "Her crisp flute melody will _____ the sitar solo, earning every listener's _____.",
+    "options": [
+      "compliment, complement",
+      "compliment, compliment",
+      "complement, compliment",
+      "complement, complement"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'complement' ('e' → complEte) = পরিপূরক হয়ে কোনো কিছুকে সম্পূর্ণ/উন্নত করা; আর 'compliment' ('i' → I like it) = প্রশংসা করা বা সাধুবাদ দেওয়া!"
+  },
+  {
+    "id": "en26_052",
+    "q": "The hydrologist offered practical _____ and _____ us to reinforce the sluice gate.",
+    "options": [
+      "advise, advised",
+      "advise, adviced",
+      "advice, adviced",
+      "advice, advised"
+    ],
+    "ans": 3,
+    "exp": "Rule ('c' = Noun, 's' = Verb): 'advice' (Uncountable Noun = উপদেশ) এবং 'advise' (Verb = উপদেশ দেওয়া; Past: 'advised')। একইভাবে ব্রিটিশ ইংরেজিতে 'practice / licence' (Noun) বনাম 'practise / license' (Verb)।"
+  },
+  {
+    "id": "en26_053",
+    "q": "The tribunal's sharp questions managed to _____ a confession regarding the _____ timber trade.",
+    "options": [
+      "elicit, illicit",
+      "illicit, elicit",
+      "illicit, illicit",
+      "elicit, elicit"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'elicit' (Verb) = প্রশ্ন বা কৌশলে কারো কাছ থেকে তথ্য/প্রতিক্রিয়া বের করে আনা; আর 'illicit' (Adjective) = অবৈধ / বেআইনি ('illicit trade / illicit drugs')।"
+  },
+  {
+    "id": "en26_054",
+    "q": "An _____ meteorologist warned that a category-four cyclone was _____.",
+    "options": [
+      "eminent, immanent",
+      "eminent, imminent",
+      "imminent, eminent",
+      "immanent, eminent"
+    ],
+    "ans": 1,
+    "exp": "Rule (Trio): 'eminent' = প্রখ্যাত/বরেণ্য ('an eminent scholar'); 'imminent' = আসন্ন/ঘনিয়ে আসছে এমন ('imminent storm/danger'); আর 'immanent' = অন্তর্নিহিত/সর্বব্যাপী।"
+  },
+  {
+    "id": "en26_055",
+    "q": "His grandparents _____ from Sylhet in 1962 and _____ to London to study law.",
+    "options": [
+      "immigrated, emigrated",
+      "migrated, emigrated",
+      "emigrated, immigrated",
+      "emigrated, emigrated"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'emigrate FROM' ('e' = Exit = নিজ দেশ ত্যাগ করে বিদেশে যাওয়া); আর 'immigrate TO / INTO' ('i' = In = অন্য দেশে স্থায়ীভাবে প্রবেশ করা)।"
+  },
+  {
+    "id": "en26_056",
+    "q": "A _____ diplomat knows how to separate personal emotion into _____ compartments.",
+    "options": [
+      "discrete, discrete",
+      "discreet, discreet",
+      "discrete, discreet",
+      "discreet, discrete"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'discreet' ('ee' একসাথে) = বিচক্ষণ, সংযত ও গোপনীয়তা রক্ষাকারী; আর 'discrete' ('e-t-e' দিয়ে 't' দুটি 'e'-কে আলাদা করেছে!) = পৃথক/বিচ্ছিন্ন ('discrete units/compartments')।"
+  },
+  {
+    "id": "en26_057",
+    "q": "Her poem contains a subtle _____ to Tagore, creating no _____ of false originality.",
+    "options": [
+      "allusion, illusion",
+      "illusion, allusion",
+      "elusion, illusion",
+      "delusion, allusion"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'allusion' = পরোক্ষ ইঙ্গিত বা সাহিত্যিক উল্লেখ ('an allusion to Tagore'); 'illusion' = দৃষ্টিভ্রম বা মায়া ('optical illusion'); 'delusion' = ভ্রান্ত বদ্ধমূল বিশ্বাস।"
+  },
+  {
+    "id": "en26_058",
+    "q": "Volunteers will _____ every neighborhood to raise funds for the mural on linen _____.",
+    "options": [
+      "canvass, canvass",
+      "canvass, canvas",
+      "canvas, canvas",
+      "canvas, canvass"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'canvas' (একটি 's', Noun) = ছবি আঁকার বা তাঁবুর মোটা কাপড়; আর 'canvass' (দুটি 's', Verb) = ভোট, সমর্থন বা জনমত সংগ্রহের জন্য দ্বারে দ্বারে যাওয়া।"
+  },
+  {
+    "id": "en26_059",
+    "q": "The municipal _____ sought legal _____ before signing the riverfront lease.",
+    "options": [
+      "counsel, council",
+      "council, council",
+      "council, counsel",
+      "counsel, counsel"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'council' = পরিষদ বা সভা ('city council'); আর 'counsel' = আইনি পরামর্শ বা আইনজীবী ('legal counsel / defense counsel', অথবা Verb = পরামর্শ দেওয়া)।"
+  },
+  {
+    "id": "en26_060",
+    "q": "After trekking across the arid _____, the explorers relished chilled mango _____.",
+    "options": [
+      "dessert, dessert",
+      "desert, desert",
+      "dessert, desert",
+      "desert, dessert"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'desert' (একটি 's') = মরুভূমি (Noun) অথবা পরিত্যাগ করা (Verb); আর 'dessert' (দুটি 's' — মনে রাখুন মিষ্টি আমরা দুবার চাই!) = খাবারের শেষে মিষ্টান্ন।"
+  },
+  {
+    "id": "en26_061",
+    "q": "The press guild issued a formal _____ against officials who tried to _____ investigative articles.",
+    "options": [
+      "censure, censor",
+      "censure, censure",
+      "censor, censor",
+      "censor, censure"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'censure' = তীব্র নিন্দা বা আনুষ্ঠানিক তিরস্কার ('vote of censure'); আর 'censor' = বই, সংবাদ বা চলচ্চিত্রের আপত্তিকর অংশ কেটে বাদ দেওয়া বা নিষিদ্ধ করা।"
+  },
+  {
+    "id": "en26_062",
+    "q": "I _____ you that this policy will _____ the cargo and _____ safe compensation.",
+    "options": [
+      "assure, ensure, insure",
+      "assure, insure, ensure",
+      "insure, ensure, assure",
+      "ensure, assure, insure"
+    ],
+    "ans": 1,
+    "exp": "Golden Trio! 'assure' = কোনো ব্যক্তিকে আশ্বস্ত করা ('assure you'); 'insure' = আর্থিক বীমা করা ('insure the cargo'); আর 'ensure' = কোনো কিছু নিশ্চিত করা ('ensure safety / compensation')।"
+  },
+  {
+    "id": "en26_063",
+    "q": "If that mooring knot works _____, we might _____ the entire wooden dinghy.",
+    "options": [
+      "loosen, loose",
+      "lose, loose",
+      "loose, lose",
+      "loose, loss"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'loose' (দুটি 'o', Adjective) = ঢিলা/আলগা ('work loose, loose wire'); আর 'lose' (একটি 'o', Verb) = হারানো ('lose the dinghy')। 'loss' হলো Noun (= ক্ষতি)।"
+  },
+  {
+    "id": "en26_064",
+    "q": "Coastal farmers quickly _____ to higher salinity by _____ salt-tolerant seeds, becoming _____ at new techniques.",
+    "options": [
+      "adapted, adept, adopting",
+      "adopted, adapting, adept",
+      "adept, adopting, adapted",
+      "adapted, adopting, adept"
+    ],
+    "ans": 3,
+    "exp": "Golden Trio! 'adapt (to)' = নতুন পরিবেশের সাথে খাপ খাওয়ানো; 'adopt' = দত্তক নেওয়া বা নতুন পদ্ধতি/নীতি গ্রহণ করা; আর 'adept (at/in)' = অত্যন্ত দক্ষ (Adjective)।"
+  },
+  {
+    "id": "en26_065",
+    "q": "The museum gladly _____ every rare coin _____ the two corroded replicas.",
+    "options": [
+      "accepted, except",
+      "accepted, accept",
+      "excepted, except",
+      "excepted, accept"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Accept' vs 'Except'): 'accept' (Verb) = সানন্দে গ্রহণ করা ('accepted every rare coin'); আর 'except' (Preposition) = ব্যতীত বা ছাড়া ('except the replicas')। ('expect' = প্রত্যাশা করা।)"
+  },
+  {
+    "id": "en26_066",
+    "q": "They refused to _____ a single carved motif on the ancient stone _____.",
+    "options": [
+      "alter, alter",
+      "alter, altar",
+      "altar, alter",
+      "altar, altar"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Alter' vs 'Altar'): 'alter' ('-er', Verb) = পরিবর্তন বা রদবদল করা ('refused to alter'); আর 'altar' ('-ar', Noun) = ধর্মীয় বেদি বা পূজামঞ্চ ('ancient stone altar')।"
+  },
+  {
+    "id": "en26_067",
+    "q": "The expedition leader gave his _____ to begin the final _____ before sunrise.",
+    "options": [
+      "ascent, assent",
+      "accent, ascent",
+      "assent, ascent",
+      "assent, accent"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'assent' = আনুষ্ঠানিক সম্মতি ('royal assent / gave his assent'); 'ascent' = আরোহণ বা ওপরে ওঠা ('steep ascent'); আর 'accent' = উচ্চারণভঙ্গি বা শ্বাসাঘাত।"
+  },
+  {
+    "id": "en26_068",
+    "q": "The weary porters could barely _____ the freezing wind on their _____ hands.",
+    "options": [
+      "bare, bear",
+      "bear, bear",
+      "bare, bare",
+      "bear, bare"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Bear' vs 'Bare'): 'bear' (Verb) = সহ্য করা বা বহন করা ('barely bear the freezing wind'); আর 'bare' (Adjective) = অনাবৃত, খোলা বা খালি ('bare hands, barefoot')।"
+  },
+  {
+    "id": "en26_069",
+    "q": "The archer lowered his _____ beneath the shade of an ancient banyan _____.",
+    "options": [
+      "bow, bough",
+      "bow, bow",
+      "bough, bough",
+      "bough, bow"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Bow' vs 'Bough'): 'bow' = ধনুক (উচ্চারণ 'বো') অথবা মাথা নত করা (উচ্চারণ 'বাউ'); আর 'bough' (উচ্চারণ 'বাউ') = বড় গাছের মোটা ডাল ('a banyan bough')।"
+  },
+  {
+    "id": "en26_070",
+    "q": "In your essay, _____ the archaeological _____ that offers a panoramic _____ of the river.",
+    "options": [
+      "site, cite, sight",
+      "cite, site, sight",
+      "cite, sight, site",
+      "sight, site, cite"
+    ],
+    "ans": 1,
+    "exp": "Homophone Trio: 'cite' (Verb) = উদ্ধৃত করা বা সূত্র উল্লেখ করা ('cite a source'); 'site' (Noun) = স্থান বা প্রত্নস্থল; আর 'sight' (Noun) = দৃশ্য বা দৃষ্টিশক্তি।"
+  },
+  {
+    "id": "en26_071",
+    "q": "The sculptor chose _____ sandstone for the exterior plinth during his summer _____.",
+    "options": [
+      "coarse, coarse",
+      "course, coarse",
+      "coarse, course",
+      "course, course"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Coarse' vs 'Course'): 'coarse' (Adjective) = খসখসে, মোটা দানাদার বা অমার্জিত ('coarse sandstone'); আর 'course' (Noun) = পাঠ্যক্রম, গতিপথ বা খাবারের পদ ('summer course')।"
+  },
+  {
+    "id": "en26_072",
+    "q": "Only a _____ listener would trust a tale that lacks _____ evidence, though her delivery was _____.",
+    "options": [
+      "creditable, credible, credulous",
+      "credible, credulous, creditable",
+      "credulous, creditable, credible",
+      "credulous, credible, creditable"
+    ],
+    "ans": 3,
+    "exp": "High-Level Exam Trio! 'credulous' = অতিসহজে বিশ্বাসপ্রবণ/সরলমতি; 'credible' = বিশ্বাসযোগ্য ('credible evidence'); আর 'creditable' = প্রশংসনীয় ('a creditable performance')।"
+  },
+  {
+    "id": "en26_073",
+    "q": "The 1952 Language Movement was a _____ milestone documented in countless _____ archives.",
+    "options": [
+      "historic, historical",
+      "historical, historical",
+      "historical, historic",
+      "historic, historic"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'historic' = ঐতিহাসিকভাবে যুগান্তকারী/গুরুত্বপূর্ণ ('a historic treaty/milestone'); আর 'historical' = ইতিহাস-সংশ্লিষ্ট বা অতীতের যেকোনো নথি/গবেষণা ('historical archives/novel')।"
+  },
+  {
+    "id": "en26_074",
+    "q": "Strong _____ growth requires _____ energy policies that avoid wasteful subsidies.",
+    "options": [
+      "economical, economic",
+      "economic, economical",
+      "economic, economic",
+      "economical, economical"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Economic' vs 'Economical'): 'economic' = অর্থনীতি-সংশ্লিষ্ট ('economic growth / economic policy'); আর 'economical' = মিতব্যয়ী বা খরচ সাশ্রয়ী ('economical policies / car')।"
+  },
+  {
+    "id": "en26_075",
+    "q": "A judge must remain completely _____, never _____ in the facts of a case.",
+    "options": [
+      "uninterested, uninterested",
+      "disinterested, disinterested",
+      "disinterested, uninterested",
+      "uninterested, disinterested"
+    ],
+    "ans": 2,
+    "exp": "Exam Classic Distinction! 'disinterested' = নিরপেক্ষ/স্বার্থশূন্য (impartial — বিচারকের গুণ!); আর 'uninterested' = অনাগ্রহী/উদাসীন (bored / lacking interest)!"
+  },
+  {
+    "id": "en26_076",
+    "q": "The _____ rain fell for six unbroken hours, interrupted only by _____ flashes of lightning.",
+    "options": [
+      "continuous, continuous",
+      "continual, continuous",
+      "continual, continual",
+      "continuous, continual"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'continuous' = একটানা, এক মুহূর্তও বিরতি ছাড়া ('unbroken'); আর 'continual' = থেমে থেমে বারবার ঘটা ('repeated frequently with brief breaks', যেমন বারবার বিদ্যুৎ চমকানো বা বিরক্তিকর বাধা)।"
+  },
+  {
+    "id": "en26_077",
+    "q": "We rowed two miles _____ upriver before discussing the budget any _____.",
+    "options": [
+      "farther, further",
+      "furthest, farther",
+      "farther, farther",
+      "further, farther"
+    ],
+    "ans": 0,
+    "exp": "Rule: ভৌত দূরত্ব ('two miles') বোঝাতে 'farther' (যদিও 'further'-ও চলে), কিন্তু বিমূর্ত/অতিরিক্ত আলোচনা বা মাত্রা ('discuss further, further details') বোঝাতে কেবল 'further' বসে ('farther details' ভুল!)।"
+  },
+  {
+    "id": "en26_078",
+    "q": "Reckless motorists who _____ traffic signals often _____ their expensive vehicles.",
+    "options": [
+      "flaunt, flout",
+      "flout, flaunt",
+      "flout, flout",
+      "flaunt, flaunt"
+    ],
+    "ans": 1,
+    "exp": "High-Level Vocabulary Trap! 'flout' = আইন বা নিয়ম প্রকাশ্যে অমান্য/অবজ্ঞা করা ('flout the law'); আর 'flaunt' = সম্পদ বা সৌন্দর্য গর্বভরে প্রদর্শন করা ('flaunt wealth')!"
+  },
+  {
+    "id": "en26_079",
+    "q": "The medical council may _____ safe antibiotics while strictly _____ untested herbal steroids.",
+    "options": [
+      "proscribe, proscribing",
+      "proscribe, prescribing",
+      "prescribe, proscribing",
+      "prescribe, prescribing"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Prescribe' vs 'Proscribe'): 'prescribe' = চিকিৎসক বা কর্তৃপক্ষ কর্তৃক ওষুধ বা বিধান সুপারিশ করা; আর 'proscribe' = আইন করে কোনো কিছু সম্পূর্ণ নিষিদ্ধ/বেআইনি ঘোষণা করা ('ban/forbid')!"
+  },
+  {
+    "id": "en26_080",
+    "q": "A bronze _____ honors the jurist whose moral _____ shaped modern _____ law.",
+    "options": [
+      "statute, stature, statue",
+      "stature, statue, statutory",
+      "statue, statute, statutory",
+      "statue, stature, statutory"
+    ],
+    "ans": 3,
+    "exp": "Rule (Confusing Trio): 'statue' = মূর্তি বা ভাস্কর্য; 'stature' = উচ্চতা বা নৈতিক মর্যাদা; 'statute' = লিখিত আইন; আর 'statutory' = সংবিধিবদ্ধ বা আইনগত ('statutory law')।"
+  },
+  {
+    "id": "en26_081",
+    "q": "A _____ reader of archives, she is equally praised as a _____ witness under oath.",
+    "options": [
+      "voracious, veracious",
+      "veracious, veracious",
+      "veracious, voracious",
+      "voracious, voracious"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'voracious' = প্রবল ক্ষুধার্ত বা অদম্য আগ্রহী ('a voracious reader'); আর 'veracious' = সত্যবাদী/সত্যনিষ্ঠ ('veracious testimony' — ল্যাটিন 'veritas' থেকে)।"
+  },
+  {
+    "id": "en26_082",
+    "q": "Her _____ clay-filter prototype solved the crisis, though her _____ smile hid how fiercely she worked.",
+    "options": [
+      "ingenuous, ingenuous",
+      "ingenious, ingenuous",
+      "ingenious, ingenious",
+      "ingenuous, ingenious"
+    ],
+    "ans": 1,
+    "exp": "Classic GRE/Competitive Trap! 'ingenious' = অত্যন্ত উদ্ভাবনী ও বুদ্ধিদীপ্ত ('an ingenious invention'); আর 'ingenuous' = সরল, নিষ্পাপ ও অকপট ('an ingenuous child/smile')।"
+  },
+  {
+    "id": "en26_083",
+    "q": "When the choir sang _____, the acoustic effect was _____ mesmerizing.",
+    "options": [
+      "all together, all together",
+      "altogether, altogether",
+      "all together, altogether",
+      "altogether, all together"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'all together' (দুই শব্দ) = সবাই একসাথে/একত্রে ('everyone in one group'); আর 'altogether' (এক শব্দ) = সম্পূর্ণরূপে/একেবারে ('completely/entirely')।"
+  },
+  {
+    "id": "en26_084",
+    "q": "The crew was _____ packed and _____ to cast off when the fog cleared.",
+    "options": [
+      "all ready, already",
+      "all ready, all ready",
+      "already, already",
+      "already, all ready"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'already' (এক শব্দ, Adverb) = ইতিমধ্যেই ('by this time'); আর 'all ready' (দুই শব্দ) = সবাই/সবকিছু সম্পূর্ণ প্রস্তুত ('completely prepared')।"
+  },
+  {
+    "id": "en26_085",
+    "q": "She wears simple _____ cotton saris and walks to the archive _____.",
+    "options": [
+      "everyday, every day",
+      "everyday, everyday",
+      "every day, every day",
+      "every day, everyday"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'everyday' (এক শব্দ, Adjective) = দৈনন্দিন/সাধারণ ('everyday life/clothes', Noun-এর আগে বসে); আর 'every day' (দুই শব্দ, Adverbial Phrase) = প্রতিদিন ('each day')!"
+  },
+  {
+    "id": "en26_086",
+    "q": "_____ the northern train is delayed, or the signal _____ under maintenance.",
+    "options": [
+      "May be, maybe",
+      "Maybe, may be",
+      "Maybe, maybe",
+      "May be, may be"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Maybe' vs 'May be'): 'Maybe' (এক শব্দ, Adverb) = সম্ভবত ('Perhaps'); আর 'may be' (দুই শব্দ, Modal + Verb) = হতে পারে ('might be') — এখানে দুটি ভিন্ন ব্যাকরণিক ভূমিকা পালন করছে।"
+  },
+  {
+    "id": "en26_087",
+    "q": "_____ learning Kotlin, he keeps a Bengali thesaurus _____ his keyboard.",
+    "options": [
+      "Beside, besides",
+      "Besides, besides",
+      "Besides, beside",
+      "Beside, beside"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Besides' vs 'Beside'): 'Besides' (s সহ) = ছাড়াও বা পাশাপাশি ('In addition to'); আর 'beside' (s ছাড়া) = পাশে বা সন্নিকটে ('next to his keyboard')।"
+  },
+  {
+    "id": "en26_088",
+    "q": "During the _____ final scene of the drama, sudden _____ shifts brought thunder across the amphitheater.",
+    "options": [
+      "climatic, climactic",
+      "climatic, climatic",
+      "climactic, climactic",
+      "climactic, climatic"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'climactic' ('c' সহ, 'climax' থেকে) = চরম উৎকণ্ঠাময়/চূড়ান্ত পর্যায়ের ('climactic scene'); আর 'climatic' ('climate' থেকে) = জলবায়ু-সংক্রান্ত ('climatic changes')।"
+  },
+  {
+    "id": "en26_089",
+    "q": "Guests received _____ herbal tea alongside two _____ pamphlets on wetland birds.",
+    "options": [
+      "complimentary, complementary",
+      "complementary, complementary",
+      "complimentary, complimentary",
+      "complementary, complimentary"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'complimentary' ('i') = সৌজন্যমূলক/বিনামূল্যের ('complimentary tea/ticket') বা প্রশংসাসূচক; আর 'complementary' ('e') = একে অপরের পরিপূরক ('complementary colors/pamphlets')।"
+  },
+  {
+    "id": "en26_090",
+    "q": "The exact etymology continues to _____ scholars, even though medieval ballads _____ to it.",
+    "options": [
+      "allude, allude",
+      "elude, allude",
+      "allude, elude",
+      "elude, elude"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'elude' = এড়িয়ে যাওয়া বা ধরাছোঁয়ার বাইরে থাকা ('elude capture / elude comprehension'); আর 'allude (to)' = পরোক্ষভাবে উল্লেখ বা ইঙ্গিত করা।"
+  },
+  {
+    "id": "en26_091",
+    "q": "Her quiet frown seemed to _____ skepticism, leading the panel to _____ that the numbers were flawed.",
+    "options": [
+      "imply, imply",
+      "infer, infer",
+      "imply, infer",
+      "infer, imply"
+    ],
+    "ans": 2,
+    "exp": "Golden Usage Distinction! বক্তা বা লেখক ইঙ্গিত দেন = 'imply' ('The speaker implies'); আর শ্রোতা বা পাঠক সেই ইঙ্গিত থেকে সিদ্ধান্ত টানেন = 'infer' ('The listener infers')!"
+  },
+  {
+    "id": "en26_092",
+    "q": "A _____ use of public funds is just as vital as an independent _____ system.",
+    "options": [
+      "judicial, judicious",
+      "judicial, judicial",
+      "judicious, judicious",
+      "judicious, judicial"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'judicious' = বিচক্ষণ, দূরদর্শী ও সুবিবেচনাপ্রসূত ('judicious spending/choice'); আর 'judicial' = বিচারবিভাগ বা আদালত-সংক্রান্ত ('judicial system/review')।"
+  },
+  {
+    "id": "en26_093",
+    "q": "A jagged bolt of _____ illuminated the valley while workers were _____ the overloaded barge.",
+    "options": [
+      "lightning, lightening",
+      "lightening, lightening",
+      "lightening, lightning",
+      "lightning, lightning"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'lightning' ('e' ছাড়া, Noun) = বজ্রবিদ্যুৎ; আর 'lightening' ('e' সহ, Verb 'lighten'-এর রূপ) = ওজন হালকা করা বা উজ্জ্বল করা ('lightening the barge')।"
+  },
+  {
+    "id": "en26_094",
+    "q": "She proved her _____ by winning a gold _____ without allowing rivals to _____ in her training.",
+    "options": [
+      "meddle, medal, mettle",
+      "mettle, medal, meddle",
+      "medal, mettle, meddle",
+      "mettle, meddle, medal"
+    ],
+    "ans": 1,
+    "exp": "Rule (Confusing Trio): 'mettle' = মানসিক দৃঢ়তা বা অদম্য সাহস ('prove one's mettle'); 'medal' = পুরস্কার বা পদক; আর 'meddle (in)' = অযাচিত নাক গলানো বা হস্তক্ষেপ করা।"
+  },
+  {
+    "id": "en26_095",
+    "q": "The coach's _____ integrity lifted the squad's _____ after a narrow defeat.",
+    "options": [
+      "morale, moral",
+      "moral, moral",
+      "moral, morale",
+      "morale, morale"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Moral' vs 'Morale'): 'moral' = নৈতিক (Adjective: 'moral integrity') বা নীতিকথা (Noun); আর 'morale' (শেষে 'e') = মনোবল বা দলগত উদ্দীপনা ('boost the squad's morale')।"
+  },
+  {
+    "id": "en26_096",
+    "q": "A new municipal _____ strictly bans storing military _____ near residential districts.",
+    "options": [
+      "ordinance, ordinance",
+      "ordnance, ordnance",
+      "ordnance, ordinance",
+      "ordinance, ordnance"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Ordinance' vs 'Ordnance'): 'ordinance' ('i' সহ) = অধ্যাদেশ বা স্থানীয় বিধি/আইন ('municipal ordinance'); আর 'ordnance' ('i' ছাড়া) = কামান, গোলাবারুদ বা সামরিক অস্ত্রশস্ত্র।"
+  },
+  {
+    "id": "en26_097",
+    "q": "A fair state must _____ corrupt brokers without ever _____ peaceful whistleblowers.",
+    "options": [
+      "prosecute, persecuting",
+      "prosecute, prosecuting",
+      "persecute, prosecuting",
+      "persecute, persecuting"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'prosecute' = আইনি প্রক্রিয়ায় আদালতে মামলা পরিচালনা করা; আর 'persecute' = ধর্ম, মত বা পরিচয়ের কারণে অন্যায়ভাবে নির্যাতন বা হয়রানি করা।"
+  },
+  {
+    "id": "en26_098",
+    "q": "Scholars _____ over faded copperplates for months while monsoon rains _____ outside.",
+    "options": [
+      "pore, pore",
+      "pore, pour",
+      "pour, pour",
+      "pour, pore"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Pore' vs 'Pour'): 'pore over' = গভীর মনোযোগ দিয়ে খুঁটিয়ে পড়া বা পরীক্ষা করা ('pore over manuscripts'); আর 'pour' = ঢালা বা মুষলধারে বৃষ্টি পড়া ('rains pour')।"
+  },
+  {
+    "id": "en26_099",
+    "q": "A brief safety demonstration will _____ the voyage before we _____ downriver.",
+    "options": [
+      "proceed, proceed",
+      "proceed, precede",
+      "precede, proceed",
+      "precede, precede"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Precede' vs 'Proceed'): 'precede' ('pre-' = আগে) = সময়ের দিক থেকে আগে আসা বা ঘটা; আর 'proceed' ('pro-' = সামনে) = সামনের দিকে এগিয়ে যাওয়া বা কাজ চালিয়ে যাওয়া।"
+  },
+  {
+    "id": "en26_100",
+    "q": "During the peaceful _____ of the guild, leaders kept a tight _____ on spending despite heavy _____.",
+    "options": [
+      "reign, rain, rein",
+      "rein, reign, rain",
+      "rain, rein, reign",
+      "reign, rein, rain"
+    ],
+    "ans": 3,
+    "exp": "Homophone Trio: 'reign' = রাজত্ব/শাসনকাল; 'rein' = লাগাম বা নিয়ন্ত্রণ ('keep a tight rein on, free rein' — কখনো 'free reign' নয়!); আর 'rain' = বৃষ্টি।"
+  },
+  {
+    "id": "en26_101",
+    "q": "Climbing the _____ mountain hairpin bends in forty-degree heat was a _____ ordeal.",
+    "options": [
+      "tortuous, torturous",
+      "tortuous, tortuous",
+      "torturous, torturous",
+      "torturous, tortuous"
+    ],
+    "ans": 0,
+    "exp": "High-Level Pair! 'tortuous' = আঁকাবাঁকা ও প্যাঁচানো ('a tortuous road / tortuous argument'); আর 'torturous' = চরম যন্ত্রণাদায়ক বা কষ্টকর ('a torturous ordeal / heat')।"
+  },
+  {
+    "id": "en26_102",
+    "q": "The university agreed to _____ the late fee, prompting the grateful student to _____ goodbye.",
+    "options": [
+      "waive, waive",
+      "waive, wave",
+      "wave, waive",
+      "wave, wave"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Waive' vs 'Wave'): 'waive' ('i' সহ) = কোনো ফি, শর্ত বা দাবি স্বেচ্ছায় মওকুফ/ত্যাগ করা ('waive the late fee'); আর 'wave' = হাত নাড়া বা পানির ঢেউ।"
+  },
+  {
+    "id": "en26_103",
+    "q": "We must check _____ the coastal _____ permits launching the solar survey boat.",
+    "options": [
+      "wether, weather",
+      "whether, wether",
+      "whether, weather",
+      "weather, whether"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'whether' = Conjunction ('কিনা', শর্ত বা বিকল্প বোঝাতে); 'weather' = আবহাওয়া ('coastal weather'); আর 'wether' একটি বিরল প্রাণীবাচক শব্দ (= খাসি করা ভেড়া)।"
+  },
+  {
+    "id": "en26_104",
+    "q": "_____ planning to present _____ findings over _____ in hall four?",
+    "options": [
+      "Whose, there, their",
+      "Whose, their, they're",
+      "Who's, there, their",
+      "Who's, their, there"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Who's' (= Who is, Contraction), 'their' (Possessive Determiner = তাদের: 'their findings'), এবং 'there' (Place Adverb = সেখানে: 'over there')।"
+  },
+  {
+    "id": "en26_105",
+    "q": "Take a deep _____ before you _____ out steadily during vocal practice.",
+    "options": [
+      "breath, breathe",
+      "breathe, breath",
+      "breathe, breathe",
+      "breath, breath"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'breath' (e ছাড়া, Noun = শ্বাস, উচ্চারণ 'ব্রেথ'); আর 'breathe' (e সহ, Verb = শ্বাস নেওয়া/ছাড়া, উচ্চারণ 'ব্রিদ')। একইভাবে 'bath / bathe' এবং 'cloth / clothe'।"
+  },
+  {
+    "id": "en26_106",
+    "q": "The student engineers managed to _____ a solar _____ that purifies brackish water.",
+    "options": [
+      "device, device",
+      "devise, device",
+      "devise, devise",
+      "device, devise"
+    ],
+    "ans": 1,
+    "exp": "Rule ('s' = Verb, 'c' = Noun): 'devise' (Verb) = বুদ্ধি খাটিয়ে নতুন কিছু উদ্ভাবন বা পরিকল্পনা করা ('managed to devise'); আর 'device' (Noun) = যন্ত্র বা কৌশল ('a solar device')।"
+  },
+  {
+    "id": "en26_107",
+    "q": "Seal the transcript inside a thick _____ before evening fog begins to _____ the street.",
+    "options": [
+      "envelop, envelop",
+      "envelop, envelope",
+      "envelope, envelop",
+      "envelope, envelope"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'envelope' (শেষে 'e', Noun) = চিঠির খাম; আর 'envelop' (শেষে 'e' ছাড়া, Verb) = চারপাশ থেকে ঢেকে ফেলা বা আবৃত করা ('fog begins to envelop')।"
+  },
+  {
+    "id": "en26_108",
+    "q": "Though I _____ bureaucratic delays, I am _____ to criticize hardworking rural clerks.",
+    "options": [
+      "loath, loath",
+      "loath, loathe",
+      "loathe, loathe",
+      "loathe, loath"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'loathe' ('e' সহ, Verb) = প্রচণ্ড ঘৃণা করা ('I loathe delays'); আর 'loath' ('e' ছাড়া, Adjective — বা 'loth') = অনিচ্ছুক ('loath to criticize')।"
+  },
+  {
+    "id": "en26_109",
+    "q": "He placed the heirloom clock on the marble _____ before assuming the _____ of chief archivist.",
+    "options": [
+      "mantel, mantle",
+      "mantle, mantel",
+      "mantle, mantle",
+      "mantel, mantel"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'mantel' ('-el') = ফায়ারপ্লেসের ওপরের তাক ('mantelpiece'); আর 'mantle' ('-le') = আলখাল্লা বা উত্তরসূরির গুরুদায়িত্ব ('assume the mantle of leadership')।"
+  },
+  {
+    "id": "en26_110",
+    "q": "The hospital's _____ department keeps every nurse's _____ contact details strictly confidential.",
+    "options": [
+      "personal, personnel",
+      "personnel, personal",
+      "personal, personal",
+      "personnel, personnel"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'personnel' (দুটি 'n' + '-el') = কোনো প্রতিষ্ঠানের কর্মীবৃন্দ বা মানবসম্পদ বিভাগ ('personnel department'); আর 'personal' = ব্যক্তিগত ('personal contact details')।"
+  },
+  {
+    "id": "en26_111",
+    "q": "The contractor was deeply _____ about the _____ delay in opening the rural footbridge.",
+    "options": [
+      "regrettable, regretful",
+      "regrettable, regrettable",
+      "regretful, regrettable",
+      "regretful, regretful"
+    ],
+    "ans": 2,
+    "exp": "Rule: ব্যক্তি নিজে অনুতপ্ত হলে 'regretful' ('The contractor was regretful'); আর কোনো ঘটনা, বিলম্ব বা ভুল দুঃখজনক হলে 'regrettable' ('a regrettable delay/mistake')।"
+  },
+  {
+    "id": "en26_112",
+    "q": "Despite growing up in a bustling _____ port, the diplomat remained remarkably _____ and courteous.",
+    "options": [
+      "urbane, urbane",
+      "urban, urban",
+      "urbane, urban",
+      "urban, urbane"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Urban' vs 'Urbane'): 'urban' = শহর-সংক্রান্ত বা শহুরে ('urban planning / urban port'); আর 'urbane' (শেষে 'e') = মার্জিত, রুচিশীল ও সুশীল ('urbane manners')।"
+  }
+]

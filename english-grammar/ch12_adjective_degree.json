@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en12_001",
+    "q": "In \"The rescue team found the missing child alive,\" how is the adjective 'alive' positioned?",
+    "options": [
+      "Predicatively, as an object complement",
+      "As a numeral adjective",
+      "As a proper adjective",
+      "Attributively before a noun"
+    ],
+    "ans": 0,
+    "exp": "Rule (Predicative-Only Adjectives): 'alive, asleep, awake, afraid, alone, ashamed, aware, afloat, content, unwell' মূলত Predicative Adjective — এরা Noun-এর আগে ('an alive child' ভুল) বসে না, বরং Linking Verb বা Object-এর পরে বসে ('found the child alive')।"
+  },
+  {
+    "id": "en12_002",
+    "q": "Which sentence uses an 'a-prefix' predicative adjective INCORRECTLY?",
+    "options": [
+      "They found the toddler sound asleep on the rug.",
+      "An asleep guard failed to notice the open gate.",
+      "The guard was fast asleep at his desk.",
+      "The sleeping guard failed to notice the open gate."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'asleep' কেবল Predicative অবস্থানে বসে ('was asleep / fell asleep'); Noun-এর আগে (Attributive) বসাতে হলে 'sleeping' ব্যবহার করতে হয় ('the sleeping guard')। একইভাবে 'afraid man' ভুল, সঠিক 'frightened man' এবং 'alive fish' ভুল, সঠিক 'live fish'।"
+  },
+  {
+    "id": "en12_003",
+    "q": "Which adjective is used ONLY attributively (before a noun) in standard English?",
+    "options": [
+      "Aware",
+      "Afraid",
+      "Utter",
+      "Awake"
+    ],
+    "ans": 2,
+    "exp": "Rule (Attributive-Only Adjectives): 'utter, sheer, mere, former, main, chief, elder, inner, outer, indoor, outdoor, drunken' সাধারণত কেবল Noun-এর আগে বসে ('utter nonsense', 'a mere rumor') — এদের 'The nonsense was utter' এভাবে Predicative হিসেবে লেখা ভুল।"
+  },
+  {
+    "id": "en12_004",
+    "q": "In \"We need someone reliable to manage the relief warehouse,\" why does 'reliable' come AFTER 'someone'?",
+    "options": [
+      "Adjectives never precede pronouns of any kind",
+      "It is an adverb modifying 'need'",
+      "Because 'reliable' is a predicative-only adjective",
+      "Adjectives always follow indefinite pronouns ending in '-one', '-body', or '-thing'"
+    ],
+    "ans": 3,
+    "exp": "Rule (Postpositive Adjectives): Indefinite Pronouns ('someone, anybody, nothing, everything, somewhere')-এর পরে সর্বদা Adjective বসে ('someone reliable', 'nothing unusual', 'something delicious') — আগে ('reliable someone') বসানো ভুল।"
+  },
+  {
+    "id": "en12_005",
+    "q": "What is the difference in meaning between \"the concerned citizens\" and \"the citizens concerned\"?",
+    "options": [
+      "First means worried or anxious; second means involved or relevant to the matter",
+      "First means involved; second means worried",
+      "The second phrase is grammatically ungrammatical",
+      "Both phrases have the exact same meaning"
+    ],
+    "ans": 0,
+    "exp": "Important Position Shift! কিছু Adjective Noun-এর আগে ও পরে বসলে অর্থ বদলে যায়: 'concerned citizens' = উদ্বিগ্ন নাগরিক; 'citizens concerned' = সংশ্লিষ্ট নাগরিক। একইভাবে 'present members' (বর্তমান সদস্য) বনাম 'members present' (সভায় উপস্থিত সদস্য)।"
+  },
+  {
+    "id": "en12_006",
+    "q": "What is the difference between \"the responsible clerk\" and \"the clerk responsible for the error\"?",
+    "options": [
+      "Second is an archaic mistake",
+      "First means trustworthy or reliable; second means the one who caused the error",
+      "Both imply guilt equally",
+      "First means guilty; second means trustworthy"
+    ],
+    "ans": 1,
+    "exp": "Rule (Attributive vs Postpositive Meaning): 'a responsible person' = দায়িত্বশীল/নির্ভরযোগ্য ব্যক্তি; আর 'the person responsible' = কোনো ঘটনার জন্য দায়ী ব্যক্তি। একইভাবে 'proper' (সঠিক বনাম মূল এলাকা: 'Dhaka proper')।"
+  },
+  {
+    "id": "en12_007",
+    "q": "In the formal title \"Attorney General\" and \"court-martial,\" the adjectives 'General' and 'martial' are called —",
+    "options": [
+      "Proper adjectives",
+      "Demonstrative adjectives",
+      "Postpositive adjectives",
+      "Distributive adjectives"
+    ],
+    "ans": 2,
+    "exp": "Rule: ফরাসি ও ল্যাটিন আইনি প্রভাবে কিছু স্থায়ী ইংরেজি পদবি ও শব্দগুচ্ছে Adjective Noun-এর পরে বসে ('Attorney General, Secretary General, Poet Laureate, heir apparent, time immemorial') — এদের Postpositive Adjective বলে।"
+  },
+  {
+    "id": "en12_008",
+    "q": "She submitted a _____ feasibility report.",
+    "options": [
+      "twenty-pages",
+      "twenties-page",
+      "twenty pages",
+      "twenty-page"
+    ],
+    "ans": 3,
+    "exp": "Rule (Compound Numerical Adjective): সংখ্যা + Noun মিলে যখন আরেকটি Noun ('report')-কে modify করে (Attributive Adjective), তখন মাঝখানের Noun-টি সর্বদা Singular হয় এবং হাইফেন বসে ('a twenty-page report', 'a five-star hotel', 'a three-year-old child')।"
+  },
+  {
+    "id": "en12_009",
+    "q": "They rented a _____ cottage near the tea garden.",
+    "options": [
+      "two-bedroom",
+      "two bedroomed of",
+      "twos-bedroom",
+      "two-bedrooms"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'two-bedroom' এখানে 'cottage' Noun-টিকে বিশেষায়িত করছে; তাই Adjective হিসেবে কাজ করা Noun অংশটি Singular ('bedroom') থাকবে এবং হাইফেন যুক্ত হবে। (Predicative হলে: 'The cottage has two bedrooms' — Plural।)"
+  },
+  {
+    "id": "en12_010",
+    "q": "The bridge across the estuary is _____.",
+    "options": [
+      "six-kilometer long",
+      "six kilometers long",
+      "six-kilometers-long",
+      "a six-kilometers"
+    ],
+    "ans": 1,
+    "exp": "Rule (Attributive vs Predicative Compound): Noun-এর আগে বসলে Singular + Hyphen ('a six-kilometer-long bridge'); কিন্তু Linking Verb ('is')-এর পর Predicative অবস্থানে বসলে Plural Noun বসে এবং হাইফেন থাকে না ('is six kilometers long')।"
+  },
+  {
+    "id": "en12_011",
+    "q": "The hikers were _____ after climbing all day in the _____ mountain mist.",
+    "options": [
+      "exhausting, exhausted",
+      "exhausting, exhausting",
+      "exhausted, exhausting",
+      "exhausted, exhausted"
+    ],
+    "ans": 2,
+    "exp": "Rule (-ed vs -ing Participle Adjectives): অনুভূতি যে লাভ করে (ব্যক্তি/প্রাণী) = '-ed' ('hikers were exhausted' = ক্লান্ত); আর যে বস্তু বা পরিস্থিতি ওই অনুভূতি তৈরি করে = '-ing' ('exhausting mist/climb' = ক্লান্তিকর)।"
+  },
+  {
+    "id": "en12_012",
+    "q": "The audience found the magician's final illusion utterly _____.",
+    "options": [
+      "astonished",
+      "astonish",
+      "astonishedly",
+      "astonishing"
+    ],
+    "ans": 3,
+    "exp": "Rule: এখানে 'illusion' (জাদুর কৌশল) নিজে বিস্মিত হতে পারে না, বরং দর্শকদের মধ্যে বিস্ময় তৈরি করছে; তাই '-ing' যুক্ত Adjective 'astonishing' সঠিক। দর্শকদের অনুভূতি বোঝালে 'The audience was astonished' হতো।"
+  },
+  {
+    "id": "en12_013",
+    "q": "Which sentence uses 'interested' vs 'interesting' ACCURATELY?",
+    "options": [
+      "She is an interesting speaker, so everyone remained interested.",
+      "The documentary was very interested to watch.",
+      "She is an interested speaker, so everyone remained interesting.",
+      "He felt very boring during the long lecture."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'interesting speaker' = আকর্ষণীয় বক্তা (যিনি আগ্রহ তৈরি করেন); 'everyone remained interested' = সবাই আগ্রহী ছিল (যারা আগ্রহ অনুভব করে)। 'He felt boring' বললে অর্থ দাঁড়ায় 'সে নিজেই বিরক্তিকর ছিল' — সঠিক হলো 'He felt bored'!"
+  },
+  {
+    "id": "en12_014",
+    "q": "In \"The antique vase felt surprisingly light,\" what kind of adjective is 'light'?",
+    "options": [
+      "Numeral adjective",
+      "Predicative adjective of quality",
+      "Proper adjective",
+      "Attributive quantitative adjective"
+    ],
+    "ans": 1,
+    "exp": "Rule: Linking Verb ('felt')-এর পর Subject ('The antique vase')-এর গুণ বা বৈশিষ্ট্য বোঝাতে Adjective বসে ('light')। Noun-এর আগে না বসে Predicate অংশে বসায় এটি Predicative Adjective হিসেবে কাজ করছে।"
+  },
+  {
+    "id": "en12_015",
+    "q": "Identify the 'proper adjective' in the sentence: \"Victorian architecture still defines several historic streets in Kolkata.\"",
+    "options": [
+      "historic",
+      "still",
+      "Victorian",
+      "several"
+    ],
+    "ans": 2,
+    "exp": "Rule: Proper Noun ('Victoria, Shakespeare, Bangladesh, China') থেকে গঠিত Adjective-কে Proper Adjective বলে ('Victorian, Shakespearean, Bangladeshi, Chinese') এবং এর প্রথম অক্ষর সর্বদা বড় হাতের (Capitalized) হয়।"
+  },
+  {
+    "id": "en12_016",
+    "q": "In \"Every single volunteer received a rain poncho,\" the word 'Every' is a —",
+    "options": [
+      "Possessive adjective",
+      "Descriptive adjective",
+      "Indefinite pronoun",
+      "Distributive adjective"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Each, every, either, neither' যখন কোনো Noun ('volunteer')-এর আগে বসে প্রতিটি সদস্যকে পৃথকভাবে নির্দেশ করে, তখন প্রথাগত ব্যাকরণে এদের Distributive Adjective (আধুনিক ব্যাকরণে Distributive Determiner) বলে।"
+  },
+  {
+    "id": "en12_017",
+    "q": "Which sentence uses 'ill' vs 'sick' according to standard British English rules?",
+    "options": [
+      "The sick child stayed home because she felt terribly ill.",
+      "The ill child stayed home because she felt terribly sickly.",
+      "He is an ill employee who rarely takes leave.",
+      "An ill passenger was carried off the ferry."
+    ],
+    "ans": 0,
+    "exp": "Modern UK vs US Rule: ব্রিটিশ ইংরেজিতে 'ill' সাধারণত Predicative ('felt ill / was ill'), Noun-এর আগে ('an ill child') প্রায় বসে না — সেখানে 'sick' বসে ('the sick child')। আমেরিকান ইংরেজিতে 'sick' উভয় অবস্থানেই ব্যাপক প্রচলিত।"
+  },
+  {
+    "id": "en12_018",
+    "q": "Choose the correct adjective form meaning 'occurring every two weeks'.",
+    "options": [
+      "Centennial",
+      "Fortnightly",
+      "Biannual",
+      "Biennial"
+    ],
+    "ans": 1,
+    "exp": "Vocabulary & Adjective Precision: 'fortnightly' (UK) বা 'biweekly' = প্রতি দুই সপ্তাহ অন্তর; 'biannual / semiannual' = বছরে দুবার; 'biennial' = প্রতি দুই বছর অন্তর; 'centennial' = শতবার্ষিক।"
+  },
+  {
+    "id": "en12_019",
+    "q": "This hybrid sedan is remarkably _____ on highway fuel.",
+    "options": [
+      "economy",
+      "economics",
+      "economical",
+      "economic"
+    ],
+    "ans": 2,
+    "exp": "Confusing Adjectives: 'economic' = অর্থনীতি-সংক্রান্ত ('economic growth, economic crisis'); কিন্তু 'economical' = সাশ্রয়ী/মিতব্যয়ী ('economical car, economical use of time')। এখানে জ্বালানি সাশ্রয়ী বোঝানোয় 'economical' সঠিক।"
+  },
+  {
+    "id": "en12_020",
+    "q": "The treaty marked a _____ turning point in South Asian diplomacy.",
+    "options": [
+      "historian",
+      "historical",
+      "historically",
+      "historic"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Historic' vs 'Historical'): 'historic' = ইতিহাসে গুরুত্বপূর্ণ বা স্মরণীয় ('historic victory, historic speech'); আর 'historical' = ইতিহাস-সম্পর্কিত বা অতীতের ('historical novel, historical archive')। এখানে গুরুত্বপূর্ণ মোড় বোঝাতে 'historic' সঠিক।"
+  },
+  {
+    "id": "en12_021",
+    "q": "She enjoys reading _____ fiction set in seventeenth-century Bengal.",
+    "options": [
+      "historical",
+      "historic",
+      "history",
+      "historied"
+    ],
+    "ans": 0,
+    "exp": "Rule: ইতিহাসভিত্তিক উপন্যাস/সাহিত্য বা অতীত-সম্পর্কিত বিষয় বোঝাতে 'historical' ('historical fiction, historical evidence') ব্যবহৃত হয়; 'historic' কেবল ঐতিহাসিকভাবে গুরুত্বপূর্ণ ঘটনার ক্ষেত্রে বসে।"
+  },
+  {
+    "id": "en12_022",
+    "q": "The principal praised the _____ student for finishing every assignment ahead of time.",
+    "options": [
+      "industry",
+      "industrious",
+      "industrial",
+      "industrialized"
+    ],
+    "ans": 1,
+    "exp": "Confusing Adjectives: 'industrious' = পরিশ্রমী (hardworking); বিপরীতে 'industrial' = শিল্প-কারখানা সংক্রান্ত ('industrial zone, industrial pollution')। ছাত্রের গুণ বোঝাতে 'industrious' সঠিক।"
+  },
+  {
+    "id": "en12_023",
+    "q": "The laboratory strictly avoids using _____ glass containers near high-pressure valves.",
+    "options": [
+      "broken",
+      "braking",
+      "breakable",
+      "breaking"
+    ],
+    "ans": 2,
+    "exp": "Rule: '-able' প্রত্যয়যুক্ত Adjective সম্ভাবনা বা যোগ্যতা বোঝায় ('breakable' = সহজে ভেঙে যায় এমন / ভঙ্গুর)। 'broken' মানে ইতিমধ্যেই ভাঙা, আর 'braking' গাড়ির ব্রেক-সংক্রান্ত।"
+  },
+  {
+    "id": "en12_024",
+    "q": "In \"The wounded soldiers were airlifted at dawn,\" what grammatical role does 'The wounded' play?",
+    "options": [
+      "A singular past-tense verb",
+      "An adverbial phrase of manner",
+      "A compound preposition",
+      "A nominalized adjective acting as a plural noun"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'The + Adjective / Participle' ('the wounded, the elderly, the unemployed') যখন কোনো Noun ছাড়া একটি সমগ্র গোষ্ঠীকে নির্দেশ করে, তখন তাকে Nominalized Adjective বলে এবং এটি Plural Verb ('were') নেয়।"
+  },
+  {
+    "id": "en12_025",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "We heard a loud thunderclap during the sudden squall.",
+      "We heard a louding thunderclap during the sudden squall.",
+      "We heard a aloud thunderclap during the sudden squall.",
+      "We heard a loudly thunderclap during the sudden squall."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'loud' Noun ('thunderclap')-কে modify করায় Adjective হিসেবে বসবে। 'loudly' ও 'aloud' হলো Adverb — এরা কখনো Noun-এর আগে Attributive Adjective হিসেবে বসতে পারে না।"
+  },
+  {
+    "id": "en12_026",
+    "q": "In \"The meeting lasted a full three hours,\" why is the adjective 'full' placed before 'three'?",
+    "options": [
+      "Because 'three' is an adverb here",
+      "To emphasize the complete duration of the numeral phrase",
+      "Because numbers always follow descriptive adjectives",
+      "Because 'full' is a determiner"
+    ],
+    "ans": 1,
+    "exp": "Rule: পরিমাপ বা সংখ্যার পূর্ণতা জোর দিয়ে বোঝাতে 'a full three hours / a good fifty miles / another two weeks' কাঠামোতে Adjective সংখ্যার আগে বসে। 'a three full hours' অস্বাভাবিক।"
+  },
+  {
+    "id": "en12_027",
+    "q": "She bought a _____ vase at the craft fair.",
+    "options": [
+      "Chinese blue lovely small antique porcelain",
+      "antique blue lovely small Chinese porcelain",
+      "lovely small antique blue Chinese porcelain",
+      "small lovely blue antique porcelain Chinese"
+    ],
+    "ans": 2,
+    "exp": "Rule (OSASCOMP Order): Opinion ('lovely') → Size ('small') → Age ('antique') → Shape → Color ('blue') → Origin ('Chinese') → Material ('porcelain') → Purpose + Noun। এই ক্রমটি প্রমিত ইংরেজিতে স্বাভাবিক।"
+  },
+  {
+    "id": "en12_028",
+    "q": "He wore a _____ jacket during the winter trek.",
+    "options": [
+      "woolen black thick warm",
+      "black warm woolen thick",
+      "thick woolen warm black",
+      "warm thick black woolen"
+    ],
+    "ans": 3,
+    "exp": "Rule (OSASCOMP): Opinion/Quality ('warm') → Size/Thickness ('thick') → Color ('black') → Material ('woolen') + Noun ('jacket')। Material ('woolen') সর্বদা Noun-এর সবচেয়ে কাছে থাকে।"
+  },
+  {
+    "id": "en12_029",
+    "q": "They restored an _____ dining table for the heritage hotel.",
+    "options": [
+      "enormous oval nineteenth-century Burmese teak",
+      "oval enormous Burmese nineteenth-century teak",
+      "Burmese teak enormous oval nineteenth-century",
+      "nineteenth-century enormous teak oval Burmese"
+    ],
+    "ans": 0,
+    "exp": "Rule (OSASCOMP): Size ('enormous') → Shape ('oval') → Age ('nineteenth-century') → Origin ('Burmese') → Material ('teak') → Purpose ('dining') + Noun ('table')। (আধুনিক ইংরেজিতে 'nineteenth-century oval'-ও স্বাভাবিক; এখানে প্রদত্ত অপশনগুলোর মধ্যে প্রথমটিই একমাত্র Origin→Material ক্রম রক্ষা করেছে।)"
+  },
+  {
+    "id": "en12_030",
+    "q": "The courier delivered three _____ boxes to the laboratory.",
+    "options": [
+      "storage heavy cardboard rectangular",
+      "heavy rectangular cardboard storage",
+      "rectangular storage heavy cardboard",
+      "cardboard heavy rectangular storage"
+    ],
+    "ans": 1,
+    "exp": "Rule (OSASCOMP): Determiner/Number ('three') → Weight/Opinion ('heavy') → Shape ('rectangular') → Material ('cardboard') → Purpose ('storage') + Noun ('boxes')। Purpose ('storage') Noun-এর ঠিক আগে বসে।"
+  },
+  {
+    "id": "en12_031",
+    "q": "A _____ kitten darted across the sunlit veranda.",
+    "options": [
+      "tiny playful Persian white",
+      "white playful tiny Persian",
+      "playful tiny white Persian",
+      "Persian white tiny playful"
+    ],
+    "ans": 2,
+    "exp": "Rule (OSASCOMP): Opinion ('playful') → Size ('tiny') → Color ('white') → Origin ('Persian') + Noun ('kitten')। Opinion সর্বদা Size-এর আগে এবং Origin Color-এর পরে বসে।"
+  },
+  {
+    "id": "en12_032",
+    "q": "_____ manuscripts survived the coastal cyclone.",
+    "options": [
+      "Those all three first rare",
+      "Rare all those first three",
+      "First three all those rare",
+      "All those first three rare"
+    ],
+    "ans": 3,
+    "exp": "Rule (Determiner + Number Order): Predeterminer ('All') → Central Determiner ('those') → Ordinal Number ('first') → Cardinal Number ('three') → Descriptive Adjective ('rare') + Noun। ('first three' সঠিক, 'three first' ভুল!)"
+  },
+  {
+    "id": "en12_033",
+    "q": "Which phrase follows the correct order of ordinal and cardinal numerals?",
+    "options": [
+      "The last two chapters of the textbook",
+      "Last the two chapters of the textbook",
+      "Two the last chapters of the textbook",
+      "The two last chapters of the textbook"
+    ],
+    "ans": 0,
+    "exp": "Rule: Ordinal/Sequence শব্দ ('first, second, next, last') সর্বদা Cardinal সংখ্যার ('two, three, ten') আগে বসে ('the first five pages', 'the last two chapters', 'the next three days')।"
+  },
+  {
+    "id": "en12_034",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "He drove a sleek, Italian sports car.",
+      "She gave a clear, concise presentation to the investors.",
+      "They live in a charming, brick cottage.",
+      "She gave a clear, wooden presentation box."
+    ],
+    "ans": 1,
+    "exp": "Rule (Coordinate vs Cumulative Adjectives): দুটি Adjective-এর মাঝে 'and' বসালে ও ক্রম উল্টালে অর্থ স্বাভাবিক থাকলে ('clear and concise') কমা বসে। কিন্তু Cumulative Adjectives ('Italian sports', 'charming brick', 'clear wooden')-এর মাঝে কখনো কমা বসে না!"
+  },
+  {
+    "id": "en12_035",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "It was a cold, dreary, windy November evening.",
+      "The panel sought an honest, decisive leader.",
+      "He bought an expensive vintage German camera.",
+      "She delivered a witty, memorable keynote address."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'expensive' (Opinion), 'vintage' (Age), 'German' (Origin) ভিন্ন ভিন্ন শ্রেণির Cumulative Adjectives — এদের মাঝে 'and' বসালে অস্বাভাবিক শোনায়, তাই কমা বসবে না। বাকি তিনটি বাক্যে সমগোত্রীয় Coordinate Adjectives থাকায় কমা সঠিক।"
+  },
+  {
+    "id": "en12_036",
+    "q": "She carried a _____ handbag to the reception.",
+    "options": [
+      "crimson stylish leather medium-sized",
+      "medium-sized stylish leather crimson",
+      "leather crimson stylish medium-sized",
+      "stylish medium-sized crimson leather"
+    ],
+    "ans": 3,
+    "exp": "Rule (OSASCOMP): Opinion ('stylish') → Size ('medium-sized') → Color ('crimson') → Material ('leather') + Noun ('handbag')। Material সবসময় রঙের পরে ও Noun-এর আগে বসে।"
+  },
+  {
+    "id": "en12_037",
+    "q": "He found an _____ coin beneath the floorboards.",
+    "options": [
+      "unusual octagonal silver Mughal",
+      "octagonal unusual Mughal silver",
+      "silver Mughal octagonal unusual",
+      "Mughal silver unusual octagonal"
+    ],
+    "ans": 0,
+    "exp": "Rule (OSASCOMP): Opinion ('unusual') → Shape ('octagonal') → Color ('silver' এখানে রূপালী রঙ হিসেবে) → Origin ('Mughal') + Noun। বাকি অপশনগুলোতে Opinion/Shape ক্রম ভঙ্গ হয়েছে।"
+  },
+  {
+    "id": "en12_038",
+    "q": "Which phrase follows the exact standard OSASCOMP order?",
+    "options": [
+      "An Italian authentic marble statue",
+      "An authentic Italian marble statue",
+      "An authentic marble Italian statue",
+      "A marble authentic Italian statue"
+    ],
+    "ans": 1,
+    "exp": "Rule: OSASCOMP ক্রমে Origin ('Italian') সর্বদা Material ('marble')-এর আগে বসে: Opinion ('authentic') → Origin ('Italian') → Material ('marble') + Noun ('statue')।"
+  },
+  {
+    "id": "en12_039",
+    "q": "They admired the _____ dome of the old observatory.",
+    "options": [
+      "vast magnificent ancient circular",
+      "magnificent vast circular ancient",
+      "magnificent vast ancient circular",
+      "circular ancient magnificent vast"
+    ],
+    "ans": 2,
+    "exp": "Rule (OSASCOMP): Opinion ('magnificent') → Size ('vast') → Age ('ancient') → Shape ('circular') + Noun ('dome')। প্রমিত OSASCOMP ক্রমে Age ('ancient') সর্বদা Shape ('circular')-এর আগে বসে।"
+  },
+  {
+    "id": "en12_040",
+    "q": "My grandfather owns a _____ clock that still chimes hourly.",
+    "options": [
+      "old valuable brass round wall",
+      "round old valuable wall brass",
+      "brass wall valuable old round",
+      "valuable old round brass wall"
+    ],
+    "ans": 3,
+    "exp": "Rule (OSASCOMP): Opinion ('valuable') → Age ('old') → Shape ('round') → Material ('brass') → Purpose/Qualifier ('wall') + Noun ('clock')। 'wall' এখানে Noun Adjunct (Qualifier) হিসেবে একদম শেষে বসেছে।"
+  },
+  {
+    "id": "en12_041",
+    "q": "Choose the right order when 'both' combines with a possessive and adjectives.",
+    "options": [
+      "Both my elder sisters",
+      "My elder both sisters",
+      "Elder both my sisters",
+      "My both elder sisters"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'All, both, half' হলো Predeterminer — এরা Possessive ('my, her') বা Article ('the')-এর আগে বসে ('Both my elder sisters', 'All the new interns')। 'My both sisters' বহুল প্রচলিত ভুল।"
+  },
+  {
+    "id": "en12_042",
+    "q": "The auditorium is _____ to accommodate six hundred delegates.",
+    "options": [
+      "spaciously enough",
+      "spacious enough",
+      "enough spacious",
+      "too enough spacious"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Enough' Position): 'enough' যখন Adverb হিসেবে Adjective বা Adverb-কে modify করে, তখন সর্বদা তাদের পরে বসে ('spacious enough', 'fast enough')। বিপরীতে Noun-এর আগে বসে ('enough chairs')।"
+  },
+  {
+    "id": "en12_043",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "We have technicians enough skilled, and they are experienced enough.",
+      "We have skilled enough technicians, and they are enough experienced.",
+      "We have enough skilled technicians, and they are experienced enough.",
+      "We have enough skilled technicians, and they are enough experienced."
+    ],
+    "ans": 2,
+    "exp": "Rule: Noun Phrase ('skilled technicians')-এর আগে Determiner 'enough' বসে ('enough skilled technicians'); কিন্তু Predicative Adjective ('experienced')-এর পরে Adverb 'enough' বসে ('experienced enough')।"
+  },
+  {
+    "id": "en12_044",
+    "q": "The mountain path was _____.",
+    "options": [
+      "steep, treacherous",
+      "treacherous steep",
+      "and steep treacherous",
+      "steep and treacherous"
+    ],
+    "ans": 3,
+    "exp": "Rule: Linking Verb ('was')-এর পর দুটি Predicative Adjective বসলে তাদের মাঝে কেবল কমা নয়, Conjunction 'and' ('steep and treacherous') বসাতে হয়। তিনটি হলে 'narrow, steep, and treacherous' হয়।"
+  },
+  {
+    "id": "en12_045",
+    "q": "Choose the correct comparative form of 'far' when referring to ADDITIONAL information or progress.",
+    "options": [
+      "further",
+      "more far",
+      "farther",
+      "farthest"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Farther' vs 'Further'): 'farther' মূলত ভৌত/ভৌগোলিক দূরত্ব ('farther down the road') বোঝায়; কিন্তু 'অতিরিক্ত / আরও' (additional: 'further details, without further delay') বোঝাতে সর্বদা 'further' বসে। (আধুনিক ইংরেজিতে 'further' দূরত্ব অর্থেও চলে।)"
+  },
+  {
+    "id": "en12_046",
+    "q": "Select the right comparative of 'old' when comparing two siblings within the same family without 'than'.",
+    "options": [
+      "more old",
+      "elder",
+      "older than",
+      "eldest"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Elder' vs 'Older'): পরিবারের সদস্যদের বয়সের তুলনায় 'elder / eldest' ব্যবহৃত হয় ('my elder brother'), কিন্তু 'elder'-এর পরে কখনোই 'than' বসে না! 'than' থাকলে অবশ্যই 'older than' বসাতে হয় ('He is older than his brother')।"
+  },
+  {
+    "id": "en12_047",
+    "q": "My sister is three years _____ than I am.",
+    "options": [
+      "elder",
+      "eldest",
+      "older",
+      "more old"
+    ],
+    "ans": 2,
+    "exp": "Rule: বাক্যে 'than' উপস্থিত থাকায় 'elder' ব্যবহার করা যাবে না ('elder than' মারাত্মক ভুল); তাই 'older than' একমাত্র সঠিক উত্তর। আর 'more old' Double/Incorrect comparative।"
+  },
+  {
+    "id": "en12_048",
+    "q": "Between tea and coffee, I prefer the _____ in the morning.",
+    "options": [
+      "latest",
+      "later",
+      "last",
+      "latter"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'later / latest' সময় নির্দেশ করে ('came later', 'latest news'); আর 'latter / last' ক্রম বা অবস্থান নির্দেশ করে — দুটির মধ্যে দ্বিতীয়টিকে বোঝাতে 'the latter' (প্রথমটি 'the former') বসে।"
+  },
+  {
+    "id": "en12_049",
+    "q": "Have you read the _____ edition of the maritime safety handbook?",
+    "options": [
+      "latest",
+      "later",
+      "last",
+      "latter"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Latest' vs 'Last'): 'latest' = সবচেয়ে সাম্প্রতিক/নতুনতম (ভবিষ্যতে আরও সংস্করণ আসতে পারে); আর 'last' = একেবারে চূড়ান্ত/শেষ (এরপর আর নেই) অথবা বিগত ('last week')। নতুনতম সংস্করণ বোঝাতে 'latest' সঠিক।"
+  },
+  {
+    "id": "en12_050",
+    "q": "This fiber-optic cable is vastly superior _____ copper wire.",
+    "options": [
+      "from",
+      "to",
+      "than",
+      "over"
+    ],
+    "ans": 1,
+    "exp": "Rule (Latin Comparatives): '-ior' দিয়ে শেষ হওয়া ল্যাটিন তুলনামূলক Adjective ('superior, inferior, senior, junior, prior, anterior, posterior, ulterior') এবং 'prefer / preferable'-এর পর কখনোই 'than' বসে না — সর্বদা 'to' বসে!"
+  },
+  {
+    "id": "en12_051",
+    "q": "Identify the grammatical error in: \"Her current proposal is more preferable than the previous draft.\"",
+    "options": [
+      "'previous' cannot modify 'draft'",
+      "Only 'than' is wrong; 'more preferable to' is right",
+      "Both 'more' and 'than' are wrong; it should be 'preferable to'",
+      "'proposal' should be plural"
+    ],
+    "ans": 2,
+    "exp": "Exam Classic Double Trap! 'preferable' নিজেই Comparative অর্থ বহন করে, তাই এর আগে 'more' বসানো Double Comparative ভুল, এবং এর পরে 'than' নয় বরং 'to' বসে ('preferable to')!"
+  },
+  {
+    "id": "en12_052",
+    "q": "Which sentence avoids the 'double comparative / double superlative' error?",
+    "options": [
+      "That was the most unkindest remark of the evening.",
+      "She is more wiser than her peers.",
+      "This route is more shorter than the riverside road.",
+      "This route is much shorter than the riverside road."
+    ],
+    "ans": 3,
+    "exp": "Rule: এক সিলেবলের Adjective-এ '-er/-est' যুক্ত থাকলে তার আগে আবার 'more/most' বসানো (Double Comparative/Superlative) সম্পূর্ণ অশুদ্ধ। তবে জোর বাড়াতে 'much / far / a lot + comparative' ('much shorter') সম্পূর্ণ প্রমিত।"
+  },
+  {
+    "id": "en12_053",
+    "q": "Of the two architectural models, the eastern pavilion is _____.",
+    "options": [
+      "the more practical",
+      "the most practical",
+      "most practical",
+      "more practical than"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Of the two'): ঠিক দুটি ব্যক্তি বা বস্তুর ('Of the two...') মধ্যে তুলনা হলে Superlative ('the most') নয় বরং 'the + Comparative' ('the taller', 'the more practical') বসে!"
+  },
+  {
+    "id": "en12_054",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "He is cleverest than diligent.",
+      "He is more clever than diligent.",
+      "He is cleverer than diligent.",
+      "He is as cleverer as diligent."
+    ],
+    "ans": 1,
+    "exp": "High-Level Exam Rule! যখন দুটি আলাদা ব্যক্তির নয় বরং একই ব্যক্তির দুটি গুণের ('clever' এবং 'diligent') তুলনা করা হয়, তখন এক-সিলেবল বা '-er' নেয় এমন Adjective-এর আগেও '-er' বাদ দিয়ে 'more + Positive' বসে ('He is more brave than wise', 'more clever than diligent')!"
+  },
+  {
+    "id": "en12_055",
+    "q": "The village road is _____ than it is wide.",
+    "options": [
+      "most long",
+      "longest",
+      "more long",
+      "longer"
+    ],
+    "ans": 2,
+    "exp": "Rule: একই রাস্তার দুটি ভিন্ন গুণ (দৈর্ঘ্য ও প্রস্থ) তুলনা করা হচ্ছে; প্রমিত পরীক্ষামূলক ব্যাকরণে একই সত্তার দুটি গুণের তুলনায় 'more + Positive' ('more long than wide') ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en12_056",
+    "q": "The _____ you climb up the ridge, the _____ the mountain air becomes.",
+    "options": [
+      "highest, thinnest",
+      "high, thin",
+      "more high, more thin",
+      "higher, thinner"
+    ],
+    "ans": 3,
+    "exp": "Rule (Double Comparative / Proportional Comparison): 'The + Comparative ..., the + Comparative ...' কাঠামো দিয়ে সমানুপাতিক বৃদ্ধি বা হ্রাস বোঝায় ('The higher ..., the thinner ...')।"
+  },
+  {
+    "id": "en12_057",
+    "q": "During the dry spell, the riverbed grew _____.",
+    "options": [
+      "narrower and narrower",
+      "narrow and narrow",
+      "more narrow and narrower",
+      "narrowest and narrowest"
+    ],
+    "ans": 0,
+    "exp": "Rule (Gradual Change): কোনো অবস্থার ক্রমাগত বৃদ্ধি বা হ্রাস বোঝাতে 'Comparative + and + Comparative' ('narrower and narrower', 'darker and darker') বসে; Positive বা Superlative পুনরাবৃত্তি ভুল।"
+  },
+  {
+    "id": "en12_058",
+    "q": "Because of global supply delays, raw timber is becoming _____.",
+    "options": [
+      "most and most expensive",
+      "more and more expensive",
+      "expensive and more expensive",
+      "expensiver and expensiver"
+    ],
+    "ans": 1,
+    "exp": "Rule: বহু-সিলেবলের Adjective ('expensive')-এর ক্রমাগত বৃদ্ধি বোঝাতে 'more and more + Positive Adjective' ('more and more expensive') বসে। 'expensiver' কোনো প্রমিত শব্দ নয়।"
+  },
+  {
+    "id": "en12_059",
+    "q": "Which group contains 'absolute (non-gradable) adjectives' that traditionally do NOT take 'more' or 'most'?",
+    "options": [
+      "Generous, cautious, agile, bright",
+      "Heavy, dark, simple, quiet",
+      "Unique, unanimous, supreme, eternal",
+      "Clever, narrow, gentle, polite"
+    ],
+    "ans": 2,
+    "exp": "Rule (Non-Gradable / Absolute Adjectives): 'unique, perfect, unanimous, eternal, supreme, ideal, dead, infinite, complete, universal'—এগুলো চূড়ান্ত অবস্থা বোঝায়; তাই প্রথাগত ও পরীক্ষার ইংরেজিতে 'more unique / most perfect' ভুল (যদিও 'nearly unique / almost perfect' শুদ্ধ)।"
+  },
+  {
+    "id": "en12_060",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Their vote was more unanimous than last year.",
+      "Her handloom pattern is the most unique in Dhaka.",
+      "This circle is rounder than the other perfect circle.",
+      "Her handloom pattern is truly unique."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'unique' (= অদ্বিতীয়) বা 'unanimous' (= সর্বসম্মত)-এর আগে 'more/most' বসানো প্রমিত পরীক্ষায় ভুল। জোর দিতে চাইলে 'truly unique', 'completely unanimous', বা 'almost perfect' ব্যবহার করতে হয়।"
+  },
+  {
+    "id": "en12_061",
+    "q": "Today's humidity is _____ higher than yesterday's.",
+    "options": [
+      "much",
+      "so",
+      "very",
+      "too much"
+    ],
+    "ans": 0,
+    "exp": "Rule (Modifying Comparatives): Comparative Degree ('higher, better, more useful')-এর আগে জোর দিতে 'very' বসে না! বসে 'much, far, a lot, even, slightly, considerably' ('much higher', 'far better')। ('very' বসে Positive Degree-র আগে: 'very high')।"
+  },
+  {
+    "id": "en12_062",
+    "q": "This coastal observatory is _____ the oldest in Bengal.",
+    "options": [
+      "too",
+      "by far",
+      "very",
+      "enough"
+    ],
+    "ans": 1,
+    "exp": "Rule (Modifying Superlatives): Superlative Degree ('the oldest')-এর আগে জোর দিতে 'by far / easily / much' বসে ('by far the oldest', 'much the best')। 'very' কেবল 'the very best' কাঠামোতে 'the'-এর পরে বসে।"
+  },
+  {
+    "id": "en12_063",
+    "q": "He bought _____ finest silk fabric in the entire bazaar.",
+    "options": [
+      "very the",
+      "much the more",
+      "the very",
+      "a most of"
+    ],
+    "ans": 2,
+    "exp": "Rule: Superlative-এর ওপর জোর দিতে 'the + very + Superlative' ('the very best', 'the very finest') অথবা 'much + the + Superlative' ('much the finest') বসে; 'very the' ক্রমটি ভুল।"
+  },
+  {
+    "id": "en12_064",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The Padma is wider than any river in this region.",
+      "The Padma is wider than any other rivers in this region.",
+      "The Padma is widest than any other river in this region.",
+      "The Padma is wider than any other river in this region."
+    ],
+    "ans": 3,
+    "exp": "Golden Exam Rule! একই শ্রেণির ('river') ভেতর তুলনা করলে Comparative-এ অবশ্যই 'other' বসাতে হয় ('wider than any other river'), নইলে পদ্মা নিজেকেই ছাড়িয়ে গেছে এমন যৌক্তিক ভুল হয়! আর 'any other'-এর পর Singular Noun ('river') এবং 'all other'-এর পর Plural Noun ('all other rivers') বসে।"
+  },
+  {
+    "id": "en12_065",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Mount Everest is higher than any mountain in Europe.",
+      "Mount Everest is higher than all other European mountain.",
+      "Mount Everest is higher than any other mountain in Europe.",
+      "Mount Everest is highest than any mountain in Europe."
+    ],
+    "ans": 0,
+    "exp": "Crucial Exception! মাউন্ট এভারেস্ট এশিয়ায় অবস্থিত, ইউরোপে নয়! ভিন্ন শ্রেণি বা ভিন্ন অঞ্চলের সাথে তুলনা করলে 'other' বসে না ('higher than any mountain in Europe')। 'other' বসালে ভুলভাবে এভারেস্টকে ইউরোপের পর্বত বোঝানো হতো!"
+  },
+  {
+    "id": "en12_066",
+    "q": "Platinum is rarer than _____ other metals used in jewelry.",
+    "options": [
+      "every",
+      "most",
+      "any",
+      "single"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'metals' Plural Noun; তাই 'any other' (যা Singular নেয়) বসবে না, বরং 'most other + Plural Noun' ('most other metals') বা 'all other + Plural Noun' বসবে।"
+  },
+  {
+    "id": "en12_067",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Nazrul is as musical as every other poet in Bengal.",
+      "Nazrul is more musical than most other poets in Bengal.",
+      "Nazrul is more musical than any other poet in Bengal.",
+      "Nazrul is one of the most musical poets in Bengal."
+    ],
+    "ans": 2,
+    "exp": "Rule (Degree Transformation): 'No other + Singular Noun + as ... as' (একক শ্রেষ্ঠত্ব) ↔ Comparative: '... more/er than any other + Singular Noun' ↔ Superlative: '... the + Superlative + Singular Noun'। ('Very few' থাকলে 'one of the' এবং 'most other' হয়।)"
+  },
+  {
+    "id": "en12_068",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Dhaka is less densely populated than most cities in South Asia.",
+      "Dhaka is more densely populated than any other city in South Asia.",
+      "Dhaka is the most densely populated city in South Asia.",
+      "Dhaka is more densely populated than most other cities in South Asia."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Very few + Plural Noun + as ... as' (শীর্ষ কয়েকটির একটি) ↔ Comparative: '... than most other + Plural Noun' ↔ Superlative: '... one of the + Superlative + Plural Noun'।"
+  },
+  {
+    "id": "en12_069",
+    "q": "She is one of the _____ marine biologists in the country.",
+    "options": [
+      "most respected",
+      "respected",
+      "more respected",
+      "very respected"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'one of the + Superlative Degree + Plural Noun' ('one of the most respected marine biologists')। এখানে 'more respected' বা Positive 'respected' বসালে কাঠামোগত ভুল হবে।"
+  },
+  {
+    "id": "en12_070",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The climate of Sylhet is more wet than Rajshahi's weather is wetter.",
+      "The climate of Sylhet is wetter than that of Rajshahi.",
+      "The climate of Sylhet is wetter than Rajshahi.",
+      "The climate of Sylhet is wetter than those of Rajshahi."
+    ],
+    "ans": 1,
+    "exp": "Rule (Faulty Comparison): সিলেটের জলবায়ুর ('The climate' — Singular) তুলনা রাজশাহী শহরের সাথে নয়, রাজশাহীর জলবায়ুর ('that of Rajshahi') সাথে হতে হবে। Plural হলে 'those of' বসত।"
+  },
+  {
+    "id": "en12_071",
+    "q": "The street murals of Dhaka are more colorful than _____ of many neighboring capitals.",
+    "options": [
+      "them",
+      "that",
+      "those",
+      "it"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'The street murals' Plural হওয়ায় তুলনার দ্বিতীয় অংশে পুনরাবৃত্তি এড়াতে Demonstrative Pronoun 'those of' বসবে ('that of' কেবল Singular-এর জন্য এবং 'them of' অশুদ্ধ)।"
+  },
+  {
+    "id": "en12_072",
+    "q": "This winter is not _____ cold _____ last January.",
+    "options": [
+      "so, than",
+      "more, as",
+      "as, than",
+      "so, as"
+    ],
+    "ans": 3,
+    "exp": "Old vs Modern Note: Affirmative বাক্যে কেবল 'as + adj + as' বসে ('as cold as')। Negative বাক্যে প্রথাগত পরীক্ষায় 'not so ... as' এবং আধুনিক ইংরেজিতে 'not as ... as'—উভয়ই শুদ্ধ! এখানে 'so, as' একমাত্র সঠিক জোড়া।"
+  },
+  {
+    "id": "en12_073",
+    "q": "The new turbine generates _____ as much electricity as the old model.",
+    "options": [
+      "three times",
+      "thrice more than",
+      "three times more",
+      "three time"
+    ],
+    "ans": 0,
+    "exp": "Rule (Multiple Numbers): 'twice / half / three times + as + Adjective/Adverb + as' ('three times as much electricity as') হলো সর্বাধিক প্রমিত গঠন। ('three times more ... as' মিশ্র ভুল; আর প্রমিত লিখিত ইংরেজিতে 'three times as large as' > 'three times larger than'।)"
+  },
+  {
+    "id": "en12_074",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "This library holds twice more volumes than our old branch.",
+      "This library holds twice as many volumes as our old branch.",
+      "This library holds twice as much volumes as our old branch.",
+      "This library holds two times many volumes as our old branch."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'twice + as + many (countable plural: 'volumes') + as'। 'twice more than' অপ্রমিত এবং 'much' Uncountable-এ বসে বলে ভুল। সঠিক তুলনামূলক রূপ: 'twice as many volumes as'।"
+  },
+  {
+    "id": "en12_075",
+    "q": "The less noise there is in the reading room, the _____ we can concentrate.",
+    "options": [
+      "best",
+      "more good",
+      "better",
+      "well"
+    ],
+    "ans": 2,
+    "exp": "Rule: Double Comparative-এ 'good / well'-এর Comparative রূপ 'better' বসে ('The less ..., the better ...')। 'more good' ভুল এবং 'best' Superlative হওয়ায় এখানে বসবে না।"
+  },
+  {
+    "id": "en12_076",
+    "q": "Which sentence uses 'fewer' vs 'less' correctly in standard formal English?",
+    "options": [
+      "There are lesser commuters on the ferry today.",
+      "There are less commuters on the ferry today, so there is fewer congestion.",
+      "There is fewer noise in the courtyard now.",
+      "There are fewer commuters on the ferry today, so there is less congestion."
+    ],
+    "ans": 3,
+    "exp": "Rule: Countable Plural Noun ('commuters') = 'fewer'; Uncountable Noun ('congestion, noise, water') = 'less'। (Modern Note: দূরত্ব, সময় ও অর্থের একক পরিমাণে 'less than ten miles / less than 500 taka' প্রমিত!)"
+  },
+  {
+    "id": "en12_077",
+    "q": "The express train covered the route in _____ three hours.",
+    "options": [
+      "less than",
+      "lesser than",
+      "few than",
+      "fewer than"
+    ],
+    "ans": 0,
+    "exp": "Rule (Measurement Exception): 'three hours' বহুবচন মনে হলেও এটি সময়ের একটি একক ব্যাপ্তি (single period); তাই দূরত্ব, সময়, ওজন ও টাকার পরিমাণে 'fewer than' নয় বরং 'less than' বসে ('less than three hours', 'less than ten kilos')।"
+  },
+  {
+    "id": "en12_078",
+    "q": "Between two difficult choices, the council chose the _____ evil.",
+    "options": [
+      "least of two",
+      "lesser",
+      "fewer",
+      "less"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'lesser' একটি Attributive Adjective যা পরিমাণ নয় বরং 'গুরুত্ব বা মাত্রায় অপেক্ষাকৃত কম' বোঝায় এবং এর পর 'than' বসে না ('the lesser evil', 'to a lesser extent', 'lesser-known poets')।"
+  },
+  {
+    "id": "en12_079",
+    "q": "Choose the correct comparative of two-syllable adjectives ending in '-y' and '-ow' like 'healthy' and 'narrow'.",
+    "options": [
+      "healthiest and narrowest",
+      "healthyier and narrowier",
+      "healthier and narrower",
+      "more healthy only and more narrow only"
+    ],
+    "ans": 2,
+    "exp": "Rule: '-y' যুক্ত দুই সিলেবলের Adjective-এ '-y' বদলে '-ier/-iest' হয় ('healthier')। আর '-ow, -le, -er' যুক্ত দুই সিলেবলের শব্দে ('narrow, simple, clever, gentle') সাধারণত '-er/-est' ('narrower') অথবা আধুনিক ইংরেজিতে 'more narrow'-ও গৃহীত।"
+  },
+  {
+    "id": "en12_080",
+    "q": "Which two-syllable adjective ALWAYS uses 'more / most' rather than '-er / -est'?",
+    "options": [
+      "Simple",
+      "Quiet",
+      "Happy",
+      "Modern"
+    ],
+    "ans": 3,
+    "exp": "Rule: '-ful, -less, -ous, -ing, -ed, -ive, -ic' এবং 'modern, honest, famous, recent'-এর মতো দুই সিলেবলের Adjective কখনোই '-er/-est' নেয় না ('moderner' ভুল; সঠিক: 'more modern / most modern')।"
+  },
+  {
+    "id": "en12_081",
+    "q": "Her handwriting has grown _____ illegible since she injured her wrist.",
+    "options": [
+      "increasingly",
+      "more increase",
+      "increasedly",
+      "most increasing"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'illegible' Adjective-টিকে মাত্রাগতভাবে ক্রমবর্ধমান বোঝাতে Adverb 'increasingly' বসে ('increasingly illegible' = ক্রমশ অস্পষ্ট)। বাকি অপশনগুলো ব্যাকরণগতভাবে অশুদ্ধ।"
+  },
+  {
+    "id": "en12_082",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "This is tallest building in Chattogram.",
+      "The river is deepest right below the bend.",
+      "She is most cleverest student in class.",
+      "The river is the deepest right below than the bend."
+    ],
+    "ans": 1,
+    "exp": "Advanced Superlative Rule! যখন কোনো একটি বস্তুর নিজেরই ভিন্ন ভিন্ন অংশ বা সময়ের সাথে তুলনা করা হয় (অন্য বস্তুর সাথে নয়), তখন Predicative Superlative-এর আগে 'the' বাদ দেওয়া যায় ('The river is deepest here', 'She works best at dawn')।"
+  },
+  {
+    "id": "en12_083",
+    "q": "My _____ brother works in Geneva, while my _____ friend lives next door.",
+    "options": [
+      "oldest, elder",
+      "older than, elder",
+      "elder, oldest",
+      "eldest, elder"
+    ],
+    "ans": 2,
+    "exp": "Rule: রক্তের সম্পর্কের বড় ভাই = 'elder / eldest'; কিন্তু বন্ধুর ক্ষেত্রে (পরিবারের বাইরে) 'elder' বসে না — অবশ্যই 'older / oldest' ('my oldest friend') বসে!"
+  },
+  {
+    "id": "en12_084",
+    "q": "I have never heard a _____ argument in the parliamentary chamber.",
+    "options": [
+      "persuasiver",
+      "very persuasive than",
+      "most persuasive",
+      "more persuasive"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'never ... a + Comparative + Noun' ('never heard a more persuasive argument') সুপারলেটিভের মতো চূড়ান্ত জোর প্রকাশ করে। 'a most persuasive' হতে পারত যদি 'never' না থাকত ('It was a most persuasive argument' = 'extremely persuasive')।"
+  },
+  {
+    "id": "en12_085",
+    "q": "What does \"a most generous donation\" mean when 'a' rather than 'the' precedes 'most'?",
+    "options": [
+      "An extremely generous donation without comparing to others",
+      "The single largest donation ever recorded",
+      "A moderately small donation",
+      "It is grammatically incorrect"
+    ],
+    "ans": 0,
+    "exp": "Rule ('a most + Adjective'): 'the most' তুলনা (Superlative) বোঝায়; কিন্তু 'a most + Adjective' মানে 'extremely / very' ('a most generous donation' = অত্যন্ত উদার অনুদান)। এটি সম্পূর্ণ প্রমিত ও আনুষ্ঠানিক ব্যবহার।"
+  },
+  {
+    "id": "en12_086",
+    "q": "He is _____ taller than his father, by barely half an inch.",
+    "options": [
+      "most",
+      "slightly",
+      "muchly",
+      "very"
+    ],
+    "ans": 1,
+    "exp": "Rule: সামান্য পার্থক্য বোঝাতে Comparative-এর আগে 'slightly / a bit / marginally' বসে ('slightly taller')। 'very taller' মারাত্মক ভুল এবং 'muchly' অপ্রমিত।"
+  },
+  {
+    "id": "en12_087",
+    "q": "The committee reached a _____ verdict after five hours of debate.",
+    "options": [
+      "most unanimous",
+      "more unanimous",
+      "unanimous",
+      "unanimously"
+    ],
+    "ans": 2,
+    "exp": "Rule: Noun 'verdict'-কে modify করতে Adjective 'unanimous' বসবে; আর এটি Absolute Adjective হওয়ায় 'more/most unanimous' অপ্রমিত এবং 'unanimously' Adverb হওয়ায় Noun-এর আগে বসবে না।"
+  },
+  {
+    "id": "en12_088",
+    "q": "The medicine had an _____ effect on the patient's fever.",
+    "options": [
+      "immediacy",
+      "immediately",
+      "more immediately",
+      "immediate"
+    ],
+    "ans": 3,
+    "exp": "Rule: Article 'an' এবং Noun 'effect'-এর মাঝে Adjective ('immediate') বসবে; Adverb ('immediately') বা Noun ('immediacy') এখানে ব্যাকরণগতভাবে অশুদ্ধ।"
+  },
+  {
+    "id": "en12_089",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The ancient ruins are worthy of preservation, and they are well worth visiting.",
+      "The ancient ruins are worthy to visiting.",
+      "The ancient ruins are worth to be preserved.",
+      "The ancient ruins are worth of preservation, and they are worthy visiting."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'worthy of + Noun / V-ing' ('worthy of praise/preservation') অথবা 'worthy to + V1'; আর 'worth + Noun / V-ing' ('worth visiting', 'worth five hundred taka' — 'of' বসে না!)।"
+  },
+  {
+    "id": "en12_090",
+    "q": "Everyone admired the veteran poet's _____ wonder at nature.",
+    "options": [
+      "children's",
+      "childlike",
+      "childhood",
+      "childish"
+    ],
+    "ans": 1,
+    "exp": "Connotation Rule: 'childlike' = ইতিবাচক (শিশুসুলভ সারল্য ও বিস্ময়); আর 'childish' = নেতিবাচক (ছেলেমানুষি/অপরিপক্ব আচরণ)। এখানে প্রশংসা ('admired') বোঝানোয় 'childlike' সঠিক।"
+  },
+  {
+    "id": "en12_091",
+    "q": "Bringing thermal jackets for a December trip to Panchagarh was a _____ precaution.",
+    "options": [
+      "senseless",
+      "sensory",
+      "sensible",
+      "sensitive"
+    ],
+    "ans": 2,
+    "exp": "Confusing Adjectives: 'sensible' = বুদ্ধিমান/বাস্তবসম্মত ('a sensible decision, sensible precaution'); 'sensitive' = সংবেদনশীল/অভিমানী ('sensitive skin, sensitive topic'); 'sensory' = ইন্দ্রিয়গত।"
+  },
+  {
+    "id": "en12_092",
+    "q": "Her _____ remarks offended nobody yet addressed every flaw in the draft.",
+    "options": [
+      "tactical",
+      "tactless",
+      "tactile",
+      "tactful"
+    ],
+    "ans": 3,
+    "exp": "Confusing Adjectives: 'tactful' = কৌশলী ও শিষ্ট (অন্যকে আঘাত না দিয়ে কথা বলা); 'tactile' = স্পর্শ-সংক্রান্ত; 'tactical' = রণকৌশলগত; 'tactless' = অশিষ্ট।"
+  },
+  {
+    "id": "en12_093",
+    "q": "After decades of heavy pumping, the coastal aquifer is no longer _____.",
+    "options": [
+      "potable",
+      "probable",
+      "portable",
+      "palpable"
+    ],
+    "ans": 0,
+    "exp": "Confusing Adjectives: 'potable' = পানযোগ্য ('potable water'); 'portable' = সহজে বহনযোগ্য ('portable generator'); 'palpable' = স্পষ্টত অনুভবযোগ্য। ভূগর্ভস্থ পানির স্তর (aquifer) হওয়ায় 'potable' সঠিক।"
+  },
+  {
+    "id": "en12_094",
+    "q": "The twins are _____ in appearance, yet their temperaments are complete opposites.",
+    "options": [
+      "identically",
+      "identical",
+      "most identical",
+      "more identical"
+    ],
+    "ans": 1,
+    "exp": "Rule: Linking Verb 'are'-এর পর Predicative Adjective 'identical' বসবে; এটি Absolute Adjective হওয়ায় 'more/most identical' ভুল এবং 'identically' Adverb হওয়ায় এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en12_095",
+    "q": "The new ferry terminal is _____ convenient than the old riverside jetty.",
+    "options": [
+      "more far",
+      "very more",
+      "far more",
+      "muchly more"
+    ],
+    "ans": 2,
+    "exp": "Rule: বহুমাত্রিক Comparative ('more convenient')-এর ওপর জোর দিতে 'far more / much more / a lot more' বসে; 'very more' বা 'more far' কখনোই শুদ্ধ নয়।"
+  },
+  {
+    "id": "en12_096",
+    "q": "Your revised essay is _____ better organized than your initial outline.",
+    "options": [
+      "very",
+      "so",
+      "too much",
+      "considerably"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'better' (Comparative)-এর আগে 'considerably / significantly / much / far' বসে ('considerably better organized')। 'very better' বা 'so better' মারাত্মক ভুল!"
+  },
+  {
+    "id": "en12_097",
+    "q": "She is _____ as qualified as any candidate on the shortlist.",
+    "options": [
+      "every bit",
+      "much more",
+      "very much",
+      "far more"
+    ],
+    "ans": 0,
+    "exp": "Rule: Positive Degree ('as qualified as')-কে জোরালো করতে 'every bit as ... as / just as ... as / quite as ... as' বসে ('every bit as qualified as')। 'much more / far more' কেবল Comparative-এ বসে।"
+  },
+  {
+    "id": "en12_098",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The ferry was not less crowded on Tuesday as on Monday.",
+      "The ferry was no less crowded on Tuesday than on Monday.",
+      "The ferry was no least crowded on Tuesday than on Monday.",
+      "The ferry was none less crowded than Monday."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'no + Comparative + than' ('no less crowded than', 'no better than', 'no later than') একটি প্রমিত গঠন যা সমতা বা জোরালো সীমা নির্দেশ করে। 'less ... as' ভুল জোড়া।"
+  },
+  {
+    "id": "en12_099",
+    "q": "The revised textbook is _____ from the earlier edition in both tone and structure.",
+    "options": [
+      "differently",
+      "differ",
+      "different",
+      "more differently"
+    ],
+    "ans": 2,
+    "exp": "Rule: Linking Verb 'is'-এর পর Adjective 'different' (+ 'from' — UK/US উভয় প্রমিত; আমেরিকান ইংরেজিতে Clause-এর আগে 'different than'-ও চলে, আর ব্রিটিশ কথ্য ভাষায় 'different to') বসে।"
+  },
+  {
+    "id": "en12_100",
+    "q": "Which preposition after 'different' is universally accepted in BOTH British and American formal exams?",
+    "options": [
+      "into",
+      "against",
+      "with",
+      "from"
+    ],
+    "ans": 3,
+    "exp": "Modern UK vs US Rule: 'different from' ব্রিটিশ ও আমেরিকান—উভয় প্রমিত ইংরেজিতেই সর্বজনগ্রাহ্য ও সবচেয়ে নিরাপদ। ('different to' কেবল ব্রিটিশ অনানুষ্ঠানিক, আর 'different than' মূলত আমেরিকান।)"
+  },
+  {
+    "id": "en12_101",
+    "q": "Choose the accurate comparative of 'bad' and 'ill'.",
+    "options": [
+      "worse",
+      "badder",
+      "worser",
+      "more bad"
+    ],
+    "ans": 0,
+    "exp": "Rule (Irregular Adjectives): 'bad / evil / ill' → Comparative: 'worse' → Superlative: 'worst'। 'badder', 'more bad' বা 'worser' প্রমিত ইংরেজিতে সম্পূর্ণ অশুদ্ধ।"
+  },
+  {
+    "id": "en12_102",
+    "q": "She is the _____ of the three sisters, yet she manages the entire farm.",
+    "options": [
+      "younger",
+      "youngest",
+      "most young",
+      "more young"
+    ],
+    "ans": 1,
+    "exp": "Rule: তিন বা ততোধিক ('of the three sisters') ব্যক্তির মধ্যে তুলনা হলে অবশ্যই Superlative Degree ('the youngest') বসে। দুজন হলে 'the younger' বসত।"
+  },
+  {
+    "id": "en12_103",
+    "q": "The committee grew _____ as the contractor missed a third deadline.",
+    "options": [
+      "impatience",
+      "more impatiently",
+      "impatient",
+      "impatiently"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'grow' এখানে অবস্থার পরিবর্তন সূচক Linking Verb (= 'become'); তাই এর পর Adverb ('impatiently') নয় বরং Predicative Adjective ('impatient') বসে।"
+  },
+  {
+    "id": "en12_104",
+    "q": "The witness remained _____ despite hours of intense cross-examination.",
+    "options": [
+      "composedly",
+      "composing",
+      "composure",
+      "composed"
+    ],
+    "ans": 3,
+    "exp": "Rule: Linking Verb 'remained'-এর পর ব্যক্তি-Subject-এর মানসিক স্থিরতা বোঝাতে Participle Adjective 'composed' (= শান্ত/স্থির) বসে, Adverb 'composedly' বা Noun 'composure' নয়।"
+  },
+  {
+    "id": "en12_105",
+    "q": "The _____ hum of the power generator never stopped for forty-eight hours.",
+    "options": [
+      "continuous",
+      "continuing to",
+      "continuedly",
+      "continual"
+    ],
+    "ans": 0,
+    "exp": "Usage Distinction: 'continuous' = বিরতিহীন/একটানা ('never stopped for 48 hours'); আর 'continual' = বারবার বিরতি দিয়ে ঘটা ('continual interruptions')। এখানে একটানা শব্দ বোঝানোয় 'continuous' সঠিক।"
+  },
+  {
+    "id": "en12_106",
+    "q": "Our discussion was disrupted by _____ phone calls from telemarketers.",
+    "options": [
+      "unbrokenly",
+      "continual",
+      "continuum",
+      "continuous"
+    ],
+    "ans": 1,
+    "exp": "Rule: ফোনকল একটানা বিরতিহীন নয় বরং বারবার থেমে থেমে আসছে (repeatedly with breaks); তাই 'continual' ('continual phone calls / interruptions') সবচেয়ে নিখুঁত Adjective।"
+  },
+  {
+    "id": "en12_107",
+    "q": "A fair tribunal requires an utterly _____ arbitrator.",
+    "options": [
+      "uninteresting",
+      "disinteresting",
+      "disinterested",
+      "uninterested"
+    ],
+    "ans": 2,
+    "exp": "Classic Modern Exam Distinction! 'disinterested' = নিরপেক্ষ/স্বার্থহীন (impartial, unbiased — বিচারকের গুণ); আর 'uninterested' = আগ্রহহীন (bored/indifferent)। তাই বিচারকের জন্য 'disinterested' সঠিক।"
+  },
+  {
+    "id": "en12_108",
+    "q": "The toddler seemed completely _____ in the lengthy documentary.",
+    "options": [
+      "disinterested",
+      "disinterest",
+      "uninteresting",
+      "uninterested"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'আগ্রহহীন' (not showing interest) বোঝাতে 'uninterested' বসে ('uninterested in'); বিপরীতে 'disinterested' মানে 'নিরপেক্ষ' এবং 'uninteresting' মানে 'একঘেয়ে/বিরক্তিকর' (বস্তুর গুণ)।"
+  },
+  {
+    "id": "en12_109",
+    "q": "No one could deny that her solution was _____ than any alternative proposed.",
+    "options": [
+      "simpler",
+      "simplest",
+      "very simple",
+      "more simpler"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'than' থাকায় Comparative Degree বসবে এবং 'simple'-এর প্রমিত Comparative হলো 'simpler' (বা 'more simple', তবে 'more simpler' Double Comparative ভুল)।"
+  },
+  {
+    "id": "en12_110",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Professor Karim is more senior than his colleague.",
+      "Professor Karim is senior to his colleague by six years.",
+      "Professor Karim is senior than his colleague by six years.",
+      "Professor Karim is senior from his colleague by six years."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'senior to / junior to' ('than' বা 'from' নয় এবং আগে 'more' বসে না); বয়স বা পদের ব্যবধান বোঝাতে 'by + time' ('by six years') ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en12_111",
+    "q": "The coastal road becomes _____ hazardous after dusk during the rainy season.",
+    "options": [
+      "particular",
+      "particularity",
+      "particularly",
+      "more particular"
+    ],
+    "ans": 2,
+    "exp": "Rule: Adjective 'hazardous'-কে modify করতে Adverb 'particularly' (= বিশেষত) বসবে; 'particular' নিজে Adjective হওয়ায় আরেকটি Adjective-কে modify করতে পারে না।"
+  },
+  {
+    "id": "en12_112",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Of all the novels on the syllabus, this one is more thought-provoking.",
+      "Of all the novels on the syllabus, this one is a most thought-provoking.",
+      "Of all the other novels on the syllabus, this one is the most thought-provoking.",
+      "Of all the novels on the syllabus, this one is the most thought-provoking."
+    ],
+    "ans": 3,
+    "exp": "Rule (No 'other' with Superlative!): Comparative-এ 'other' লাগে ('than any other novel'), কিন্তু Superlative-এ কখনোই 'other' বসে না ('Of all the novels, this is the most...' — 'Of all the other novels' যৌক্তিকভাবে ভুল, কারণ এতে উপন্যাসটি তালিকা থেকে বাদ পড়ে যায়!)।"
+  }
+]

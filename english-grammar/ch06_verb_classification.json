@@ -1,0 +1,1382 @@
+[
+  {
+    "id": "en06_001",
+    "q": "In \"She went to Rajshahi to attend a symposium,\" which word is the finite verb?",
+    "options": [
+      "went",
+      "to attend",
+      "symposium",
+      "She"
+    ],
+    "ans": 0,
+    "exp": "Finite vs Non-Finite Verb: যে Verb Subject-এর Number, Person ও Tense অনুযায়ী রূপ পরিবর্তন করে, তা Finite Verb ('went' — Past Tense)। আর 'to attend' (Infinitive) Tense-নিরপেক্ষ হওয়ায় Non-finite Verb।"
+  },
+  {
+    "id": "en06_002",
+    "q": "In \"Exhausted from the trek, the climbers rested near the waterfall,\" the word 'Exhausted' is a —",
+    "options": [
+      "Linking verb",
+      "Non-finite verb",
+      "Modal auxiliary",
+      "Finite verb"
+    ],
+    "ans": 1,
+    "exp": "Non-Finite Verb (Past Participle): এখানে 'Exhausted' (ক্লান্ত হয়ে) Past Participle হিসেবে Subject-এর অবস্থা বর্ণনা করছে; Subject বা Tense বদলালেও এর রূপ বদলায় না (মূল Finite Verb হলো 'rested')।"
+  },
+  {
+    "id": "en06_003",
+    "q": "Which verb group consists solely of the three primary auxiliary verbs in English?",
+    "options": [
+      "Appear, seem, become",
+      "Can, may, must",
+      "Be, do, have",
+      "Shall, will, would"
+    ],
+    "ans": 2,
+    "exp": "Rule: Primary Auxiliary Verb ৩টি — 'be' (am/is/are/was/were), 'do' (do/does/did) এবং 'have' (have/has/had)। এরা Auxiliary এবং Main Verb—দুইভাবেই বসতে পারে।"
+  },
+  {
+    "id": "en06_004",
+    "q": "In \"He did his chores before dusk,\" the verb 'did' functions as a —",
+    "options": [
+      "Linking verb",
+      "Auxiliary verb",
+      "Modal verb",
+      "Principal verb"
+    ],
+    "ans": 3,
+    "exp": "Primary Verb as Principal Verb: 'be, do, have' যখন বাক্যে অন্য কোনো মূল Verb-কে সাহায্য না করে একাই পূর্ণ অর্থ প্রকাশ করে ('did his chores' = কাজ সম্পন্ন করল), তখন তা Principal/Main Verb।"
+  },
+  {
+    "id": "en06_005",
+    "q": "In \"She does admire classic Bengali cinema,\" why is 'does' placed before 'admire'?",
+    "options": [
+      "As an emphatic auxiliary verb",
+      "As a factitive verb",
+      "As a causative verb",
+      "As a linking verb"
+    ],
+    "ans": 0,
+    "exp": "Emphatic Auxiliary 'Do': Affirmative বাক্যে কোনো বক্তব্য বা কাজের ওপর বিশেষ জোর দিতে (বা সন্দেহ খণ্ডন করতে) Base Verb-এর আগে 'do / does / did' বসে ('She does admire...' = সে সত্যিই প্রশংসা করে)।"
+  },
+  {
+    "id": "en06_006",
+    "q": "Which term describes verbs like 'need', 'dare', and 'used to' that can act as either main verbs or auxiliaries?",
+    "options": [
+      "Ergative verbs",
+      "Semi-modal verbs",
+      "Factitive verbs",
+      "Cognate verbs"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Need, dare, used to, ought to'-কে Marginal বা Semi-Modal Verb বলা হয়; বিশেষত 'need' ও 'dare' Affirmative বাক্যে Main Verb এবং Negative/Interrogative-এ Modal Auxiliary হিসেবেও বসতে পারে।"
+  },
+  {
+    "id": "en06_007",
+    "q": "Which statement is TRUE about central modal auxiliaries such as 'can', 'must', and 'should'?",
+    "options": [
+      "They require 'do' to form questions",
+      "They have distinct '-ing' participle forms",
+      "They never take '-s' in the third-person singular",
+      "They always take 'to' before the following main verb"
+    ],
+    "ans": 2,
+    "exp": "Central Modal Properties: 'can, could, may, might, must, shall, should, will, would' — এরা ৩য় পুরুষ একবচনে '-s' নেয় না, সরাসরি Bare Infinitive নেয়, এবং এদের কোনো '-ing', '-ed' বা Infinitive রূপ নেই।"
+  },
+  {
+    "id": "en06_008",
+    "q": "In \"Wait here; I have to catch the early shuttle,\" the expression 'have to' is best classified as a —",
+    "options": [
+      "Copular verb",
+      "Intransitive verb",
+      "Causative verb",
+      "Semi-modal expressing external obligation"
+    ],
+    "ans": 3,
+    "exp": "'Have to' বাধ্যবাধকতা প্রকাশ করে এবং Modal-এর মতো অর্থ দিলেও 'do/does/did' দিয়ে প্রশ্ন ও নেতিবাচক হয়; আধুনিক ব্যাকরণে এটিকে Semi-modal / Periphrastic modal বলা হয়।"
+  },
+  {
+    "id": "en06_009",
+    "q": "Which verb in \"The committee has been reviewing the charter all morning\" acts as the operator (first auxiliary)?",
+    "options": [
+      "has",
+      "all",
+      "reviewing",
+      "been"
+    ],
+    "ans": 0,
+    "exp": "আধুনিক Cambridge/Oxford ব্যাকরণে Verb Phrase-এর প্রথম Auxiliary ('has'), যা প্রশ্ন ('Has the committee...?') ও নেতিবাচক ('has not') তৈরি করে, তাকে 'Operator' বলা হয়।"
+  },
+  {
+    "id": "en06_010",
+    "q": "In \"No matter what happens, I am going to resign,\" what does 'be going to' express?",
+    "options": [
+      "A past habit",
+      "A prior intention or planned future action",
+      "A copular state",
+      "A factual condition"
+    ],
+    "ans": 1,
+    "exp": "Periphrastic Future ('be going to'): আধুনিক ইংরেজিতে 'be going to + V1' দিয়ে আগে থেকে স্থির করা দৃঢ় সংকল্প/পরিকল্পনা ('I am going to resign') অথবা বর্তমান স্পষ্ট আলামতভিত্তিক ভবিষ্যৎ বোঝানো হয়।"
+  },
+  {
+    "id": "en06_011",
+    "q": "In \"You had better leave before the cyclone hits,\" what type of verb expression is 'had better'?",
+    "options": [
+      "A reflexive verb",
+      "A past perfect verb",
+      "A modal idiom giving strong advice",
+      "A factitive verb"
+    ],
+    "ans": 2,
+    "exp": "Modal Idiom ('had better'): 'had better + V1 (Bare Infinitive)' দেখতে Past Tense মনে হলেও এটি বর্তমান বা ভবিষ্যতের জোরালো উপদেশ বা সতর্কতা (strong advice/warning) প্রকাশ করে।"
+  },
+  {
+    "id": "en06_012",
+    "q": "In modern English grammar, which verb class can substitute for a whole predicate, as in \"She sings well, and so does he\"?",
+    "options": [
+      "Ergative verb",
+      "Cognate verb",
+      "Factitive verb",
+      "Pro-verb"
+    ],
+    "ans": 3,
+    "exp": "Pro-Verb ('do/does/did'): আগে উল্লিখিত পুরো Verb Phrase ('sings well') পুনরাবৃত্তি না করে তার পরিবর্তে 'do / does / did' বসলে ('and so does he') আধুনিক ব্যাকরণে একে 'Pro-verb' বলা হয়।"
+  },
+  {
+    "id": "en06_013",
+    "q": "Which sentence uses 'have' as a main (lexical) verb rather than an auxiliary?",
+    "options": [
+      "They have three rescue boats stationed on the island.",
+      "They had already evacuated the village.",
+      "They have completed the rescue drill.",
+      "Have they reached the shore yet?"
+    ],
+    "ans": 0,
+    "exp": "Main vs Auxiliary 'Have': প্রথম বাক্যে 'have' অন্য কোনো V3-কে সাহায্য করছে না, বরং মালিকানা/অবস্থান ('have three rescue boats') বোঝানোয় এটি Lexical/Main Verb (বাকিগুলোতে Perfect Auxiliary)।"
+  },
+  {
+    "id": "en06_014",
+    "q": "Identify the sentence where 'be' functions strictly as a main (copular) verb.",
+    "options": [
+      "A new highway is being constructed.",
+      "The verdict was unexpectedly lenient.",
+      "The jury was deliberating for six hours.",
+      "The guests are arriving shortly."
+    ],
+    "ans": 1,
+    "exp": "Copular/Main 'Be': 'The verdict was unexpectedly lenient'-এ 'was' ছাড়া অন্য কোনো Verb নেই; এটি Subject-কে Adjective-এর সাথে যুক্ত করায় Copular/Main Verb (বাকিগুলোতে Continuous/Passive Auxiliary)।"
+  },
+  {
+    "id": "en06_015",
+    "q": "In \"The glass shattered suddenly,\" the verb 'shattered' is —",
+    "options": [
+      "Transitive",
+      "Factitive",
+      "Intransitive",
+      "Ditransitive"
+    ],
+    "ans": 2,
+    "exp": "Intransitive Verb ('shattered'): এখানে 'shattered'-এর পর কোনো Direct Object নেই ('suddenly' হলো Adverb of Manner); ক্রিয়াটি নিজেই সম্পন্ন হওয়ায় এটি Intransitive Verb।"
+  },
+  {
+    "id": "en06_016",
+    "q": "In \"The goalkeeper stopped the penalty kick,\" the verb 'stopped' is —",
+    "options": [
+      "Copular",
+      "Intransitive",
+      "Reciprocal",
+      "Transitive"
+    ],
+    "ans": 3,
+    "exp": "Transitive Verb ('stopped'): এখানে 'stopped' ক্রিয়াটির ফল সরাসরি Direct Object 'the penalty kick'-এর ওপর গিয়ে পড়েছে ('কী থামাল? — পেনাল্টি কিক')। Object গ্রহণ করায় এটি Transitive Verb।"
+  },
+  {
+    "id": "en06_017",
+    "q": "Which verb is strictly intransitive and can NEVER take a direct object?",
+    "options": [
+      "Arrive",
+      "Reach",
+      "Enter",
+      "Discuss"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'arrive, happen, occur, appear, sleep, die, fall, remain, emerge' সর্বদা Intransitive — এদের পর সরাসরি Object বসে না ('arrived at the station', কিন্তু 'reached the station')।"
+  },
+  {
+    "id": "en06_018",
+    "q": "In \"She handed the courier a sealed parcel,\" the verb 'handed' is —",
+    "options": [
+      "Linking",
+      "Ditransitive",
+      "Intransitive",
+      "Cognate"
+    ],
+    "ans": 1,
+    "exp": "Rule: যে Verb দুটি Object গ্রহণ করে — Indirect Object ('the courier') ও Direct Object ('a sealed parcel') — তাকে Ditransitive Verb বলে (যেমন: give, send, teach, tell, offer, hand, lend)।"
+  },
+  {
+    "id": "en06_019",
+    "q": "In \"The villagers elected him chairman,\" the verb 'elected' is classified as a —",
+    "options": [
+      "Cognate verb",
+      "Copular verb",
+      "Factitive verb",
+      "Reflexive verb"
+    ],
+    "ans": 2,
+    "exp": "Rule: যে Transitive Verb একটি Object ('him') থাকার পরও পূর্ণ অর্থ প্রকাশের জন্য অতিরিক্ত Object Complement ('chairman') নেয়, তাকে Factitive Verb বলে (elect, select, name, appoint, call, make, consider)।"
+  },
+  {
+    "id": "en06_020",
+    "q": "Which sentence contains a 'cognate verb' with a cognate object?",
+    "options": [
+      "She read a thick biography.",
+      "She painted a blue landscape.",
+      "She mailed a heavy package.",
+      "She smiled a warm smile as we entered."
+    ],
+    "ans": 3,
+    "exp": "Rule: একই মূল শব্দ (root) থেকে উৎপন্ন Object গ্রহণ করলে তাকে Cognate Verb/Object বলে ('smile a smile', 'dream a dream', 'fight a good fight', 'live a peaceful life', 'die a heroic death')।"
+  },
+  {
+    "id": "en06_021",
+    "q": "In \"He fought a bitter fight for justice,\" the phrase 'a bitter fight' is a —",
+    "options": [
+      "Cognate object",
+      "Retained object",
+      "Indirect object",
+      "Adverbial objective"
+    ],
+    "ans": 0,
+    "exp": "Cognate Object: Intransitive Verb ('fought') যখন নিজেরই মূল শব্দ থেকে গঠিত সমজাতীয় Noun ('a bitter fight')-কে Object হিসেবে নেয়, তখন তাকে Cognate Object বলে ('dream a dream, live a life')।"
+  },
+  {
+    "id": "en06_022",
+    "q": "What is an 'ergative' (or labile) verb in modern English grammar?",
+    "options": [
+      "A verb that never has a past participle",
+      "A verb whose object in a transitive sentence can become the subject of an intransitive sentence",
+      "A verb formed only from adjectives",
+      "A verb that always requires 'self'"
+    ],
+    "ans": 1,
+    "exp": "Modern Grammar Concept: যে Verb Transitive ও Intransitive উভয়ভাবেই ব্যবহৃত হয় এবং Transitive-এর Object-ই Intransitive-এর Subject হয় ('He boiled the water' → 'The water boiled'; 'She opened the door' → 'The door opened'), তাকে Ergative Verb বলে।"
+  },
+  {
+    "id": "en06_023",
+    "q": "Which pair illustrates an 'ergative verb' in modern English?",
+    "options": [
+      "He saw the moon. / The moon shone.",
+      "She smiled warmly. / The smile faded.",
+      "They sank the raft. / The raft sank.",
+      "We arrived early. / The train stayed."
+    ],
+    "ans": 2,
+    "exp": "Ergative Verb Pair: যে Verb Transitive-এর Object-কে Intransitive-এর Subject বানাতে পারে ('They sank the raft' ↔ 'The raft sank'; 'boil, melt, break, open, increase'), তাকে Ergative Verb বলে।"
+  },
+  {
+    "id": "en06_024",
+    "q": "In \"The principal gave me a medal\" → \"I was given a medal,\" what is 'a medal' called in the passive sentence?",
+    "options": [
+      "Direct subject",
+      "Factitive complement",
+      "Cognate object",
+      "Retained object"
+    ],
+    "ans": 3,
+    "exp": "Retained Object: দুটি Object-যুক্ত Ditransitive Verb-কে Passive করলে একটি Object Subject হয়ে যায় ('I'), আর যে দ্বিতীয় Object-টি Verb-এর পর থেকেই যায় ('a medal'), তাকে Retained Object বলে।"
+  },
+  {
+    "id": "en06_025",
+    "q": "In \"They walked two miles along the riverbank,\" the phrase 'two miles' is grammatically known as an —",
+    "options": [
+      "Adverbial object",
+      "Direct object",
+      "Indirect object",
+      "Cognate object"
+    ],
+    "ans": 0,
+    "exp": "Rule: Intransitive Verb ('walked, waited, weighed, cost')-এর পর দূরত্ব, সময় বা মূল্য বোঝানো Noun Phrase ('two miles', 'three hours')-কে Adverbial Object/Objective বলে (এর Passive হয় না: 'Two miles were walked' ভুল)।"
+  },
+  {
+    "id": "en06_026",
+    "q": "Which verb is 'ambitransitive' (can be used transitively or intransitively with the same subject)?",
+    "options": [
+      "Reside",
+      "Read",
+      "Vanish",
+      "Sleep"
+    ],
+    "ans": 1,
+    "exp": "যেমন: 'She reads every evening' (Intransitive) এবং 'She reads history books' (Transitive) — Subject অপরিবর্তিত থাকে। ('vanish, sleep, reside' শুধু Intransitive।)"
+  },
+  {
+    "id": "en06_027",
+    "q": "In \"We made the hallway bright,\" the adjective 'bright' functions as an —",
+    "options": [
+      "Cognate object",
+      "Subject complement",
+      "Object complement",
+      "Indirect object"
+    ],
+    "ans": 2,
+    "exp": "Object Complement: Factitive Verb 'made'-এর Object হলো 'the hallway' এবং 'bright' Adjective-টি সেই Object-টির পরিবর্তিত অবস্থা বর্ণনা করছে ('made the hallway bright')। তাই এটি Object Complement।"
+  },
+  {
+    "id": "en06_028",
+    "q": "In \"Birds fly in winter,\" 'fly' is intransitive, whereas in \"Children fly kites,\" 'fly' is —",
+    "options": [
+      "Copular",
+      "Defective",
+      "Linking",
+      "Transitive with a causative sense"
+    ],
+    "ans": 3,
+    "exp": "Causative Transitive Sense ('fly'): 'Birds fly' = নিজেরা ওড়ে (Intransitive); কিন্তু 'Children fly kites' = ঘুড়ি ওড়ায় (cause kites to fly — Object গ্রহণ করায় এটি Causative অর্থে Transitive)।"
+  },
+  {
+    "id": "en06_029",
+    "q": "Which sentence uses 'consult' with the correct transitivity (no redundant preposition)?",
+    "options": [
+      "You should consult a cardiologist immediately.",
+      "You should consult to a cardiologist.",
+      "You should consult with about a cardiologist.",
+      "You should consult on a cardiologist."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'consult, discuss, order, resign, resemble, marry, approach, emphasize, stress, comprise' — সাধারণ অর্থে সরাসরি Object নেয়। ('consult a doctor'; তবে 'কোনো সহকর্মীর সাথে পরামর্শ করা' অর্থে 'consult with a colleague'ও চলে।)"
+  },
+  {
+    "id": "en06_030",
+    "q": "Which sentence uses 'resemble' correctly as a transitive stative verb?",
+    "options": [
+      "The younger twin is resembling to her grandmother.",
+      "The younger twin closely resembles her grandmother.",
+      "The younger twin resembles to her grandmother.",
+      "The younger twin resembles with her grandmother."
+    ],
+    "ans": 1,
+    "exp": "Transitive Stative Verb ('resemble'): 'resemble' (= সদৃশ হওয়া) সরাসরি Object নেয় — এর পর 'to' বা 'with' বসে না এবং Stative হওয়ায় সাধারণত Continuous ('is resembling') হয় না।"
+  },
+  {
+    "id": "en06_031",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The delegates discussed about the trade deficit.",
+      "The delegates discussed on the trade deficit.",
+      "The delegates discussed the trade deficit.",
+      "The delegates discussed over the trade deficit."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'discuss' Verb-এর পর কখনো 'about' বসে না ('discuss the issue'; কিন্তু Noun 'discussion'-এর পর 'about/on' বসে: 'a discussion about the issue')।"
+  },
+  {
+    "id": "en06_032",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The auditor emphasized on transparency in reporting.",
+      "The auditor emphasized about transparency.",
+      "The auditor emphasized upon transparency.",
+      "The auditor emphasized transparency in reporting."
+    ],
+    "ans": 3,
+    "exp": "Transitive Verb ('emphasize'): Verb 'emphasize' এবং 'stress' সরাসরি Object নেয় — এদের পর 'on / upon / about' বসে না। (তবে Noun 'emphasis'-এর পর 'on' বসে: 'put emphasis on transparency'।)"
+  },
+  {
+    "id": "en06_033",
+    "q": "In \"The jury found the defendant guilty,\" the word 'guilty' is an —",
+    "options": [
+      "Object complement",
+      "Subject complement",
+      "Adverb of manner",
+      "Indirect object"
+    ],
+    "ans": 0,
+    "exp": "Object Complement ('guilty'): Complex-Transitive/Factitive Verb 'found'-এর Direct Object 'the defendant' এবং 'guilty' Adjective-টি তার বিচারিক অবস্থা নির্দেশ করায় এটি Object Complement।"
+  },
+  {
+    "id": "en06_034",
+    "q": "Which of the following is a 'prepositional verb' requiring an inseparable preposition?",
+    "options": [
+      "Turn down",
+      "Rely on",
+      "Switch off",
+      "Put away"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'rely on, depend on, look after, listen to, insist on' হলো Prepositional Verb (Object-কে Preposition-এর মাঝখানে বসানো যায় না: 'rely him on' ভুল)। আর 'switch off / turn down / put away' হলো Phrasal Verb (Particle)।"
+  },
+  {
+    "id": "en06_035",
+    "q": "In \"The child laughed at the clown,\" the compound 'laughed at' is called a —",
+    "options": [
+      "Ergative verb",
+      "Linking verb",
+      "Prepositional group verb",
+      "Defective verb"
+    ],
+    "ans": 2,
+    "exp": "Prepositional Group Verb ('laughed at'): Intransitive Verb 'laughed' নির্দিষ্ট Preposition 'at' যুক্ত হয়ে 'উপহাস করা' (mocked) অর্থে Transitive ক্রিয়ার মতো Object ('the clown') নিয়েছে; একে Group Verb বলে।"
+  },
+  {
+    "id": "en06_036",
+    "q": "Which verb is traditionally called a 'defective verb' because it lacks infinitive, participle, or past forms?",
+    "options": [
+      "Write",
+      "Become",
+      "Walk",
+      "Must"
+    ],
+    "ans": 3,
+    "exp": "'Must' (এবং অন্যান্য Modal যেমন 'can, may, shall, will')-এর কোনো Infinitive ('to must'), Participle ('musting') বা আলাদা Past রূপ নেই বলে একে Defective Verb বলে।"
+  },
+  {
+    "id": "en06_037",
+    "q": "In \"The soup tastes sour,\" what kind of verb is 'tastes'?",
+    "options": [
+      "Linking verb",
+      "Factitive verb",
+      "Causative verb",
+      "Transitive action verb"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'taste, smell, feel, look, sound, appear, seem, grow, turn, become, stay, remain' যখন অবস্থা বোঝায় এবং Subject ও Adjective-কে যুক্ত করে, তখন তা Linking/Copular Verb।"
+  },
+  {
+    "id": "en06_038",
+    "q": "Her explanation sounded _____.",
+    "options": [
+      "convincedly",
+      "convincing",
+      "convincingly",
+      "convince"
+    ],
+    "ans": 1,
+    "exp": "Linking Verb + Adjective ('sounded'): 'sound, look, feel, smell, taste, appear, seem' যখন অবস্থা বোঝায়, তখন তারা Linking Verb হয় এবং পরে Adverb নয়, বরং Adjective ('convincing') গ্রহণ করে।"
+  },
+  {
+    "id": "en06_039",
+    "q": "The chef tasted the curry _____ before serving.",
+    "options": [
+      "more cautious",
+      "cautious",
+      "cautiously",
+      "caution"
+    ],
+    "ans": 2,
+    "exp": "Action Verb + Adverb ('tasted cautiously'): এখানে 'tasted' মানে 'স্বাদ পরীক্ষা করা' (সচেতন কাজ, Direct Object 'the curry' আছে)। Action Verb-কে modify করতে সর্বদা Adverb ('cautiously') বসে।"
+  },
+  {
+    "id": "en06_040",
+    "q": "The roses in the conservatory smelled _____.",
+    "options": [
+      "fragrance",
+      "fragrantly",
+      "more fragrantly",
+      "fragrant"
+    ],
+    "ans": 3,
+    "exp": "Linking Verb + Adjective ('smelled fragrant'): গোলাপ ফুল নাক দিয়ে গন্ধ শুঁকতে পারে না; এখানে 'smelled' ফুলের বৈশিষ্ট্য বোঝানোয় Linking Verb, তাই Adjective 'fragrant' বসবে ('fragrantly' ভুল)।"
+  },
+  {
+    "id": "en06_041",
+    "q": "The detective smelled the vial _____.",
+    "options": [
+      "carefully",
+      "careful",
+      "caring",
+      "care"
+    ],
+    "ans": 0,
+    "exp": "Action Verb + Adverb ('smelled carefully'): এখানে গোয়েন্দা ('The detective') সচেতনভাবে শিশিটি শুঁকে দেখছেন (Action Verb + Object 'the vial'); তাই Verb-কে modify করতে Adverb 'carefully' সঠিক।"
+  },
+  {
+    "id": "en06_042",
+    "q": "You must remain _____ while the power is restored.",
+    "options": [
+      "calmly",
+      "calm",
+      "calmness",
+      "calmedly"
+    ],
+    "ans": 1,
+    "exp": "Linking Verb + Adjective ('remain calm'): 'remain' (= পূর্বের অবস্থায় থাকা) একটি Linking Verb; তাই এর পর Adverb ('calmly') বা Noun ('calmness') নয়, বরং Predicative Adjective 'calm' বসবে।"
+  },
+  {
+    "id": "en06_043",
+    "q": "Despite losing the match, the coach stayed _____.",
+    "options": [
+      "optimistically",
+      "optimism",
+      "optimistic",
+      "more optimistically"
+    ],
+    "ans": 2,
+    "exp": "Linking Verb + Adjective ('stayed optimistic'): 'stay' যখন 'বজায় থাকা' অর্থে Linking Verb হিসেবে বসে, তখন Subject-এর অবস্থা বোঝাতে Adjective ('optimistic') নেয় ('optimistically' ভুল)।"
+  },
+  {
+    "id": "en06_044",
+    "q": "In \"The leaves turned crimson in autumn,\" the verb 'turned' acts as a —",
+    "options": [
+      "Transitive verb",
+      "Modal verb",
+      "Auxiliary verb",
+      "Linking verb of change"
+    ],
+    "ans": 3,
+    "exp": "Inchoative Linking Verb ('turned'): 'turn, grow, go, get, become' যখন কোনো অবস্থার পরিবর্তন বোঝায় ('turned crimson, grew dark, went pale'), তখন তাদের Linking Verb of Change (Inchoative Verb) বলে।"
+  },
+  {
+    "id": "en06_045",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The milk went sour overnight.",
+      "The milk turned sourly overnight.",
+      "The milk went sweet quickly.",
+      "The milk grew bitterly overnight."
+    ],
+    "ans": 0,
+    "exp": "Collocation Rule: সাধারণত খারাপ পরিবর্তন বা নষ্ট হওয়া বোঝাতে 'go + adjective' বসে ('go bad, go sour, go stale, go bald, go blind, go bankrupt, go wrong')।"
+  },
+  {
+    "id": "en06_046",
+    "q": "His face _____ pale when he read the telegram.",
+    "options": [
+      "stayedly",
+      "turned",
+      "arrived",
+      "made"
+    ],
+    "ans": 1,
+    "exp": "Linking Verb of Color Change ('turned'): মুখের বা পাতার রঙ হঠাৎ বদলে যাওয়া বোঝাতে Linking Verb হিসেবে 'turn' ('turned pale, turned red') সবচেয়ে স্বাভাবিক এবং এর পর Adjective বসে।"
+  },
+  {
+    "id": "en06_047",
+    "q": "In \"She feels bad about forgetting your birthday,\" why is 'bad' preferred over 'badly' in standard grammar?",
+    "options": [
+      "Because 'feel' is always passive",
+      "Because 'bad' modifies 'forgetting'",
+      "Because 'feel' is a linking verb followed by an adjective",
+      "Because 'badly' is not an English word"
+    ],
+    "ans": 2,
+    "exp": "Modern Exam Rule: 'feel bad' (অনুশোচনা/মন খারাপ লাগা) — Linking Verb 'feel'-এর পর Adjective 'bad' সঠিক। (কিন্তু 'play badly' = খারাপভাবে খেলা — Action Verb + Adverb।)"
+  },
+  {
+    "id": "en06_048",
+    "q": "In \"She appears confident on stage,\" which verb can substitute for 'appears' without altering the grammar?",
+    "options": [
+      "arrives",
+      "enters",
+      "watches",
+      "seems"
+    ],
+    "ans": 3,
+    "exp": "Linking Verb ('appears' = 'seems'): এখানে 'appears' কোনো স্থানে উপস্থিত হওয়া নয় বরং 'মনে হওয়া' (Linking Verb) অর্থ দিচ্ছে; তাই সমার্থক Linking Verb 'seems' বসালে ব্যাকরণ ও অর্থ উভয়ই অটুট থাকে।"
+  },
+  {
+    "id": "en06_049",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "She looked sharply at the noisy spectators.",
+      "She looked exhausted after the night shift.",
+      "The proposal looks promising on paper.",
+      "The sky looks overcast this afternoon."
+    ],
+    "ans": 0,
+    "exp": "Action vs Linking 'Look': প্রথম বাক্যে 'looked sharply at' = তীক্ষ্ণ দৃষ্টিতে তাকাল (Action Verb + Adverb 'sharply')। বাকি তিনটি বাক্যে 'look' = মনে হওয়া (Linking Verb + Adjective)।"
+  },
+  {
+    "id": "en06_050",
+    "q": "After thirty years of friendship, they proved _____ under pressure.",
+    "options": [
+      "loyalty",
+      "loyal",
+      "loyally",
+      "loyalist"
+    ],
+    "ans": 1,
+    "exp": "Linking Verb ('proved loyal'): এখানে 'proved' (= প্রমাণিত হলো: 'turned out to be') Linking Verb হিসেবে কাজ করে Subject 'they'-এর গুণ বোঝাচ্ছে; তাই Adjective 'loyal' সঠিক ('loyally' ভুল)।"
+  },
+  {
+    "id": "en06_051",
+    "q": "Which group contains ONLY stative verbs?",
+    "options": [
+      "Cook, repair, climb, swim",
+      "Sprint, kick, write, build",
+      "Believe, own, resemble, contain",
+      "Throw, paint, whisper, jump"
+    ],
+    "ans": 2,
+    "exp": "Stative Verbs: যেসব Verb শারীরিক কাজ নয় বরং মানসিক অবস্থা, বিশ্বাস, মালিকানা বা সম্পর্ক বোঝায় ('believe, own, resemble, contain, know, belong'), তারা Stative Verb (বাকি তিনটি অপশন Dynamic Action Verbs)।"
+  },
+  {
+    "id": "en06_052",
+    "q": "Which sentence is grammatically INCORRECT in standard English?",
+    "options": [
+      "He understands the theorem completely.",
+      "She owns two apartments in Dhanmondi.",
+      "This jug contains two liters of juice.",
+      "This jug is containing two liters of juice."
+    ],
+    "ans": 3,
+    "exp": "Stative Verb Continuous Ban: 'contain, consist, belong, own, possess, know, believe, understand' — এগুলো স্থির অবস্থা বোঝানোয় Continuous Tense ('is containing')-এ ব্যবহৃত হয় না; 'contains' সঠিক।"
+  },
+  {
+    "id": "en06_053",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "This antique compass belongs to my grandfather.",
+      "This antique compass is belonging to my grandfather.",
+      "This antique compass belonged myself.",
+      "This antique compass belongs my grandfather."
+    ],
+    "ans": 0,
+    "exp": "Stative Prepositional Verb ('belongs to'): 'belong' সর্বদা Preposition 'to' নেয় ('belongs to my grandfather') এবং Stative Verb হওয়ায় কখনো Continuous ('is belonging') বা Passive হয় না।"
+  },
+  {
+    "id": "en06_054",
+    "q": "In modern English, what does \"You are being unreasonable today\" mean compared with \"You are unreasonable\"?",
+    "options": [
+      "Permanent character trait vs temporary mood",
+      "Temporary deliberate behavior right now vs permanent character trait",
+      "A past habit",
+      "A passive voice action"
+    ],
+    "ans": 1,
+    "exp": "Modern Dynamic 'Be' Rule: সাধারণত 'be' Stative; কিন্তু 'be + being + adjective' দিয়ে কোনো ব্যক্তির এই মুহূর্তের অস্থায়ী ও ইচ্ছাকৃত আচরণ বোঝানো হয় ('He is being polite/rude/silly today')।"
+  },
+  {
+    "id": "en06_055",
+    "q": "Which sentence uses 'be' dynamically in an INCORRECT way?",
+    "options": [
+      "Why are you being so sarcastic right now?",
+      "He is being overly cautious about the contract.",
+      "The baby is being tall for her age.",
+      "The toddler is being unusually stubborn today."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'tall, short, old, hungry, sick' অনিয়ন্ত্রিত অবস্থা বা স্থায়ী বৈশিষ্ট্য — তাই 'is being tall' অশুদ্ধ! কেবল নিয়ন্ত্রণযোগ্য আচরণেই 'is being + adj' বসে।"
+  },
+  {
+    "id": "en06_056",
+    "q": "In modern English, what is the difference between \"I think she is right\" and \"I am thinking of emigrating\"?",
+    "options": [
+      "Both express fixed opinions",
+      "Second is grammatically incorrect",
+      "First is dynamic; second is stative",
+      "First expresses an opinion; second expresses mental consideration"
+    ],
+    "ans": 3,
+    "exp": "Stative vs Dynamic 'Think': 'think' যখন মতামত বা বিশ্বাস বোঝায় ('I think she is right'), তখন তা Stative (Simple); কিন্তু 'think of/about' (= বিবেচনা করা: 'I am thinking of emigrating') Dynamic (Continuous) হয়।"
+  },
+  {
+    "id": "en06_057",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "We are having dinner on the balcony right now.",
+      "She is having two younger brothers.",
+      "He is having a blue bicycle.",
+      "This hall is having four exits."
+    ],
+    "ans": 0,
+    "exp": "Modern Rule: মালিকানা বোঝাতে 'have' Stative ('have a car'); কিন্তু খাওয়া, গোসল করা বা অভিজ্ঞতা বোঝাতে Dynamic ('having dinner, having a shower, having a great time')।"
+  },
+  {
+    "id": "en06_058",
+    "q": "In \"The chef is tasting the broth,\" why is the continuous form correct?",
+    "options": [
+      "Because 'taste' is never a stative verb",
+      "Because tasting refers to a deliberate physical action here",
+      "Because it describes a permanent flavor",
+      "Because 'broth' is plural"
+    ],
+    "ans": 1,
+    "exp": "Dynamic 'Taste': খাবারের স্বাদ বর্ণনা করলে 'taste' Stative ('The broth tastes salty'); কিন্তু রাঁধুনি সচেতনভাবে স্বাদ পরীক্ষা করছেন বোঝালে তা Dynamic Action Verb হয়ে Continuous ('is tasting') নেয়।"
+  },
+  {
+    "id": "en06_059",
+    "q": "What does \"I am seeing the dentist tomorrow\" mean?",
+    "options": [
+      "I am looking at a photo of a dentist",
+      "My eyesight is suddenly working",
+      "I have a scheduled appointment to meet the dentist",
+      "I understand the dentist's theory"
+    ],
+    "ans": 2,
+    "exp": "'See' = 'দেখা' বা 'বোঝা' (Stative: 'I see what you mean'); কিন্তু 'see' = 'সাক্ষাৎ করা / ডাক্তার দেখানো' (Dynamic: 'am seeing the dentist tomorrow')।"
+  },
+  {
+    "id": "en06_060",
+    "q": "In the modern slogan \"I'm loving it,\" how do linguists explain the continuous form of the stative verb 'love'?",
+    "options": [
+      "An archaic medieval rule",
+      "A mandatory rule for all academic essays",
+      "A formal passive construction",
+      "A stylistic dynamic use emphasizing immediate, vivid enjoyment"
+    ],
+    "ans": 3,
+    "exp": "Modern English Note: 'Love, like, hate, want' প্রথাগত ও একাডেমিক লেখায় Stative; তবে আধুনিক কথ্য ও বিজ্ঞাপনী ইংরেজিতে তাৎক্ষণিক তীব্র অনুভূতি বোঝাতে কখনো Dynamic ('I'm loving this song') হিসেবে ব্যবহৃত হয়। (পরীক্ষায় সাধারণত Stative হিসেবে 'love' নিতে হয়।)"
+  },
+  {
+    "id": "en06_061",
+    "q": "Which verb pair correctly shows a stative vs dynamic meaning shift with 'weigh'?",
+    "options": [
+      "The crate weighs ten kilos. / The clerk is weighing the crate.",
+      "Both must always be continuous.",
+      "Both must always be simple present.",
+      "The crate is weighing ten kilos. / The clerk weighs right now."
+    ],
+    "ans": 0,
+    "exp": "Stative vs Dynamic 'Weigh': কোনো বস্তুর ওজন থাকা ('The crate weighs ten kilos') = Stative (Simple Present); কিন্তু কেউ ওজন মাপছে ('The clerk is weighing the crate') = Dynamic Action (Continuous)।"
+  },
+  {
+    "id": "en06_062",
+    "q": "In \"My ankle is hurting\" vs \"My ankle hurts,\" what does modern English allow?",
+    "options": [
+      "Only 'hurts' is allowed in speech",
+      "Both are natural and grammatically acceptable in modern English",
+      "Neither is grammatical",
+      "Only 'is hurting' is correct"
+    ],
+    "ans": 1,
+    "exp": "Modern English Rule: 'hurt, ache, feel' শারীরিক অনুভূতির ক্ষেত্রে Simple ও Continuous—উভয় রূপেই প্রায় সমার্থক ও শুদ্ধ ('My back hurts / My back is hurting')।"
+  },
+  {
+    "id": "en06_063",
+    "q": "Which sentence uses 'consist of' correctly as a stative verb?",
+    "options": [
+      "The committee is consisting of nine experts.",
+      "The committee consists nine experts.",
+      "The committee consists of nine independent experts.",
+      "The committee is consisted of nine experts."
+    ],
+    "ans": 2,
+    "exp": "Stative Verb ('consist of'): 'consist of' (= গঠিত হওয়া) সর্বদা Active Voice ও Simple Tense-এ বসে — কখনোই Passive ('is consisted of') বা Continuous ('is consisting of') হয় না!"
+  },
+  {
+    "id": "en06_064",
+    "q": "Which sentence is strictly correct in traditional formal style?",
+    "options": [
+      "Twenty-seven states comprise of the union.",
+      "The union comprises of twenty-seven member states.",
+      "The union is comprised by twenty-seven states.",
+      "The union comprises twenty-seven member states."
+    ],
+    "ans": 3,
+    "exp": "Old vs Modern Note: প্রথাগত পরীক্ষায় 'comprise'-এর পর 'of' বসে না ('The whole comprises the parts') — 'comprises of' ভুল! (আধুনিক ব্যবহারে কখনো 'is comprised of' শোনা গেলেও 'is composed of' বা 'comprises' সবচেয়ে নিরাপদ ও প্রমিত।)"
+  },
+  {
+    "id": "en06_065",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "I have known him since we entered university.",
+      "I know him since 2020.",
+      "I am knowing him for five years.",
+      "I have been knowing him since we entered university."
+    ],
+    "ans": 0,
+    "exp": "Stative Verb in Perfect Tense ('have known'): 'know' Stative Verb হওয়ায় দীর্ঘ সময় ধরে জানা/চেনা বোঝাতে Continuous ('have been knowing / am knowing') ভুল — সর্বদা Present Perfect ('have known') বসে!"
+  },
+  {
+    "id": "en06_066",
+    "q": "Which sentence correctly uses 'depend on'?",
+    "options": [
+      "The final schedule depends the weather forecast.",
+      "The final schedule depends on the weather forecast.",
+      "The final schedule is depended on the weather.",
+      "The final schedule is depending on the weather forecast."
+    ],
+    "ans": 1,
+    "exp": "Stative Prepositional Verb ('depend on'): 'depend' সর্বদা Preposition 'on' গ্রহণ করে এবং Stative Verb হিসেবে সাধারণত Simple Tense ('depends on')-এ বসে ('is depending' বা 'on' ছাড়া ভুল)।"
+  },
+  {
+    "id": "en06_067",
+    "q": "In \"The new sofa feels remarkably soft,\" 'feels' is stative; in \"She is feeling the fabric to check its quality,\" 'feeling' is —",
+    "options": [
+      "Modal",
+      "Defective",
+      "Dynamic",
+      "Copular"
+    ],
+    "ans": 2,
+    "exp": "Stative vs Dynamic 'Feel': সোফার নরম গুণ বর্ণনায় 'feels' Stative Linking Verb; কিন্তু হাত দিয়ে কাপড়ের মান পরীক্ষা করার সচেতন কাজে 'is feeling' হলো Dynamic Action Verb।"
+  },
+  {
+    "id": "en06_068",
+    "q": "This perfume _____ faintly of jasmine.",
+    "options": [
+      "smell",
+      "has been smelling",
+      "is smelling",
+      "smells"
+    ],
+    "ans": 3,
+    "exp": "Stative 'Smell': সুগন্ধি থেকে গন্ধ বের হওয়া বোঝাতে 'smell' Stative Linking Verb হিসেবে Simple Present ('smells faintly of jasmine') নেয় ('is smelling' বা 'has been smelling' ভুল)।"
+  },
+  {
+    "id": "en06_069",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "She lay down on the hammock yesterday afternoon.",
+      "She laid down on the hammock yesterday afternoon.",
+      "She lied down on the hammock yesterday afternoon.",
+      "She has laid down on the hammock all morning."
+    ],
+    "ans": 0,
+    "exp": "Classic Trap: lie (শোয়া) → lay → lain (lying); lay (রাখা/ডিম পাড়া) → laid → laid (laying); lie (মিথ্যা বলা) → lied → lied। এখানে অতীত কালে শোয়ার অর্থে 'lay' সঠিক।"
+  },
+  {
+    "id": "en06_070",
+    "q": "The fallen oak has _____ across the trail for weeks.",
+    "options": [
+      "lied",
+      "lain",
+      "lay",
+      "laid"
+    ],
+    "ans": 1,
+    "exp": "Irregular Verb Trap ('lie → lay → lain'): অকর্মক 'lie' (= শুয়ে থাকা বা পড়ে থাকা)-এর Past Participle হলো 'lain' ('has lain across the trail')। ('laid' হলো 'lay' = রাখার V3, আর 'lied' = মিথ্যা বলা।)"
+  },
+  {
+    "id": "en06_071",
+    "q": "He carefully _____ the blueprints on the drafting table.",
+    "options": [
+      "lain",
+      "lied",
+      "laid",
+      "lay"
+    ],
+    "ans": 2,
+    "exp": "Transitive Verb ('lay → laid → laid'): এখানে Direct Object 'the blueprints' থাকায় 'রাখা' অর্থে Transitive Verb 'lay'-এর Past Simple রূপ 'laid' বসবে ('lay' Intransitive-এর Past)।"
+  },
+  {
+    "id": "en06_072",
+    "q": "Don't trust him; he _____ to the investigators yesterday.",
+    "options": [
+      "lain",
+      "laid",
+      "lay",
+      "lied"
+    ],
+    "ans": 3,
+    "exp": "Regular Verb ('lie → lied → lied'): 'মিথ্যা বলা' অর্থে 'lie' একটি Regular Verb, যার Past ও Past Participle হলো 'lied' ('he lied to the investigators')। ('lay/lain' = শোয়া, 'laid' = রাখা।)"
+  },
+  {
+    "id": "en06_073",
+    "q": "The central reserve board _____ the benchmark interest rate last quarter.",
+    "options": [
+      "raised",
+      "risen",
+      "rose",
+      "arose"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'raise' (বাড়ানো/তোলা) = Transitive (raise → raised → raised, Object নেয়: 'the rate')। 'rise' (ওঠা/বাড়া) = Intransitive (rise → rose → risen, Object নেয় না)।"
+  },
+  {
+    "id": "en06_074",
+    "q": "Inflation has _____ steadily over the past six months.",
+    "options": [
+      "raised",
+      "risen",
+      "arisen",
+      "rose"
+    ],
+    "ans": 1,
+    "exp": "Intransitive 'Rise' ('rise → rose → risen'): এখানে কোনো Object নেই ('Inflation' নিজেই বেড়েছে); তাই Intransitive Verb 'rise'-এর Past Participle 'risen' ('has risen') সঠিক ('raised' Transitive)।"
+  },
+  {
+    "id": "en06_075",
+    "q": "A sudden dispute _____ between the two contractors.",
+    "options": [
+      "raised",
+      "rose",
+      "arose",
+      "aroused"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'arise' (সমস্যা/পরিস্থিতি দেখা দেওয়া: arise → arose → arisen — Intransitive); আর 'arouse' (জাগিয়ে তোলা/উসকে দেওয়া: arouse → aroused → aroused — Transitive, যেমন 'arouse suspicion')।"
+  },
+  {
+    "id": "en06_076",
+    "q": "His secretive remarks _____ suspicion among the auditors.",
+    "options": [
+      "arisen",
+      "arose",
+      "rose",
+      "aroused"
+    ],
+    "ans": 3,
+    "exp": "Transitive 'Arouse' ('arouse → aroused'): এখানে Direct Object 'suspicion' থাকায় 'জাগিয়ে তোলা/সৃষ্টি করা' অর্থে Transitive Verb 'aroused' বসবে ('arose' Intransitive হওয়ায় Object নেয় না)।"
+  },
+  {
+    "id": "en06_077",
+    "q": "The pirate was _____ at dawn in the eighteenth century.",
+    "options": [
+      "hanged",
+      "hung",
+      "hang",
+      "hanging"
+    ],
+    "ans": 0,
+    "exp": "Dual Past Participle ('hanged' vs 'hung'): মৃত্যুদণ্ডে ফাঁসিতে ঝোলানো বোঝাতে 'hang → hanged → hanged' ('was hanged at dawn'); আর ছবি, কাপড় বা বস্তু ঝোলানো বোঝাতে 'hang → hung → hung' বসে।"
+  },
+  {
+    "id": "en06_078",
+    "q": "She _____ her diploma on the wall behind the desk.",
+    "options": [
+      "hinged",
+      "hung",
+      "hangs",
+      "hanged"
+    ],
+    "ans": 1,
+    "exp": "Object Hanging ('hung'): এখানে সনদপত্র ('her diploma') দেয়ালে ঝোলানো বোঝাচ্ছে, মৃত্যুদণ্ড নয়; তাই 'hang'-এর Past Simple রূপ 'hung' একমাত্র সঠিক উত্তর ('hanged' কেবল ফাঁসির ক্ষেত্রে বসে)।"
+  },
+  {
+    "id": "en06_079",
+    "q": "Workers _____ three diseased trees near the gate.",
+    "options": [
+      "fell",
+      "fallen",
+      "felled",
+      "felt"
+    ],
+    "ans": 2,
+    "exp": "Confusing Verb Pair ('fall' vs 'fell'): অকর্মক 'fall' (= পড়ে যাওয়া: 'fall-fell-fallen'); কিন্তু সকর্মক 'fell' (= গাছ কাটা/ভূপাতিত করা: 'fell-felled-felled')। এখানে Object 'three diseased trees' থাকায় 'felled' সঠিক।"
+  },
+  {
+    "id": "en06_080",
+    "q": "The weary hiker _____ dizzy from dehydration.",
+    "options": [
+      "felled",
+      "fallen",
+      "fell",
+      "felt"
+    ],
+    "ans": 3,
+    "exp": "Irregular Verb ('feel → felt → felt'): 'অনুভব করা' অর্থে 'feel'-এর Past ও Past Participle হলো 'felt' ('felt dizzy')। অন্যদিকে 'fell' = পড়ে গেল ('fall'-এর Past) এবং 'felled' = গাছ কাটল।"
+  },
+  {
+    "id": "en06_081",
+    "q": "The carpenter _____ the damaged hinge tightly before leaving.",
+    "options": [
+      "set",
+      "sit",
+      "sat",
+      "seated"
+    ],
+    "ans": 0,
+    "exp": "Transitive 'Set' vs Intransitive 'Sit': 'sit' (বসা — Object নেয় না: 'sit-sat-sat'); কিন্তু 'set' (স্থাপন করা/বসানো — Object নেয়: 'set-set-set')। এখানে Object 'the damaged hinge' থাকায় 'set' সঠিক।"
+  },
+  {
+    "id": "en06_082",
+    "q": "She was born in Sylhet, and her twin was _____ ten minutes earlier.",
+    "options": [
+      "borne",
+      "born",
+      "bared",
+      "bear"
+    ],
+    "ans": 1,
+    "exp": "Dual Past Participle ('born' vs 'borne'): জন্ম নেওয়া অর্থে Passive-এ সর্বদা 'born' ('was born in Sylhet') বসে; কিন্তু বহন করা বা সহ্য করা অর্থে 'borne' ('has borne hardship') বসে।"
+  },
+  {
+    "id": "en06_083",
+    "q": "The citizens have _____ immense hardship this year.",
+    "options": [
+      "bore",
+      "bare",
+      "borne",
+      "born"
+    ],
+    "ans": 2,
+    "exp": "Dual Past Participle ('borne'): 'সহ্য করা বা বহন করা' অর্থে 'bear'-এর Past Participle হলো 'borne' ('have borne immense hardship', 'water-borne diseases'); 'born' কেবল জন্ম নেওয়ার ক্ষেত্রে বসে।"
+  },
+  {
+    "id": "en06_084",
+    "q": "The final match was _____ live across South Asia.",
+    "options": [
+      "broadcasted",
+      "broadcasten",
+      "broadly cast",
+      "broadcast"
+    ],
+    "ans": 3,
+    "exp": "Modern Rule: 'broadcast, forecast, telecast'-এর প্রমিত Past ও Past Participle হলো অপরিবর্তিত রূপ 'broadcast / forecast' (আধুনিক আমেরিকান কথ্য ভাষায় 'broadcasted' কখনো শোনা গেলেও পরীক্ষায় 'broadcast' একমাত্র মানক)।"
+  },
+  {
+    "id": "en06_085",
+    "q": "Identify the correct past tense of 'bid' when offering a price at an auction.",
+    "options": [
+      "bid",
+      "bade",
+      "bidden",
+      "bidded"
+    ],
+    "ans": 0,
+    "exp": "Dual Verb Rule: নিলামে দাম হাঁকা = 'bid → bid → bid' ('He bid $500')। আর বিদায় জানানো বা আদেশ দেওয়া = 'bid → bade → bidden' ('She bade farewell')।"
+  },
+  {
+    "id": "en06_086",
+    "q": "The farmers _____ sesame seeds right after the first monsoon shower.",
+    "options": [
+      "seen",
+      "sowed",
+      "sewed",
+      "sawed"
+    ],
+    "ans": 1,
+    "exp": "Confusing Trio ('sow / sew / saw'): 'sow' (বীজ বপন করা) → 'sowed → sown/sowed'; 'sew' (সেলাই করা) → 'sewed → sewn/sewed'; 'saw' (করাত দিয়ে কাটা) → 'sawed → sawn/sawed'। বীজের ক্ষেত্রে 'sowed' সঠিক।"
+  },
+  {
+    "id": "en06_087",
+    "q": "The seamstress _____ the torn sleeve neatly by hand.",
+    "options": [
+      "sowed",
+      "sued",
+      "sewed",
+      "sawed"
+    ],
+    "ans": 2,
+    "exp": "Confusing Verb ('sew → sewed'): কাপড় বা ছেঁড়া হাতা সেলাই করা অর্থে 'sew'-এর Past Simple হলো 'sewed' ('sewed the torn sleeve')। ('sowed' = বীজ বোনা, 'sawed' = করাত চালানো, 'sued' = মামলা করা।)"
+  },
+  {
+    "id": "en06_088",
+    "q": "The floods _____ away three makeshift bamboo bridges.",
+    "options": [
+      "swepped",
+      "swapt",
+      "sweeped",
+      "swept"
+    ],
+    "ans": 3,
+    "exp": "Irregular Verb ('sweep → swept → swept'): 'sweep' (= ঝাড়ু দেওয়া বা স্রোতে ভাসিয়ে নিয়ে যাওয়া)-এর প্রমিত Past ও Past Participle রূপ হলো 'swept' ('sweeped' বা 'swepped' অশুদ্ধ)।"
+  },
+  {
+    "id": "en06_089",
+    "q": "Which past tense pattern applies to 'cost', 'burst', 'cast', and 'split'?",
+    "options": [
+      "All three forms remain identical",
+      "They end in '-t' after changing vowel",
+      "They take '-en' in the past participle",
+      "They all add '-ed' in the past"
+    ],
+    "ans": 0,
+    "exp": "Invariant Irregular Verbs: 'cost-cost-cost', 'burst-burst-burst', 'cast-cast-cast', 'split-split-split', 'put-put-put', 'shut-shut-shut', 'spread-spread-spread'। ('costed' কেবল হিসাব/মূল্য নির্ধারণ করা অর্থে বসে।)"
+  },
+  {
+    "id": "en06_090",
+    "q": "In \"The analyst _____ the project at two million dollars,\" when is 'costed' actually correct?",
+    "options": [
+      "When describing the price of a pen yesterday",
+      "When 'cost' means to estimate the production cost of something",
+      "Never under any circumstance",
+      "Only in passive poetry"
+    ],
+    "ans": 1,
+    "exp": "Modern Nuance: সাধারণ দাম পড়া অর্থে 'cost-cost-cost' ('The shirt cost 500 taka'); কিন্তু কোনো প্রকল্পের সম্ভাব্য ব্যয় হিসাব করা অর্থে 'costed' সঠিক ('costed the project')।"
+  },
+  {
+    "id": "en06_091",
+    "q": "What is the difference between 'learned' and 'learnt' in modern English?",
+    "options": [
+      "'Learnt' is incorrect in all dialects",
+      "'Learnt' is strictly US; 'learned' is obsolete",
+      "'Learned' is standard in US and common in UK; 'learnt' is mainly UK",
+      "'Learned' is only a noun"
+    ],
+    "ans": 2,
+    "exp": "Modern UK vs US Rule: 'learned / learnt', 'burned / burnt', 'dreamed / dreamt', 'spelled / spelt', 'spoiled / spoilt' — আমেরিকান ইংরেজিতে '-ed' মানক এবং আধুনিক ব্রিটিশ ইংরেজিতেও '-ed' ও '-t' উভয়ই স্বীকৃত। (Adjective 'a learned professor' উচ্চারণ ভিন্ন: /ˈlɜːnɪd/।)"
+  },
+  {
+    "id": "en06_092",
+    "q": "Which past tense of 'dive' is strongly preferred in modern British English vs common in American English?",
+    "options": [
+      "'doven' in both",
+      "'divet' in formal style",
+      "'dove' in UK; 'dived' banned in US",
+      "'dived' in UK; 'dove' common in US"
+    ],
+    "ans": 3,
+    "exp": "Modern UK vs US Verb ('dive'): ব্রিটিশ প্রমিত ইংরেজিতে 'dive' Regular ('dived → dived'); কিন্তু আধুনিক আমেরিকান ইংরেজিতে Past Simple হিসেবে 'dove' ('He dove into the pool') ও 'dived' উভয়ই প্রচলিত।"
+  },
+  {
+    "id": "en06_093",
+    "q": "Which past participle of 'get' is characteristic of American English in the sense of 'acquired'?",
+    "options": [
+      "gotten",
+      "gat",
+      "got",
+      "getted"
+    ],
+    "ans": 0,
+    "exp": "Modern UK vs US Rule: ব্রিটিশ ইংরেজিতে 'get → got → got' ('She has got much better'); আমেরিকান ইংরেজিতে 'get → got → gotten' ('She has gotten much better') — তবে 'have got' (মালিকানা) অর্থে আমেরিকাতেও 'got' বসে।"
+  },
+  {
+    "id": "en06_094",
+    "q": "The refugees _____ across the border before sunrise.",
+    "options": [
+      "flied",
+      "fled",
+      "fleed",
+      "flown"
+    ],
+    "ans": 1,
+    "exp": "Confusing Trio ('flee / fly / flow'): 'flee' (= পালিয়ে যাওয়া) → 'fled → fled'; 'fly' (= ওড়া) → 'flew → flown'; 'flow' (= প্রবাহিত হওয়া) → 'flowed → flowed'। শরণার্থী পালানো অর্থে 'fled' সঠিক।"
+  },
+  {
+    "id": "en06_095",
+    "q": "The river _____ swiftly down from the hills after heavy rain.",
+    "options": [
+      "flew",
+      "flown",
+      "flowed",
+      "fled"
+    ],
+    "ans": 2,
+    "exp": "Confusing Verb ('flow' vs 'fly'): নদী বা তরল প্রবাহিত হওয়া = Regular Verb 'flow → flowed → flowed' ('The river flowed swiftly')। অনেকেই ভুল করে 'flew / flown' (যা 'fly' = ওড়ার রূপ) লিখে ফেলেন!"
+  },
+  {
+    "id": "en06_096",
+    "q": "He has _____ the company since its founding in 2018.",
+    "options": [
+      "lied",
+      "lead",
+      "leaded",
+      "led"
+    ],
+    "ans": 3,
+    "exp": "Spelling Trap ('lead → led → led'): 'lead' (= নেতৃত্ব দেওয়া)-এর Past ও Past Participle হলো 'led' ('has led the company')। সীসা ধাতু 'lead' (/led/)-এর বানানের সাথে গুলিয়ে ভুল করে 'lead' লেখা যাবে না!"
+  },
+  {
+    "id": "en06_097",
+    "q": "The foundation was _____ on solid bedrock.",
+    "options": [
+      "founded",
+      "founds",
+      "finded",
+      "found"
+    ],
+    "ans": 0,
+    "exp": "Confusing Verb Pair ('find' vs 'found'): 'find' (= খুঁজে পাওয়া) → 'found → found'; কিন্তু 'found' (= প্রতিষ্ঠা করা) → 'founded → founded' ('The foundation was founded on solid bedrock')।"
+  },
+  {
+    "id": "en06_098",
+    "q": "The wind _____ the stray leaves across the courtyard.",
+    "options": [
+      "blown",
+      "blew",
+      "blowed",
+      "blews"
+    ],
+    "ans": 1,
+    "exp": "Irregular Verb ('blow → blew → blown'): 'blow' (= বাতাস বওয়া/উড়িয়ে নেওয়া)-এর Past Simple হলো 'blew' ('The wind blew...') এবং Past Participle হলো 'blown' ('blowed' অশুদ্ধ)।"
+  },
+  {
+    "id": "en06_099",
+    "q": "She has _____ the old glass vase into pieces accidentally.",
+    "options": [
+      "broke",
+      "breaked",
+      "broken",
+      "breaking"
+    ],
+    "ans": 2,
+    "exp": "Irregular Verb ('break → broke → broken'): Present Perfect ('has + V3') কাঠামোতে 'break'-এর Past Participle হলো 'broken' ('has broken')। 'has broke' বা 'breaked' ব্যাকরণগতভাবে অশুদ্ধ।"
+  },
+  {
+    "id": "en06_100",
+    "q": "The tailor _____ the curtain fabric precisely along the chalk line.",
+    "options": [
+      "cuts",
+      "cutted",
+      "cutten",
+      "cut"
+    ],
+    "ans": 3,
+    "exp": "Invariant Verb ('cut → cut → cut'): 'cut' Verb-এর Present, Past ও Past Participle তিনটি রূপই অভিন্ন ('cut')। এখানে 3rd Person Singular অতীত ঘটনায় 'cut' বসেছে ('cuts' বর্তমান, 'cutted' ভুল)।"
+  },
+  {
+    "id": "en06_101",
+    "q": "In modern English grammar, what are 'take', 'make', 'give', and 'have' called in phrases like 'take a walk' or 'make a decision'?",
+    "options": [
+      "Delexical verbs",
+      "Defective verbs",
+      "Cognate verbs",
+      "Ergative verbs"
+    ],
+    "ans": 0,
+    "exp": "Modern Linguistics Term: 'have a look, take a shower, make a mistake, give a speech'-এ মূল অর্থ থাকে Noun-এর ভেতরে এবং Verb-টির নিজস্ব অর্থ হালকা হয়ে যায়; তাই এদের 'Delexical' বা 'Light Verbs' বলে।"
+  },
+  {
+    "id": "en06_102",
+    "q": "We need to _____ a final decision before noon.",
+    "options": [
+      "keep",
+      "make",
+      "take",
+      "do"
+    ],
+    "ans": 1,
+    "exp": "Collocation: 'make a decision', 'make a mistake', 'make progress', 'make an effort', 'make a promise'। ('do' বসে: 'do homework, do business, do a favor, do research')।"
+  },
+  {
+    "id": "en06_103",
+    "q": "Could you _____ me a quick favor?",
+    "options": [
+      "put",
+      "make",
+      "do",
+      "give"
+    ],
+    "ans": 2,
+    "exp": "Light Verb Collocation ('do a favor'): ইংরেজিতে স্থায়ী Collocation হলো 'do someone a favor' (= উপকার করা), 'do business', 'do homework', 'do research' — এখানে 'make' বা 'give' বসালে অপ্রমিত হয়।"
+  },
+  {
+    "id": "en06_104",
+    "q": "The new policy will _____ no harm to small exporters.",
+    "options": [
+      "make",
+      "give",
+      "set",
+      "do"
+    ],
+    "ans": 3,
+    "exp": "Light Verb Collocation ('do harm'): ক্ষতি বা উপকার বোঝাতে সর্বদা 'do harm / do good / do damage' বসে ('will do no harm') — বাংলা 'ক্ষতি করা' থেকে 'make harm' লিখলে ভুল হয়!"
+  },
+  {
+    "id": "en06_105",
+    "q": "The journalist _____ an unexpected question during the briefing.",
+    "options": [
+      "asked",
+      "told",
+      "spoke",
+      "said"
+    ],
+    "ans": 0,
+    "exp": "Verb Collocation ('ask a question'): প্রশ্ন করা অর্থে প্রমিত Collocation হলো 'ask a question' ('tell a story/lie/truth', 'say a word', 'speak a language')। 'tell a question' বা 'say a question' অশুদ্ধ।"
+  },
+  {
+    "id": "en06_106",
+    "q": "He _____ a solemn oath to uphold the constitution.",
+    "options": [
+      "said",
+      "swore",
+      "kept",
+      "did"
+    ],
+    "ans": 1,
+    "exp": "Verb Collocation ('swear an oath'): সংবিধান বা আদালতে শপথ নেওয়া বোঝাতে প্রমিত Collocation হলো 'swear an oath' বা 'take an oath' ('swore a solemn oath') — 'said/did an oath' অপ্রমিত।"
+  },
+  {
+    "id": "en06_107",
+    "q": "The witness _____ false testimony in the courtroom.",
+    "options": [
+      "made",
+      "told",
+      "gave",
+      "did"
+    ],
+    "ans": 2,
+    "exp": "Verb Collocation ('give testimony'): আদালতে সাক্ষ্য বা প্রমাণ দেওয়া বোঝাতে 'give testimony / give evidence' বসে (এবং বক্তৃতা দিলে 'give / deliver a speech') — 'make/do testimony' অশুদ্ধ।"
+  },
+  {
+    "id": "en06_108",
+    "q": "Which sentence uses 'rob' and 'steal' correctly?",
+    "options": [
+      "The thieves stole the jewelry shop and robbed five watches.",
+      "The thieves robbed five watches from the shop.",
+      "The thieves stole the cashier at gunpoint.",
+      "The thieves robbed the jewelry shop and stole five watches."
+    ],
+    "ans": 3,
+    "exp": "Usage Distinction ('rob' vs 'steal'): 'rob'-এর Object হলো সেই ব্যক্তি বা স্থান যেখানে ডাকাতি হয়েছে ('robbed the shop / robbed a traveler'); আর 'steal'-এর Object হলো চুরি যাওয়া বস্তু ('stole five watches')!"
+  },
+  {
+    "id": "en06_109",
+    "q": "She _____ her phone on the bus seat and could not find it.",
+    "options": [
+      "left",
+      "forgot",
+      "dropped",
+      "lost"
+    ],
+    "ans": 0,
+    "exp": "Rule: কোনো নির্দিষ্ট স্থানের কথা উল্লেখ থাকলে ('on the bus seat', 'at home') 'forgot' নয় বরং 'left' বসে ('I left my keys at home')। (স্থান ছাড়া: 'I forgot my keys')।"
+  },
+  {
+    "id": "en06_110",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Our squad won against the defending champions cup.",
+      "Our squad beat the defending champions to win the cup.",
+      "Our squad beat the trophy yesterday.",
+      "Our squad won the defending champions to beat the cup."
+    ],
+    "ans": 1,
+    "exp": "Usage Distinction ('beat' vs 'win'): প্রতিপক্ষ দল বা খেলোয়াড়কে হারালে 'beat' ('beat the defending champions'); আর ম্যাচ, পুরস্কার বা ট্রফি জিতলে 'win' ('win the cup / win the match') বসে!"
+  },
+  {
+    "id": "en06_111",
+    "q": "Please _____ me to buy printer ink before heading home.",
+    "options": [
+      "recollect",
+      "remember",
+      "remind",
+      "recall"
+    ],
+    "ans": 2,
+    "exp": "Usage Distinction ('remind' vs 'remember'): অন্য কাউকে কোনো কাজ মনে করিয়ে দেওয়া = 'remind someone to do / of something' ('remind me to buy'); আর নিজে মনে রাখা = 'remember'।"
+  },
+  {
+    "id": "en06_112",
+    "q": "Can I _____ your stapler for a second? I will _____ you mine tomorrow.",
+    "options": [
+      "borrow, borrow",
+      "lend, lend",
+      "lend, borrow",
+      "borrow, lend"
+    ],
+    "ans": 3,
+    "exp": "Usage Distinction ('borrow' vs 'lend'): কারো কাছ থেকে কিছু ধার নেওয়া = 'borrow (from)'; আর কাউকে কিছু ধার দেওয়া = 'lend (to)'। তাই 'borrow your stapler ... lend you mine' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en06_113",
+    "q": "In \"The professor made a speech,\" which modern verb phrase sounds MORE formal in news writing?",
+    "options": [
+      "delivered a speech",
+      "talked a speech",
+      "did a speech",
+      "spoked a speech"
+    ],
+    "ans": 0,
+    "exp": "Formal Collocation ('deliver a speech'): সংবাদপত্র ও আনুষ্ঠানিক একাডেমিক ইংরেজিতে 'make a speech'-এর চেয়ে 'deliver a speech / deliver an address' অধিক মার্জিত ও প্রাতিষ্ঠানিক।"
+  },
+  {
+    "id": "en06_114",
+    "q": "The sudden thunderclap _____ the sleeping toddler.",
+    "options": [
+      "woke up to",
+      "woke",
+      "awoke",
+      "waked"
+    ],
+    "ans": 1,
+    "exp": "Usage Rule: কাউকে ঘুম থেকে জাগানো (Transitive) অর্থে আধুনিক ইংরেজিতে 'wake (someone) up' / 'woke' সবচেয়ে প্রচলিত; 'awake/awoke' মূলত সাহিত্যিক বা Intransitive ব্যবহারে ('I awoke at dawn') বেশি দেখা যায়।"
+  },
+  {
+    "id": "en06_115",
+    "q": "The suspect _____ his guilt only after seeing the footage.",
+    "options": [
+      "said",
+      "spoke",
+      "admitted",
+      "told"
+    ],
+    "ans": 2,
+    "exp": "Verb Collocation ('admit guilt'): অপরাধ বা ভুল স্বীকার করা বোঝাতে 'admit guilt / admit a mistake / confess one's guilt' প্রমিত Collocation ('said/told/spoke his guilt' অপ্রমিত ও ভুল)।"
+  }
+]

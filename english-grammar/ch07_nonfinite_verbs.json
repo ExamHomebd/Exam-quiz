@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "en07_001",
+    "q": "In \"Swimming strengthens the cardiovascular system,\" the word 'Swimming' is a —",
+    "options": [
+      "Gerund",
+      "Verbal noun",
+      "Finite verb",
+      "Present participle"
+    ],
+    "ans": 0,
+    "exp": "Gerund as Subject: 'Verb + ing' যখন Noun-এর কাজ করে Sentence-এর Subject বা Object হয়, তখন তাকে Gerund বলে। এখানে 'Swimming' মূল Verb 'strengthens'-এর Subject ('It strengthens...') হিসেবে কাজ করছে।"
+  },
+  {
+    "id": "en07_002",
+    "q": "In \"I saw a swimming duck in the pond,\" the word 'swimming' is a —",
+    "options": [
+      "Gerund",
+      "Present participle",
+      "Infinitive",
+      "Verbal noun"
+    ],
+    "ans": 1,
+    "exp": "Present Participle as Adjective: এখানে 'swimming' Noun 'duck'-এর ঠিক আগে বসে 'সাঁতার কাটারত হাঁস' (a duck that is swimming) বোঝাচ্ছে। Noun-কে modify করায় এটি Gerund নয়, Present Participle।"
+  },
+  {
+    "id": "en07_003",
+    "q": "In \"The reading of poetry calms a restless mind,\" the word 'reading' is a —",
+    "options": [
+      "Present participle",
+      "Abstract adjective",
+      "Verbal noun",
+      "Gerund"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'the + Verb-ing + of' কাঠামোকে Verbal Noun বলে! (Gerund-এর পর সরাসরি Object বসে: 'Reading poetry'; কিন্তু Verbal Noun-এর আগে 'the' এবং পরে 'of' বসে: 'The reading of poetry'।)"
+  },
+  {
+    "id": "en07_004",
+    "q": "Compare \"a walking stick\" and \"a walking tourist.\" What are the two '-ing' words respectively?",
+    "options": [
+      "Verbal noun and gerund",
+      "Present participle and gerund",
+      "Two present participles",
+      "Gerund and present participle"
+    ],
+    "ans": 3,
+    "exp": "Classic Test ('for' vs 'who is'): 'a walking stick' = a stick FOR walking (কাজ বা উদ্দেশ্য → Gerund)। 'a walking tourist' = a tourist WHO IS walking (চলমান কাজ → Present Participle)।"
+  },
+  {
+    "id": "en07_005",
+    "q": "In \"She bought a pair of running shoes,\" the word 'running' functions as a —",
+    "options": [
+      "Gerund",
+      "Adverb",
+      "Verbal noun",
+      "Present participle"
+    ],
+    "ans": 0,
+    "exp": "Gerund in Compound Noun ('running shoes'): 'running shoes' = shoes FOR running (দৌড়ানোর জন্য জুতা — উদ্দেশ্য বোঝাচ্ছে; জুতা নিজে দৌড়ায় না!)। উদ্দেশ্য বোঝালে প্রথম অংশটি Gerund হয়।"
+  },
+  {
+    "id": "en07_006",
+    "q": "In \"Look at the running water in the canal,\" the word 'running' is a —",
+    "options": [
+      "Gerund",
+      "Present participle",
+      "Main verb",
+      "Verbal noun"
+    ],
+    "ans": 1,
+    "exp": "Present Participle ('running water'): 'running water' = water THAT IS running (চলমান বা প্রবহমান পানি — পানি নিজেই বয়ে চলেছে)। চলমান অবস্থা বোঝানোয় 'running' এখানে Present Participle।"
+  },
+  {
+    "id": "en07_007",
+    "q": "In \"His favorite pastime is gardening,\" the word 'gardening' is a —",
+    "options": [
+      "Present participle in continuous tense",
+      "Verbal noun",
+      "Gerund acting as subject complement",
+      "Adjective"
+    ],
+    "ans": 2,
+    "exp": "Linking Verb 'is'-এর পর 'His favorite pastime = gardening' (Noun-এর সমার্থক) হওয়ায় এটি Gerund। (Present Continuous নয়, কারণ 'pastime' নিজে বাগান করতে পারে না!)"
+  },
+  {
+    "id": "en07_008",
+    "q": "In \"The boy entered the room smiling brightly,\" the word 'smiling' is a —",
+    "options": [
+      "Verbal noun",
+      "Bare infinitive",
+      "Gerund",
+      "Present participle"
+    ],
+    "ans": 3,
+    "exp": "Adverbial Present Participle ('smiling'): এখানে 'smiling' মূল ক্রিয়া 'entered'-এর পাশাপাশি চলমান ভঙ্গি বা অবস্থা নির্দেশ করছে ('হাসতে হাসতে প্রবেশ করল')। তাই এটি Present Participle।"
+  },
+  {
+    "id": "en07_009",
+    "q": "In \"He is fond of collecting vintage stamps,\" the word 'collecting' is a —",
+    "options": [
+      "Gerund",
+      "Present participle",
+      "Verbal noun",
+      "Past participle"
+    ],
+    "ans": 0,
+    "exp": "Gerund After Preposition: ইংরেজিতে যেকোনো Preposition ('of, in, at, for, by, without, about, on')-এর ঠিক পরে Object হিসেবে 'Verb + ing' বসলে ('fond of collecting') তা সর্বদা Gerund হয়।"
+  },
+  {
+    "id": "en07_010",
+    "q": "In \"Having completed the audit, the accountant went home,\" the phrase 'Having completed' is a —",
+    "options": [
+      "Gerund",
+      "Perfect participle",
+      "Past participle",
+      "Bare infinitive"
+    ],
+    "ans": 1,
+    "exp": "Perfect Participle ('Having completed'): একটি কাজ সম্পূর্ণ শেষ হওয়ার পর দ্বিতীয় কাজ শুরু হওয়া বোঝাতে 'Having + V3' ('Having completed the audit, ...') বসে; একে Perfect Participle বলে।"
+  },
+  {
+    "id": "en07_011",
+    "q": "In \"A rolling stone gathers no moss,\" the word 'rolling' is a —",
+    "options": [
+      "Gerund",
+      "Finite verb",
+      "Present participle",
+      "Verbal noun"
+    ],
+    "ans": 2,
+    "exp": "Present Participle ('rolling stone'): 'A rolling stone' = a stone THAT rolls (গড়িয়ে চলা পাথর)। এখানে 'rolling' Noun 'stone'-কে বিশেষায়িত করে Adjective-এর কাজ করায় এটি Present Participle।"
+  },
+  {
+    "id": "en07_012",
+    "q": "In \"He keeps a waiting room for outpatients,\" the word 'waiting' is a —",
+    "options": [
+      "Adverb",
+      "Present participle",
+      "Past participle",
+      "Gerund"
+    ],
+    "ans": 3,
+    "exp": "Gerund in Compound Noun ('waiting room'): 'waiting room' = a room FOR waiting (অপেক্ষা করার কক্ষ — কক্ষটি নিজে অপেক্ষা করে না, বরং উদ্দেশ্য বোঝাচ্ছে)। তাই 'waiting' এখানে Gerund।"
+  },
+  {
+    "id": "en07_013",
+    "q": "In \"A burnt child dreads the fire,\" the word 'burnt' is a —",
+    "options": [
+      "Past participle",
+      "Gerund",
+      "Verbal noun",
+      "Present participle"
+    ],
+    "ans": 0,
+    "exp": "Past Participle Adjective ('burnt child'): 'burnt' (V3) এখানে Noun 'child'-এর আগে বসে 'আগুনে পোড়া/দগ্ধ শিশু' (Passive/completed state) নির্দেশ করছে। তাই এটি Past Participle।"
+  },
+  {
+    "id": "en07_014",
+    "q": "In \"They caught the thief breaking into the pharmacy,\" the word 'breaking' is a —",
+    "options": [
+      "Infinitive",
+      "Present participle",
+      "Verbal noun",
+      "Gerund"
+    ],
+    "ans": 1,
+    "exp": "Present Participle After Object: 'catch / find / see / hear + Object + V-ing' ('caught the thief breaking') কাঠামোতে 'breaking' Object 'the thief'-এর চলমান কাজ বর্ণনা করায় এটি Present Participle।"
+  },
+  {
+    "id": "en07_015",
+    "q": "In \"She left without saying a single word,\" the word 'saying' is a —",
+    "options": [
+      "Bare infinitive",
+      "Verbal noun",
+      "Gerund",
+      "Present participle"
+    ],
+    "ans": 2,
+    "exp": "Gerund After 'without': Preposition 'without'-এর ঠিক পরে তার Object হিসেবে 'saying' বসেছে ('একটি শব্দও না বলে')। Preposition-এর পর বসা 'Verb + ing' সর্বদা Gerund হয়।"
+  },
+  {
+    "id": "en07_016",
+    "q": "In \"The ringing of the temple bells echoed across the valley,\" the word 'ringing' is a —",
+    "options": [
+      "Past participle",
+      "Gerund",
+      "Present participle",
+      "Verbal noun"
+    ],
+    "ans": 3,
+    "exp": "Verbal Noun ('The + V-ing + of'): 'Verb + ing'-এর আগে Article 'the' এবং পরে Preposition 'of' বসলে ('The ringing of the bells') তাকে Verbal Noun বলে। (Gerund হলে সরাসরি Object নিত।)"
+  },
+  {
+    "id": "en07_017",
+    "q": "In \"Driving carelessly causes severe highway crashes,\" what is 'Driving'?",
+    "options": [
+      "Gerund",
+      "Verbal noun",
+      "Adjective",
+      "Present participle"
+    ],
+    "ans": 0,
+    "exp": "Notice: এখানে 'carelessly' (Adverb) 'Driving'-কে modify করছে! Gerund Verb-এর বৈশিষ্ট্য ধরে রাখে বলে Adverb নিতে পারে (কিন্তু Verbal Noun-এ Adjective বসে: 'Careless driving')। তাই এটি Gerund।"
+  },
+  {
+    "id": "en07_018",
+    "q": "In \"My uncle is tired of living in a noisy metropolis,\" the word 'living' is a —",
+    "options": [
+      "Verbal noun",
+      "Gerund",
+      "Present participle",
+      "Main verb"
+    ],
+    "ans": 1,
+    "exp": "Gerund After Preposition 'of': 'tired of'-এর শেষে থাকা 'of' একটি Preposition; এর Object হিসেবে বসা 'living' Noun-এর কাজ করছে। তাই 'living' এখানে নিঃসন্দেহে Gerund।"
+  },
+  {
+    "id": "en07_019",
+    "q": "In \"A singing bird perched on the mango branch,\" the word 'singing' is a —",
+    "options": [
+      "Verbal noun",
+      "Infinitive",
+      "Present participle",
+      "Gerund"
+    ],
+    "ans": 2,
+    "exp": "Present Participle ('singing bird'): 'a singing bird' = a bird THAT IS singing (গান গাইছে এমন পাখি — পাখিটি নিজেই গান গাওয়ার কাজটি করছে)। তাই এটি Present Participle।"
+  },
+  {
+    "id": "en07_020",
+    "q": "In \"Our biggest challenge is securing affordable housing,\" the word 'securing' is a —",
+    "options": [
+      "Present participle",
+      "Verbal noun",
+      "Modal verb",
+      "Gerund"
+    ],
+    "ans": 3,
+    "exp": "Gerund as Subject Complement: Linking Verb 'is'-এর পর 'Our biggest challenge = securing affordable housing' (Noun-এর সমার্থক পরিচয়) প্রকাশ করায় 'securing' এখানে Gerund, Continuous Tense নয়।"
+  },
+  {
+    "id": "en07_021",
+    "q": "In modern linguistics (like CGEL), how do grammarians describe the traditional split between 'gerund' and 'present participle'?",
+    "options": [
+      "Often merged under a single category called 'gerund-participle'",
+      "Classified strictly as 'finite verbs'",
+      "Renamed both as 'modal stems'",
+      "Separated into four new tenses"
+    ],
+    "ans": 0,
+    "exp": "Modern Grammar Update: প্রথাগত পরীক্ষায় Gerund (Noun) ও Present Participle (Adj/Verb) আলাদাভাবেই চিনতে হয়; তবে আধুনিক Cambridge Grammar (CGEL)-এ দুটির রূপ অভিন্ন হওয়ায় একত্রে 'Gerund-Participle' বলা হয়।"
+  },
+  {
+    "id": "en07_022",
+    "q": "In \"We watched him crossing the flooded street,\" 'crossing' is a participle because it refers to —",
+    "options": [
+      "A permanent habit",
+      "An action seen in progress",
+      "The entire completed event from start to finish",
+      "A noun phrase meaning 'crosswalk'"
+    ],
+    "ans": 1,
+    "exp": "Rule (Perception Verbs): 'see/watch/hear + obj + V-ing' = কাজটির চলমান অংশ দেখা/শোনা; আর 'bare infinitive (cross)' = শুরু থেকে শেষ পর্যন্ত পুরো কাজটি দেখা/শোনা।"
+  },
+  {
+    "id": "en07_023",
+    "q": "Would you mind _____ the thermostat down by two degrees?",
+    "options": [
+      "turned",
+      "turn",
+      "turning",
+      "to turn"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'mind, avoid, enjoy, finish, quit, admit, deny, delay, postpone, suggest, recommend, consider, risk, practice'—এগুলোর পর সাধারণত Gerund ('V-ing') বসে।"
+  },
+  {
+    "id": "en07_024",
+    "q": "He avoided _____ eye contact with the panel.",
+    "options": [
+      "to make",
+      "make",
+      "made",
+      "making"
+    ],
+    "ans": 3,
+    "exp": "Gerund-Only Verb ('avoid'): 'avoid' Verb-এর পর সর্বদা Gerund ('V-ing' = 'avoided making eye contact') বসে — কখনোই 'avoid to make' বা Bare Infinitive বসে না।"
+  },
+  {
+    "id": "en07_025",
+    "q": "The suspect denied _____ the confidential documents.",
+    "options": [
+      "stealing",
+      "steal",
+      "to steal",
+      "stolen"
+    ],
+    "ans": 0,
+    "exp": "Gerund-Only Verb ('deny'): 'deny' (= অস্বীকার করা)-এর পর সর্বদা Gerund ('denied stealing' বা 'denied having stolen') বসে; 'deny to steal' বা 'deny steal' ব্যাকরণগতভাবে সম্পূর্ণ অশুদ্ধ।"
+  },
+  {
+    "id": "en07_026",
+    "q": "She suggested _____ the deadline until Monday.",
+    "options": [
+      "extend",
+      "extending",
+      "extended",
+      "to extend"
+    ],
+    "ans": 1,
+    "exp": "Gerund-Only Verb ('suggest'): 'suggest'-এর পর কখনোই To-Infinitive ('suggested to extend') বসে না! এর পর সরাসরি Gerund ('suggested extending') অথবা 'that + S + (should) + V1' বসে।"
+  },
+  {
+    "id": "en07_027",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The guide recommended to visit the museum early.",
+      "The guide recommended visited the museum early.",
+      "The guide recommended visiting the museum early.",
+      "The guide recommended visit the museum early."
+    ],
+    "ans": 2,
+    "exp": "'Recommend'-এর পর সরাসরি Gerund ('visiting') অথবা 'that-clause' বসে — 'recommend to visit' ভুল! (তবে Object থাকলে: 'recommended us to visit' কথ্য/আধুনিক ইংরেজিতে দেখা যায়, তবু 'that we visit' সবচেয়ে প্রমিত।)"
+  },
+  {
+    "id": "en07_028",
+    "q": "We look forward to _____ your revised proposal next week.",
+    "options": [
+      "received",
+      "receive",
+      "be receive",
+      "receiving"
+    ],
+    "ans": 3,
+    "exp": "Prepositional 'to' + Gerund ('look forward to'): 'look forward to'-এর শেষে থাকা 'to' কোনো Infinitive marker নয়, বরং Preposition। তাই এর পর সর্বদা Gerund ('receiving') বসে ('receive' ভুল!)।"
+  },
+  {
+    "id": "en07_029",
+    "q": "He finally got used to _____ on the left side of the road.",
+    "options": [
+      "driving",
+      "drive",
+      "driven",
+      "drove"
+    ],
+    "ans": 0,
+    "exp": "'be/get used to' + Gerund: অতীত অভ্যাস বোঝাতে 'used to + V1' ('used to drive'); কিন্তু 'be / get / become used to' (= অভ্যস্ত হওয়া)-এর 'to' Preposition হওয়ায় এর পর Gerund ('driving') বসে!"
+  },
+  {
+    "id": "en07_030",
+    "q": "They established the lab with a view to _____ clean solar fuels.",
+    "options": [
+      "develops",
+      "developing",
+      "develop",
+      "developed"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'with a view to, look forward to, addicted to, committed to, dedicated to, accustomed to, object to, in addition to'-এ 'to' হলো Preposition; তাই সর্বদা 'V-ing' বসে।"
+  },
+  {
+    "id": "en07_031",
+    "q": "I could not help _____ when the microphone squeaked.",
+    "options": [
+      "laugh",
+      "laughed",
+      "laughing",
+      "to laugh"
+    ],
+    "ans": 2,
+    "exp": "Gerund Expression ('could not help'): 'cannot help / could not help'-এর পর সর্বদা Gerund ('laughing' = না হেসে পারলাম না) বসে। বিপরীতে 'cannot but / could not but'-এর পর Base Verb ('laugh') বসে।"
+  },
+  {
+    "id": "en07_032",
+    "q": "It is no use _____ over a decision that is already final.",
+    "options": [
+      "argue",
+      "to argue",
+      "argued",
+      "arguing"
+    ],
+    "ans": 3,
+    "exp": "Gerund Expression ('It is no use'): 'It is no use, It is no good, There is no point in, It is not worth' — এই স্থায়ী কাঠামোগুলোর পর সর্বদা Gerund ('arguing') বসে, 'to argue' নয়।"
+  },
+  {
+    "id": "en07_033",
+    "q": "This historical novel is definitely worth _____.",
+    "options": [
+      "reading",
+      "to be read",
+      "read",
+      "to read"
+    ],
+    "ans": 0,
+    "exp": "Active Gerund with Passive Sense ('worth'): 'worth' Adjective-এর পর সর্বদা Active Gerund ('worth reading' = পড়ার যোগ্য) বসে — কখনোই 'worth to read' বা 'worth being read' লেখা হয় না!"
+  },
+  {
+    "id": "en07_034",
+    "q": "She is committed to _____ transparency in public procurement.",
+    "options": [
+      "promote",
+      "promoting",
+      "promoted",
+      "promotes"
+    ],
+    "ans": 1,
+    "exp": "Prepositional 'to' + Gerund ('committed to'): 'be committed to / devoted to / dedicated to'-এ 'to' হলো Preposition; তাই এর পর Base Verb ('promote') নয়, সর্বদা Gerund ('promoting') বসে।"
+  },
+  {
+    "id": "en07_035",
+    "q": "The company postponed _____ the new branch until inflation cools.",
+    "options": [
+      "open",
+      "opened",
+      "opening",
+      "to open"
+    ],
+    "ans": 2,
+    "exp": "Gerund-Only Verb ('postpone'): 'postpone, put off, delay, defer' (= স্থগিত করা) Verb-গুলোর পর সর্বদা Gerund ('postponed opening') বসে; 'postponed to open' ব্যাকরণগতভাবে অশুদ্ধ।"
+  },
+  {
+    "id": "en07_036",
+    "q": "Do you feel like _____ for a brisk walk along the lake?",
+    "options": [
+      "go",
+      "to go",
+      "gone",
+      "going"
+    ],
+    "ans": 3,
+    "exp": "Gerund Idiom ('feel like'): 'feel like + V-ing' (= কোনো কিছু করতে মন চাওয়া: 'feel like going') সর্বদা Gerund নেয়। বিপরীতে 'would like'-এর পর To-Infinitive ('would like to go') বসে।"
+  },
+  {
+    "id": "en07_037",
+    "q": "They spent the entire weekend _____ the leaking roof.",
+    "options": [
+      "repairing",
+      "to repair",
+      "repair",
+      "repaired"
+    ],
+    "ans": 0,
+    "exp": "Gerund Pattern ('spend + time + V-ing'): 'spend / waste + time or money'-এর পর সর্বদা সরাসরি 'V-ing' ('spent the weekend repairing') বসে ('to repair' বা 'repair' এখানে অপ্রমিত)।"
+  },
+  {
+    "id": "en07_038",
+    "q": "The heavy fog prevented the ferry from _____ on time.",
+    "options": [
+      "to depart",
+      "departing",
+      "departed",
+      "depart"
+    ],
+    "ans": 1,
+    "exp": "'Prevent / stop / prohibit / discourage + object + from + V-ing'। (Modern Note: কথ্য ও আমেরিকান ইংরেজিতে 'prevent the ferry departing'ও শোনা যায়, তবে 'from + V-ing' প্রমিত পরীক্ষায় সেরা।)"
+  },
+  {
+    "id": "en07_039",
+    "q": "I don't tolerate anyone _____ inside the server room.",
+    "options": [
+      "smoked",
+      "to smoke",
+      "smoking",
+      "smoke"
+    ],
+    "ans": 2,
+    "exp": "Gerund-Only Verb ('tolerate'): 'tolerate' (= সহ্য করা) Verb-এর পর সর্বদা Gerund ('smoking') বসে ('tolerate anyone smoking / anyone's smoking'); 'to smoke' বা 'smoke' এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en07_040",
+    "q": "He has a habit of _____ important emails until the last minute.",
+    "options": [
+      "ignore",
+      "ignored",
+      "to ignore",
+      "ignoring"
+    ],
+    "ans": 3,
+    "exp": "Gerund After Preposition ('habit of'): 'a habit of'-এর শেষে Preposition 'of' থাকায় তার Object হিসেবে সর্বদা Gerund ('ignoring') বসবে ('to ignore' বা 'ignore' ব্যাকরণগতভাবে অশুদ্ধ)।"
+  },
+  {
+    "id": "en07_041",
+    "q": "Have you finished _____ the monthly expense sheet yet?",
+    "options": [
+      "checking",
+      "checked",
+      "check",
+      "to check"
+    ],
+    "ans": 0,
+    "exp": "Gerund-Only Verb ('finish'): 'finish' (= শেষ করা)-এর পর সর্বদা Gerund ('finished checking') বসে; কখনোই 'finished to check' বা 'finished check' বসে না।"
+  },
+  {
+    "id": "en07_042",
+    "q": "He kept on _____ the same question despite getting a clear answer.",
+    "options": [
+      "to repeat",
+      "repeating",
+      "repeated",
+      "repeat"
+    ],
+    "ans": 1,
+    "exp": "Gerund After Phrasal Verbs ('keep on'): 'keep, keep on, carry on, go on, give up' — এসব Verb ও Phrasal Verb-এর পর সর্বদা Gerund ('kept on repeating') বসে, Infinitive নয়।"
+  },
+  {
+    "id": "en07_043",
+    "q": "I prefer _____ home rather than _____ through rush-hour traffic.",
+    "options": [
+      "to stay, driving",
+      "staying, to drive",
+      "staying, driving",
+      "stay, to drive"
+    ],
+    "ans": 2,
+    "exp": "Parallelism with 'Prefer': 'prefer + V-ing + to / rather than + V-ing' ('prefer staying ... rather than driving') — দুটি অংশ একই ব্যাকরণগত রূপে সমান্তরাল থাকতে হয় ('to stay ... driving' ভুল)।"
+  },
+  {
+    "id": "en07_044",
+    "q": "She is accustomed to _____ under tight editorial deadlines.",
+    "options": [
+      "work",
+      "worked",
+      "be work",
+      "working"
+    ],
+    "ans": 3,
+    "exp": "Prepositional 'to' + Gerund ('accustomed to'): 'be / get accustomed to' (= অভ্যস্ত)-এর 'to' হলো Preposition; তাই এর পর সর্বদা Noun বা Gerund ('working') বসে ('work' ভুল)।"
+  },
+  {
+    "id": "en07_045",
+    "q": "She admitted _____ the instructions before starting the machine.",
+    "options": [
+      "ignoring",
+      "to ignore",
+      "ignored",
+      "ignore"
+    ],
+    "ans": 0,
+    "exp": "Gerund-Only Verb ('admit'): 'admit' বা 'admit to' (= স্বীকার করা)-এর পর সর্বদা Gerund ('admitted ignoring' বা 'admitted having ignored') বসে; 'admitted to ignore' সম্পূর্ণ অশুদ্ধ।"
+  },
+  {
+    "id": "en07_046",
+    "q": "Would you consider _____ your research findings at the conference?",
+    "options": [
+      "presented",
+      "presenting",
+      "present",
+      "to present"
+    ],
+    "ans": 1,
+    "exp": "Gerund-Only Verb ('consider'): 'consider' (= ভাবা/বিবেচনা করা)-এর পর সর্বদা Gerund ('consider presenting') বসে; 'consider to present' বা 'consider present' ব্যাকরণগতভাবে ভুল।"
+  },
+  {
+    "id": "en07_047",
+    "q": "There is no point in _____ an application after the portal closes.",
+    "options": [
+      "submitted",
+      "submit",
+      "submitting",
+      "to submit"
+    ],
+    "ans": 2,
+    "exp": "Gerund Phrase ('There is no point in'): 'There is no point in + V-ing' (= কোনো লাভ বা অর্থ নেই: 'no point in submitting') কাঠামোতে Preposition 'in'-এর পর সর্বদা Gerund বসে।"
+  },
+  {
+    "id": "en07_048",
+    "q": "He risked _____ his license by ignoring the red signal.",
+    "options": [
+      "lose",
+      "to lose",
+      "lost",
+      "losing"
+    ],
+    "ans": 3,
+    "exp": "Gerund-Only Verb ('risk'): 'risk' (= ঝুঁকি নেওয়া) Verb-টির পর সর্বদা Gerund ('risked losing') বসে — কখনোই 'risk to lose' বা 'risk lose' ব্যবহার করা যায় না।"
+  },
+  {
+    "id": "en07_049",
+    "q": "The board refused _____ the unsafe building permit.",
+    "options": [
+      "to approve",
+      "approved",
+      "approve",
+      "approving"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'refuse, decide, agree, promise, hope, expect, manage, afford, fail, threaten, offer, plan, pretend, tend'-এগুলোর পর সাধারণত To-Infinitive ('to + V1') বসে।"
+  },
+  {
+    "id": "en07_050",
+    "q": "We cannot afford _____ another skilled engineer this year.",
+    "options": [
+      "lose",
+      "to lose",
+      "lost",
+      "losing"
+    ],
+    "ans": 1,
+    "exp": "Infinitive-Only Verb ('afford'): 'afford' (= সামর্থ্য রাখা) Verb-টির পর সর্বদা To-Infinitive ('cannot afford to lose') বসে — কখনোই 'afford losing' বা Bare Infinitive বসে না।"
+  },
+  {
+    "id": "en07_051",
+    "q": "She managed _____ the entire dataset before the deadline.",
+    "options": [
+      "verifying",
+      "verify",
+      "to verify",
+      "verified"
+    ],
+    "ans": 2,
+    "exp": "Infinitive-Only Verb ('manage'): 'manage' (= কষ্ট করে সফল হওয়া)-এর পর সর্বদা To-Infinitive ('managed to verify') বসে; 'managed verifying' বা 'managed verify' ব্যাকরণগতভাবে অশুদ্ধ।"
+  },
+  {
+    "id": "en07_052",
+    "q": "He pretended _____ asleep when the nurse checked the ward.",
+    "options": [
+      "be",
+      "been",
+      "being",
+      "to be"
+    ],
+    "ans": 3,
+    "exp": "Infinitive-Only Verb ('pretend'): 'pretend' (= ভান করা)-এর পর সর্বদা To-Infinitive ('pretended to be asleep') বসে; 'pretended being' বা 'pretended be' সম্পূর্ণ অশুদ্ধ।"
+  },
+  {
+    "id": "en07_053",
+    "q": "They failed _____ sufficient funds for the solar grid.",
+    "options": [
+      "to secure",
+      "secured",
+      "secure",
+      "securing"
+    ],
+    "ans": 0,
+    "exp": "Infinitive-Only Verb ('fail'): 'fail' (= ব্যর্থ হওয়া)-এর পর সর্বদা To-Infinitive ('failed to secure') বসে; কখনোই 'failed securing' বা 'failed secure' বসে না।"
+  },
+  {
+    "id": "en07_054",
+    "q": "The strict supervisor made the interns _____ the entire report.",
+    "options": [
+      "to rewrite",
+      "rewrite",
+      "rewritten",
+      "rewriting"
+    ],
+    "ans": 1,
+    "exp": "Rule (Bare Infinitive): Active Voice-এ 'make, let, bid, see, hear, watch, feel, notice'-এর পর 'to' ছাড়া Verb-এর Base form (Bare Infinitive) বসে ('made them rewrite')।"
+  },
+  {
+    "id": "en07_055",
+    "q": "The interns were made _____ the entire report.",
+    "options": [
+      "rewrite",
+      "rewriting",
+      "to rewrite",
+      "rewritten"
+    ],
+    "ans": 2,
+    "exp": "Passive 'Be Made' + Full Infinitive: Active Voice-এ 'make' Bare Infinitive নিলেও ('made them rewrite') Passive Voice-এ ('were made') অবশ্যই 'to' যুক্ত Full Infinitive ('to rewrite') বসে!"
+  },
+  {
+    "id": "en07_056",
+    "q": "What happens to 'let' in the passive voice in standard modern English?",
+    "options": [
+      "We write 'was let to go' routinely",
+      "It keeps '-ing' form",
+      "It becomes 'had let'",
+      "We usually replace it with 'be allowed to'"
+    ],
+    "ans": 3,
+    "exp": "Passive Equivalent of 'Let': আধুনিক প্রমিত ইংরেজিতে 'let'-এর সরাসরি Passive ('was let go') বিরল ও অপ্রাকৃতিক; এর বদলে সর্বদা 'be allowed to + V1' ('They were allowed to leave') ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en07_057",
+    "q": "I would rather _____ a humble truth than _____ a grand lie.",
+    "options": [
+      "speak, tell",
+      "spoke, told",
+      "speaking, telling",
+      "to speak, to tell"
+    ],
+    "ans": 0,
+    "exp": "Bare Infinitive ('would rather ... than'): একই Subject-এর ক্ষেত্রে 'would rather / would sooner / had better'-এর পর উভয় অংশেই 'to' ছাড়া Bare Infinitive ('speak ... tell') বসে।"
+  },
+  {
+    "id": "en07_058",
+    "q": "You had better not _____ your passport behind.",
+    "options": [
+      "leaving",
+      "leave",
+      "to leave",
+      "left"
+    ],
+    "ans": 1,
+    "exp": "Negative 'Had Better' + Bare Infinitive: 'had better'-এর নেতিবাচক রূপ হলো 'had better not + V1' ('had better not leave') — এখানে 'not' সরাসরি 'better'-এর পরে বসে এবং 'to' বসে না।"
+  },
+  {
+    "id": "en07_059",
+    "q": "She did nothing but _____ throughout the documentary.",
+    "options": [
+      "complaining",
+      "to complain",
+      "complain",
+      "complained"
+    ],
+    "ans": 2,
+    "exp": "Bare Infinitive ('do nothing but'): 'do nothing/anything + but/except'-এর পর সর্বদা Bare Infinitive (V1: 'did nothing but complain') বসে। ('do' না থাকলে 'have no choice but to + V1' হয়।)"
+  },
+  {
+    "id": "en07_060",
+    "q": "Why not _____ a bicycle instead of waiting in traffic?",
+    "options": [
+      "to rent",
+      "renting",
+      "rented",
+      "rent"
+    ],
+    "ans": 3,
+    "exp": "Bare Infinitive ('Why / Why not'): পরামর্শ বা প্রশ্ন করতে 'Why + V1?' এবং 'Why not + V1?' ('Why not rent a bicycle?') কাঠামোতে সর্বদা 'to' ছাড়া Bare Infinitive বসে।"
+  },
+  {
+    "id": "en07_061",
+    "q": "What is the modern grammar rule regarding a 'split infinitive' like \"to boldly go\"?",
+    "options": [
+      "It is fully acceptable when it improves clarity or rhythm",
+      "Only nouns can split infinitives",
+      "It is allowed exclusively in passive voice",
+      "It is a fatal error in all modern dictionaries"
+    ],
+    "ans": 0,
+    "exp": "Updated Modern Rule: উনিশ শতকের পুরোনো নিষেধাজ্ঞা থাকলেও আধুনিক Oxford, Cambridge ও Chicago স্টাইল গাইডে 'to really understand', 'to quickly check'-এর মতো Split Infinitive সম্পূর্ণ বৈধ ও অনেক ক্ষেত্রে স্পষ্টতার জন্য উত্তম ('to fully comprehend')।"
+  },
+  {
+    "id": "en07_062",
+    "q": "In \"Can you help me _____ these boxes upstairs?\" what does modern English allow?",
+    "options": [
+      "Only 'carried to'",
+      "Either 'carry' or 'to carry'",
+      "Only 'carrying'",
+      "Only 'carried'"
+    ],
+    "ans": 1,
+    "exp": "Modern Grammar Rule: 'help + object + V1 / to V1' — উভয়ই আধুনিক ইংরেজিতে সম্পূর্ণ শুদ্ধ; তবে ব্রিটিশ ও আমেরিকান আধুনিক ইংরেজিতে 'to' ছাড়া Bare Infinitive ('help me carry') বেশি প্রচলিত।"
+  },
+  {
+    "id": "en07_063",
+    "q": "She seems _____ the previous announcement.",
+    "options": [
+      "having missed",
+      "missed",
+      "to have missed",
+      "to miss yesterday"
+    ],
+    "ans": 2,
+    "exp": "Rule (Perfect Infinitive): Main verb ('seems' = বর্তমান)-এর আগের কোনো সমাপ্ত কাজ বোঝাতে Perfect Infinitive ('to have + V3') বসে ('seems to have missed')।"
+  },
+  {
+    "id": "en07_064",
+    "q": "The manuscript is thought _____ in the sixteenth century.",
+    "options": [
+      "to write",
+      "writing",
+      "have written",
+      "to have been written"
+    ],
+    "ans": 3,
+    "exp": "Passive Perfect Infinitive ('to have been written'): অতীতে ('in the sixteenth century') অন্যের দ্বারা লেখা হয়েছিল বোঝাতে 'is thought'-এর পর Passive Perfect Infinitive 'to have been written' বসে।"
+  },
+  {
+    "id": "en07_065",
+    "q": "It is dangerous for beginners _____ in strong river currents.",
+    "options": [
+      "to swim",
+      "swim",
+      "swam",
+      "swimming"
+    ],
+    "ans": 0,
+    "exp": "Extraposition + Infinitive ('for + Obj + to V1'): 'It is + Adjective + for + Object + to + V1' ('It is dangerous for beginners to swim') একটি প্রমিত Infinitive কাঠামো।"
+  },
+  {
+    "id": "en07_066",
+    "q": "She asked me _____ the confidential memo.",
+    "options": [
+      "not forwarding",
+      "not to forward",
+      "to not forward",
+      "don't forward"
+    ],
+    "ans": 1,
+    "exp": "Rule (Negative Infinitive): প্রমিত লিখিত ও পরীক্ষার ইংরেজিতে 'not' বসে 'to'-এর আগে ('not to forward')। (কথ্য ইংরেজিতে 'to not forward' শোনা গেলেও পরীক্ষায় 'not to' সঠিক।)"
+  },
+  {
+    "id": "en07_067",
+    "q": "I have no alternative but _____ the resignation letter.",
+    "options": [
+      "accepting",
+      "accept",
+      "to accept",
+      "accepted"
+    ],
+    "ans": 2,
+    "exp": "Rule: বাক্যে 'do' Verb না থেকে 'have no choice/alternative but' থাকলে তারপর সাধারণত To-Infinitive ('to accept') বসে। (কিন্তু 'do nothing but' থাকলে Bare Infinitive বসে!)"
+  },
+  {
+    "id": "en07_068",
+    "q": "The suitcase is too heavy for the child _____.",
+    "options": [
+      "to lift it",
+      "lifting",
+      "lift",
+      "to lift"
+    ],
+    "ans": 3,
+    "exp": "Classic Trap! 'too + adj + to + V1' কাঠামোতে শুরুতে যে Object ('The suitcase') থাকে, শেষে আবার 'it' বসানো Redundant ও ভুল! সঠিক: 'too heavy for the child to lift'।"
+  },
+  {
+    "id": "en07_069",
+    "q": "He was clever enough _____ the hidden loophole.",
+    "options": [
+      "to spot",
+      "spot",
+      "spotting",
+      "spotted"
+    ],
+    "ans": 0,
+    "exp": "Infinitive After 'Enough': 'Adjective/Adverb + enough'-এর পর সর্বদা To-Infinitive বসে ('clever enough to spot', 'fast enough to win') — এখানে Gerund ('spotting') বা Bare Infinitive অশুদ্ধ।"
+  },
+  {
+    "id": "en07_070",
+    "q": "The captain was the last person _____ the sinking vessel.",
+    "options": [
+      "left",
+      "to leave",
+      "leaving",
+      "leave"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'the first, the second, the last, the only + noun'-এর পর সাধারণত To-Infinitive বসে ('the first woman to climb', 'the last person to leave')।"
+  },
+  {
+    "id": "en07_071",
+    "q": "She attended the seminar _____ her network.",
+    "options": [
+      "expanding",
+      "for expand",
+      "to expand",
+      "for expanding to"
+    ],
+    "ans": 2,
+    "exp": "Rule: কোনো কাজের উদ্দেশ্য বোঝাতে সাধারণত 'to + V1' (বা 'in order to + V1') বসে — 'for expand' ভুল! ('for'-এর পর Noun/ব্যবহৃত বস্তুর কাজ বসে: 'used for cutting')।"
+  },
+  {
+    "id": "en07_072",
+    "q": "They encouraged the students _____ independent experiments.",
+    "options": [
+      "design",
+      "designing",
+      "designed",
+      "to design"
+    ],
+    "ans": 3,
+    "exp": "Verb + Object + To-Infinitive: 'encourage, advise, allow, permit, force, remind, warn, persuade'-এর পর Object থাকলে সর্বদা To-Infinitive ('encouraged the students to design') বসে।"
+  },
+  {
+    "id": "en07_073",
+    "q": "The school does not allow _____ on campus.",
+    "options": [
+      "parking",
+      "parked",
+      "to park",
+      "park"
+    ],
+    "ans": 0,
+    "exp": "Important Rule! 'Allow, permit, advise, encourage, recommend'-এর পর Object থাকলে 'to + V1' বসে ('allow students to park'); কিন্তু Object না থাকলে Gerund ('V-ing') বসে ('allow parking')।"
+  },
+  {
+    "id": "en07_074",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Doctors advise walked briskly daily.",
+      "Doctors advise walking briskly for thirty minutes daily.",
+      "Doctors advise to walk briskly for thirty minutes daily.",
+      "Doctors advise walk briskly daily."
+    ],
+    "ans": 1,
+    "exp": "'Advise' Without Object: 'advise, allow, permit, recommend'-এর পর Object না থাকলে সরাসরি Gerund ('advise walking') বসে। Object থাকলে To-Infinitive ('advise patients to walk') বসত।"
+  },
+  {
+    "id": "en07_075",
+    "q": "We watched the fireworks _____ over the riverfront.",
+    "options": [
+      "exploded",
+      "to explode",
+      "explode",
+      "explodes"
+    ],
+    "ans": 2,
+    "exp": "Perception Verb + Bare Infinitive: 'watch, see, hear, feel, notice'-এর পর পুরো ঘটনাটি দেখা/শোনা বোঝালে Bare Infinitive ('explode') এবং চলমান অংশ বোঝালে V-ing ('exploding') বসে — 'to explode' নয়!"
+  },
+  {
+    "id": "en07_076",
+    "q": "He ought _____ his parents before accepting the overseas transfer.",
+    "options": [
+      "informed",
+      "inform",
+      "informing",
+      "to inform"
+    ],
+    "ans": 3,
+    "exp": "Semi-Modal 'Ought to': 'ought' একটি Semi-modal Auxiliary যার সাথে সর্বদা 'to + V1' ('ought to inform') বসে ('ought inform' বা 'ought informing' সম্পূর্ণ অশুদ্ধ)।"
+  },
+  {
+    "id": "en07_077",
+    "q": "What does \"I stopped to buy coffee\" mean compared with \"I stopped buying coffee\"?",
+    "options": [
+      "First: paused another action in order to buy; second: quit the habit of buying",
+      "Second is grammatically incorrect",
+      "First: quit the habit; second: paused to buy",
+      "Both mean the exact same thing"
+    ],
+    "ans": 0,
+    "exp": "Meaning Shift ('stop to V1' vs 'stop V-ing'): 'stop + to V1' = কোনো কাজ করার জন্য পথে থামা ('কফি কেনার জন্য থামলাম'); আর 'stop + V-ing' = কোনো অভ্যাস বা কাজ পুরোপুরি বন্ধ করে দেওয়া ('কফি কেনা ছেড়ে দিলাম')।"
+  },
+  {
+    "id": "en07_078",
+    "q": "Please remember _____ the gas cylinder valve before leaving.",
+    "options": [
+      "lock",
+      "to lock",
+      "locking",
+      "locked"
+    ],
+    "ans": 1,
+    "exp": "Meaning Shift ('remember to V1' vs 'V-ing'): ভবিষ্যতের করণীয় দায়িত্ব মনে রাখা ('ভুলে যেও না') বোঝাতে 'remember + to V1' ('remember to lock') বসে; আর অতীতের স্মৃতি মনে থাকায় 'remember + V-ing' বসে।"
+  },
+  {
+    "id": "en07_079",
+    "q": "I vividly remember _____ the Sundarbans as a child.",
+    "options": [
+      "visit",
+      "to visit",
+      "visiting",
+      "visited"
+    ],
+    "ans": 2,
+    "exp": "Past Memory ('remember + V-ing'): 'as a child' অতীতের স্মৃতি নির্দেশ করছে ('ছোটবেলায় সুন্দরবন ভ্রমণের কথা স্পষ্ট মনে আছে'); তাই এখানে 'remember + Gerund' ('visiting') একমাত্র সঠিক।"
+  },
+  {
+    "id": "en07_080",
+    "q": "I regret _____ you that your visa application has been declined.",
+    "options": [
+      "informing",
+      "informed",
+      "inform",
+      "to inform"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'regret + to V1' = এখন কোনো দুঃসংবাদ দিতে দুঃখিত হওয়া ('regret to inform/say/tell'); 'regret + V-ing' = অতীতের কোনো ভুল কাজের জন্য অনুশোচনা করা।"
+  },
+  {
+    "id": "en07_081",
+    "q": "She deeply regrets _____ her engineering degree.",
+    "options": [
+      "abandoning",
+      "abandoned",
+      "to abandon",
+      "abandon"
+    ],
+    "ans": 0,
+    "exp": "Past Remorse ('regret + V-ing'): অতীতে করা কোনো ভুল সিদ্ধান্তের জন্য অনুশোচনা বোঝাতে 'regret + Gerund' ('regrets abandoning') বসে। (আর দুঃসংবাদ জানানোর সময় 'regret to inform' বসে।)"
+  },
+  {
+    "id": "en07_082",
+    "q": "If the lock feels jammed, try _____ a drop of oil into it.",
+    "options": [
+      "puts",
+      "putting",
+      "to put",
+      "put"
+    ],
+    "ans": 1,
+    "exp": "Meaning Shift ('try + V-ing' vs 'to V1'): সমাধান হিসেবে কোনো উপায় পরীক্ষা করে দেখা (experiment) বোঝাতে 'try + V-ing' ('try putting a drop of oil') বসে; আর কঠিন প্রচেষ্টায় 'try + to V1' বসে।"
+  },
+  {
+    "id": "en07_083",
+    "q": "I tried _____ the heavy boulder, but it wouldn't budge.",
+    "options": [
+      "moving",
+      "move",
+      "to move",
+      "moved"
+    ],
+    "ans": 2,
+    "exp": "Effort ('try + to V1'): ভারী পাথর সরানোর কঠিন শারীরিক প্রচেষ্টা (attempt/effort) বোঝানোয় 'tried to move' সঠিক। ('tried moving' বসালে কেবল পরীক্ষা করে দেখার অর্থে ব্যবহৃত হতো।)"
+  },
+  {
+    "id": "en07_084",
+    "q": "Taking this shortcut means _____ twenty minutes in traffic.",
+    "options": [
+      "to save",
+      "saved",
+      "save",
+      "saving"
+    ],
+    "ans": 3,
+    "exp": "Meaning Shift ('mean + V-ing' vs 'to V1'): 'mean + V-ing' = ফলস্বরূপ বা অনিবার্য অর্থ হওয়া (involve: 'means saving twenty minutes'); আর 'mean + to V1' = ইচ্ছা/অভিপ্রেত থাকা (intend)।"
+  },
+  {
+    "id": "en07_085",
+    "q": "I didn't mean _____ your feelings during the debate.",
+    "options": [
+      "to hurt",
+      "hurts",
+      "hurt",
+      "hurting"
+    ],
+    "ans": 0,
+    "exp": "Intention ('mean + to V1'): 'I didn't mean to hurt your feelings' (= তোমার মনে আঘাত দেওয়ার ইচ্ছা আমার ছিল না) — উদ্দেশ্য/ইচ্ছা (intend) বোঝাতে সর্বদা 'mean + to V1' বসে।"
+  },
+  {
+    "id": "en07_086",
+    "q": "After welcoming the guests, the dean went on _____ the budget.",
+    "options": [
+      "discussed",
+      "to discuss",
+      "discussing",
+      "discuss"
+    ],
+    "ans": 1,
+    "exp": "Meaning Shift ('go on + to V1' vs 'V-ing'): একটি কাজ শেষ করে পরবর্তী নতুন বিষয়ে যাওয়া বোঝাতে 'go on + to V1' ('went on to discuss the budget') বসে; আর একই কাজ চালিয়ে যাওয়ায় 'go on + V-ing' বসে।"
+  },
+  {
+    "id": "en07_087",
+    "q": "Even after the bell rang, the speaker went on _____.",
+    "options": [
+      "lectured",
+      "lecture",
+      "lecturing",
+      "to lecture"
+    ],
+    "ans": 2,
+    "exp": "Continuation ('go on + V-ing'): ঘণ্টা বাজার পরও বক্তা আগের একই বক্তৃতা চালিয়ে গেলেন — কোনো কাজ বিরতিহীন চালিয়ে যাওয়া বোঝাতে 'went on + Gerund' ('lecturing') সঠিক।"
+  },
+  {
+    "id": "en07_088",
+    "q": "The leaking faucet needs _____ before the floor gets ruined.",
+    "options": [
+      "fixed to",
+      "fix",
+      "to fix",
+      "fixing"
+    ],
+    "ans": 3,
+    "exp": "Rule (Passive-Sense Gerund): 'need / require / want + V-ing' = Passive অর্থ দেয় ('needs fixing' = 'needs to be fixed')। (বিপরীতে 'need to fix' Active অর্থ দেয়।)"
+  },
+  {
+    "id": "en07_089",
+    "q": "Which sentence is grammatically equivalent to \"Your bicycle needs oiling\"?",
+    "options": [
+      "Your bicycle needs to be oiled.",
+      "Your bicycle needs oil to fix itself.",
+      "Your bicycle needs to oil.",
+      "Your bicycle is needed oiling."
+    ],
+    "ans": 0,
+    "exp": "Passive-Sense Gerund ('need + V-ing'): 'need / require / want + V-ing' এর অর্থ Passive ('needs oiling' = 'needs to be oiled' = তেল দেওয়া প্রয়োজন)। 'needs to oil' Active হওয়ায় ভুল।"
+  },
+  {
+    "id": "en07_090",
+    "q": "I will never forget _____ the northern lights in Norway.",
+    "options": [
+      "to see",
+      "seeing",
+      "see",
+      "seen"
+    ],
+    "ans": 1,
+    "exp": "Past Memory ('forget + V-ing'): অতীতে ঘটে যাওয়া অবিস্মরণীয় অভিজ্ঞতা কখনো না ভোলা বোঝাতে 'never forget + V-ing' ('never forget seeing') বসে; আর দায়িত্ব ভুলে যাওয়ায় 'forget + to V1' বসে।"
+  },
+  {
+    "id": "en07_091",
+    "q": "She forgot _____ the electricity bill, so power was cut.",
+    "options": [
+      "pay",
+      "paying",
+      "to pay",
+      "paid"
+    ],
+    "ans": 2,
+    "exp": "Forgotten Duty ('forget + to V1'): বিদ্যুৎ বিল পরিশোধ করার করণীয় দায়িত্ব ভুলে যাওয়া বোঝাতে 'forgot + to V1' ('forgot to pay') বসে ('forgot paying' মানে বিল দিয়েও ভুলে গেছে, যা এখানে অসঙ্গত)।"
+  },
+  {
+    "id": "en07_092",
+    "q": "What does \"I used to live in Khulna\" mean?",
+    "options": [
+      "I plan to live there soon",
+      "I am currently getting comfortable living there",
+      "I use Khulna as a shortcut",
+      "I lived there regularly in the past, but not now"
+    ],
+    "ans": 3,
+    "exp": "Past Habit ('used to + V1'): 'used to + Base Verb' ('used to live') অতীতের নিয়মিত অভ্যাস বা স্থায়ী অবস্থা বোঝায় যা বর্তমানে আর নেই ('একসময় খুলনায় থাকতাম, এখন থাকি না')।"
+  },
+  {
+    "id": "en07_093",
+    "q": "Compare \"I like swimming\" and \"I like to swim in the morning.\" In modern British English, how do they differ?",
+    "options": [
+      "'Like + V-ing' stresses general enjoyment; 'like + to V1' often stresses a good habit or preference",
+      "Only 'like + to V1' is correct",
+      "Only 'like + V-ing' is allowed",
+      "'Like + to V1' is passive"
+    ],
+    "ans": 0,
+    "exp": "Modern Nuance: সাধারণ আনন্দ বোঝাতে 'like + V-ing' এবং 'ভালো অভ্যাস/ব্যবহারিক পছন্দ' বোঝাতে 'like + to V1' বেশি ব্যবহৃত হয় ('I like to double-check my work')।"
+  },
+  {
+    "id": "en07_094",
+    "q": "He began _____ French, yet he still struggles to speak.",
+    "options": [
+      "understand",
+      "to understand",
+      "understood",
+      "understanding"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'begin/start'-এর পর সাধারণত V-ing ও to-V1 দুটিই বসে, তবে পরের Verbটি Stative ('understand, know, realize') হলে অথবা প্রথমটি Continuous ('is starting') হলে কেবল To-Infinitive ('to understand') বসে!"
+  },
+  {
+    "id": "en07_095",
+    "q": "It is starting _____ heavily outside.",
+    "options": [
+      "drizzling",
+      "drizzled",
+      "to drizzle",
+      "drizzle"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'starting/beginning' নিজেই '-ing' রূপে থাকলে শ্রুতিমধুরতা ও ব্যাকরণগত রীতিতে পরের অংশে 'to + V1' ('starting to drizzle') বসে, 'starting drizzling' নয়!"
+  },
+  {
+    "id": "en07_096",
+    "q": "He deserves _____ for rescuing the trapped commuter.",
+    "options": [
+      "to praise",
+      "praise",
+      "praised",
+      "praising"
+    ],
+    "ans": 3,
+    "exp": "Modern/Classic Rule: 'deserve + V-ing' (= 'deserve to be praised') Passive অর্থ দেয়; তবে 'deserve to be praised'-ও সম্পূর্ণ শুদ্ধ। এখানে প্রদত্ত অপশনগুলোতে 'praising' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en07_097",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Walking through the botanical garden, she spotted a rare orchid.",
+      "Walking through the botanical garden, a bench appeared suddenly.",
+      "Walking through the botanical garden, a rare orchid caught her eye.",
+      "Walking through the botanical garden, the roses smelled lovely."
+    ],
+    "ans": 0,
+    "exp": "Rule: বাক্যের শুরুতে Participle Clause থাকলে তার কাজটি অবশ্যই Main Clause-এর Subject-কে করতে হয়। ফুল বা বেঞ্চ হাঁটতে পারে না; 'she' হাঁটতে পারে।"
+  },
+  {
+    "id": "en07_098",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The minister disliked interrupt during the press conference.",
+      "The minister disliked being interrupted during the press conference.",
+      "The minister disliked to be interrupting during the press conference.",
+      "The minister disliked been interrupted during the press conference."
+    ],
+    "ans": 1,
+    "exp": "Passive Gerund ('dislike being + V3'): 'dislike' Verb-এর পর Gerund বসে এবং মন্ত্রী নিজে বাধা দেননি বরং অন্যের দ্বারা বাধাপ্রাপ্ত (Passive) হয়েছেন; তাই 'being interrupted' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en07_099",
+    "q": "No one enjoys _____ unfairly in front of colleagues.",
+    "options": [
+      "been criticized",
+      "criticizing to",
+      "being criticized",
+      "to criticize"
+    ],
+    "ans": 2,
+    "exp": "Passive Gerund ('enjoy being + V3'): 'enjoy'-এর পর সর্বদা Gerund বসে এবং এখানে Subject ('No one') সমালোচনার শিকার (Passive) হওয়ায় 'being criticized' একমাত্র সঠিক উত্তর।"
+  },
+  {
+    "id": "en07_100",
+    "q": "_____, the picnic was rescheduled for next Sunday.",
+    "options": [
+      "To permit weather",
+      "Weather permitted",
+      "Being weather permitted",
+      "Weather permitting"
+    ],
+    "ans": 3,
+    "exp": "Rule (Nominative Absolute): দুটি Clause-এর Subject ভিন্ন হলে Participle-এর আগে তার নিজস্ব Subject রাখা হয় ('Weather permitting', 'Time permitting', 'God willing')।"
+  },
+  {
+    "id": "en07_101",
+    "q": "_____, the referee finally blew the starting whistle.",
+    "options": [
+      "The stadium having fallen silent",
+      "The stadium fell silent",
+      "Having fallen silent the referee",
+      "Being fallen silent"
+    ],
+    "ans": 0,
+    "exp": "Nominative Absolute Phrase: দুটি অংশের Subject ভিন্ন ('The stadium' এবং 'the referee') হওয়ায় Participle-এর আগে নিজস্ব Subject রেখে 'The stadium having fallen silent, ...' গঠন করতে হয়।"
+  },
+  {
+    "id": "en07_102",
+    "q": "In \"Generally speaking, winter mornings are misty in Rangpur,\" why is 'Generally speaking' acceptable despite having no explicit subject?",
+    "options": [
+      "Because it is a finite verb",
+      "It is an accepted idiomatic dangling participle",
+      "Because 'Rangpur' is the subject of speaking",
+      "Because 'mornings' can speak"
+    ],
+    "ans": 1,
+    "exp": "Modern Grammar Exception: 'generally speaking, strictly speaking, considering, judging from, frankly speaking' ইত্যাদি Fixed Discourse Participle-এ Subject মেলানোর বাধ্যবাধকতা থাকে না (Absolute/Unattached Participles)।"
+  },
+  {
+    "id": "en07_103",
+    "q": "_____ the report twice, she submitted it with confidence.",
+    "options": [
+      "Check",
+      "To checking",
+      "Having checked",
+      "Being checked"
+    ],
+    "ans": 2,
+    "exp": "Active Perfect Participle ('Having + V3'): একই Subject ('she') প্রথম কাজটি ('checked the report') শেষ করে দ্বিতীয় কাজ ('submitted') শুরু করায় Active Perfect Participle 'Having checked' সঠিক।"
+  },
+  {
+    "id": "en07_104",
+    "q": "_____ of the fraud, the director immediately froze the account.",
+    "options": [
+      "Having informed",
+      "Informing",
+      "Being inform",
+      "Having been informed"
+    ],
+    "ans": 3,
+    "exp": "Passive Perfect Participle ('Having been + V3'): এখানে 'the director' নিজে খবর দেননি, বরং তাঁকে জানানো হয়েছিল (Passive); তাই 'Having been informed' একমাত্র সঠিক উত্তর।"
+  },
+  {
+    "id": "en07_105",
+    "q": "I noticed the glass _____ across the tiled corridor.",
+    "options": [
+      "shattered",
+      "shatterly",
+      "shattering to",
+      "shatters"
+    ],
+    "ans": 0,
+    "exp": "Past Participle After Perception Verb: 'notice / see / find + Object + V3' ('noticed the glass shattered') দিয়ে বস্তুটির ইতিমধ্যে ঘটে যাওয়া পরিণত বা ভাঙা অবস্থা নির্দেশ করা হয়।"
+  },
+  {
+    "id": "en07_106",
+    "q": "The book _____ by my advisor won the national prize.",
+    "options": [
+      "recommending",
+      "recommended",
+      "recommends",
+      "to recommend"
+    ],
+    "ans": 1,
+    "exp": "Reduced Passive Relative Clause: 'The book [which was] recommended by my advisor' — Passive Relative Clause সংক্ষিপ্ত করলে 'which was' বাদ গিয়ে শুধু Past Participle 'recommended' থাকে।"
+  },
+  {
+    "id": "en07_107",
+    "q": "The woman _____ near the ticket counter is my cousin.",
+    "options": [
+      "stands",
+      "stood",
+      "standing",
+      "to standing"
+    ],
+    "ans": 2,
+    "exp": "Reduced Active Relative Clause: 'The woman [who is] standing near the ticket counter' — Active Relative Clause সংক্ষিপ্ত করলে 'who is' বাদ গিয়ে শুধু Present Participle 'standing' থাকে।"
+  },
+  {
+    "id": "en07_108",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Several fragile bowls got broke during the move.",
+      "Several fragile bowls got breaking during the move.",
+      "Several fragile bowls get break yesterday.",
+      "Several fragile bowls got broken during the move."
+    ],
+    "ans": 3,
+    "exp": "Get-Passive ('get + V3'): আধুনিক ইংরেজিতে আকস্মিক, অপ্রত্যাশিত বা দুর্ঘটনামূলক কর্মের শিকার হওয়া বোঝাতে 'get + Past Participle' ('got broken, got delayed, got injured') সম্পূর্ণ প্রমিত ('got broke' ভুল)।"
+  },
+  {
+    "id": "en07_109",
+    "q": "She insisted on _____ the full breakdown of charges.",
+    "options": [
+      "being shown",
+      "been shown",
+      "be shown",
+      "showing to"
+    ],
+    "ans": 0,
+    "exp": "Passive Gerund After Preposition: Preposition 'on'-এর পর Gerund বসে এবং সে নিজে দেখায়নি বরং তাকে দেখানো হোক (Passive) চেয়েছে; তাই 'being shown' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en07_110",
+    "q": "The accused claimed _____ in Sylhet on the night of the robbery.",
+    "options": [
+      "having being",
+      "to have been",
+      "to be yesterday",
+      "been"
+    ],
+    "ans": 1,
+    "exp": "Perfect Infinitive ('to have been'): 'claimed' (অতীত)-এরও আগের রাতে সিলেটে উপস্থিত থাকার দাবি বোঝাতে Perfect Infinitive ('to have + V3' = 'to have been') একমাত্র সঠিক রূপ।"
+  },
+  {
+    "id": "en07_111",
+    "q": "She was ecstatic about _____ the first prize in robotics.",
+    "options": [
+      "won",
+      "to win",
+      "having won",
+      "win"
+    ],
+    "ans": 2,
+    "exp": "Perfect Gerund After Preposition ('having won'): Preposition 'about'-এর পর আগেই অর্জিত সাফল্য ('won') বোঝাতে Perfect Gerund ('having won') সঠিক ('to win' বা 'won' অশুদ্ধ)।"
+  },
+  {
+    "id": "en07_112",
+    "q": "Which sentence uses 'given' as a widely accepted modern preposition/participle?",
+    "options": [
+      "Giving the heavy rainfall, the tournament was postponed.",
+      "Gave the heavy rainfall, the tournament was postponed.",
+      "To give the heavy rainfall, the tournament was postponed.",
+      "Given the heavy rainfall, the tournament was postponed."
+    ],
+    "ans": 3,
+    "exp": "Participial Preposition ('Given'): 'Given' (= বিবেচনা করলে / considering) আধুনিক একাডেমিক ও আনুষ্ঠানিক ইংরেজিতে একটি প্রমিত Participial Preposition ('Given the heavy rainfall, ...')।"
+  },
+  {
+    "id": "en07_113",
+    "q": "They arrived late, only _____ that the auditorium doors were locked.",
+    "options": [
+      "to find",
+      "find",
+      "finding",
+      "found"
+    ],
+    "ans": 0,
+    "exp": "Unexpected Result ('only + to V1'): প্রচেষ্টা বা আগমনের পর হতাশাজনক বা অপ্রত্যাশিত পরিণতি বোঝাতে 'only + To-Infinitive' ('arrived late, only to find...') ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en07_114",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The tea is so hot for me to drink.",
+      "The tea is too hot for me to drink.",
+      "The tea is very hot for me to drink.",
+      "The tea is too hot for me to drink it."
+    ],
+    "ans": 1,
+    "exp": "'Too ... to' Without Redundant Object: 'The tea is too hot for me to drink' — শুরুতে Subject 'The tea' থাকায় শেষে আবার 'it' বসানো ভুল, এবং 'too'-এর সঙ্গী সর্বদা 'to' ('so/very ... to' ভুল)।"
+  },
+  {
+    "id": "en07_115",
+    "q": "She left the meeting early, _____ another urgent appointment.",
+    "options": [
+      "cite",
+      "to cite",
+      "citing",
+      "cited"
+    ],
+    "ans": 2,
+    "exp": "Active Present Participle Adjunct ('citing'): একই Subject ('She') সভা ত্যাগ করার সময় নিজেই কারণ দেখিয়েছে (Active); তাই Present Participle 'citing' সঠিক ('cited' Passive হওয়ায় ভুল)।"
+  },
+  {
+    "id": "en07_116",
+    "q": "It is a privilege _____ alongside such dedicated researchers.",
+    "options": [
+      "work",
+      "for work",
+      "worked",
+      "to work"
+    ],
+    "ans": 3,
+    "exp": "Infinitive Complement ('It is a privilege to + V1'): 'It is a privilege / honor / pleasure / duty'-এর পর সর্বদা To-Infinitive ('to work') বসে ('working' বা 'for work' এখানে অপ্রমিত)।"
+  },
+  {
+    "id": "en07_117",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The manuscript is ready to be printed.",
+      "The manuscript is ready to print itself.",
+      "The manuscript is ready to printed.",
+      "The manuscript is ready printing."
+    ],
+    "ans": 0,
+    "exp": "Passive Infinitive After Adjective ('ready to be printed'): পাণ্ডুলিপি ('The manuscript') নিজে ছাপতে পারে না বরং অন্যের দ্বারা ছাপা হবে (Passive); তাই 'ready to be printed' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en07_118",
+    "q": "He couldn't resist _____ a quick glance at the exam results.",
+    "options": [
+      "took",
+      "taking",
+      "to take",
+      "take"
+    ],
+    "ans": 1,
+    "exp": "Gerund-Only Verb ('resist'): 'resist' (= নিজেকে সামলানো/প্রতিরোধ করা)-এর পর সর্বদা Gerund ('could not resist taking a glance') বসে; 'to take' বা 'take' ব্যাকরণগতভাবে অশুদ্ধ।"
+  },
+  {
+    "id": "en07_119",
+    "q": "My parents are reluctant _____ money to strangers.",
+    "options": [
+      "lending",
+      "lent",
+      "to lend",
+      "lend"
+    ],
+    "ans": 2,
+    "exp": "Adjective + To-Infinitive ('reluctant to'): 'reluctant, eager, anxious, willing, hesitant, ready'-এর মতো মানসিক প্রস্তুতিসূচক Adjective-এর পর সর্বদা To-Infinitive ('reluctant to lend') বসে।"
+  },
+  {
+    "id": "en07_120",
+    "q": "She is busy _____ her presentation slides for tomorrow.",
+    "options": [
+      "to prepare",
+      "prepared",
+      "prepare",
+      "preparing"
+    ],
+    "ans": 3,
+    "exp": "Gerund After 'Busy': 'busy' Adjective-এর পর কোনো Preposition ('in') বা Infinitive ('to prepare') ছাড়াই সরাসরি Gerund ('is busy preparing') বসে — এটি একটি স্থায়ী ইংরেজি কাঠামো।"
+  }
+]

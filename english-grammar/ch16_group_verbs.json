@@ -1,0 +1,1394 @@
+[
+  {
+    "id": "en16_001",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The offer sounded tempting, yet she turned it down.",
+      "The offer sounded tempting, yet she turned down it.",
+      "The offer sounded tempting, yet she turned down to it.",
+      "The offer sounded tempting, yet she turned it away down."
+    ],
+    "ans": 0,
+    "exp": "Rule (Separable Phrasal Verbs + Pronoun): 'turn down, put off, switch on, pick up, look up'-এর মতো Separable Phrasal Verb-এর Object যদি Pronoun ('it, them, him, her') হয়, তবে তা অবশ্যই Verb ও Particle-এর মাঝখানে বসে ('turned it down') — 'turned down it' মারাত্মক ভুল!"
+  },
+  {
+    "id": "en16_002",
+    "q": "Which sentence uses an INSEPARABLE prepositional phrasal verb correctly?",
+    "options": [
+      "Who will look them after while their parents are in Sylhet?",
+      "Who will look after them while their parents are in Sylhet?",
+      "Who will look after to them while their parents are in Sylhet?",
+      "Who will look them for after while their parents are away?"
+    ],
+    "ans": 1,
+    "exp": "Rule (Inseparable Phrasal Verbs): 'look after, come across, run into, get over, look into'-এর মতো Inseparable Verb-এ Object (Noun বা Pronoun যাই হোক) কখনোই Verb ও Preposition-এর মাঝখানে বসে না ('look after them' সঠিক, 'look them after' ভুল)।"
+  },
+  {
+    "id": "en16_003",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Please fill out it before reaching the counter.",
+      "Please fill the detailed customs form that the port officer handed you out.",
+      "Please fill out the detailed customs form that the port officer handed you.",
+      "Please fill the form out it right away."
+    ],
+    "ans": 2,
+    "exp": "Modern Style Rule: Separable Phrasal Verb-এ ছোট Noun হলে দুভাবেই চলে ('fill out the form / fill the form out'), কিন্তু Object-টি অনেক দীর্ঘ Noun Phrase হলে ('the detailed customs form that...') Particle-টিকে Verb-এর পাশেই রাখা ('fill out ...') প্রমিত ও শ্রুতিমধুর।"
+  },
+  {
+    "id": "en16_004",
+    "q": "Which option contains a THREE-WORD (phrasal-prepositional) verb that is ALWAYS inseparable?",
+    "options": [
+      "Take off",
+      "Switch off",
+      "Hand in",
+      "Put up with"
+    ],
+    "ans": 3,
+    "exp": "Rule: Verb + Adverb Particle + Preposition মিলে গঠিত Three-word Phrasal Verb ('put up with, look forward to, come up with, get away with, run out of, cut down on') সর্বদা Inseparable — Object সবসময় একদম শেষে বসে ('put up with it')।"
+  },
+  {
+    "id": "en16_005",
+    "q": "I stumbled upon a rare coin, and I immediately _____.",
+    "options": [
+      "picked it up",
+      "up picked it",
+      "picked to it up",
+      "picked up it"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'pick up' (= কুড়িয়ে তোলা) একটি Separable Phrasal Verb; Object-টি Pronoun ('it') হওয়ায় তা অবশ্যই Verb ও Particle-এর মাঝখানে বসবে ('picked it up')। 'picked up it' কখনোই প্রমিত ইংরেজিতে গ্রহণযোগ্য নয়।"
+  },
+  {
+    "id": "en16_006",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "I across came it while sorting my grandfather's old trunks.",
+      "I came across it while sorting my grandfather's old trunks.",
+      "I came it across while sorting my grandfather's old trunks.",
+      "I came across with it while sorting my grandfather's old trunks."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'come across' (= হঠাৎ খুঁজে পাওয়া / দেখা হয়ে যাওয়া) একটি Inseparable Phrasal Verb; তাই Pronoun 'it' অবশ্যই 'across'-এর পরে বসবে ('came across it')। ('come across with' বা মাঝখানে বসানো ভুল।)"
+  },
+  {
+    "id": "en16_007",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "After two knee surgeries, he refused giving up to coach.",
+      "After two knee surgeries, he refused to give up to coach.",
+      "After two knee surgeries, he refused to give up coaching.",
+      "After two knee surgeries, he refused to give coaching up to."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'give up, keep on, carry on, put off, look forward to'-এর মতো Particle/Preposition যুক্ত Phrasal Verb-এর পর আরেকটি Verb বসলে তা সর্বদা Gerund ('V-ing' = 'give up coaching') হয়, 'to + V1' নয়।"
+  },
+  {
+    "id": "en16_008",
+    "q": "In \"The monsoon clouds cleared up before noon,\" why does 'cleared up' take NO object?",
+    "options": [
+      "Because 'up' is a conjunction here",
+      "Because phrasal verbs can never take objects",
+      "Because 'noon' is its direct object",
+      "Because it is used as an intransitive phrasal verb here"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'clear up (আবহাওয়া পরিষ্কার হওয়া), break down, take off (বিমান উড্ডয়ন), show up, pass away, catch on' — এগুলো Intransitive Phrasal Verb হিসেবে সরাসরি কোনো Object ছাড়াই পূর্ণ অর্থ প্রকাশ করে।"
+  },
+  {
+    "id": "en16_009",
+    "q": "The tribunal looked into the allegation. (Passive)",
+    "options": [
+      "The allegation was looked into by the tribunal.",
+      "The allegation was looking into by the tribunal.",
+      "Into the allegation was looked by the tribunal.",
+      "The allegation was looked by the tribunal into."
+    ],
+    "ans": 0,
+    "exp": "Rule (Passive of Group Verbs): Group Verb-কে Passive করলে Verb ও তার Preposition/Particle অবিচ্ছেদ্যভাবে একসাথে থাকে ('was looked into') — Preposition বাদ দেওয়া বা দূরে সরানো মারাত্মক ভুল।"
+  },
+  {
+    "id": "en16_010",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Look it up in the glossary, and never stop looking mentors up to.",
+      "Look it up in the glossary, and never stop looking up to honest mentors.",
+      "Look up to it in the glossary, and never stop looking up honest mentors.",
+      "Look up it in the glossary, and never stop looking honest mentors up to."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'look up' (= অভিধানে খোঁজা) Separable, তাই Pronoun মাঝখানে বসে ('look it up'); কিন্তু ৩-শব্দের 'look up to' (= শ্রদ্ধা করা) সম্পূর্ণ Inseparable ('looking up to honest mentors')।"
+  },
+  {
+    "id": "en16_011",
+    "q": "In \"She handed the resignation letter in\" vs \"She handed in the resignation letter,\" which is standard?",
+    "options": [
+      "Neither is acceptable in formal English",
+      "Only 'handed the letter in' is grammatical",
+      "Both are completely standard in modern English",
+      "Only 'handed in the letter' is grammatical"
+    ],
+    "ans": 2,
+    "exp": "Rule: Separable Phrasal Verb ('hand in, turn down, bring up, call off')-এর Object যখন সাধারণ Noun ('the resignation letter') হয়, তখন তা মাঝখানে বা শেষে — দুই জায়গাতেই শুদ্ধভাবে বসতে পারে। (শুধু Pronoun হলেই মাঝখানে বসানো বাধ্যতামূলক।)"
+  },
+  {
+    "id": "en16_012",
+    "q": "Since you mentioned the audit, let us _____ at the board meeting.",
+    "options": [
+      "bring up it",
+      "bring to it up",
+      "bring up about it",
+      "bring it up"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'bring up' (= কোনো বিষয় বা প্রসঙ্গ আলোচনায় তোলা) একটি Separable Phrasal Verb; তাই এর Object Pronoun ('it') হলে তা অবশ্যই Verb ও Particle-এর মাঝখানে বসবে ('bring it up') — 'bring up it' অশুদ্ধ।"
+  },
+  {
+    "id": "en16_013",
+    "q": "The laboratory technician acted _____ the supervisor's safety alert without delay.",
+    "options": [
+      "on",
+      "out of",
+      "off",
+      "up"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'act on / upon' = কোনো পরামর্শ, তথ্য বা নির্দেশ অনুযায়ী কাজ করা। বিপরীতে 'act up' = খারাপ আচরণ করা বা যন্ত্র ঠিকমতো কাজ না করা; 'act for' = কারো পক্ষে প্রতিনিধিত্ব করা।"
+  },
+  {
+    "id": "en16_014",
+    "q": "Choose the meaning of 'bear out' in \"The forensic fingerprints bore out the eyewitness's testimony.\"",
+    "options": [
+      "Erased completely",
+      "Confirmed or supported",
+      "Contradicted sharply",
+      "Delayed indefinitely"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'bear out' = কোনো বক্তব্য বা দাবির সত্যতা প্রমাণ/সমর্থন করা ('confirm/corroborate')। বিপরীতে 'bear with' = ধৈর্য ধরে সহ্য করা ('tolerate patiently'); 'bear up' = দুর্দিনে মনোবল ধরে রাখা।"
+  },
+  {
+    "id": "en16_015",
+    "q": "Please bear _____ us for five minutes while the technician resets the projector.",
+    "options": [
+      "down",
+      "out",
+      "with",
+      "up"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'bear with someone' = কারো প্রতি ধৈর্য ধরা বা অপেক্ষা করা ('be patient with')। বিপরীতে 'bear out' মানে সত্যতা সমর্থন করা এবং 'bear up' মানে দুর্দিনে শক্ত থাকা, যা এখানে অসঙ্গত।"
+  },
+  {
+    "id": "en16_016",
+    "q": "A sudden gust of wind blew _____ all the earthen lamps on the balcony.",
+    "options": [
+      "up",
+      "away into",
+      "over",
+      "out"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'blow out' = ফুঁ দিয়ে বা বাতাসে আগুন/বাতি নেভানো ('extinguish')। বিপরীতে 'blow up' = বিস্ফোরিত হওয়া বা রেগে ফেটে পড়া; 'blow over' = ঝড় বা সংকট কেটে যাওয়া।"
+  },
+  {
+    "id": "en16_017",
+    "q": "Fortunately, the heated dispute between the two guilds soon blew _____.",
+    "options": [
+      "over",
+      "down",
+      "up",
+      "out"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'blow over' = কোনো ঝড়, বিতর্ক বা বিপদ বড় ক্ষতি না করেই শান্ত হয়ে কেটে যাওয়া ('pass without serious harm')। 'blow up' বসালে উল্টো বিস্ফোরিত হয়ে বেড়ে যাওয়া বোঝাত।"
+  },
+  {
+    "id": "en16_018",
+    "q": "Our delivery van broke _____ midway across the Jamuna Bridge.",
+    "options": [
+      "off",
+      "down",
+      "into",
+      "out"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'break down' = যন্ত্র/গাড়ি বিকল হয়ে যাওয়া, মানসিকভাবে ভেঙে পড়া, অথবা আলোচনা ব্যর্থ হওয়া। ('break out' = হঠাৎ যুদ্ধ/রোগ/আগুন ছড়িয়ে পড়া; 'break into' = জোর করে ঢোকা।)"
+  },
+  {
+    "id": "en16_019",
+    "q": "Cholera broke _____ in the flood-marooned char villages within days.",
+    "options": [
+      "through",
+      "down",
+      "out",
+      "up"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'break out' = মহামারি, আগুন, দাঙ্গা বা যুদ্ধ হঠাৎ শুরু হয়ে ছড়িয়ে পড়া ('erupt suddenly')। লক্ষণীয়: এটি Intransitive, তাই কখনো Passive ('was broken out') হয় না!"
+  },
+  {
+    "id": "en16_020",
+    "q": "Burglars broke _____ the antique watch shop through a rear skylight.",
+    "options": [
+      "down to",
+      "off",
+      "out of",
+      "into"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'break into' = চুরি বা অবৈধ উদ্দেশ্যে জোরপূর্বক প্রবেশ করা ('enter by force')। বিপরীতে 'break out of' = জেল বা বন্দিদশা থেকে পালিয়ে যাওয়া; 'break off' = হঠাৎ থামানো।"
+  },
+  {
+    "id": "en16_021",
+    "q": "Scientists finally broke _____ a decade-long barrier in affordable battery storage.",
+    "options": [
+      "through",
+      "down",
+      "away",
+      "off"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'break through' = বড় কোনো বাধা বা অচলাবস্থা অতিক্রম করে যুগান্তকারী সাফল্য অর্জন করা ('achieve a major breakthrough')। বিপরীতে 'break away' = দল ছেড়ে বেরিয়ে যাওয়া।"
+  },
+  {
+    "id": "en16_022",
+    "q": "Rapid urbanization has brought _____ drastic shifts in local microclimates.",
+    "options": [
+      "forth to",
+      "about",
+      "up",
+      "round"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'bring about' = কোনো পরিবর্তন বা ঘটনা ঘটানো ('cause to happen')। বিপরীতে 'bring up' = লালন-পালন করা বা প্রসঙ্গ তোলা; 'bring out' = বই/পত্রিকা প্রকাশ করা।"
+  },
+  {
+    "id": "en16_023",
+    "q": "After losing her parents early, she was brought _____ by her maternal aunt in Bogura.",
+    "options": [
+      "down",
+      "about",
+      "up",
+      "out"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'bring up' = শিশুকে লালন-পালন ও শিক্ষিত করে তোলা ('raise a child') অথবা কোনো বিষয় আলোচনায় তোলা। 'bring about' মানে ঘটানো, যা মানুষের লালন-পালনের ক্ষেত্রে অসঙ্গত।"
+  },
+  {
+    "id": "en16_024",
+    "q": "The Bangla Academy will bring _____ a revised etymological dictionary next February.",
+    "options": [
+      "round",
+      "up",
+      "in",
+      "out"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'bring out' = নতুন বই, অভিধান, পত্রিকা বা পণ্য প্রকাশ/বাজারজাত করা ('publish/release') অথবা কোনো সুপ্ত গুণ স্পষ্ট করে তোলা। বিপরীতে 'bring in' = আয় বা আইন আনা।"
+  },
+  {
+    "id": "en16_025",
+    "q": "Cool water splashed on his face quickly brought the fainted runner _____.",
+    "options": [
+      "round",
+      "about",
+      "down",
+      "out"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'bring round / around' = অজ্ঞান ব্যক্তিকে চেতনায় ফিরিয়ে আনা ('revive') অথবা যুক্তি দিয়ে কাউকে নিজের মতে রাজি করানো ('persuade')। এখানে 'round' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en16_026",
+    "q": "Choose the meaning of 'bring down' in \"Strict market monitoring helped bring down lentil prices.\"",
+    "options": [
+      "Cancel completely",
+      "Reduce or lower",
+      "Publish formally",
+      "Postpone until later"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'bring down' = দ্রব্যমূল্য, হার বা মাত্রা কমিয়ে আনা ('reduce/lower'), অথবা কোনো সরকার বা ক্ষমতাসীনকে পতন ঘটানো ('overthrow')। এখানে 'Reduce or lower' সঠিক অর্থ।"
+  },
+  {
+    "id": "en16_027",
+    "q": "The sudden scandal broke _____ the coalition talks right before the signing ceremony.",
+    "options": [
+      "into",
+      "out",
+      "up",
+      "through"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'break up' = সভা, সম্পর্ক বা রাজনৈতিক জোট ভেঙে যাওয়া/ভেঙে দেওয়া ('end or disperse')। বিপরীতে 'break into' জোর করে ঢোকা এবং 'break out' হঠাৎ ছড়িয়ে পড়া বোঝায়।"
+  },
+  {
+    "id": "en16_028",
+    "q": "The new coastal ferry service brings _____ substantial toll revenue every quarter.",
+    "options": [
+      "up",
+      "off",
+      "about",
+      "in"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'bring in' = অর্থ, আয় বা রাজস্ব বয়ে আনা ('earn/generate income') অথবা সংসদে নতুন আইন প্রস্তাব করা ('introduce a bill')। বিপরীতে 'bring off' = কঠিন কিছু সফলভাবে সম্পন্ন করা।"
+  },
+  {
+    "id": "en16_029",
+    "q": "Heavy debt began to bear _____ on the small weaving cooperative.",
+    "options": [
+      "down",
+      "up",
+      "out",
+      "off"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'bear down on' = কোনো ব্যক্তি বা প্রতিষ্ঠানের ওপর প্রবল চাপ সৃষ্টি করা বা দ্রুত অগ্রসর হয়ে চেপে ধরা ('press heavily upon')। বিপরীতে 'bear out' মানে সত্যতা সমর্থন করা।"
+  },
+  {
+    "id": "en16_030",
+    "q": "Her courageous testimony brought _____ hidden flaws in the inspection regime.",
+    "options": [
+      "off out",
+      "to light",
+      "in up",
+      "down with"
+    ],
+    "ans": 1,
+    "exp": "Verbal Idiom / Group Expression: 'bring to light' = গোপন সত্য বা লুকানো ত্রুটি প্রকাশ্যে আনা ('reveal/expose')। আর Intransitive রূপ হলো 'come to light' (= প্রকাশ্যে চলে আসা)।"
+  },
+  {
+    "id": "en16_031",
+    "q": "The organizing committee had to call _____ the open-air concert due to the cyclone warning.",
+    "options": [
+      "out",
+      "up",
+      "off",
+      "on"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'call off' = কোনো নির্ধারিত অনুষ্ঠান, ধর্মঘট বা ম্যাচ সম্পূর্ণ বাতিল করা ('cancel')। বিপরীতে 'put off' = স্থগিত করা/পিছিয়ে দেওয়া ('postpone') — পরীক্ষায় এ দুটির পার্থক্য খুব আসে!"
+  },
+  {
+    "id": "en16_032",
+    "q": "I will call _____ my retired professor tomorrow after calling _____ the regional post office.",
+    "options": [
+      "in, at",
+      "at, on",
+      "for, on",
+      "on, at"
+    ],
+    "ans": 3,
+    "exp": "Exam Classic Pair! কোনো ব্যক্তির সাথে দেখা করতে যাওয়া = 'call on (a person)'; কিন্তু কোনো স্থান, অফিস বা বাড়িতে অল্প সময়ের জন্য যাওয়া = 'call at (a place)'! তাই 'on, at' একমাত্র সঠিক জোড়া।"
+  },
+  {
+    "id": "en16_033",
+    "q": "Such a severe dengue outbreak clearly calls _____ immediate municipal fogging.",
+    "options": [
+      "for",
+      "out",
+      "off",
+      "on"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'call for' = জোরালো দাবি করা বা অপরিহার্য প্রয়োজন হওয়া ('demand/require': 'This situation calls for calm leadership')। বিপরীতে 'call off' = বাতিল করা; 'call out' = চিৎকার করে ডাকা।"
+  },
+  {
+    "id": "en16_034",
+    "q": "The medical squad faithfully carried _____ every vaccination directive from headquarters.",
+    "options": [
+      "on",
+      "out",
+      "away",
+      "off"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'carry out' = কোনো আদেশ, পরিকল্পনা বা পরীক্ষা বাস্তবায়ন/সম্পাদন করা ('execute/implement')। বিপরীতে 'carry on' = কোনো কাজ চালিয়ে যাওয়া ('continue')।"
+  },
+  {
+    "id": "en16_035",
+    "q": "Despite the power cut, the orchestra carried _____ playing by candlelight.",
+    "options": [
+      "away",
+      "out",
+      "on",
+      "through"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'carry on (+ V-ing)' = বাধা সত্ত্বেও কোনো কাজ চালিয়ে যাওয়া ('continue')। 'carry out' মানে বাস্তবায়ন করা, যা এখানে Gerund 'playing'-এর সাথে অর্থগতভাবে অসঙ্গত।"
+  },
+  {
+    "id": "en16_036",
+    "q": "Choose the meaning of 'be carried away' in \"Don't get carried away by early polling numbers.\"",
+    "options": [
+      "Be postponed until next week",
+      "Be completely forgotten",
+      "Be physically lifted out of the room",
+      "Lose self-control due to excessive excitement"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb Idiom: 'get / be carried away' = আবেগে বা উত্তেজনায় ভেসে গিয়ে হিতাহিত জ্ঞান বা সংযম হারানো ('lose self-control from excessive excitement or emotion')।"
+  },
+  {
+    "id": "en16_037",
+    "q": "While cataloging old journals in Nilkhet, he came _____ a first-edition book of Jibanananda Das.",
+    "options": [
+      "across",
+      "round",
+      "by",
+      "off"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'come across' = আকস্মিকভাবে কোনো ব্যক্তি বা বস্তুর দেখা পাওয়া ('find/meet by chance')। বিপরীতে 'come by' = চেষ্টা করে বা ভাগ্যক্রমে কোনো দুর্লভ জিনিস অর্জন করা।"
+  },
+  {
+    "id": "en16_038",
+    "q": "Authentic handspun muslin is extraordinarily hard to come _____ nowadays.",
+    "options": [
+      "across to",
+      "by",
+      "through",
+      "off"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'come by' = চেষ্টা করে বা ভাগ্যক্রমে কোনো দুষ্প্রাপ্য জিনিস পাওয়া বা সংগ্রহ করা ('obtain/acquire': 'Good mentors are hard to come by')। 'come across' কেবল হঠাৎ খুঁজে পাওয়া বোঝায়।"
+  },
+  {
+    "id": "en16_039",
+    "q": "Two members of the rowing squad came _____ a high viral fever before the finals.",
+    "options": [
+      "out with",
+      "up with",
+      "down with",
+      "in for"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'come down with' = কোনো রোগে আক্রান্ত হওয়া ('fall ill with': 'came down with flu/fever')। বিপরীতে 'come up with' = নতুন আইডিয়া বা সমাধান উদ্ভাবন করা!"
+  },
+  {
+    "id": "en16_040",
+    "q": "The young engineers came _____ an inexpensive clay filter to remove arsenic from tube-well water.",
+    "options": [
+      "across with",
+      "round to",
+      "down with",
+      "up with"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'come up with' = কোনো বুদ্ধি, পরিকল্পনা বা সমাধান উদ্ভাবন/প্রস্তাব করা ('invent/propose an idea or solution')। বিপরীতে 'come down with' = রোগে পড়া।"
+  },
+  {
+    "id": "en16_041",
+    "q": "The annual rural science fair came _____ smoothly despite brief afternoon drizzle.",
+    "options": [
+      "off",
+      "out",
+      "by",
+      "down"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'come off' = কোনো অনুষ্ঠান বা পরিকল্পনা সফলভাবে অনুষ্ঠিত/সম্পন্ন হওয়া ('take place / succeed')। বিপরীতে 'come out' = প্রকাশিত হওয়া বা গোপন তথ্য ফাঁস হওয়া।"
+  },
+  {
+    "id": "en16_042",
+    "q": "After stubbornly opposing the merger for weeks, the director finally came _____ to our viewpoint.",
+    "options": [
+      "away",
+      "round",
+      "across",
+      "off"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'come round / around' = মত পরিবর্তন করে রাজি হওয়া ('change one's mind and agree') অথবা অজ্ঞান অবস্থা থেকে জ্ঞান ফিরে পাওয়া ('regain consciousness')।"
+  },
+  {
+    "id": "en16_043",
+    "q": "Doctors urged him to cut _____ sodium and fried foods immediately.",
+    "options": [
+      "out of",
+      "off from",
+      "down on",
+      "in on"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'cut down on' = কোনো কিছুর ব্যবহার বা পরিমাণ কমিয়ে আনা ('reduce consumption': 'cut down on sugar/expenses')। বিপরীতে 'cut out' = পুরোপুরি বাদ দেওয়া ('eliminate completely')।"
+  },
+  {
+    "id": "en16_044",
+    "q": "The raging floodwaters completely cut _____ three northern island unions from the mainland.",
+    "options": [
+      "down",
+      "up",
+      "in",
+      "off"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'cut off' = যোগাযোগ, বিদ্যুৎ, পানি বা সরবরাহ সম্পূর্ণ বিচ্ছিন্ন করে দেওয়া ('isolate/disconnect')। বিপরীতে 'cut in' = কথার মাঝে বাধা দেওয়া এবং 'cut down' = কমিয়ে ফেলা বা গাছ কাটা।"
+  },
+  {
+    "id": "en16_045",
+    "q": "Many progressive educators want to do _____ rote memorization in elementary schools.",
+    "options": [
+      "away with",
+      "up with",
+      "in for",
+      "out of"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'do away with' = কোনো পুরোনো প্রথা, আইন বা ক্ষতিকর ব্যবস্থা সম্পূর্ণ বিলুপ্ত/বাতিল করা ('abolish/eliminate')। এখানে মুখস্থবিদ্যা বিলোপ করা বোঝাতে 'do away with' সঠিক।"
+  },
+  {
+    "id": "en16_046",
+    "q": "During the week-long cyclone outage, residents had to do _____ running tap water.",
+    "options": [
+      "away with",
+      "without",
+      "up",
+      "over"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'do without' = কোনো প্রয়োজনীয় জিনিস ছাড়াই চালিয়ে নেওয়া ('manage without': একই অর্থে 'dispense with')। বিপরীতে 'do away with' মানে কোনো প্রথা বিলুপ্ত করা।"
+  },
+  {
+    "id": "en16_047",
+    "q": "Choose the meaning of 'do up' in \"They spent the summer doing up the dilapidated colonial library.\"",
+    "options": [
+      "Closing permanently",
+      "Selling at auction",
+      "Renovating and redecorating",
+      "Tearing down completely"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'do up' = পুরোনো ঘরবাড়ি মেরামত ও সাজসজ্জা করা ('renovate/redecorate') অথবা পোশাকের বোতাম/জুতার ফিতা বাঁধা ('do up your shoelaces/coat')।"
+  },
+  {
+    "id": "en16_048",
+    "q": "Her reckless remark brought her in _____ sharp criticism from the ethics board.",
+    "options": [
+      "to",
+      "with",
+      "at",
+      "for"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'come in for' (এবং এর অনুরূপ কাঠামো 'in for criticism/praise/trouble') = সমালোচনা, প্রশংসা বা বিপদের মুখে পড়া ('receive blame/criticism')। এখানে 'in for' প্রমিত Collocation।"
+  },
+  {
+    "id": "en16_049",
+    "q": "It is rude to cut _____ while two colleagues are in the middle of a serious conversation.",
+    "options": [
+      "in",
+      "down",
+      "through",
+      "off"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'cut in' = অন্যের কথার মাঝখানে বাধা দিয়ে কথা বলা ('interrupt') অথবা গাড়ি চালানোর সময় হঠাৎ সামনে ঢুকে পড়া। বিপরীতে 'cut off' = সংযোগ বিচ্ছিন্ন করা।"
+  },
+  {
+    "id": "en16_050",
+    "q": "We called _____ a structural engineer to assess the hairline cracks in the dormitory pillar.",
+    "options": [
+      "out of",
+      "in",
+      "away",
+      "off"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'call in' = জরুরি সাহায্যের জন্য কোনো বিশেষজ্ঞ বা চিকিৎসককে ডেকে আনা ('summon an expert': 'call in a doctor/engineer')। বিপরীতে 'call off' = বাতিল করা।"
+  },
+  {
+    "id": "en16_051",
+    "q": "The seasoned mountaineer's sheer determination carried her _____ the freezing blizzard.",
+    "options": [
+      "away",
+      "out",
+      "through",
+      "off"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'carry someone through' = কঠিন বিপদ, অসুস্থতা বা সংকট পার করতে সাহায্য করা ('help survive a difficult time')। বিপরীতে 'carry out' = নির্দেশ বাস্তবায়ন করা।"
+  },
+  {
+    "id": "en16_052",
+    "q": "Not everyone is cut _____ for high-pressure emergency room surgery.",
+    "options": [
+      "in",
+      "off",
+      "down",
+      "out"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb Idiom: 'be cut out for (+ Noun/V-ing)' বা 'be cut out to (+ V1)' = কোনো নির্দিষ্ট পেশা বা ভূমিকার জন্য স্বভাবত উপযুক্ত হওয়া ('naturally suited for')।"
+  },
+  {
+    "id": "en16_053",
+    "q": "The cross-border rail agreement fell _____ at the final hour due to funding disputes.",
+    "options": [
+      "through",
+      "off",
+      "back",
+      "out"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'fall through' = কোনো পরিকল্পনা বা চুক্তি শেষ পর্যন্ত ব্যর্থ/বাতিল হয়ে যাওয়া ('fail to materialize')। বিপরীতে 'fall out' = ঝগড়া করে সম্পর্ক নষ্ট হওয়া।"
+  },
+  {
+    "id": "en16_054",
+    "q": "Even if the freelance market slows, she has her savings to fall _____.",
+    "options": [
+      "out with",
+      "back on",
+      "through to",
+      "in with"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'fall back on' = দুর্দিনে বিকল্প অবলম্বন হিসেবে কোনো সঞ্চয় বা দক্ষতার আশ্রয় নেওয়া ('rely on in an emergency')। আর 'fall out (with someone)' = ঝগড়া করা।"
+  },
+  {
+    "id": "en16_055",
+    "q": "Because of prolonged illness, the apprentice fell _____ his classmates in calculus.",
+    "options": [
+      "out",
+      "through",
+      "behind",
+      "apart"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'fall behind (with/in)' = অন্যদের বা নির্ধারিত সূচির তুলনায় পিছিয়ে পড়া ('lag behind')। বিপরীতে 'fall apart' = টুকরো টুকরো হয়ে ভেঙে পড়া; 'fall through' = পরিকল্পনা ব্যর্থ হওয়া।"
+  },
+  {
+    "id": "en16_056",
+    "q": "It took the coastal community nearly two years to get _____ the trauma of the tidal surge.",
+    "options": [
+      "away",
+      "off",
+      "through to",
+      "over"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'get over' = অসুস্থতা, শোক, বিচ্ছেদ বা বড় মানসিক ধাক্কা কাটিয়ে সুস্থ হয়ে ওঠা ('recover from an illness or shock')। এখানে 'get over the trauma' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en16_057",
+    "q": "Despite the strict audit, the corrupt vendor thought he could get _____ falsifying receipts.",
+    "options": [
+      "away with",
+      "over with",
+      "along with",
+      "down to"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'get away with' = কোনো অপরাধ বা ভুল কাজ করেও শাস্তি এড়িয়ে নির্বিঘ্নে পার পেয়ে যাওয়া ('escape punishment for wrongdoing')। বিপরীতে 'get along with' = মিলেমিশে থাকা।"
+  },
+  {
+    "id": "en16_058",
+    "q": "How well do the newly hired interns get _____ the senior lab technicians?",
+    "options": [
+      "away with",
+      "along with",
+      "out of",
+      "down with"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'get along with / get on with' = কারো সাথে সুসম্পর্ক বজায় রেখে মিলেমিশে কাজ করা বা থাকা ('have a friendly relationship with')। 'get away with' অর্থ শাস্তি এড়ানো।"
+  },
+  {
+    "id": "en16_059",
+    "q": "I tried calling the railway helpline five times, yet I simply couldn't get _____.",
+    "options": [
+      "across",
+      "by",
+      "through",
+      "over"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'get through (to)' = ফোনে সংযোগ পাওয়া ('connect by phone') অথবা কঠিন পরীক্ষায় উত্তীর্ণ হওয়া ('pass an exam')। বিপরীতে 'get by' = কোনোমতে জীবন চালানো।"
+  },
+  {
+    "id": "en16_060",
+    "q": "It is time to stop chatting and get _____ serious revision before the finals.",
+    "options": [
+      "off with",
+      "away from",
+      "over to",
+      "down to"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'get down to' = অযথা দেরি ছেড়ে কোনো গুরুতর কাজে মনোযোগ দিয়ে লেগে পড়া ('begin serious work on': 'get down to business/work/revision')।"
+  },
+  {
+    "id": "en16_061",
+    "q": "The besieged garrison refused to give _____ even when their rations ran low.",
+    "options": [
+      "in",
+      "away",
+      "out",
+      "off"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'give in' = চাপের মুখে নতি স্বীকার বা আত্মসমর্পণ করা ('surrender/yield')। বিপরীতে 'give up' = চেষ্টা/অভ্যাস ছেড়ে দেওয়া; 'give away' = বিতরণ করা বা গোপন তথ্য ফাঁস করা।"
+  },
+  {
+    "id": "en16_062",
+    "q": "The blooming night-queen bushes gave _____ a sweet fragrance across the courtyard.",
+    "options": [
+      "up",
+      "off",
+      "away",
+      "in"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'give off' = গন্ধ, ধোঁয়া, তাপ বা আলো নির্গত করা ('emit smell/heat/gas')। বিপরীতে 'give away' = পুরস্কার/দান বিতরণ করা বা গোপন কথা বলে ফেলা।"
+  },
+  {
+    "id": "en16_063",
+    "q": "His nervous glance at the locked drawer accidentally gave _____ the hiding place.",
+    "options": [
+      "over",
+      "out",
+      "away",
+      "off"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'give away' = অনিচ্ছাকৃতভাবে কোনো গোপন তথ্য বা অবস্থান ফাঁস করে দেওয়া ('reveal a secret accidentally') অথবা বিনামূল্যে দান/পুরস্কার বিতরণ করা।"
+  },
+  {
+    "id": "en16_064",
+    "q": "The veteran journalist had to go _____ hundreds of dusty municipal ledgers to verify the claim.",
+    "options": [
+      "off",
+      "out",
+      "by",
+      "through"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'go through' = মনোযোগ দিয়ে পড়া/পরীক্ষা করা ('examine carefully') অথবা কঠিন অভিজ্ঞতার মধ্য দিয়ে যাওয়া ('endure hardship')।"
+  },
+  {
+    "id": "en16_065",
+    "q": "Choose the meaning of 'go off' in \"The milk will go off if you leave the pitcher outside the fridge.\"",
+    "options": [
+      "Spoil or become unfit to consume",
+      "Increase in price",
+      "Explode loudly",
+      "Freeze solid"
+    ],
+    "ans": 0,
+    "exp": "Multi-Meaning Phrasal Verb 'go off': (১) খাবার/দুধ নষ্ট হয়ে যাওয়া ('spoil'), (২) বোমা বা অ্যালার্ম বেজে/ফেটে ওঠা ('explode/ring'), (৩) বিদ্যুৎ চলে যাওয়া ('The lights went off')। এখানে দুধের প্রসঙ্গে 'নষ্ট হয়ে যাওয়া' সঠিক।"
+  },
+  {
+    "id": "en16_066",
+    "q": "Let us go _____ the safety checklist one final time before launching the weather balloon.",
+    "options": [
+      "away",
+      "over",
+      "off",
+      "into of"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'go over' = কোনো লেখা, হিসাব বা তালিকা পুনরায় খুঁটিয়ে দেখা ও ঝালাই করা ('review/check carefully')। বিপরীতে 'go off' = নষ্ট হওয়া বা বিস্ফোরিত হওয়া।"
+  },
+  {
+    "id": "en16_067",
+    "q": "Armed highwaymen held _____ the mail van near the forest bend at dusk.",
+    "options": [
+      "out",
+      "back",
+      "up",
+      "on"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'hold up' = (১) অস্ত্র দেখিয়ে ডাকাতি করা ('rob'), (২) ট্র্যাফিক বা কাজ আটকে/বিলম্বিত করা ('delay': 'held up in traffic')। বিপরীতে 'hold back' = চেপে রাখা।"
+  },
+  {
+    "id": "en16_068",
+    "q": "She struggled to hold _____ her tears while reading the farewell note from her students.",
+    "options": [
+      "up",
+      "on",
+      "over",
+      "back"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'hold back' = আবেগ, কান্না বা তথ্য চেপে রাখা/আটকে রাখা ('restrain/conceal')। বিপরীতে 'hold on' = অপেক্ষা করা বা শক্ত করে ধরে রাখা।"
+  },
+  {
+    "id": "en16_069",
+    "q": "How can a family of four get _____ on such a modest stipend in Dhaka?",
+    "options": [
+      "by",
+      "off",
+      "through to",
+      "over"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'get by (on)' = অল্প আয় বা সীমিত সম্পদ দিয়ে কোনোমতে জীবনযাপন চালিয়ে নেওয়া ('manage to survive financially')। বিপরীতে 'get over' = ধাক্কা কাটিয়ে ওঠা।"
+  },
+  {
+    "id": "en16_070",
+    "q": "The community resolved to get _____ single-use plastic bags from the local bazaar.",
+    "options": [
+      "off of",
+      "rid of",
+      "out from",
+      "away with"
+    ],
+    "ans": 1,
+    "exp": "Group Verb Expression: 'get rid of' = কোনো অবাঞ্ছিত জিনিস, সমস্যা বা অভ্যাস থেকে মুক্ত হওয়া / দূর করা ('eliminate/dispose of')। 'get away with' মানে শাস্তি এড়িয়ে পার পাওয়া।"
+  },
+  {
+    "id": "en16_071",
+    "q": "The charity's food supplies finally gave _____ after three weeks of continuous relief work.",
+    "options": [
+      "in",
+      "up to",
+      "out",
+      "off"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'give out' = (১) রসদ, শক্তি বা ধৈর্য ফুরিয়ে যাওয়া ('run out / be exhausted'), (২) বিতরণ করা ('distribute handouts')। এখানে রসদ ফুরিয়ে যাওয়া বোঝাতে 'gave out' সঠিক।"
+  },
+  {
+    "id": "en16_072",
+    "q": "The board decided to go _____ with the solar ferry trial despite minor delays.",
+    "options": [
+      "away",
+      "off",
+      "down",
+      "ahead"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'go ahead (with)' = দ্বিধা বা বাধা পেরিয়ে পরিকল্পনা অনুযায়ী কাজ এগিয়ে নেওয়া ('proceed with')। বিপরীতে 'go back on' = প্রতিশ্রুতি ভঙ্গ করা।"
+  },
+  {
+    "id": "en16_073",
+    "q": "Never go _____ on a solemn promise once you have given your word.",
+    "options": [
+      "back",
+      "down",
+      "off",
+      "over"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'go back on' = দেওয়া প্রতিশ্রুতি বা কথা ভঙ্গ করা ('break a promise / fail to keep one's word')। বিপরীতে 'go over' = পুনরায় পরীক্ষা করা।"
+  },
+  {
+    "id": "en16_074",
+    "q": "The floodwaters held _____ the morning commuter train for nearly ninety minutes.",
+    "options": [
+      "on",
+      "up",
+      "in",
+      "by"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'hold up' = কোনো যানবাহন, ফ্লাইট বা কাজ বিলম্বিত করা/আটকে রাখা ('delay')। এখানে বন্যার পানি ট্রেনটিকে ৯০ মিনিট বিলম্বিত করেছিল বোঝাতে 'held up' সঠিক।"
+  },
+  {
+    "id": "en16_075",
+    "q": "The speaker struggled to get his complex statistical argument _____ to the rural audience.",
+    "options": [
+      "off",
+      "away",
+      "across",
+      "over"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'get something across (to someone)' = নিজের জটিল বক্তব্য বা ধারণা অন্যকে স্পষ্টভাবে বোঝাতে সফল হওয়া ('communicate clearly')। এখানে 'get ... across' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en16_076",
+    "q": "He fell _____ his childhood neighbor over an ancestral boundary wall.",
+    "options": [
+      "through with",
+      "back on",
+      "in with",
+      "out with"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'fall out with (someone)' = কারো সাথে ঝগড়া করে বন্ধুত্ব বা সম্পর্ক ছিন্ন করা ('quarrel and stop being friendly')। বিপরীতে 'fall back on' = বিকল্প আশ্রয় নেওয়া।"
+  },
+  {
+    "id": "en16_077",
+    "q": "Older hardware struggles to keep _____ rapid updates in artificial intelligence software.",
+    "options": [
+      "up with",
+      "away with",
+      "out of",
+      "on to"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'keep up with' = দ্রুত পরিবর্তনশীল কোনো কিছু বা ব্যক্তির সাথে তাল মিলিয়ে চলা ('stay at the same pace or level as')। এখানে 'keep up with rapid updates' সঠিক।"
+  },
+  {
+    "id": "en16_078",
+    "q": "Due to declining export orders, the jute mill had to lay _____ eighty temporary workers.",
+    "options": [
+      "down",
+      "off",
+      "out",
+      "aside"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'lay off' = কাজ কমে যাওয়ায় কর্মীদের সাময়িক বা স্থায়ীভাবে ছাঁটাই করা ('dismiss temporarily/permanently due to lack of work')। বিপরীতে 'lay aside' = ভবিষ্যতের জন্য সঞ্চয় করে রাখা।"
+  },
+  {
+    "id": "en16_079",
+    "q": "The maritime tribunal promised to look _____ the cause of the ferry collision impartially.",
+    "options": [
+      "for",
+      "over",
+      "into",
+      "after"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'look into' = কোনো ঘটনা, অভিযোগ বা সমস্যা আনুষ্ঠানিকভাবে তদন্ত করে দেখা ('investigate')। ('look after' = দেখাশোনা করা; 'look over' = দ্রুত চোখ বুলানো।)"
+  },
+  {
+    "id": "en16_080",
+    "q": "True scholars never look _____ manual laborers or village artisans.",
+    "options": [
+      "up to",
+      "forward to",
+      "out for",
+      "down upon"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'look down on / upon' = কাউকে তুচ্ছতাচ্ছিল্য বা ঘৃণার চোখে দেখা ('despise/regard as inferior')। বিপরীতে 'look up to' = শ্রদ্ধা ও আদর্শ মানা ('admire/respect')।"
+  },
+  {
+    "id": "en16_081",
+    "q": "Young environmental activists across the delta look _____ Professor Rahman for his integrity.",
+    "options": [
+      "up to",
+      "into",
+      "down on",
+      "through"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'look up to' = কাউকে গভীরভাবে শ্রদ্ধা করা বা অনুকরণীয় আদর্শ মনে করা ('respect and admire')। বিপরীতে 'look down on' মানে তুচ্ছজ্ঞান করা।"
+  },
+  {
+    "id": "en16_082",
+    "q": "Look _____ loose bricks along the narrow lane after the earthquake.",
+    "options": [
+      "up to",
+      "out for",
+      "after of",
+      "down on"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'look out for' = সম্ভাব্য বিপদ বা বিশেষ কোনো কিছুর প্রতি সতর্ক দৃষ্টি রাখা ('watch carefully for')। এখানে ভূমিকম্পের পর আলগা ইটের বিষয়ে সতর্ক থাকতে বলা হয়েছে।"
+  },
+  {
+    "id": "en16_083",
+    "q": "In the heavy river fog, the helmsman could barely make _____ the flashing harbor buoy.",
+    "options": [
+      "over",
+      "up",
+      "out",
+      "off"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'make out' = ঝাপসা আলো, কুয়াশা বা দুর্বোধ্য লেখা কষ্ট করে চিনতে বা বুঝতে পারা ('discern/understand with difficulty')। বিপরীতে 'make up' = গল্প বানানো বা মিটমাট করা।"
+  },
+  {
+    "id": "en16_084",
+    "q": "She worked extra hours on Saturday to make _____ the shift she missed due to flu.",
+    "options": [
+      "off with",
+      "out of",
+      "up to",
+      "up for"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'make up for' = কোনো ক্ষতি, ঘাটতি বা অনুপস্থিতি পুষিয়ে দেওয়া ('compensate for')। বিপরীতে 'make up' = (১) গল্প বানানো ('invent'), (২) ঝগড়ার পর মিটমাট করা ('reconcile')।"
+  },
+  {
+    "id": "en16_085",
+    "q": "The nervous student tried to make _____ an implausible excuse for submitting the essay late.",
+    "options": [
+      "up",
+      "out",
+      "for",
+      "off"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'make up' = মনগড়া গল্প বা মিথ্যা অজুহাত বানানো ('fabricate/invent an excuse or story')। বিপরীতে 'make out' = কষ্ট করে বোঝা এবং 'make off' = চম্পট দেওয়া।"
+  },
+  {
+    "id": "en16_086",
+    "q": "The burglars made _____ two antique silver candlesticks before the alarm sounded.",
+    "options": [
+      "over to",
+      "off with",
+      "up for",
+      "out with"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'make off with' = কোনো মূল্যবান জিনিস চুরি করে দ্রুত পালিয়ে যাওয়া বা চম্পট দেওয়া ('steal and escape with')। বিপরীতে 'make up for' = ক্ষতি পুষিয়ে দেওয়া।"
+  },
+  {
+    "id": "en16_087",
+    "q": "The revered folk singer passed _____ peacefully in his hometown at the age of ninety-two.",
+    "options": [
+      "over",
+      "out",
+      "away",
+      "off"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'pass away' = ভদ্র/মার্জিত ভাষায় মৃত্যুবরণ করা ('die')। বিপরীতে 'pass out' = গরমে বা ক্লান্তিতে অজ্ঞান হয়ে পড়া ('faint'); 'pass over' = পদোন্নতিতে উপেক্ষা করা।"
+  },
+  {
+    "id": "en16_088",
+    "q": "Two cadets nearly passed _____ during the midday parade in forty-degree heat.",
+    "options": [
+      "off",
+      "away",
+      "through",
+      "out"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'pass out' = অজ্ঞান হয়ে পড়া ('lose consciousness/faint') অথবা সামরিক একাডেমি থেকে প্রশিক্ষণ শেষে গ্র্যাজুয়েট হওয়া। 'pass away' মানে মৃত্যুবরণ করা, যা এখানে অসঙ্গত।"
+  },
+  {
+    "id": "en16_089",
+    "q": "The dishonest dealer tried to pass _____ a brass replica as a genuine Gupta gold coin.",
+    "options": [
+      "off",
+      "over",
+      "away",
+      "out"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'pass something off as' = প্রতারণামূলকভাবে নকল জিনিসকে আসল বলে চালিয়ে দেওয়ার চেষ্টা করা ('deceptively present as genuine')। এখানে 'pass off ... as' সঠিক।"
+  },
+  {
+    "id": "en16_090",
+    "q": "The sign near the botanical conservatory warns visitors to keep _____ the newly seeded lawn.",
+    "options": [
+      "in",
+      "off",
+      "up",
+      "on"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'keep off' = কোনো তল, ঘাস বা বিষয় থেকে দূরে থাকা / পা না দেওয়া ('stay away from / not step on': 'Keep off the grass')। বিপরীতে 'keep up' = গতি বজায় রাখা।"
+  },
+  {
+    "id": "en16_091",
+    "q": "Smart families try to lay _____ a small fraction of their monthly earnings for emergencies.",
+    "options": [
+      "off",
+      "out",
+      "aside",
+      "down"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'lay aside / lay by' = ভবিষ্যতের দুর্দিনের জন্য টাকা বা সম্পদ সঞ্চয় করে সরিয়ে রাখা ('save for future use')। বিপরীতে 'lay off' = কর্মী ছাঁটাই করা।"
+  },
+  {
+    "id": "en16_092",
+    "q": "Could you quickly look _____ my cover letter to check for any typos?",
+    "options": [
+      "up to",
+      "after",
+      "into",
+      "over"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'look over' = দ্রুত চোখ বুলিয়ে পরীক্ষা বা সংশোধন করা ('inspect/scan quickly')। বিপরীতে বড় অপরাধ বা আনুষ্ঠানিক তদন্ত হলে 'look into' এবং দেখাশোনা হলে 'look after' বসে।"
+  },
+  {
+    "id": "en16_093",
+    "q": "The witness kept _____ a crucial detail until the judge assured him full protection.",
+    "options": [
+      "back",
+      "off",
+      "on",
+      "up"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'keep back' = কোনো গুরুত্বপূর্ণ তথ্য গোপন রাখা বা চেপে যাওয়া ('withhold information') অথবা ভিড়কে পেছনে আটকে রাখা। এখানে সাক্ষী তথ্য গোপন রেখেছিল বোঝাচ্ছে।"
+  },
+  {
+    "id": "en16_094",
+    "q": "Choose the meaning of 'make over' in \"The philanthropist made over his entire ancestral estate to a rural college.\"",
+    "options": [
+      "Demolished completely",
+      "Legally transferred ownership of",
+      "Compensated financially for",
+      "Invented a false story about"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'make over' = (১) আইনগতভাবে সম্পত্তির মালিকানা অন্যের নামে হস্তান্তর করা ('legally transfer ownership'), (২) কোনো স্থান বা ব্যক্তির রূপ সম্পূর্ণ বদলে দেওয়া ('transform')।"
+  },
+  {
+    "id": "en16_095",
+    "q": "Hardly had the rumor started when the veteran editor passed it _____ as baseless gossip.",
+    "options": [
+      "down",
+      "out",
+      "by",
+      "away"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'pass by' = উপেক্ষা করে এড়িয়ে যাওয়া বা পাশ কাটিয়ে চলে যাওয়া ('ignore / go past without notice')। বিপরীতে 'pass down' = পরবর্তী প্রজন্মে হস্তান্তর করা।"
+  },
+  {
+    "id": "en16_096",
+    "q": "He passed _____ his handcrafted bronze compass to his youngest granddaughter.",
+    "options": [
+      "off",
+      "away",
+      "out",
+      "down"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'pass down' = এক প্রজন্ম থেকে পরবর্তী প্রজন্মে ঐতিহ্য, জ্ঞান বা পারিবারিক স্মারক হস্তান্তর করা ('hand down to younger generations')। বিপরীতে 'pass away' = মারা যাওয়া।"
+  },
+  {
+    "id": "en16_097",
+    "q": "After a tense night in intensive care, the doctors confirmed the elderly patient would pull _____.",
+    "options": [
+      "through",
+      "down",
+      "off",
+      "out"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'pull through' = গুরুতর অসুস্থতা বা বড় বিপদ কাটিয়ে সুস্থ হয়ে ওঠা ('recover from a serious illness or crisis')। বিপরীতে 'pull off' = কঠিন কাজ সফলভাবে করে দেখানো।"
+  },
+  {
+    "id": "en16_098",
+    "q": "Nobody expected the underdog team to pull _____ such a stunning upset in the final.",
+    "options": [
+      "over",
+      "off",
+      "through",
+      "down"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'pull off' = অত্যন্ত কঠিন কোনো লক্ষ্য বা অপ্রত্যাশিত জয় সফলভাবে ছিনিয়ে আনা ('succeed in achieving something difficult')। বিপরীতে 'pull down' = ভবন ভেঙে ফেলা।"
+  },
+  {
+    "id": "en16_099",
+    "q": "Never put _____ till tomorrow what you can accomplish carefully today.",
+    "options": [
+      "out",
+      "up",
+      "off",
+      "down"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'put off' = স্থগিত করা বা পিছিয়ে দেওয়া ('postpone/delay')। ('put out' = আগুন/আলো নেভানো; 'put down' = দমন করা বা লিখে রাখা; 'put up with' = সহ্য করা।)"
+  },
+  {
+    "id": "en16_100",
+    "q": "Three fire brigades labored for two hours to put _____ the chemical warehouse blaze.",
+    "options": [
+      "off",
+      "up",
+      "away",
+      "out"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'put out' = আগুন বা আলো নিভিয়ে ফেলা ('extinguish fire/light')। 'put off' মানে স্থগিত করা এবং 'put away' মানে গুছিয়ে রাখা — আগুন নেভানোর ক্ষেত্রে 'put out' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en16_101",
+    "q": "Tenants should not have to put _____ leaking pipes and faulty wiring all winter.",
+    "options": [
+      "up with",
+      "down to",
+      "off with",
+      "out with"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'put up with' = বিরক্তিকর কোনো পরিস্থিতি, শব্দ বা মানুষকে ধৈর্য ধরে সহ্য করা ('tolerate/endure')। বিপরীতে 'put down to' = কোনো কারণের ওপর আরোপ করা ('attribute to')।"
+  },
+  {
+    "id": "en16_102",
+    "q": "The coastal research vessel ran _____ fresh drinking water two days before reaching port.",
+    "options": [
+      "over",
+      "out of",
+      "into",
+      "down"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'run out of' = কোনো মজুত বা সরবরাহ সম্পূর্ণ ফুরিয়ে যাওয়া ('exhaust the supply of')। বিপরীতে 'run into' = হঠাৎ দেখা হওয়া বা সমস্যায় পড়া; 'run over' = গাড়ি চাপা দেওয়া।"
+  },
+  {
+    "id": "en16_103",
+    "q": "I unexpectedly ran _____ my former chemistry teacher at the Dhaka book fair.",
+    "options": [
+      "after",
+      "over",
+      "into",
+      "out of"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'run into' = কারো সাথে হঠাৎ দেখা হয়ে যাওয়া ('meet by chance', একই অর্থে 'come across') অথবা বাধা/সমস্যায় পড়া। ('run over' = গাড়ি চাপা দেওয়া।)"
+  },
+  {
+    "id": "en16_104",
+    "q": "The winter chill usually sets _____ across northern Dinajpur by late November.",
+    "options": [
+      "up",
+      "aside",
+      "off",
+      "in"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'set in' = শীত, বর্ষা, সন্ধ্যা বা কোনো প্রতিকূল অবস্থা শুরু হয়ে স্থায়ী হতে থাকা ('begin and seem likely to continue')। বিপরীতে 'set up' = প্রতিষ্ঠা করা; 'set off' = যাত্রা শুরু করা।"
+  },
+  {
+    "id": "en16_105",
+    "q": "The mountaineers set _____ before dawn to reach base camp ahead of the fog.",
+    "options": [
+      "off",
+      "up",
+      "down",
+      "in"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'set off / set out' = ভ্রমণ বা অভিযানের উদ্দেশ্যে যাত্রা শুরু করা ('begin a journey')। বিপরীতে 'set up' = কোনো প্রতিষ্ঠান বা যন্ত্র স্থাপন করা; 'set in' = মৌসুম শুরু হওয়া।"
+  },
+  {
+    "id": "en16_106",
+    "q": "What do the initials 'UNESCO' stand _____?",
+    "options": [
+      "up",
+      "for",
+      "by",
+      "out"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'stand for' = কোনো সংক্ষিপ্ত রূপের পূর্ণ অর্থ বোঝানো ('represent') অথবা কোনো আদর্শ সমর্থন করা। বিপরীতে 'stand by' = দুর্দিনে পাশে থাকা; 'stand out' = সহজে চোখে পড়া।"
+  },
+  {
+    "id": "en16_107",
+    "q": "True allies stand _____ one another during crises rather than vanishing.",
+    "options": [
+      "for",
+      "down",
+      "by",
+      "off"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'stand by (someone)' = বিপদের সময় বিশ্বস্তভাবে পাশে থাকা ও সমর্থন করা ('support loyally')। বিপরীতে 'stand down' = পদ ছেড়ে সরে দাঁড়ানো; 'stand for' = প্রতিনিধিত্ব করা।"
+  },
+  {
+    "id": "en16_108",
+    "q": "Everyone remarks that the young violinist takes _____ her grandmother in both talent and poise.",
+    "options": [
+      "off",
+      "up",
+      "over",
+      "after"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'take after' = চেহারা, স্বভাব বা গুণে বাবা-মা বা পূর্বপুরুষের মতো হওয়া ('resemble an older relative')। এটি Inseparable এবং সাধারণত Continuous Tense-এ বসে না।"
+  },
+  {
+    "id": "en16_109",
+    "q": "After retiring from diplomacy, he took _____ watercolor painting as a daily hobby.",
+    "options": [
+      "up",
+      "after",
+      "in",
+      "over"
+    ],
+    "ans": 0,
+    "exp": "Phrasal Verb: 'take up' = নতুন কোনো শখ, খেলা বা কাজ শুরু করা ('start a hobby/activity') অথবা সময়/জায়গা দখল করা। বিপরীতে 'take over' = নেতৃত্ব বা নিয়ন্ত্রণ গ্রহণ করা।"
+  },
+  {
+    "id": "en16_110",
+    "q": "Do not be taken _____ by glossy online investment ads promising overnight riches.",
+    "options": [
+      "off",
+      "in",
+      "up",
+      "over"
+    ],
+    "ans": 1,
+    "exp": "Phrasal Verb: 'take someone in' = (১) প্রতারণা করা/ঠকানো (প্রায়ই Passive-এ: 'be taken in by a scam'), (২) জটিল তথ্য হজম/ধারণ করা, (৩) আশ্রয় দেওয়া।"
+  },
+  {
+    "id": "en16_111",
+    "q": "Despite heavy invitations, fewer than half the registered delegates turned _____ for the morning workshop.",
+    "options": [
+      "out",
+      "down",
+      "up",
+      "over"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'turn up' = কোনো স্থানে এসে উপস্থিত হওয়া ('arrive/appear') অথবা হারানো জিনিস হঠাৎ খুঁজে পাওয়া। বিপরীতে 'turn down' = প্রস্তাব প্রত্যাখ্যান করা বা আওয়াজ কমানো।"
+  },
+  {
+    "id": "en16_112",
+    "q": "What initially looked like a minor glitch turned _____ to be a major security flaw.",
+    "options": [
+      "down",
+      "in",
+      "up",
+      "out"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'turn out (to be)' = শেষ পর্যন্ত নির্দিষ্ট কোনো রূপে প্রমাণিত বা পরিণত হওয়া ('prove to be in the end')। বিপরীতে 'turn up' = উপস্থিত হওয়া; 'turn in' = জমা দেওয়া।"
+  },
+  {
+    "id": "en16_113",
+    "q": "The two mediators met privately to iron _____ the last remaining disagreement in clause nine.",
+    "options": [
+      "out",
+      "off",
+      "over",
+      "up"
+    ],
+    "ans": 0,
+    "exp": "Modern Workplace Phrasal Verb: 'iron out' = ছোটখাটো সমস্যা, জটিলতা বা মতভেদ মিটিয়ে মসৃণ সমাধান করা ('resolve minor difficulties or differences smoothly')। আধুনিক কর্পোরেট ইংরেজিতে এটি খুব ব্যবহৃত।"
+  },
+  {
+    "id": "en16_114",
+    "q": "The energy ministry plans to phase _____ older coal-fired generators by 2035.",
+    "options": [
+      "in",
+      "out",
+      "off",
+      "away"
+    ],
+    "ans": 1,
+    "exp": "Modern Formal Phrasal Verb: 'phase out' = কোনো পুরোনো প্রযুক্তি, পণ্য বা নীতি ধাপে ধাপে বন্ধ/প্রত্যাহার করা ('gradually discontinue')। বিপরীতে 'phase in' = ধাপে ধাপে চালু করা।"
+  },
+  {
+    "id": "en16_115",
+    "q": "Medical experts have not yet ruled _____ contaminated groundwater as the source of the outbreak.",
+    "options": [
+      "off",
+      "over",
+      "out",
+      "down"
+    ],
+    "ans": 2,
+    "exp": "Phrasal Verb: 'rule out' = কোনো সম্ভাবনা বা সন্দেহ সম্পূর্ণ বাদ দেওয়া বা নাকচ করা ('exclude as a possibility')। আধুনিক সংবাদ ও একাডেমিক ইংরেজিতে এটি অত্যন্ত প্রচলিত।"
+  },
+  {
+    "id": "en16_116",
+    "q": "The anesthetic began to wear _____ two hours after the minor dental procedure.",
+    "options": [
+      "out",
+      "away",
+      "down",
+      "off"
+    ],
+    "ans": 3,
+    "exp": "Phrasal Verb: 'wear off' = ওষুধ, ব্যথা বা উত্তেজনার প্রভাব ধীরে ধীরে কমে বিলুপ্ত হয়ে যাওয়া ('gradually disappear')। বিপরীতে 'wear out' = ব্যবহারের ফলে ক্ষয়ে যাওয়া বা চরম ক্লান্ত হয়ে পড়া।"
+  }
+]

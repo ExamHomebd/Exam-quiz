@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en25_001",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Walking through the botanical garden, she immediately noticed the rare orchids.",
+      "Having walked through the botanical garden, the rare orchids caught her eye.",
+      "Walking through the botanical garden, the rare orchids caught her eye immediately.",
+      "Walking through the botanical garden, her eye immediately caught the rare orchids."
+    ],
+    "ans": 0,
+    "exp": "Golden Dangling Modifier Rule! 'Walking through the botanical garden' Participial Phrase-টির ঠিক পরে যে Subject বসবে, সেই বাগানে হাঁটছে — অর্কিড বা 'her eye' বাগানে হাঁটতে পারে না! তাই কমা-পরবর্তী Subject অবশ্যই ব্যক্তি 'she' হবে!"
+  },
+  {
+    "id": "en25_002",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Having finished the forensic audit, the vault locked the sealed ledger.",
+      "Having finished the forensic audit, the inspector locked the sealed ledger in the vault.",
+      "Finished the forensic audit, the sealed ledger was locked in the vault.",
+      "Having finished the forensic audit, locking the sealed ledger occurred."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Having finished the forensic audit' (Active Perfect Participle)-এর কর্তা হতে হবে একজন মানুষ ('the inspector'), 'the sealed ledger' নয় — কারণ লেজার নিজে অডিট শেষ করতে পারে না!"
+  },
+  {
+    "id": "en25_003",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "To qualify for the coastal research grant, submission of a budget is required.",
+      "Qualifying for the coastal research grant, a detailed budget must be submitted.",
+      "To qualify for the coastal research grant, applicants must submit a detailed budget.",
+      "To qualify for the coastal research grant, a detailed budget should be submitted."
+    ],
+    "ans": 2,
+    "exp": "Rule (Dangling Infinitive): 'To qualify for the grant' — কে যোগ্যতা অর্জন করবে? 'applicants' (বাজেট নিজে নয়!)। তাই Infinitive Phrase-এর পরের Main Clause-এর Subject অবশ্যই 'applicants' হবে।"
+  },
+  {
+    "id": "en25_004",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "When only six years old, chess was taught to me by my grandfather.",
+      "At only six years old, my grandfather taught me how to play chess.",
+      "Being only six years old, my grandfather taught me to play chess.",
+      "When I was only six years old, my grandfather taught me to play chess."
+    ],
+    "ans": 3,
+    "exp": "Classic Exam Trap! 'When only six years old, my grandfather...' বললে হাস্যকর অর্থ দাঁড়ায় 'আমার দাদুর বয়স যখন ৬ বছর ছিল, তখন তিনি আমাকে দাবা শিখিয়েছিলেন'! Subject ভিন্ন হওয়ায় পূর্ণ Clause 'When I was only six years old' লেখা বাধ্যতামূলক!"
+  },
+  {
+    "id": "en25_005",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "After reviewing three decades of rainfall charts, the climatologists detected a clear warming trend.",
+      "Reviewing three decades of rainfall charts, a clear warming trend emerged.",
+      "After reviewing three decades of rainfall charts, a clear warming trend was seen.",
+      "After having reviewed three decades of rainfall charts, a warming trend emerged."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'a clear warming trend' নিজে চার্ট পর্যালোচনা ('reviewing') করতে পারে না! তাই কমার ঠিক পরে প্রকৃত কর্তা 'the climatologists' এনে Active Verb 'detected' বসাতে হবে।"
+  },
+  {
+    "id": "en25_006",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Exhausted from the twelve-hour ferry crossing, sleeping felt heavenly to the bed.",
+      "Exhausted from the twelve-hour ferry crossing, the travelers found the warm beds heavenly.",
+      "Being exhausted from the twelve-hour ferry crossing, the warm bed felt heavenly.",
+      "Exhausted from the twelve-hour ferry crossing, heaven was felt by the warm bed."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Exhausted' (ক্লান্ত) ছিল যাত্রীরা ('the travelers'), বিছানা ('the warm bed') নয়! তাই কমার ঠিক পরেই প্রকৃত Subject হিসেবে 'the travelers' বসাতে হবে।"
+  },
+  {
+    "id": "en25_007",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Perched high on the mahogany branch, a sudden breeze rustled the leaves below.",
+      "Perched high on the mahogany branch, the misty paddy field looked peaceful to the owl.",
+      "Perched high on the mahogany branch, the spotted owl watched the misty paddy field.",
+      "Perched high on the mahogany branch, our binoculars spotted the owl clearly."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Perched high on the mahogany branch' (ডালে বসে থাকা) ক্রিয়াটি করছে 'the spotted owl'। প্রথম বাক্যেই কমার ঠিক পরে প্রকৃত কর্তা 'the spotted owl' বসেছে; বাকি তিনটিতে field/binoculars/breeze বসায় Dangling Modifier হয়েছে!"
+  },
+  {
+    "id": "en25_008",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "On antique brass plates, she served to the visiting guests homemade pithas.",
+      "She served homemade visiting guests pithas on antique brass plates.",
+      "She served to the visiting guests homemade pithas sitting on antique brass plates.",
+      "She served homemade pithas on antique brass plates to the visiting guests."
+    ],
+    "ans": 3,
+    "exp": "Rule (Misplaced Modifier): 'guests on antique brass plates' শুনলে মনে হয় অতিথিরা নিজেরাই পিতলের থালার ওপর বসে আছে! Modifier 'on antique brass plates'-কে যাকে বিশেষায়িত করছে ('homemade pithas') তার ঠিক পাশেই বসাতে হবে!"
+  },
+  {
+    "id": "en25_009",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The harbor patrol rescued a stray puppy wearing a frayed red collar from the rising tide.",
+      "The harbor patrol rescued from the rising tide a wearing-a-red-collar stray puppy.",
+      "The harbor patrol from the rising tide rescued a stray puppy wearing a red collar.",
+      "Wearing a frayed red collar, the harbor patrol rescued a stray puppy from the tide."
+    ],
+    "ans": 0,
+    "exp": "Rule: লাল কলার পরে ছিল কুকুরছানাটি ('a stray puppy'), জোয়ার ('the rising tide') বা টহল দল নয়! তাই 'wearing a frayed red collar'-কে ঠিক 'a stray puppy'-এর পরে বসাতে হবে।"
+  },
+  {
+    "id": "en25_010",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Students who study frequently calculus earn top marks in engineering.",
+      "Students who frequently study calculus earn top marks in engineering.",
+      "Frequently students who study calculus earn top marks in engineering.",
+      "Students who study calculus earn top marks frequently in engineering only."
+    ],
+    "ans": 1,
+    "exp": "Rule (Squinting Modifier): মাঝখানে বসা 'frequently' আগের 'study' নাকি পরের 'earn'-কে modify করছে তা অস্পষ্ট (Squinting)! একে স্পষ্টভাবে নির্দিষ্ট Verb-এর পাশে ('who frequently study calculus') সরালে দ্ব্যর্থতা দূর হয়।"
+  },
+  {
+    "id": "en25_011",
+    "q": "Which sentence means \"He repaired the radio and did nothing else\"?",
+    "options": [
+      "He repaired only the radio before noon.",
+      "He repaired the radio only before noon.",
+      "He only repaired the radio before noon.",
+      "Only he repaired the radio before noon."
+    ],
+    "ans": 2,
+    "exp": "Rule (Placement of 'Only'): 'only' ঠিক যে শব্দের আগে বসে, তাকেই সীমাবদ্ধ করে! (১) 'Only he' = অন্য কেউ নয়, শুধু সে; (২) 'He only repaired' = অন্য কোনো কাজ করেনি, শুধু মেরামত করেছে; (৩) 'only the radio' = অন্য কিছু নয়, শুধু রেডিওটি; (৪) 'only before noon' = কেবল দুপুরের আগে!"
+  },
+  {
+    "id": "en25_012",
+    "q": "Which sentence means \"No one except Nadia deciphered the inscription\"?",
+    "options": [
+      "Nadia deciphered only the faded copperplate inscription.",
+      "Nadia only deciphered the faded copperplate inscription.",
+      "Nadia deciphered the faded copperplate inscription only.",
+      "Only Nadia deciphered the faded copperplate inscription."
+    ],
+    "ans": 3,
+    "exp": "Rule (Limiting Modifier): 'অন্য কেউ নয়, একমাত্র নাদিয়া' বোঝাতে সীমাবদ্ধকারী শব্দ 'Only'-কে ঠিক Subject 'Nadia'-র পূর্বে ('Only Nadia deciphered...') বসাতে হবে।"
+  },
+  {
+    "id": "en25_013",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "While driving through the hill tracts, Tariq captured a rare hornbill on his camera.",
+      "Having driven through the hill tracts, Tariq's camera photographed a hornbill.",
+      "While driving through the hill tracts, a rare hornbill was captured by Tariq's camera.",
+      "Driving through the hill tracts, Tariq's camera clearly captured a rare hornbill."
+    ],
+    "ans": 0,
+    "exp": "GMAT/SAT Classic Trap! 'Tariq's camera'-তে মূল Subject হলো 'camera', 'Tariq' নয় (এখানে 'Tariq's' কেবল Possessive Modifier)! ক্যামেরা গাড়ি চালাতে পারে না — তাই Subject অবশ্যই 'Tariq' হতে হবে!"
+  },
+  {
+    "id": "en25_014",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "That dates back to 1765, he donated a rare map to the provincial museum.",
+      "He donated a rare map that dates back to 1765 to the provincial museum.",
+      "He donated a rare map to the 1765-dating provincial museum.",
+      "He donated to the provincial museum a rare map, which dates back to 1765, generously."
+    ],
+    "ans": 1,
+    "exp": "Rule: ১৭৬৫ সালের পুরোনো জিনিসটি হলো মানচিত্র ('a rare map'), জাদুঘর ('the provincial museum') নয়! তাই Relative Clause 'that dates back to 1765'-কে ঠিক 'a rare map'-এর পরেই বসাতে হবে।"
+  },
+  {
+    "id": "en25_015",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Strictly speaking, the chef sliced the tomato into thin wedges.",
+      "Walking into the kitchen, the tomato rolled off the cutting board.",
+      "Strictly speaking, a tomato is a botanical fruit rather than a vegetable.",
+      "To slice cleanly, a sharp knife should be used on tomatoes."
+    ],
+    "ans": 2,
+    "exp": "Modern Grammar Nuance (Valid Dangling/Disjunct Participles)! 'Strictly speaking, Generally speaking, Judging from, Considering, Roughly speaking, Taking everything into account' — এগুলো স্বীকৃত Sentence Modifiers (Disjuncts), তাই এরা Dangling Modifier হিসেবে ভুল গণ্য হয় না!"
+  },
+  {
+    "id": "en25_016",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "By installing rainwater barrels, a twenty-percent drop occurred in utility bills.",
+      "By installing rainwater barrels, twenty percent of utility bills dropped.",
+      "Installing rainwater barrels, household utility bills dropped by twenty percent.",
+      "By installing rainwater barrels, residents reduced their household utility bills by twenty percent."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'By installing rainwater barrels' কাজটি করেছে বাসিন্দারা ('residents'), বিদ্যুৎ/পানির বিল ('utility bills') নয়! তাই কমার পর প্রকৃত কর্তা 'residents' বসানো বাধ্যতামূলক।"
+  },
+  {
+    "id": "en25_017",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "In our cozy living room, we watched a documentary about Sundarbans tigers.",
+      "We watched about Sundarbans tigers in our cozy living room a documentary.",
+      "We watched a documentary in our cozy living room about Sundarbans tigers living.",
+      "We watched a cozy documentary about living-room Sundarbans tigers."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Sundarbans tigers in our cozy living room' পড়লে মনে হয় সুন্দরবনের বাঘ আমাদের বসার ঘরে ঢুকে পড়েছে! স্থানবাচক Modifier 'In our cozy living room'-কে বাক্যের শুরুতে সরিয়ে আনলে অর্থ একদম পরিষ্কার হয়।"
+  },
+  {
+    "id": "en25_018",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Wrapping carefully in mulmul cloth, the ancient scroll was placed in the chest.",
+      "Wrapped carefully in mulmul cloth, the ancient scroll was placed inside the cedar chest by the curator.",
+      "Wrapped carefully in mulmul cloth, the cedar chest received the ancient scroll.",
+      "Wrapped carefully in mulmul cloth, placing the ancient scroll took great care."
+    ],
+    "ans": 1,
+    "exp": "Rule: মলমল কাপড়ে মোড়ানো ছিল প্রাচীন পুঁথিটি ('the ancient scroll'), কিউরেটর নিজে নন! তাই Past Participle Phrase 'Wrapped carefully...'-এর ঠিক পরেই Subject হিসেবে 'the ancient scroll' বসবে।"
+  },
+  {
+    "id": "en25_019",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The charity raised ten million taka nearly for flood relief.",
+      "Nearly the charity raised ten million taka for flood relief.",
+      "The charity raised nearly ten million taka for flood relief.",
+      "The charity raised ten million nearly taka for flood relief."
+    ],
+    "ans": 2,
+    "exp": "Exam Classic Nuance! 'nearly raised' = প্রায় তুলেই ফেলেছিল, কিন্তু শেষ পর্যন্ত এক টাকাও তোলেনি! আর 'raised nearly ten million taka' = প্রায় এক কোটি টাকা তুলেছে (যেমন ৯৮ লাখ)। তাই 'nearly' ঠিক সংখ্যার আগেই বসবে!"
+  },
+  {
+    "id": "en25_020",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Not checking the tide schedule, the wooden boat became stranded.",
+      "Without having checked the tide schedule, stranding occurred to the boat.",
+      "Without checking the tide schedule, the mudflat stranded the wooden boat.",
+      "Without checking the tide schedule, the crew stranded the wooden boat on the mudflat."
+    ],
+    "ans": 3,
+    "exp": "Rule: জোয়ার-ভাটার সময়সূচি দেখেনি নাবিকরা ('the crew'), কাঠের নৌকা ('the wooden boat') নয়! তাই Main Clause-এর Subject অবশ্যই 'the crew' হতে হবে।"
+  },
+  {
+    "id": "en25_021",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "He read almost every single poem in Jibanananda's 'Ruposhi Bangla'.",
+      "He read every single almost poem in Jibanananda's 'Ruposhi Bangla'.",
+      "He read every single poem in Jibanananda's 'Ruposhi Bangla' almost.",
+      "Almost he read every single poem in Jibanananda's 'Ruposhi Bangla'."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'almost read' মানে 'প্রায় পড়তে গিয়েও একটাও পড়েনি'; কিন্তু 'read almost every single poem' মানে 'প্রায় সবগুলো কবিতাই পড়েছে'। তাই 'almost'-কে ঠিক 'every single poem'-এর আগে বসাতে হবে।"
+  },
+  {
+    "id": "en25_022",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Having been a stormy November evening, the ferry operators canceled the crossing.",
+      "It being a stormy November evening, the ferry operators canceled the night crossing.",
+      "As being a stormy November evening, the ferry operators canceled the crossing.",
+      "Being a stormy November evening, the night crossing was canceled by operators."
+    ],
+    "ans": 1,
+    "exp": "Golden 'Being' Rule! 'Being a stormy evening, the ferry operators...' বললে অর্থ দাঁড়ায় 'অপারেটররা নিজেরাই একটা ঝোড়ো সন্ধ্যা'! আবহাওয়া/সময়ের ক্ষেত্রে Dummy Subject 'It' যোগ করে Absolute Phrase 'It being a stormy November evening, ...' লিখতে হয়!"
+  },
+  {
+    "id": "en25_023",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Being an unusually scorching April afternoon, the outdoor survey was postponed.",
+      "Being an unusually scorching April afternoon, postponing the survey occurred.",
+      "It being an unusually scorching April afternoon, we postponed the outdoor survey.",
+      "Having been a scorching April afternoon, we postponed the outdoor survey."
+    ],
+    "ans": 2,
+    "exp": "Rule (Dummy 'It' in Absolute Phrase): 'we' কখনো 'an afternoon' হতে পারে না! তাই Dangling Modifier এড়াতে 'It being an unusually scorching April afternoon, ...' (বা 'Because it was...') লেখা বাধ্যতামূলক।"
+  },
+  {
+    "id": "en25_024",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The professor promised returning on Monday morning the graded essays.",
+      "The professor on Monday morning promised returning the graded essays.",
+      "The professor promised to return on Monday morning the graded lab essays to be graded.",
+      "On Monday morning, the professor promised that she would return the graded lab essays."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'promised to return ... on Monday morning' অস্পষ্ট (সোমবার প্রতিশ্রুতি দিয়েছিলেন নাকি সোমবার খাতা ফেরত দেবেন?)। 'On Monday morning' শুরুতে রাখলে স্পষ্ট হয় প্রতিশ্রুতিটি সোমবার সকালে দেওয়া হয়েছিল।"
+  },
+  {
+    "id": "en25_025",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Sailing past the lighthouse at dusk, the fishermen spotted a pod of river dolphins.",
+      "Sailing past the lighthouse at dusk, a pod of river dolphins appeared to the fishermen.",
+      "Sailing past the lighthouse at dusk, the calm estuary mirrored the orange sky.",
+      "Sailing past the lighthouse at dusk, the lighthouse beam guided the fishermen."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Sailing past the lighthouse' (পাল তুলে যাওয়া) কাজটি করছে 'the fishermen'; একমাত্র প্রথম বাক্যেই কমার ঠিক পরে প্রকৃত কর্তা 'the fishermen' বসেছে!"
+  },
+  {
+    "id": "en25_026",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Being twelve years old, his father moved the entire family from Bogura to Dhaka.",
+      "When he was twelve years old, his father moved the entire family from Bogura to Dhaka.",
+      "At the age of twelve, the entire family was moved by his father to Dhaka.",
+      "At twelve years of age, moving from Bogura to Dhaka was done by his father."
+    ],
+    "ans": 1,
+    "exp": "Rule: ১২ বছর বয়স ছিল ছেলেটির, তার বাবার ('his father') নয়! ভিন্ন Subject হওয়ায় Phrase ভেঙে পূর্ণ Clause 'When he was twelve years old, ...' লিখতে হবে।"
+  },
+  {
+    "id": "en25_027",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "While analyzing the river sediment samples, mercury unexpectedly appeared.",
+      "Analyzing the river sediment samples, an unexpected trace of mercury was found.",
+      "While analyzing the river sediment samples, the chemists detected an unexpected trace of mercury.",
+      "While having analyzed the sediment samples, mercury appeared unexpectedly."
+    ],
+    "ans": 2,
+    "exp": "Rule: পারদের কণা ('trace of mercury') নিজে পলিমাটি বিশ্লেষণ ('analyzing') করতে পারে না! তাই কমার ঠিক পরে প্রকৃত কর্তা 'the chemists' বসাতে হবে।"
+  },
+  {
+    "id": "en25_028",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Beside the brick wall with polished brass handlebars stood a gleaming vintage bicycle.",
+      "With polished brass handlebars, the brick wall stood beside a gleaming bicycle.",
+      "A gleaming vintage bicycle stood with polished brass handlebars beside the brick wall.",
+      "A gleaming vintage bicycle with polished brass handlebars stood beside the brick wall."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'the brick wall with polished brass handlebars' বললে মনে হয় ইটের দেয়ালে পিতলের হ্যান্ডেলবার লাগানো আছে! তাই 'with polished brass handlebars'-কে ঠিক 'A gleaming vintage bicycle'-এর পরেই রাখতে হবে।"
+  },
+  {
+    "id": "en25_029",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Unable to decipher the faded Bengali script, the researcher borrowed a magnifying lens from the librarian.",
+      "Unable to decipher the faded Bengali script, the librarian lent a magnifying lens to the desk.",
+      "Unable to decipher the faded Bengali script, borrowing a magnifying lens became necessary.",
+      "Being unable to decipher the faded Bengali script, a magnifying lens was borrowed."
+    ],
+    "ans": 0,
+    "exp": "Rule: আবছা লিপি পড়তে অক্ষম ছিল গবেষক ('the researcher'), আতশ কাঁচ ('a magnifying lens') নয়! তাই কমার পর মূল Subject হিসেবে 'the researcher' বসবে।"
+  },
+  {
+    "id": "en25_030",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The committee resolved to clearly before winter reform the ferry tariff.",
+      "The committee clearly resolved to reform the ferry tariff before winter.",
+      "The committee resolved to reform the ferry tariff clearly before winter.",
+      "The committee resolved clearly to reform the ferry tariff before winter."
+    ],
+    "ans": 1,
+    "exp": "Rule (Squinting Modifier): তৃতীয় বাক্যে 'resolved clearly to reform' অস্পষ্ট (সিদ্ধান্ত স্পষ্ট নাকি সংস্কার স্পষ্ট?)। কিন্তু 'clearly resolved to reform' স্পষ্টভাবে Verb 'resolved'-কে modify করছে।"
+  },
+  {
+    "id": "en25_031",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The coastal resilience plan aims to dredge silted canals, reinforcing earthen dikes, and the planting of mangroves.",
+      "The coastal resilience plan aims at dredging silted canals, to reinforce dikes, and planting mangroves.",
+      "The coastal resilience plan aims to dredge silted canals, reinforce earthen dikes, and plant mangrove belts.",
+      "The coastal resilience plan aims to dredge silted canals, earthen dike reinforcement, and planting mangroves."
+    ],
+    "ans": 2,
+    "exp": "Rule (Series Parallelism): 'and' দিয়ে যুক্ত তালিকার সবগুলো আইটেম একই ব্যাকরণগত কাঠামোতে থাকতে হবে — এখানে তিনটিই সমান্তরাল Infinitive Verb Phrase: '(to) dredge ..., reinforce ..., and plant ...'!"
+  },
+  {
+    "id": "en25_032",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "She is admired because she is sharp, calm demeanor, and generous.",
+      "She is admired for her sharp intellect, having a calm demeanor, and generosity.",
+      "She is admired for her sharp intellect, being calm, and her generous natured.",
+      "She is admired for her sharp intellect, calm demeanor, and remarkable generosity."
+    ],
+    "ans": 3,
+    "exp": "Rule: প্রথম দুটি আইটেম Noun Phrase ('sharp intellect', 'calm demeanor'); তাই তৃতীয় Clause-টিকেও ('because she is generous') সমান্তরাল Noun Phrase ('remarkable generosity') করতে হবে!"
+  },
+  {
+    "id": "en25_033",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The upgraded solar pump not only lowers diesel expenses but also runs almost silently.",
+      "The upgraded solar pump not only lowers diesel expenses but also running silently.",
+      "The upgraded solar pump lowers not only diesel expenses but also runs almost silently.",
+      "Not only the upgraded solar pump lowers diesel expenses, it also runs silently."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'not only' এবং 'but also'-এর ঠিক পরের অংশ দুটি হুবহু সমজাতীয় হতে হবে — প্রথম বাক্যে দুটিই 3rd Person Singular Verb Phrase ('lowers ...' ও 'runs ...')। দ্বিতীয় বাক্যে 'not only'-র পর Noun কিন্তু 'but also'-র পর Verb বসায় Parallelism নষ্ট হয়েছে।"
+  },
+  {
+    "id": "en25_034",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The workshop taught interns calibration of barometers, draft field logs, and verifying maps.",
+      "The workshop taught interns how to calibrate barometers, draft field logs, and verify maps.",
+      "The workshop taught interns calibrating barometers, to draft field logs, and map verification.",
+      "The workshop taught interns how to calibrate barometers, drafting logs, and to verify maps."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'how to + V1, V1, and V1' ('calibrate ..., draft ..., and verify ...') নিখুঁত সমান্তরাল। Gerund ('drafting') ও Noun ('the verification') মিশিয়ে ফেলা Faulty Parallelism।"
+  },
+  {
+    "id": "en25_035",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The climate of Sylhet is far wetter than those of Rajshahi.",
+      "The climate of Sylhet is far wetter than Rajshahi is.",
+      "The climate of Sylhet is far wetter than that of Rajshahi.",
+      "Sylhet's climate is far wetter than Rajshahi."
+    ],
+    "ans": 2,
+    "exp": "Golden Exam Rule (Apples-to-Apples Comparison)! সিলেটের 'জলবায়ু' ('The climate' — Singular)-এর তুলনা রাজশাহী শহরের সাথে নয়, বরং রাজশাহীর জলবায়ুর ('that of Rajshahi' / 'Rajshahi's') সাথে করতে হবে! (Plural Noun হলে 'those of' বসত।)"
+  },
+  {
+    "id": "en25_036",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Tangail's handloom textiles are more durable than that from imported factories.",
+      "The handloom textiles of Tangail are more durable than most imported factories are.",
+      "The handloom textiles of Tangail are more durable than that of most imported factories.",
+      "The handloom textiles of Tangail are more durable than those of most imported factories."
+    ],
+    "ans": 3,
+    "exp": "Rule: এখানে তুলনীয় Noun 'The handloom textiles' Plural; তাই এর প্রতিস্থাপক Demonstrative Pronoun অবশ্যই Plural 'those of' ('than those of most imported factories') হবে, 'that of' নয়!"
+  },
+  {
+    "id": "en25_037",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Her watercolor landscapes are more evocative than those of any other painter in the guild.",
+      "Her watercolor landscapes are more evocative than any other painter in the guild.",
+      "Her watercolor landscapes are more evocative than any painter's in the guild.",
+      "Her watercolor landscapes are more evocative than that of any painter in the guild."
+    ],
+    "ans": 0,
+    "exp": "Double Trap! (১) 'landscapes' (Plural)-এর তুলনা 'painter'-এর সাথে নয়, বরং 'those of ... painter'-এর সাথে হবে; এবং (২) তিনি নিজেও গিল্ডের সদস্য হওয়ায় নিজেকে বাদ দিতে 'other' ('any other painter') বাধ্যতামূলক!"
+  },
+  {
+    "id": "en25_038",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "It is wiser to prevent soil salinity early than the attempt of desalination later.",
+      "It is wiser to prevent soil salinity early than to attempt costly desalination later.",
+      "It is wiser preventing soil salinity early than to attempt costly desalination later.",
+      "It is wiser to prevent soil salinity early than costly desalination attempting later."
+    ],
+    "ans": 1,
+    "exp": "Rule (Comparison Parallelism): 'than'-এর দুই পাশে সমজাতীয় ব্যাকরণগত রূপ বসতে হবে — বামে Infinitive ('to prevent') থাকলে ডানেও Infinitive ('to attempt') হবে ('attempting' নয়)!"
+  },
+  {
+    "id": "en25_039",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "You may submit either the field report by courier or by uploading it.",
+      "You may either submit the field report by courier or uploading it to the portal.",
+      "You may submit the field report either by courier or through the online portal.",
+      "You may submit the field report either by courier or upload to the portal."
+    ],
+    "ans": 2,
+    "exp": "Rule (Correlative Parallelism): 'either'-এর পর Prepositional Phrase ('by courier') থাকলে 'or'-এর পরেও সমান্তরাল Prepositional Phrase ('through the online portal') বসবে; Gerund/Verb মেশানো ভুল।"
+  },
+  {
+    "id": "en25_040",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Many travelers prefer riding the overnight train to endure highway congestion.",
+      "Many travelers prefer to ride the overnight train than enduring highway congestion.",
+      "Many travelers prefer riding the overnight train than to endure highway congestion.",
+      "Many travelers prefer riding the overnight train to enduring highway congestion."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'prefer + V-ing + to + V-ing' ('prefer riding ... to enduring ...') — 'to' এখানে Preposition হওয়ায় উভয় পাশেই Gerund বসবে এবং 'than' বসবে না!"
+  },
+  {
+    "id": "en25_041",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The new harbor crane is faster, quieter, and stronger than the old one.",
+      "The new harbor crane is faster, quieter, and lifting more than the old one.",
+      "The new harbor crane is faster, more quiet, and has greater strength than the old one.",
+      "The new harbor crane is fast, quieter, and stronger than the old one."
+    ],
+    "ans": 0,
+    "exp": "Rule (Adjective Series Parallelism): Linking Verb 'is'-এর পর প্রথম দুটি আইটেম Comparative Adjective ('faster, quieter'); তাই তৃতীয়টিও সমান্তরাল Comparative Adjective ('stronger') হতে হবে।"
+  },
+  {
+    "id": "en25_042",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The archival project both demands meticulous research and patient fieldwork.",
+      "The archival project demands both meticulous research and patient fieldwork.",
+      "The archival project demands both meticulous research as well as patient fieldwork.",
+      "The archival project demands both meticulous research and working patiently to."
+    ],
+    "ans": 1,
+    "exp": "Rule ('both ... and' Parallelism): 'both ... and'-এর দুই পাশে সমজাতীয় Noun Phrase ('meticulous research' ও 'patient fieldwork') থাকতে হবে; 'both ... as well as' অশুদ্ধ।"
+  },
+  {
+    "id": "en25_043",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "He likes neither loud urban traffic nor to live cramped.",
+      "He neither likes loud urban traffic nor living in cramped apartments.",
+      "He likes neither loud urban traffic nor cramped apartments.",
+      "He likes neither loud urban traffic or cramped apartments."
+    ],
+    "ans": 2,
+    "exp": "Rule ('neither ... nor' Parallelism): 'neither ... nor'-এর উভয় পাশে সমান্তরাল Noun Phrase ('loud urban traffic' ও 'cramped apartments') বসতে হবে ('neither ... or' ভুল)।"
+  },
+  {
+    "id": "en25_044",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The fellowship is open to graduates in marine biology, of coastal engineering, and hydrology.",
+      "The fellowship is open to graduates in marine biology, coastal engineering, and in hydrology.",
+      "The fellowship is open to graduates in marine biology, in coastal engineering, and hydrology.",
+      "The fellowship is open to graduates in marine biology, in coastal engineering, and in hydrology."
+    ],
+    "ans": 3,
+    "exp": "Rule (Consistent Repetition in Parallelism): কোনো Preposition ('in') বা Infinitive marker ('to') হয় কেবল প্রথম আইটেমের আগে একবার বসবে ('in A, B, and C'), নতুবা সবগুলো আইটেমের আগেই বসবে ('in A, in B, and in C') — অর্ধেক জায়গায় দিয়ে বাকিটায় বাদ দেওয়া ('in A, B, and in C') অসঙ্গত!"
+  },
+  {
+    "id": "en25_045",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Unlike his predecessor, Tariq never omits raw footnotes from his audit reports.",
+      "Unlike his predecessor, Tariq's audit reports are never omitting raw footnotes.",
+      "Unlike that of his predecessor, Tariq never omits raw footnotes.",
+      "Unlike his predecessor's, Tariq never omits raw footnotes from his reports."
+    ],
+    "ans": 0,
+    "exp": "GMAT Favorite Trap! 'Unlike his predecessor' (ব্যক্তি)-এর তুলনা অবশ্যই আরেকজন ব্যক্তি ('Tariq')-এর সাথে হতে হবে, রিপোর্টের ('Tariq's audit reports') সাথে নয়!"
+  },
+  {
+    "id": "en25_046",
+    "q": "Unlike his predecessor's reports, _____.",
+    "options": [
+      "every raw footnote is included by Tariq",
+      "Tariq's audit reports include every raw footnote",
+      "Tariq includes every raw footnote in his reports",
+      "Tariq never omits a single raw footnote"
+    ],
+    "ans": 1,
+    "exp": "Rule (Apples-to-Apples): এবার বামে আছে 'his predecessor's reports' (রিপোর্ট); তাই কমার ঠিক পরেও তুলনীয় Subject হিসেবে রিপোর্টই ('Tariq's audit reports') বসতে হবে, ব্যক্তি 'Tariq' নয়!"
+  },
+  {
+    "id": "en25_047",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The museum has always valued and will always be treasure local folk art.",
+      "The museum has always value and will always treasure local folk art.",
+      "The museum has always valued and will always treasure local folk art.",
+      "The museum has always valued and will always treasured local folk art."
+    ],
+    "ans": 2,
+    "exp": "Rule (Compound Verb Parallelism): দুটি Auxiliary আলাদা Verb form নিলে ('has' নেয় V3 'valued', আর 'will' নেয় V1 'treasure') দুটিই স্পষ্টভাবে লিখতে হয় — মূল বাক্যটিই সম্পূর্ণ শুদ্ধ! (যদি লিখত 'has always and will always treasure', তবে 'has treasure' অশুদ্ধ হতো!)"
+  },
+  {
+    "id": "en25_048",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "She never has and never will compromised her research ethics.",
+      "She never has compromising and never will compromise her research ethics.",
+      "She never has to and never will compromise her research ethics.",
+      "She never has compromised and never will compromise her research ethics."
+    ],
+    "ans": 3,
+    "exp": "Exam Classic Trap! 'has'-এর সাথে 'compromise' বসে না ('has compromised' লাগে), আর 'will'-এর সাথে 'compromise' বসে! তাই উভয় Verb ফর্ম আলাদা করে লেখা বাধ্যতামূলক: 'never has compromised and never will compromise'!"
+  },
+  {
+    "id": "en25_049",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The committee is deeply interested in and committed to wetland restoration.",
+      "The committee is deeply interested and committed in wetland restoration.",
+      "The committee is deeply interested to and committed to wetland restoration.",
+      "The committee is deeply interested of and committed to wetland restoration."
+    ],
+    "ans": 0,
+    "exp": "Golden Idiom Parallelism Rule! 'interested' নেয় 'in' ('interested in'), আর 'committed' নেয় 'to' ('committed to')। দুটি Adjective ভিন্ন Preposition নিলে কখনোই প্রথমটির Preposition বাদ দেওয়া যায় না ('interested in and committed to')!"
+  },
+  {
+    "id": "en25_050",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The village cooperative has great respect and confidence for its elected treasurer.",
+      "The village cooperative has great respect for and confidence in its elected treasurer.",
+      "The village cooperative has great respect of and confidence to its elected treasurer.",
+      "The village cooperative has great respect in and confidence in its elected treasurer."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'respect' নেয় 'for' ('respect for'), আর 'confidence' নেয় 'in' ('confidence in')। তাই দুটি Preposition-ই স্পষ্টভাবে বসাতে হবে: 'respect for and confidence in'!"
+  },
+  {
+    "id": "en25_051",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The manual both explains when the alarm triggers and how to reset it.",
+      "The manual explains both when the alarm triggers as well as resetting it.",
+      "The manual explains both when the alarm triggers and how operators reset it.",
+      "The manual explains both when to trigger the alarm and how operators reset it."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'both ... and'-এর পর প্রথম অংশ পূর্ণ Clause ('when the alarm triggers') হওয়ায় দ্বিতীয় অংশও সমান্তরাল পূর্ণ Clause ('how operators reset it') হলে নিখুঁত Parallelism হয়।"
+  },
+  {
+    "id": "en25_052",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Dinajpur's winter nights are colder than Dhaka's night.",
+      "Dinajpur's winter nights are colder than Dhaka is.",
+      "Dinajpur's winter nights are colder than that of Dhaka.",
+      "Dinajpur's winter nights are colder than Dhaka's."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Dinajpur's winter nights' (Plural)-এর তুলনা 'Dhaka'-র সাথে নয়, বরং 'Dhaka's [winter nights]' অথবা 'those of Dhaka'-র সাথে হতে হবে! ('that of Dhaka' Singular বলে ভুল।)"
+  },
+  {
+    "id": "en25_053",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "We should invest in solar microgrids rather than rely on imported diesel.",
+      "We should invest in solar microgrids rather than reliance on imported diesel.",
+      "We should invest in solar microgrids rather than relying on imported diesel.",
+      "We should investing in solar microgrids rather than rely on imported diesel."
+    ],
+    "ans": 0,
+    "exp": "Rule ('rather than' Parallelism): 'should invest (V1) ... rather than rely (V1)' — উভয় পাশে Bare Infinitive সমান্তরালভাবে বসেছে; Gerund ('relying') বা Noun ('reliance') Parallelism ভঙ্গ করে।"
+  },
+  {
+    "id": "en25_054",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Her speech was inspiring, of conciseness, and warm.",
+      "Her speech was inspiring, concise, and warm.",
+      "Her speech was inspiring, concisely, and warm.",
+      "Her speech was inspiring, concise, and warmly delivered with."
+    ],
+    "ans": 1,
+    "exp": "Rule: Linking Verb 'was'-এর পর তিনটি Predicate Adjective সমান্তরাল হতে হবে: 'inspiring, concise, and warm' (Adverb 'concisely' বা Participial Phrase মিশিয়ে দিলে ভারসাম্য নষ্ট হয়)।"
+  },
+  {
+    "id": "en25_055",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Like the Padma does, the Meghna's estuary widens dramatically near the bay.",
+      "As the Padma, the Meghna's estuary widens dramatically near the bay.",
+      "Like the Padma's estuary, the Meghna's estuary widens dramatically near the bay.",
+      "Like the Padma, the Meghna's estuary is widening dramatically near the bay."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Like' দুটি Noun-এর সরাসরি তুলনা করে — ডান পাশে আছে 'the Meghna's estuary' (মোহনা), তাই বাম পাশেও কেবল নদী নয় বরং 'the Padma's estuary' হতে হবে!"
+  },
+  {
+    "id": "en25_056",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Success in competitive exams depends on not blind luck but on disciplined revision.",
+      "Success in competitive exams depends not on blind luck but rather to revise.",
+      "Success in competitive exams depends not on blind luck but disciplined revision.",
+      "Success in competitive exams depends not on blind luck but on disciplined revision."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'not + Prepositional Phrase ('on blind luck') + but + Prepositional Phrase ('on disciplined revision')' — দুটি অংশেই 'on' থাকায় Parallelism একদম নিখুঁত।"
+  },
+  {
+    "id": "en25_057",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The new ferry is prized for its fuel efficiency, smooth hull design, and quiet operation.",
+      "The new ferry is prized for fuel efficiency, smooth hull design, and that it is quiet.",
+      "The new ferry is prized because of fuel efficiency, smooth hull, and quiet.",
+      "The new ferry is prized for its fuel efficiency, smoothly designed hull, and being quiet."
+    ],
+    "ans": 0,
+    "exp": "Rule: Preposition 'for its'-এর পর তিনটিই সমান্তরাল Noun Phrase ('fuel efficiency, smooth hull design, and quiet operation') হতে হবে; হঠাৎ 'because'-Clause জুড়ে দেওয়া ভুল।"
+  },
+  {
+    "id": "en25_058",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The librarian was as proud, if not prouder as, her students.",
+      "The librarian was as proud as, if not prouder than, her students.",
+      "The librarian was as proud than, if not prouder than, her students.",
+      "The librarian was proud as, if not more prouder than, her students."
+    ],
+    "ans": 1,
+    "exp": "Exam Classic Ellipsis Trap! 'as proud' অসম্পূর্ণ কারণ এর দ্বিতীয় 'as' বাদ পড়েছে! দুটি ভিন্ন তুলনা পাশাপাশি বসলে দুটোরই পূর্ণ সঙ্গী রাখতে হয়: 'as proud as, if not prouder than, her students'!"
+  },
+  {
+    "id": "en25_059",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "No other rivers in Bangladesh is longer than the Meghna.",
+      "No river in Bangladesh is more longer than the Meghna.",
+      "No other river in Bangladesh is longer than the Meghna.",
+      "No rivers in Bangladesh are longer than the Meghna."
+    ],
+    "ans": 2,
+    "exp": "Rule (Exclusion with 'other'): মেঘনা নিজেই বাংলাদেশের একটি নদী; তাই 'No river in Bangladesh' বললে মেঘনাকে নিজের চেয়েই বড় বলা হয়! অবশ্যই 'No other river' বসাতে হবে।"
+  },
+  {
+    "id": "en25_060",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The monograph traces Bengali typography from hand-carved woodblocks to designing digital fonts.",
+      "The monograph traces Bengali typography from carving woodblocks to modern digital fonts.",
+      "The monograph traces Bengali typography between hand-carved woodblocks to digital fonts.",
+      "The monograph traces Bengali typography from hand-carved woodblocks to modern digital fonts."
+    ],
+    "ans": 3,
+    "exp": "Rule ('from ... to' Parallelism): 'from + Noun Phrase ('hand-carved woodblocks') + to + Noun Phrase ('modern digital fonts')' নিখুঁত সমান্তরাল। ('between ... to' এবং Gerund মেশানো ভুল।)"
+  },
+  {
+    "id": "en25_061",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The expedition leader told us to pack light, stay hydrated, and check our boots.",
+      "The expedition leader told us packing light, stay hydrated, and check our boots.",
+      "The expedition leader told us to pack light, staying hydrated, and to check boots.",
+      "The expedition leader told us that pack light, stay hydrated, and check boots."
+    ],
+    "ans": 0,
+    "exp": "Rule: তিনটিই সমান্তরাল Bare/To-Infinitive ('to pack light, stay hydrated, and check our boots') হবে; তৃতীয়টিতে হঠাৎ 'that we should...' Clause ঢোকালে Parallelism ভেঙে যায়।"
+  },
+  {
+    "id": "en25_062",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "A maritime pilot's average salary is higher than a deckhand.",
+      "The average salary of a maritime pilot is higher than that of a deckhand.",
+      "The average salary of a maritime pilot is higher than a deckhand is.",
+      "The average salary of a maritime pilot is higher than those of a deckhand."
+    ],
+    "ans": 1,
+    "exp": "Rule (Singular Comparison Pronoun): Singular 'The average salary'-এর তুলনা ব্যক্তি 'a deckhand'-এর সাথে নয়, বরং তার বেতনের ('that of a deckhand' / 'a deckhand's') সাথে করতে হবে।"
+  },
+  {
+    "id": "en25_063",
+    "q": "Choose the most concise and correct sentence.",
+    "options": [
+      "Please again repeat the compass coordinates before we weigh anchor.",
+      "Please repeat the compass coordinates once again before we weigh anchor.",
+      "Please repeat the compass coordinates before we weigh anchor.",
+      "Please repeat back again the compass coordinates before we weigh anchor."
+    ],
+    "ans": 2,
+    "exp": "Golden Redundancy Rule! 'repeat' মানেই 'say again'; তাই 'repeat again' মারাত্মক বাহুল্যদোষ (Redundancy/Tautology)! একইভাবে 'return back, revert back, advance forward, retreat back, enter into (a room)' সবই Redundant।"
+  },
+  {
+    "id": "en25_064",
+    "q": "Choose the most concise and correct sentence.",
+    "options": [
+      "The board reached a mutual unanimous consensus before adjourning the assembly.",
+      "The board reached a unanimous consensus together before adjourning the assembly.",
+      "The board unanimously reached a consensus of everyone before adjourning.",
+      "The board reached a consensus before adjourning the assembly."
+    ],
+    "ans": 3,
+    "exp": "Exam Classic Redundancy! 'consensus' মানেই 'general/unanimous agreement'; তাই 'unanimous consensus' বা 'consensus of opinion' লেখা Redundant! শুধু 'reached a consensus' (বা 'reached a unanimous decision') সঠিক।"
+  },
+  {
+    "id": "en25_065",
+    "q": "Choose the most concise and correct sentence.",
+    "options": [
+      "The ferry will return to Sadarghat at 6:00 AM.",
+      "The ferry will return to Sadarghat at 6:00 AM in the morning.",
+      "The ferry will return back to Sadarghat at 6:00 AM.",
+      "The ferry will come back to Sadarghat at 6:00 AM in the morning."
+    ],
+    "ans": 0,
+    "exp": "Double Redundancy Trap! (১) 'return' মানেই 'come back', তাই 'return back' ভুল; (২) '6:00 AM' নিজেই সকাল বোঝায়, তাই '6:00 AM in the morning' ভুল! সঠিক ও সংক্ষিপ্ত রূপ: 'return ... at 6:00 AM'।"
+  },
+  {
+    "id": "en25_066",
+    "q": "Choose the most concise and correct sentence.",
+    "options": [
+      "The two rival unions jointly collaborated together on a mutual compromise.",
+      "The two rival unions finally collaborated on a compromise.",
+      "The two rival unions finally collaborated on a mutual compromise.",
+      "The two rival unions finally collaborated together on a compromise."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'collaborate' মানেই 'work together' এবং 'compromise' মানেই পারস্পরিক ('mutual') সমঝোতা; তাই 'together' ও 'mutual' উভয়ই অপ্রয়োজনীয় বাহুল্য।"
+  },
+  {
+    "id": "en25_067",
+    "q": "Choose the most concise and correct sentence.",
+    "options": [
+      "The archivist gave a short brief summary of the twelve-page charter.",
+      "The archivist briefly summarized the twelve-page charter in a short summary.",
+      "The archivist summarized the twelve-page charter in two paragraphs.",
+      "The archivist summarized the twelve-page charter in a brief summary."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'summarize' মানেই সংক্ষেপে সারসংক্ষেপ করা; তাই 'briefly summarized', 'in a short summary' বা 'short brief summary' সবই বাহুল্যদোষ (Redundancy)। প্রথম বাক্যটিই নিখুঁত ও সংক্ষিপ্ত।"
+  },
+  {
+    "id": "en25_068",
+    "q": "Choose the most concise and correct sentence.",
+    "options": [
+      "Because of the reason that a barge struck pillar four, the bridge closed.",
+      "The reason the bridge closed is because a barge struck pillar four.",
+      "The reason why the bridge closed is because of a barge struck pillar four.",
+      "The bridge closed because a barge struck pillar four."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'The reason why ... is because' তিনটি স্তরের Redundancy বহন করে! সবচেয়ে সংক্ষিপ্ত ও প্রমিত রূপ হলো 'The bridge closed because...' অথবা আনুষ্ঠানিক 'The reason the bridge closed is that...'।"
+  },
+  {
+    "id": "en25_069",
+    "q": "Choose the most concise and correct sentence.",
+    "options": [
+      "Every applicant must attach a verified fact and his signature.",
+      "Every applicant must attach a true fact and his personal signature.",
+      "Every single applicant must attach an actual true fact and his own signature.",
+      "Every applicant must attach a real true fact and his personal own signature."
+    ],
+    "ans": 0,
+    "exp": "Rule (Tautology): 'fact' মাত্রই সত্য (তাই 'true fact / actual fact / real fact' বাহুল্য) এবং 'his signature' মাত্রই ব্যক্তিগত (তাই 'his own personal signature' বাহুল্য)।"
+  },
+  {
+    "id": "en25_070",
+    "q": "Choose the most concise and correct sentence.",
+    "options": [
+      "In spite of the fact that the road was flooded, yet the ambulance arrived.",
+      "Although the road was flooded, the ambulance arrived on time.",
+      "Notwithstanding the fact that the road was flooded, so it arrived on time.",
+      "Despite of the fact that the road was flooded, the ambulance arrived."
+    ],
+    "ans": 1,
+    "exp": "Conciseness Rule: 'Despite the fact that' (৪ শব্দ) → এক শব্দে 'Although' বা 'Though'! আর 'Despite of' ও 'Despite ... yet / so' ব্যাকরণগতভাবে অশুদ্ধ।"
+  },
+  {
+    "id": "en25_071",
+    "q": "Choose the most concise and correct sentence.",
+    "options": [
+      "The municipality plans to totally demolish and completely destroy the warehouse.",
+      "The municipality plans to demolish and destroy down the condemned warehouse.",
+      "The municipality plans to demolish the condemned warehouse.",
+      "The municipality plans to completely demolish down the condemned warehouse."
+    ],
+    "ans": 2,
+    "exp": "Rule (Wordiness): 'demolish' মানেই কোনো স্থাপনা পুরোপুরি ধ্বংস করা ('completely destroy'); তাই 'completely', 'and destroy' বা 'down' যোগ করা অপ্রয়োজনীয় বাহুল্য।"
+  },
+  {
+    "id": "en25_072",
+    "q": "Choose the most concise and correct sentence.",
+    "options": [
+      "In my opinion, I personally think solar ferries are a new innovation.",
+      "I personally think that solar ferries are a brand-new innovation in my opinion.",
+      "In my personal opinion, solar ferries are a new innovation.",
+      "I think that solar ferries are a valuable innovation."
+    ],
+    "ans": 3,
+    "exp": "Triple Redundancy Trap! (১) 'In my personal opinion' + 'I think' (একই কথা দুবার!), (২) 'personal opinion' (মতামত মাত্রই ব্যক্তিগত), এবং (৩) 'new innovation' ('innovation' মানেই নতুন উদ্ভাবন!)। প্রথম বাক্যটিই নির্ভুল।"
+  },
+  {
+    "id": "en25_073",
+    "q": "Choose the most concise and correct sentence.",
+    "options": [
+      "The surprise left the retiring professor speechless.",
+      "The unexpected surprise completely stunned and left him speechless.",
+      "The unanticipated surprise left the retiring professor speechless.",
+      "The sudden unexpected surprise left the retiring professor speechless."
+    ],
+    "ans": 0,
+    "exp": "Rule (Tautology): 'surprise' মানেই অপ্রত্যাশিত ('unexpected / unanticipated / sudden') ঘটনা; তাই 'unexpected surprise' একটি ধ্রুপদী Redundancy ভুল।"
+  },
+  {
+    "id": "en25_074",
+    "q": "Choose the most concise and correct sentence.",
+    "options": [
+      "Please merge the two regional offices together before the final end result is audited.",
+      "Please merge the two regional offices before the result is audited.",
+      "Please combine and merge the two offices together before the result is audited.",
+      "Please merge together the two regional offices before the end result is audited."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'merge' মানেই একসাথে ('together') জুড়ে দেওয়া এবং 'result' মানেই শেষ ফল ('end result / final result' বাহুল্য)। তাই প্রথম বাক্যটিই নিখুঁত।"
+  },
+  {
+    "id": "en25_075",
+    "q": "Choose the most concise and correct sentence.",
+    "options": [
+      "The ancient relic dates back from 300 BCE in Bengal's past history.",
+      "The ancient old relic dates from 300 BCE in Bengal's history.",
+      "The ancient relic dates from 300 BCE in Bengal's history.",
+      "The ancient relic dates from 300 BCE in the past history of Bengal."
+    ],
+    "ans": 2,
+    "exp": "Rule (Redundancy): 'history' সর্বদাই অতীতের ঘটনা ('past history' বাহুল্য) এবং 'ancient' মানেই অতি প্রাচীন ('ancient old' বাহুল্য)। তাই প্রথম বাক্যটিই সবচেয়ে পরিচ্ছন্ন।"
+  },
+  {
+    "id": "en25_076",
+    "q": "Choose the most concise and correct sentence.",
+    "options": [
+      "The free gift is available only to early subscribers.",
+      "The complimentary free gift is exclusively only for early subscribers.",
+      "The gift is exclusively available only to early subscribers.",
+      "The gift is available only to early subscribers."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'gift' সর্বদাই বিনামূল্যের ('free gift / complimentary gift' বাহুল্য) এবং 'exclusively' ও 'only' একই অর্থ দেয় বলে একসাথে বসানো বাহুল্য!"
+  },
+  {
+    "id": "en25_077",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The deltaic biosphere reserve comprises three protected wildlife sanctuaries.",
+      "The deltaic biosphere reserve is comprised by three protected wildlife sanctuaries.",
+      "The deltaic biosphere reserve consists three protected wildlife sanctuaries.",
+      "The deltaic biosphere reserve comprises of three protected wildlife sanctuaries."
+    ],
+    "ans": 0,
+    "exp": "Sentence Correction Classic! Active Voice-এ 'comprises' সরাসরি Object নেয় ('comprises three sanctuaries' — 'comprises of' ভুল); আর 'consist'-এর পর 'of' বাধ্যতামূলক ('consists of')।"
+  },
+  {
+    "id": "en25_078",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Dr. Sen is one of the botanist who have documented mangrove orchids extensively.",
+      "Dr. Sen is one of the botanists who have documented mangrove orchids extensively.",
+      "Dr. Sen is one of the botanists who has documented mangrove orchids extensively.",
+      "Dr. Sen is one of the botanist who has documented mangrove orchids extensively."
+    ],
+    "ans": 1,
+    "exp": "Exam Favorite Correction! 'one of the + Plural Noun ('botanists') + who + Plural Verb ('have documented')' — কারণ Relative Pronoun 'who'-এর Antecedent হলো Plural 'botanists'! (শুধু 'the ONLY one of the botanists who...' থাকলে Singular 'has' হতো।)"
+  },
+  {
+    "id": "en25_079",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Dr. Sen is only one of the botanists who has documented this orchid.",
+      "Dr. Sen is the only one of the botanists who have documented this orchid.",
+      "Dr. Sen is the only one of the botanists who has documented this orchid.",
+      "Dr. Sen is the only one of the botanist who has documented this orchid."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'the only one of the + Plural Noun ('botanists') + who + Singular Verb ('has documented')' — এখানে 'only one' থাকায় Verb Singular হয়, কিন্তু 'of the'-এর পর Noun অবশ্যই Plural ('botanists') থাকে!"
+  },
+  {
+    "id": "en25_080",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "A great deal of fishing boats and many ice were loaded at the pier.",
+      "A large amount of fishing boats and a huge number of ice were loaded at the pier.",
+      "A large number of fishing boats and a huge amount of ice was loaded at the pier.",
+      "A large number of fishing boats and a huge amount of ice were loaded at the pier."
+    ],
+    "ans": 3,
+    "exp": "Rule: Countable Plural ('fishing boats') নেয় 'number of', আর Uncountable ('ice') নেয় 'amount of / great deal of'। আর 'and' দিয়ে দুটি Subject যুক্ত হওয়ায় Verb Plural 'were loaded' বসবে।"
+  },
+  {
+    "id": "en25_081",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Because fewer commuters used private cars, there was far less traffic on Mirpur Road.",
+      "Because lesser commuters used private cars, there was far less traffic on Mirpur Road.",
+      "Because less commuters used private cars, there was far fewer traffic on Mirpur Road.",
+      "Because fewer commuters used private cars, there were far less traffic on Mirpur Road."
+    ],
+    "ans": 0,
+    "exp": "Rule: Countable Plural ('commuters') = 'fewer'; Uncountable ('traffic') = 'less' এবং এর সাথে Singular Verb ('there was far less traffic') বসে!"
+  },
+  {
+    "id": "en25_082",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Please keep this confidential audit strictly between yourself and I.",
+      "Please keep this confidential audit strictly between you and me.",
+      "Please keep this confidential audit strictly between you and I.",
+      "Please keep this confidential audit strictly among you and me."
+    ],
+    "ans": 1,
+    "exp": "Rule: Preposition 'between'-এর পর Pronoun সর্বদা Objective Case ('me', কখনোই 'I' নয়!) হয়, এবং দুই জনের ক্ষেত্রে 'between' বসে ('among' নয়)।"
+  },
+  {
+    "id": "en25_083",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "After laying the heavy brass instruments on the bench, the technician laid down to rest.",
+      "After lying the heavy brass instruments on the bench, the technician laid down to rest.",
+      "After laying the heavy brass instruments on the bench, the technician lay down to rest.",
+      "After lain the heavy brass instruments on the bench, the technician lay down to rest."
+    ],
+    "ans": 2,
+    "exp": "Exam Classic Correction! 'lay-laid-laid-laying' = কোনো বস্তু রাখা (Transitive: 'laying the instruments'); আর 'lie-lay-lain-lying' = নিজে শুয়ে পড়া (Intransitive: Past Simple 'lay down to rest')!"
+  },
+  {
+    "id": "en25_084",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "As the river level rose overnight, volunteers rose the sandbag wall by two feet.",
+      "As the river level risen overnight, volunteers raised the sandbag wall by two feet.",
+      "As the river level raised overnight, volunteers rose the sandbag wall by two feet.",
+      "As the river level rose overnight, volunteers raised the sandbag wall by two feet."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'rise-rose-risen' Intransitive (নিজে নিজে বাড়া: 'river level rose'); আর 'raise-raised-raised' Transitive (কোনো কিছু ওপরে তোলা: 'volunteers raised the wall')।"
+  },
+  {
+    "id": "en25_085",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Rising salinity directly affects coastal yields, though the new sluice gate may effect a lasting recovery.",
+      "Rising salinity directly effects coastal yields, though the new sluice gate may affect a lasting recovery.",
+      "Rising salinity directly effect coastal yields, though the new sluice gate may effect a recovery.",
+      "Rising salinity directly affects coastal yields, though the new sluice gate has a positive affect."
+    ],
+    "ans": 0,
+    "exp": "High-Level Distinction! সাধারণত 'affect' (Verb = প্রভাবিত করা: 'affects yields') এবং 'effect' (Noun = ফলাফল)। তবে আনুষ্ঠানিক ইংরেজিতে Verb 'effect' = 'বাস্তবায়ন করা / ঘটানো' ('effect a change / effect a recovery') সম্পূর্ণ শুদ্ধ!"
+  },
+  {
+    "id": "en25_086",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Rural clinics must receive extra generators to cope up summer power outages.",
+      "Rural clinics must receive extra generators to cope with summer power outages.",
+      "Rural clinics must receive extra generators to cope up with summer power outages.",
+      "Rural clinics must receive extra generators to cope against summer power outages."
+    ],
+    "ans": 1,
+    "exp": "Subcontinent Exam Classic Trap! 'cope up with' সম্পূর্ণ অশুদ্ধ ইংরেজি — সঠিক Phrasal Verb সর্বদা 'cope with' ('to cope with outages / with stress')!"
+  },
+  {
+    "id": "en25_087",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Please reply back to the procurement memo before noon on Thursday.",
+      "Please answer back to the procurement memo before noon on Thursday.",
+      "Please reply to the procurement memo before noon on Thursday.",
+      "Please revert back to the procurement memo before noon on Thursday."
+    ],
+    "ans": 2,
+    "exp": "Modern Workplace Correction! 'revert back' ও 'reply back' উভয়ই Redundant ভুল (আর 'revert' মানে 'পূর্বের অবস্থায় ফিরে যাওয়া', 'উত্তর দেওয়া' নয়)। প্রমিত ও নির্ভুল হলো 'Please reply to...'।"
+  },
+  {
+    "id": "en25_088",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "One of my cousin from Sylhet is an aeronautical engineer.",
+      "One of my cousins from Sylhet are an aeronautical engineer.",
+      "One of my cousin from Sylhet are an aeronautical engineer.",
+      "One of my cousins from Sylhet is an aeronautical engineer."
+    ],
+    "ans": 3,
+    "exp": "Rule ('One of + Plural Noun + Singular Verb'): 'One of'-এর পর Noun সর্বদা Plural ('cousins') হয়, কিন্তু মূল Subject 'One' হওয়ায় Verb সর্বদা Singular ('is') থাকে!"
+  },
+  {
+    "id": "en25_089",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Scarcely had the symposium opened when a power surge shut down the projector.",
+      "Scarcely did the symposium opened when a power surge shut down the projector.",
+      "Scarcely had the symposium opened than a power surge shut down the projector.",
+      "Scarcely the symposium had opened when a power surge shut down the projector."
+    ],
+    "ans": 0,
+    "exp": "Rule ('Scarcely ... when'): 'Scarcely + had + Subject + V3 + when + Past Simple'। Inversion ('had the symposium opened'), 'when' (নয় 'than'), এবং V3 — তিনটিই প্রথম বাক্যে নির্ভুল।"
+  },
+  {
+    "id": "en25_090",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The veteran editor would rather retire early than publishing an unverified rumor.",
+      "The veteran editor would rather retire early than publish an unverified rumor.",
+      "The veteran editor would rather to retire early than publish an unverified rumor.",
+      "The veteran editor would rather retire early to publish an unverified rumor."
+    ],
+    "ans": 1,
+    "exp": "Rule ('would rather ... than'): 'would rather + V1 + than + V1' ('would rather retire ... than publish') — উভয় দিকেই Bare Infinitive বসে, 'to' বা '-ing' কখনো বসে না।"
+  },
+  {
+    "id": "en25_091",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The hydrologist with who we collaborated won an international water prize.",
+      "The hydrologist with whom we collaborated with won an international water prize.",
+      "The hydrologist with whom we collaborated won an international water prize.",
+      "The hydrologist whom we collaborated won an international water prize."
+    ],
+    "ans": 2,
+    "exp": "Rule: Preposition ('with')-এর ঠিক পরেই Relative Pronoun এলে তা অবশ্যই Objective 'whom' হবে ('with whom'), এবং শেষে আবার 'with' পুনরাবৃত্তি করা ('with whom ... with') ভুল!"
+  },
+  {
+    "id": "en25_092",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "We are looking forward to host the visiting marine biologists next month.",
+      "We look forward hosting the visiting marine biologists next month.",
+      "We look forward to host the visiting marine biologists next month.",
+      "We look forward to hosting the visiting marine biologists next month."
+    ],
+    "ans": 3,
+    "exp": "Rule ('look forward to + V-ing'): 'look forward to' Phrasal Verb-এর 'to' হলো Preposition; তাই এর পর সর্বদা Gerund ('hosting') বসে, Infinitive ('host') নয়।"
+  },
+  {
+    "id": "en25_093",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Reinforced sluice gates prevented the tidal surge from flooding the paddy fields.",
+      "Reinforced sluice gates prevented the tidal surge to flood the paddy fields.",
+      "Reinforced sluice gates prevented the tidal surge flooding to the paddy fields.",
+      "Reinforced sluice gates prevented that the tidal surge flooded the paddy fields."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'prevent / stop / prohibit / bar + Object + from + V-ing' ('prevented the tidal surge from flooding') হলো একমাত্র প্রমিত কাঠামো ('prevent ... to + V1' ভুল!)।"
+  },
+  {
+    "id": "en25_094",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The meteorologist suggested the ferry to delay its midnight departure.",
+      "The meteorologist suggested that the ferry delay its midnight departure.",
+      "The meteorologist suggested to the ferry to delay its midnight departure.",
+      "The meteorologist suggested that the ferry delays its midnight departure."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'suggest' কখনোই 'suggest + someone + to + V1' কাঠামো নেয় না! সঠিক রূপ: 'suggest + that + Subject + (should) + Base Verb (Subjunctive: 'delay')' অথবা 'suggest + V-ing'।"
+  },
+  {
+    "id": "en25_095",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Despite of his lack of formal funding, the inventor built a working wind turbine.",
+      "Despite he lacked formal funding, the inventor built a working wind turbine.",
+      "Despite his lack of formal funding, the inventor built a working wind turbine.",
+      "In spite his lack of formal funding, the inventor built a working wind turbine."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Despite + Noun Phrase' (= 'In spite of + Noun Phrase')। কখনোই 'Despite of', 'In spite' ('of' ছাড়া), বা 'Despite + Clause' লেখা যাবে না!"
+  },
+  {
+    "id": "en25_096",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Not only the bridge cut travel times, but it also revived rural craft markets.",
+      "Not only did the bridge cuts travel times, but it also revived rural craft markets.",
+      "Not only did the bridge cut travel times, and it also revived rural craft markets.",
+      "Not only did the bridge cut travel times, but it also revived rural craft markets."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Not only' বাক্যের শুরুতে বসলে Inversion ('did the bridge cut' — Base Form 'cut') বাধ্যতামূলক এবং দ্বিতীয় Clause-এ 'but ... also' বসে ('and also' নয়)।"
+  },
+  {
+    "id": "en25_097",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "This salt-tolerant rice strain is as nutritious as traditional aromatic varieties.",
+      "This salt-tolerant rice strain is equally as nutritious as traditional aromatic varieties.",
+      "This salt-tolerant rice strain is equally nutritious like traditional varieties.",
+      "This salt-tolerant rice strain is as equally nutritious than traditional varieties."
+    ],
+    "ans": 0,
+    "exp": "Redundancy & Idiom Correction! 'equally as' একটি বহুল প্রচলিত Redundancy ভুল ('equally' ও 'as ... as' দুটোই সমতা বোঝায়)। সঠিক: শুধু 'as nutritious as' অথবা 'equally nutritious'!"
+  },
+  {
+    "id": "en25_098",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Her architectural sketch is markedly different with the municipal blueprint.",
+      "Her architectural sketch is markedly different from the municipal blueprint.",
+      "Her architectural sketch is markedly different to from the municipal blueprint.",
+      "Her architectural sketch is markedly different than the municipal blueprint in UK exams."
+    ],
+    "ans": 1,
+    "exp": "Rule: আন্তর্জাতিক ও প্রমিত পরীক্ষায় (GMAT/GRE/IELTS/UK) 'different from' সর্বজনীন মানক ('different with' সম্পূর্ণ ভুল; 'different than' মূলত আমেরিকান ইংরেজিতে Clause-এর আগে চলে)।"
+  },
+  {
+    "id": "en25_099",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Each of the twenty archived manuscripts has their own moisture-control seals.",
+      "Each of the twenty archived manuscripts have their own moisture-control seal.",
+      "Each of the twenty archived manuscripts has its own moisture-control seal.",
+      "Each of the twenty archived manuscript has its own moisture-control seal."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Each of the + Plural Noun ('manuscripts') + Singular Verb ('has') + Singular Pronoun ('its')' — এই ত্রি-সমন্বয় প্রথম বাক্যে একদম নিখুঁত।"
+  },
+  {
+    "id": "en25_100",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Not lesser than forty fishing trawlers sheltered in the cove during the gale.",
+      "No less than forty fishing trawlers sheltered in the cove during the gale.",
+      "No fewer than forty fishing trawler sheltered in the cove during the gale.",
+      "No fewer than forty fishing trawlers sheltered in the cove during the gale."
+    ],
+    "ans": 3,
+    "exp": "Rule: Countable Plural Noun ('forty fishing trawlers')-এর ক্ষেত্রে প্রমিত পরীক্ষায় 'No fewer than' সঠিক ('No less than' মূলত পরিমাপ/টাকা/সময়ের একক সমষ্টিতে বসে)।"
+  },
+  {
+    "id": "en25_101",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Every graduate should avail herself of the free archival fellowship.",
+      "Every graduate should avail the free archival fellowship.",
+      "Every graduate should avail of the free archival fellowship.",
+      "Every graduate should avail to herself the free archival fellowship."
+    ],
+    "ans": 0,
+    "exp": "Classic Reflexive Verb Correction! 'avail' সর্বদা Reflexive Pronoun + 'of' গ্রহণ করে: 'avail oneself of something' (= সুযোগের সদ্ব্যবহার করা)। Reflexive বা 'of' বাদ দেওয়া মারাত্মক ভুল!"
+  },
+  {
+    "id": "en25_102",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The visiting delegates thoroughly enjoyed theirselves at the folk concert.",
+      "The visiting delegates thoroughly enjoyed themselves at the riverside folk concert.",
+      "The visiting delegates thoroughly enjoyed at the riverside folk concert.",
+      "The visiting delegates thoroughly enjoyed to themselves at the folk concert."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'enjoy' Transitive Verb — এর পর সরাসরি কোনো বস্তু/অনুষ্ঠান ('enjoyed the concert') না থাকলে অবশ্যই Reflexive Pronoun ('enjoyed themselves') বসাতে হয়! আর 'theirselves' বলে কোনো শব্দ নেই।"
+  },
+  {
+    "id": "en25_103",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "During the briefing, the engineers discussed on the turbine fault and emphasized safety.",
+      "During the briefing, the engineers discussed about the turbine fault and emphasized on safety.",
+      "During the briefing, the engineers discussed the turbine fault and emphasized safety.",
+      "During the briefing, the engineers discussed about the turbine fault and stressed on safety."
+    ],
+    "ans": 2,
+    "exp": "Rule: Transitive Verbs 'discuss, emphasize, stress, order, resemble, investigate' সরাসরি Object নেয় — এদের পর 'about' বা 'on' বসানো মারাত্মক পরীক্ষা-ভুল!"
+  },
+  {
+    "id": "en25_104",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The ferry arrived late due to it was dense fog across the estuary.",
+      "Because of dense fog, so the ferry arrived late across the estuary.",
+      "The ferry's late arrival was because of dense fog was thick.",
+      "The ferry's late arrival was due to dense fog across the estuary."
+    ],
+    "ans": 3,
+    "exp": "Rule: Linking Verb 'was'-এর পর Adjective Complement হিসেবে 'due to + Noun Phrase' ('was due to dense fog') সর্বজনীনভাবে প্রমিত! বাকি তিনটিতে Clause বা 'so' ঢুকে ভুল হয়েছে।"
+  },
+  {
+    "id": "en25_105",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Critics consider Jibanananda Das the foremost nature poet of modern Bengal.",
+      "Critics consider Jibanananda Das as the foremost nature poet of modern Bengal.",
+      "Critics consider that Jibanananda Das as the foremost nature poet of Bengal.",
+      "Critics consider Jibanananda Das to being the foremost nature poet of Bengal."
+    ],
+    "ans": 0,
+    "exp": "GMAT/SAT Classic Idiom! 'consider + Object + Noun/Adjective' ('consider him the foremost poet / consider it essential') — 'consider ... as' প্রমিত পরীক্ষায় ভুল ধরা হয়! (অন্যদিকে 'regard ... as' সঠিক!)"
+  },
+  {
+    "id": "en25_106",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Historians consider the 1952 Language Movement as a defining turning point.",
+      "Historians regard the 1952 Language Movement as a defining turning point.",
+      "Historians regard the 1952 Language Movement a defining turning point.",
+      "Historians regard the 1952 Language Movement to be a defining turning point."
+    ],
+    "ans": 1,
+    "exp": "Rule ('Consider' vs 'Regard'): মনে রাখার নিখুঁত শর্টকাট — 'consider X Y' ('as' ছাড়া!), কিন্তু 'regard X as Y' এবং 'view X as Y' ('as' বাধ্যতামূলক!)। তাই প্রথম বাক্যটিই একমাত্র প্রমিত!"
+  },
+  {
+    "id": "en25_107",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Coastal fishermen are use to navigating rough tidal channels in total darkness.",
+      "Coastal fishermen used to navigating rough tidal channels in total darkness.",
+      "Coastal fishermen are used to navigating rough tidal channels in total darkness.",
+      "Coastal fishermen are used to navigate rough tidal channels in total darkness."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'used to + V1' (অতীত অভ্যাস), কিন্তু 'be/get used to + V-ing / Noun' ('are used to navigating' = অভ্যস্ত)! দ্বিতীয় ও তৃতীয় বাক্যে দুটি কাঠামো গুলিয়ে ফেলা হয়েছে।"
+  },
+  {
+    "id": "en25_108",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "This wooden crate is very much too fragile to hold too many damp clay.",
+      "This wooden crate is much too fragile to hold too many damp clay.",
+      "This wooden crate is too much fragile to hold much too damp clay.",
+      "This wooden crate is much too fragile to hold too much damp clay."
+    ],
+    "ans": 3,
+    "exp": "Rule: Adjective ('fragile')-এর আগে 'much too' ('much too fragile'), আর Uncountable Noun ('damp clay')-এর আগে 'too much' ('too much damp clay') বসে! ('too much fragile' ভুল।)"
+  },
+  {
+    "id": "en25_109",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The accuracy of these satellite rainfall maps has improved dramatically since 2020.",
+      "The accuracy of these satellite rainfall maps have improved dramatically since 2020.",
+      "The accuracy of these satellite rainfall maps are improving dramatically since 2020.",
+      "The accuracy of these satellite rainfall maps were improved dramatically since 2020."
+    ],
+    "ans": 0,
+    "exp": "Rule: Prepositional Phrase ('of these satellite rainfall maps') Verb-কে প্রভাবিত করে না; মূল Subject হলো Singular 'The accuracy' এবং 'since 2020' থাকায় Present Perfect Singular 'has improved' সঠিক!"
+  },
+  {
+    "id": "en25_110",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "I doubt that can the rural ferry dock before midnight in this squall.",
+      "I doubt whether the rural ferry can dock before midnight in this squall.",
+      "I doubt if will the rural ferry dock before midnight in this squall.",
+      "I don't doubt whether the rural ferry will dock before midnight."
+    ],
+    "ans": 1,
+    "exp": "Rule: Affirmative 'doubt' (সন্দেহ আছে) সাধারণত 'whether / if + Statement Order' নেয় ('I doubt whether the ferry can dock...'); আর Negative 'don't doubt / no doubt' (সন্দেহ নেই) নেয় 'that' ('I don't doubt that...')!"
+  },
+  {
+    "id": "en25_111",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Neither the chief engineer nor the two junior technicians had been informing of the outage.",
+      "Neither the chief engineer or the two junior technicians were informed of the outage.",
+      "Neither the chief engineer nor the two junior technicians were informed of the outage.",
+      "Neither the chief engineer nor the two junior technicians was informed of the outage."
+    ],
+    "ans": 2,
+    "exp": "Rule ('Neither ... nor' Proximity): 'Neither ... nor'-এ Verb সর্বদা নিকটবর্তী Subject ('the two junior technicians' — Plural)-এর সাথে মেলে; তাই Passive Plural 'were informed' সঠিক!"
+  },
+  {
+    "id": "en25_112",
+    "q": "Choose the most concise and correct sentence.",
+    "options": [
+      "The panel came to a final decision to fund three coastal clinics immediately now.",
+      "A decision was made by the panel to provide funding for three coastal clinics immediately.",
+      "The panel made a decision regarding the funding of three coastal clinics at this point in time.",
+      "The panel decided to fund three coastal clinics immediately."
+    ],
+    "ans": 3,
+    "exp": "Modern Conciseness & Active Voice Rule! 'made a decision regarding the funding of ... at this point in time'-এর মতো ভারী ও বাহুল্যপূর্ণ বাক্যের বদলে সরাসরি Active Verb ('decided to fund ... immediately') সবচেয়ে স্পষ্ট, শক্তিশালী ও প্রমিত!"
+  }
+]

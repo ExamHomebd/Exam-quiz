@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "en01_001",
+    "q": "How many parts of speech are recognized in traditional English grammar?",
+    "options": [
+      "Eight",
+      "Nine",
+      "Seven",
+      "Ten"
+    ],
+    "ans": 0,
+    "exp": "প্রথাগত (Traditional) ইংরেজি ব্যাকরণে Parts of Speech ৮ প্রকার: Noun, Pronoun, Verb, Adjective, Adverb, Preposition, Conjunction এবং Interjection। তবে আধুনিক Cambridge/Oxford ব্যাকরণে 'Determiner'-কে আলাদা word class হিসেবে ধরা হয়।"
+  },
+  {
+    "id": "en01_002",
+    "q": "Which additional word class is separated from adjectives in modern English grammar?",
+    "options": [
+      "Article-Verb",
+      "Determiner",
+      "Gerund",
+      "Participle"
+    ],
+    "ans": 1,
+    "exp": "আধুনিক ইংরেজি ব্যাকরণে 'a, an, the, this, that, my, your, some, many, every'-এর মতো শব্দগুলোকে Adjective না বলে আলাদা word class হিসেবে 'Determiner' বলা হয়।"
+  },
+  {
+    "id": "en01_003",
+    "q": "Which category belongs strictly to the 'closed class' (function words) in modern English?",
+    "options": [
+      "Adjectives",
+      "Main verbs",
+      "Pronouns",
+      "Nouns"
+    ],
+    "ans": 2,
+    "exp": "আধুনিক ভাষাবিজ্ঞানে Parts of Speech-কে ২ ভাগে ভাগ করা হয়: Open Class (Noun, Verb, Adjective, Adverb — নতুন শব্দ যুক্ত হয়) এবং Closed Class (Pronoun, Determiner, Preposition, Conjunction, Auxiliary)।"
+  },
+  {
+    "id": "en01_004",
+    "q": "Which of the following is an 'open class' word category that readily accepts newly coined words?",
+    "options": [
+      "Conjunctions",
+      "Prepositions",
+      "Determiners",
+      "Verbs"
+    ],
+    "ans": 3,
+    "exp": "প্রযুক্তি বা সময়ের সাথে নতুন Verb, Noun, Adjective ও Adverb তৈরি হয় (যেমন: google, selfie, viral)। তাই এগুলো Open Class; বিপরীতে Preposition, Pronoun ও Conjunction হলো Closed Class।"
+  },
+  {
+    "id": "en01_005",
+    "q": "In modern grammar, words like 'and', 'but', and 'or' are specifically classified as —",
+    "options": [
+      "Coordinators",
+      "Determiners",
+      "Subordinators",
+      "Particles"
+    ],
+    "ans": 0,
+    "exp": "আধুনিক ব্যাকরণে Conjunction-কে দুই ভাগে স্পষ্ট করা হয়: Coordinators বা Coordinating Conjunctions (FANBOYS: for, and, nor, but, or, yet, so) এবং Subordinators (because, although, if ইত্যাদি)।"
+  },
+  {
+    "id": "en01_006",
+    "q": "In modern English grammar, 'my' in the phrase \"my notebook\" is best classified as a —",
+    "options": [
+      "Possessive pronoun",
+      "Possessive determiner",
+      "Indefinite pronoun",
+      "Reflexive pronoun"
+    ],
+    "ans": 1,
+    "exp": "Old vs Modern Note: প্রথাগত ব্যাকরণে 'my, your, his, her, our, their'-কে Possessive Adjective বলা হলেও আধুনিক ব্যাকরণে এগুলোকে 'Possessive Determiner' বলা হয়। আর 'mine, yours, hers, ours, theirs' হলো Possessive Pronoun।"
+  },
+  {
+    "id": "en01_007",
+    "q": "In the sentence \"The trophy is ours,\" the word 'ours' is a —",
+    "options": [
+      "Demonstrative adjective",
+      "Common noun",
+      "Possessive pronoun",
+      "Possessive determiner"
+    ],
+    "ans": 2,
+    "exp": "Possessive Pronoun vs Determiner: 'ours' এখানে কোনো Noun-এর আগে না বসে একাই Noun Phrase ('our trophy')-এর কাজ করছে। Determiner ('our')-এর পর Noun বসানো বাধ্যতামূলক, কিন্তু Possessive Pronoun ('mine, ours, yours, hers, theirs') একা বসে।"
+  },
+  {
+    "id": "en01_008",
+    "q": "Which word class describes words like 'well', 'oh', and 'actually' when used at the start of spoken sentences to manage conversation?",
+    "options": [
+      "Transitive verbs",
+      "Relative pronouns",
+      "Correlative conjunctions",
+      "Discourse markers"
+    ],
+    "ans": 3,
+    "exp": "আধুনিক Spoken Grammar-এ 'well, oh, actually, anyway, frankly'-এর মতো শব্দকে 'Discourse Markers' বলা হয় (প্রথাগত ব্যাকরণে এদের অনেকেই Interjection বা Adverb হিসেবে চিহ্নিত হতো)।"
+  },
+  {
+    "id": "en01_009",
+    "q": "Which suffix most typically forms an abstract noun from an adjective?",
+    "options": [
+      "-ness",
+      "-ly",
+      "-ous",
+      "-ify"
+    ],
+    "ans": 0,
+    "exp": "Rule: সাধারণত Adjective-এর সাথে '-ness', '-ity', '-hood', '-dom' যুক্ত হয়ে Noun গঠিত হয় (যেমন: kind → kindness, pure → purity)। '-ify' Verb, '-ous' Adjective এবং '-ly' সাধারণত Adverb (কিছু ক্ষেত্রে Adjective) গঠন করে।"
+  },
+  {
+    "id": "en01_010",
+    "q": "Which suffix typically transforms a noun or adjective into a verb?",
+    "options": [
+      "-ance",
+      "-ize",
+      "-ful",
+      "-ment"
+    ],
+    "ans": 1,
+    "exp": "Verb-Forming Suffixes: ইংরেজিতে '-ize / -ise' ('modern → modernize'), '-ify' ('simple → simplify'), '-en' ('wide → widen'), এবং '-ate' ('active → activate') Suffix যুক্ত হয়ে সাধারণত Verb গঠিত হয়। বিপরীতে '-ness/-ity' Noun এবং '-ful/-ous' Adjective তৈরি করে।"
+  },
+  {
+    "id": "en01_011",
+    "q": "In the sentence \"Please don't interrupt while I am speaking,\" which part of speech is missing from the entire sentence?",
+    "options": [
+      "Pronoun",
+      "Adverb",
+      "Noun",
+      "Verb"
+    ],
+    "ans": 2,
+    "exp": "বাক্যটি বিশ্লেষণ: Please (Adverb/Discourse marker), don't (Auxiliary+Adverb), interrupt (Verb), while (Conjunction), I (Pronoun), am speaking (Verb)। এখানে কোনো Noun নেই।"
+  },
+  {
+    "id": "en01_012",
+    "q": "Which word in the sentence \"She sang a truly enchanting melody\" functions as an adverb?",
+    "options": [
+      "enchanting",
+      "She",
+      "melody",
+      "truly"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'truly' শব্দটি 'enchanting' (Adjective)-কে modify করছে; তাই 'truly' এখানে Adverb। 'Enchanting' হলো Adjective (Participle adjective), আর 'melody' হলো Noun।"
+  },
+  {
+    "id": "en01_013",
+    "q": "In the sentence \"All the guests arrived promptly,\" the word 'promptly' modifies a/an —",
+    "options": [
+      "Verb",
+      "Preposition",
+      "Noun",
+      "Pronoun"
+    ],
+    "ans": 0,
+    "exp": "Adverb Modifying a Verb: 'Promptly' (= তাৎক্ষণিকভাবে/ঠিক সময়ে) এখানে মূল ক্রিয়া 'arrived'-এর সময় ও ধরন নির্দেশ করছে ('কীভাবে/কখন পৌঁছাল?')। যে শব্দ কোনো Verb, Adjective বা অন্য Adverb-কে বিশেষায়িত করে, তা Adverb।"
+  },
+  {
+    "id": "en01_014",
+    "q": "In the sentence \"He is a remarkably gifted musician,\" the word 'remarkably' modifies a/an —",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Conjunction",
+      "Verb"
+    ],
+    "ans": 1,
+    "exp": "'Remarkably' (অসাধারণভাবে) 'gifted' (Adjective)-এর মাত্রা প্রকাশ করছে। কোনো Adjective-কে modify করলে সেটি Adverb (বিশেষত Intensifier/Submodifier) হয়।"
+  },
+  {
+    "id": "en01_015",
+    "q": "In the sentence \"The sky above looked clear,\" the word 'above' is an —",
+    "options": [
+      "Adjective",
+      "Preposition",
+      "Adverb",
+      "Noun"
+    ],
+    "ans": 2,
+    "exp": "Rule: Preposition-এর পর অবশ্যই Object (Noun/Pronoun) থাকে। এখানে 'above'-এর পর কোনো Object নেই; এটি 'looked' বা 'sky'-এর অবস্থান বোঝাচ্ছে (আধুনিক ব্যাকরণে এটিকে Intransitive Preposition/Adverbial বলা হলেও প্রচলিত পরীক্ষায় Adverb সঠিক)।"
+  },
+  {
+    "id": "en01_016",
+    "q": "In the sentence \"Look above the bookshelf for the keys,\" the word 'above' is a —",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Conjunction",
+      "Preposition"
+    ],
+    "ans": 3,
+    "exp": "Preposition Test ('above'): এখানে 'above'-এর ঠিক পরেই Noun Phrase 'the bookshelf' (Prepositional Object) বসেছে এবং 'Look' ক্রিয়ার সাথে স্থানগত সম্পর্ক স্থাপন করেছে। Object থাকায় এটি Preposition, Adverb নয়।"
+  },
+  {
+    "id": "en01_017",
+    "q": "In the sentence \"Blessings descend from above,\" the word 'above' is a —",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adverb",
+      "Preposition"
+    ],
+    "ans": 0,
+    "exp": "Same Word as Noun ('above'): Preposition 'from'-এর পর Object হিসেবে বসে 'above' এখানে 'স্বর্গ বা ঊর্ধ্বলোক' (heaven) অর্থ প্রকাশ করছে। Preposition-এর Object-এর স্থানে এককভাবে বসায় এটি Noun হিসেবে কাজ করছে।"
+  },
+  {
+    "id": "en01_018",
+    "q": "In the sentence \"After the rain stopped, the birds sang,\" the word 'after' is a —",
+    "options": [
+      "Adverb",
+      "Conjunction",
+      "Pronoun",
+      "Preposition"
+    ],
+    "ans": 1,
+    "exp": "Conjunction Test ('after'): এখানে 'After'-এর পর একটি পূর্ণাঙ্গ Subordinate Clause (Subject 'the rain' + Finite Verb 'stopped') রয়েছে এবং এটি দুটি Clause-কে যুক্ত করেছে। তাই এটি Subordinating Conjunction।"
+  },
+  {
+    "id": "en01_019",
+    "q": "In the sentence \"They left the hall right after dinner,\" the word 'after' is a —",
+    "options": [
+      "Adverb",
+      "Conjunction",
+      "Preposition",
+      "Adjective"
+    ],
+    "ans": 2,
+    "exp": "Preposition Test ('after'): এখানে 'after'-এর পর কেবল একটি Noun ('dinner') বসেছে, কোনো Subject + Verb-যুক্ত Clause নেই। তাই 'after' এখানে Conjunction নয় বরং Preposition (সময়ের সম্পর্কসূচক)।"
+  },
+  {
+    "id": "en01_020",
+    "q": "In the sentence \"They arrived soon after,\" the word 'after' is an —",
+    "options": [
+      "Interjection",
+      "Preposition",
+      "Conjunction",
+      "Adverb"
+    ],
+    "ans": 3,
+    "exp": "Adverb Test ('after'): বাক্যের শেষে কোনো Object বা Clause ছাড়াই 'after' একাই ক্রিয়া 'arrived'-এর সময় ('তারপর/পরে') নির্দেশ করছে। Object না থাকায় এটি Preposition নয়, Adverb of Time।"
+  },
+  {
+    "id": "en01_021",
+    "q": "In the sentence \"She gave her all to the charity,\" the word 'all' is a —",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adverb",
+      "Determiner"
+    ],
+    "ans": 0,
+    "exp": "Same Word as Noun ('all'): Possessive Determiner 'her'-এর পরে এককভাবে বসে 'all' এখানে 'সর্বস্ব বা সমগ্র সম্পদ' (everything she owned) অর্থ দিচ্ছে। Determiner-এর পর একক পদ হিসেবে বসায় এটি Noun।"
+  },
+  {
+    "id": "en01_022",
+    "q": "In the sentence \"The runner was all exhausted after the sprint,\" the word 'all' is an —",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Pronoun",
+      "Determiner"
+    ],
+    "ans": 1,
+    "exp": "Adverb of Degree ('all'): এখানে 'all' শব্দের অর্থ 'সম্পূর্ণরূপে' (completely/entirely) এবং এটি Predicative Adjective 'exhausted'-এর মাত্রা নির্দেশ করছে। Adjective-কে modify করায় এটি Adverb।"
+  },
+  {
+    "id": "en01_023",
+    "q": "In the sentence \"We will walk around the lake,\" the word 'around' is a —",
+    "options": [
+      "Adverb",
+      "Conjunction",
+      "Preposition",
+      "Noun"
+    ],
+    "ans": 2,
+    "exp": "Preposition Test ('around'): এখানে 'around'-এর ঠিক পরেই Noun Phrase 'the lake' (Object) রয়েছে এবং হাঁটার পথের অবস্থানগত সম্পর্ক তৈরি করেছে। Object গ্রহণ করায় 'around' এখানে Preposition।"
+  },
+  {
+    "id": "en01_024",
+    "q": "In the sentence \"Please turn around slowly,\" the word 'around' is an —",
+    "options": [
+      "Verb",
+      "Preposition",
+      "Adjective",
+      "Adverb"
+    ],
+    "ans": 3,
+    "exp": "Adverbial Particle ('around'): কোনো Noun Object ছাড়াই 'around' এখানে মূল Verb 'turn'-এর দিক ('ঘুরে দাঁড়ানো') নির্দেশ করছে। তাই প্রথাগত ব্যাকরণে এটি Adverb এবং আধুনিক ব্যাকরণে Adverbial Particle।"
+  },
+  {
+    "id": "en01_025",
+    "q": "In the sentence \"As I was leaving, the phone rang,\" the word 'as' is a —",
+    "options": [
+      "Conjunction",
+      "Pronoun",
+      "Adverb",
+      "Preposition"
+    ],
+    "ans": 0,
+    "exp": "Subordinating Conjunction ('as'): এখানে 'as'-এর অর্থ 'যখন' (while/when) এবং এর পর Subject ('I') ও Finite Verb ('was leaving') যুক্ত পূর্ণাঙ্গ Clause রয়েছে। দুটি Clause যুক্ত করায় এটি Conjunction।"
+  },
+  {
+    "id": "en01_026",
+    "q": "In the sentence \"She works as a forensic analyst,\" the word 'as' is a —",
+    "options": [
+      "Adjective",
+      "Preposition",
+      "Conjunction",
+      "Adverb"
+    ],
+    "ans": 1,
+    "exp": "Preposition ('as'): এখানে 'as'-এর পর কোনো Finite Verb-যুক্ত Clause নেই, বরং শুধু Noun Phrase 'a forensic analyst' বসে পেশা বা ভূমিকা বোঝাচ্ছে। তাই 'as' এখানে Conjunction নয়, Preposition।"
+  },
+  {
+    "id": "en01_027",
+    "q": "In the sentence \"He is as tall as his brother,\" the FIRST 'as' is an —",
+    "options": [
+      "Conjunction",
+      "Preposition",
+      "Adverb",
+      "Pronoun"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'as ... as' কাঠামোতে প্রথম 'as' Adjective/Adverb-এর আগে বসে মাত্রা বোঝায়, তাই এটি Adverb। আর দ্বিতীয় 'as' Clause/Noun যুক্ত করায় Conjunction (বা Preposition, যদি শুধু Noun/Object pronoun থাকে)।"
+  },
+  {
+    "id": "en01_028",
+    "q": "In the sentence \"The coach supported us from the back,\" the word 'back' is a —",
+    "options": [
+      "Adverb",
+      "Verb",
+      "Adjective",
+      "Noun"
+    ],
+    "ans": 3,
+    "exp": "Same Word as Noun ('back'): Article 'the'-এর পর এবং Preposition 'from'-এর Object হিসেবে বসে 'back' এখানে 'পেছনের অংশ/দিক' অর্থ দিচ্ছে। Article-এর পর এককভাবে বসায় এটি নিঃসন্দেহে Noun।"
+  },
+  {
+    "id": "en01_029",
+    "q": "In the sentence \"I will pay you back tomorrow,\" the word 'back' is an —",
+    "options": [
+      "Adverb",
+      "Noun",
+      "Adjective",
+      "Preposition"
+    ],
+    "ans": 0,
+    "exp": "Same Word as Adverb ('back'): কোনো Object ছাড়াই 'back' এখানে 'pay' ক্রিয়াকে modify করে 'ফেরত দেওয়া' (in return) অর্থ প্রকাশ করছে। Verb-কে বিশেষায়িত করায় এটি Adverb (Phrasal Particle)।"
+  },
+  {
+    "id": "en01_030",
+    "q": "In the sentence \"Who will back our proposal in the board meeting?\" the word 'back' is a —",
+    "options": [
+      "Adjective",
+      "Verb",
+      "Noun",
+      "Adverb"
+    ],
+    "ans": 1,
+    "exp": "Same Word as Verb ('back'): Modal Auxiliary 'will'-এর পর Base Form-এ বসে 'back' এখানে 'সমর্থন করা' (support/endorse) ক্রিয়াটি প্রকাশ করছে এবং Object 'our proposal' নিয়েছে। তাই এটি Transitive Verb।"
+  },
+  {
+    "id": "en01_031",
+    "q": "In the sentence \"They entered through the back exit,\" the word 'back' is an —",
+    "options": [
+      "Preposition",
+      "Noun",
+      "Adjective",
+      "Adverb"
+    ],
+    "ans": 2,
+    "exp": "Same Word as Adjective ('back'): Noun 'exit'-এর ঠিক আগে বসে 'back' সেই দরজার অবস্থান বিশেষায়িত করছে ('কোন দরজা? — পেছনের দরজা')। Noun-এর আগে বসে গুণ বা অবস্থান নির্দেশ করায় এটি Adjective।"
+  },
+  {
+    "id": "en01_032",
+    "q": "In the sentence \"Think carefully before you speak,\" the word 'before' is a —",
+    "options": [
+      "Pronoun",
+      "Adverb",
+      "Preposition",
+      "Conjunction"
+    ],
+    "ans": 3,
+    "exp": "Subordinating Conjunction ('before'): এখানে 'before'-এর পর পূর্ণাঙ্গ Clause (Subject 'you' + Verb 'speak') রয়েছে এবং এটি দুটি Clause যুক্ত করেছে। তাই এটি Preposition নয়, Subordinating Conjunction।"
+  },
+  {
+    "id": "en01_033",
+    "q": "In the sentence \"I had never seen that painting before,\" the word 'before' is an —",
+    "options": [
+      "Adverb",
+      "Preposition",
+      "Adjective",
+      "Conjunction"
+    ],
+    "ans": 0,
+    "exp": "Adverb of Time ('before'): বাক্যের একদম শেষে কোনো Noun Object বা Clause ছাড়াই 'before' (= পূর্বে কখনো) Verb 'had seen'-এর সময় নির্দেশ করছে। তাই এটি Adverb of Time।"
+  },
+  {
+    "id": "en01_034",
+    "q": "In the sentence \"We should respect our betters,\" the word 'betters' is a —",
+    "options": [
+      "Verb",
+      "Noun",
+      "Adjective",
+      "Adverb"
+    ],
+    "ans": 1,
+    "exp": "Same Word as Noun ('betters'): Possessive Determiner 'our'-এর পর Plural '-s' যুক্ত হয়ে 'betters' এখানে 'গুরুজন বা জ্ঞান-গুণে শ্রেয়তর ব্যক্তিরা' অর্থে ব্যবহৃত হয়েছে। Plural ও Determiner গ্রহণ করায় এটি Noun।"
+  },
+  {
+    "id": "en01_035",
+    "q": "In the sentence \"He plays chess better than anyone else,\" the word 'better' is an —",
+    "options": [
+      "Verb",
+      "Noun",
+      "Adverb",
+      "Adjective"
+    ],
+    "ans": 2,
+    "exp": "Comparative Adverb ('better'): এখানে 'better' কোনো Noun-কে নয়, বরং Action Verb 'plays'-কে modify করে খেলার মান ('আরও ভালোভাবে খেলে') নির্দেশ করছে। তাই এটি Comparative Adverb, Adjective নয়।"
+  },
+  {
+    "id": "en01_036",
+    "q": "In the sentence \"We must better the living conditions of rural workers,\" the word 'better' is a —",
+    "options": [
+      "Noun",
+      "Adverb",
+      "Adjective",
+      "Verb"
+    ],
+    "ans": 3,
+    "exp": "Same Word as Verb ('better'): Modal Auxiliary 'must'-এর পর Base Form-এ বসে 'better' এখানে 'উন্নত করা' (improve) অর্থ দিচ্ছে এবং Direct Object 'the living conditions' গ্রহণ করেছে। তাই এটি Verb।"
+  },
+  {
+    "id": "en01_037",
+    "q": "In the sentence \"None but the brave deserve the fair,\" the word 'but' is a —",
+    "options": [
+      "Preposition",
+      "Adverb",
+      "Conjunction",
+      "Pronoun"
+    ],
+    "ans": 0,
+    "exp": "Preposition ('but'): 'None but', 'all but', 'who but', 'nothing but'-এ 'but'-এর অর্থ 'ব্যতীত / ছাড়া' (except)। এখানে কোনো Clause নয় বরং Noun Phrase 'the brave'-এর আগে বসায় এটি Preposition।"
+  },
+  {
+    "id": "en01_038",
+    "q": "In the sentence \"There is no mother but loves her child,\" the word 'but' is a —",
+    "options": [
+      "Adverb",
+      "Relative pronoun",
+      "Conjunction",
+      "Preposition"
+    ],
+    "ans": 1,
+    "exp": "Rule: এই বাক্যে 'but' মানে 'who does not' (যে ... না)। Negative Clause-এর পর এসে সরাসরি Verb ('loves')-এর Subject-এর কাজ করায় এটিকে Relative Pronoun (Negative Relative Pronoun) বলা হয়।"
+  },
+  {
+    "id": "en01_039",
+    "q": "In the sentence \"Life is but a walking shadow,\" the word 'but' is an —",
+    "options": [
+      "Pronoun",
+      "Preposition",
+      "Adverb",
+      "Conjunction"
+    ],
+    "ans": 2,
+    "exp": "Adverb ('but'): 'Life is but a walking shadow' (= জীবন কেবলমাত্র একটি চলমান ছায়া) — এখানে 'but'-এর অর্থ 'only / কেবলমাত্র', যা Focusing Adverb হিসেবে কাজ করছে, Conjunction বা Preposition নয়।"
+  },
+  {
+    "id": "en01_040",
+    "q": "In the sentence \"I tried hard, but I missed the train,\" the word 'but' is a —",
+    "options": [
+      "Adverb",
+      "Interjection",
+      "Preposition",
+      "Conjunction"
+    ],
+    "ans": 3,
+    "exp": "Coordinating Conjunction ('but'): এখানে 'but' দুটি সম্পূর্ণ স্বাধীন Independent Clause ('I tried hard' এবং 'I missed the train') যুক্ত করে স্পষ্ট বৈপরীত্য প্রকাশ করছে। তাই এটি Coordinating Conjunction।"
+  },
+  {
+    "id": "en01_041",
+    "q": "In the sentence \"Please calm the frightened child,\" the word 'calm' is a —",
+    "options": [
+      "Verb",
+      "Noun",
+      "Adverb",
+      "Adjective"
+    ],
+    "ans": 0,
+    "exp": "Same Word as Verb ('calm'): Imperative বাক্যের শুরুতে 'Please'-এর পর Base Form-এ বসে 'calm' (= শান্ত করা) মূল ক্রিয়া হিসেবে কাজ করছে এবং Object 'the frightened child' গ্রহণ করেছে। তাই এটি Verb।"
+  },
+  {
+    "id": "en01_042",
+    "q": "In the sentence \"The lake stayed calm until sunset,\" the word 'calm' is an —",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Noun",
+      "Verb"
+    ],
+    "ans": 1,
+    "exp": "Predicative Adjective ('calm'): Linking Verb 'stayed'-এর পর বসে 'calm' (= শান্ত/স্থির) Subject 'The lake'-এর অবস্থা বর্ণনা করছে। Linking Verb-এর Complement হিসেবে বসায় এটি Adjective।"
+  },
+  {
+    "id": "en01_043",
+    "q": "In the sentence \"She kept a close watch on the infant,\" the word 'close' is an —",
+    "options": [
+      "Verb",
+      "Preposition",
+      "Adjective",
+      "Adverb"
+    ],
+    "ans": 2,
+    "exp": "Same Word as Adjective ('close'): Noun 'watch'-এর ঠিক আগে বসে 'close' (= নিবিড়/সতর্ক) সেটিকে বিশেষায়িত করছে ('a close watch')। Noun-কে modify করায় এটি Attributive Adjective।"
+  },
+  {
+    "id": "en01_044",
+    "q": "In the sentence \"He lives close to the railway station,\" the word 'close' is an —",
+    "options": [
+      "Noun",
+      "Verb",
+      "Adjective",
+      "Adverb"
+    ],
+    "ans": 3,
+    "exp": "'Close' এখানে 'lives' ক্রিয়ার স্থান/নৈকট্য নির্দেশ করছে ('কাছাকাছি')। তাই এটি Adverb। (আধুনিক ব্যাকরণে 'close to' কে কখনো Complex Preposition-ও বলা হয়।)"
+  },
+  {
+    "id": "en01_045",
+    "q": "In the sentence \"Every business has its ups and downs,\" the word 'downs' is a —",
+    "options": [
+      "Noun",
+      "Adverb",
+      "Preposition",
+      "Verb"
+    ],
+    "ans": 0,
+    "exp": "Same Word as Noun ('downs'): Possessive Determiner 'its'-এর পর 'ups and downs' বাগধারায় Plural '-s' নিয়ে 'downs' (= পতন/মন্দ সময়) ব্যবহৃত হয়েছে। Plural রূপ ও Determiner গ্রহণ করায় এটি Noun।"
+  },
+  {
+    "id": "en01_046",
+    "q": "In the sentence \"The team downed tools in protest,\" the word 'downed' is a —",
+    "options": [
+      "Preposition",
+      "Verb",
+      "Adjective",
+      "Adverb"
+    ],
+    "ans": 1,
+    "exp": "Same Word as Verb ('downed'): 'down' এখানে Past Tense '-ed' যুক্ত হয়ে ('downed tools' = কাজ বন্ধ করে হাতিয়ার নামিয়ে রাখা) মূল Finite Verb হিসেবে Subject 'The team'-এর ক্রিয়া প্রকাশ করছে।"
+  },
+  {
+    "id": "en01_047",
+    "q": "In the sentence \"We caught the early flight to Chattogram,\" the word 'early' is an —",
+    "options": [
+      "Adverb",
+      "Noun",
+      "Adjective",
+      "Preposition"
+    ],
+    "ans": 2,
+    "exp": "Same Word as Adjective ('early'): এখানে 'early' Noun 'flight'-এর ঠিক আগে বসে 'ভোরের বা আগাম ফ্লাইট' নির্দেশ করছে। Noun-কে modify করায় এটি Adjective ('early' একই সাথে Adjective ও Adverb হতে পারে)।"
+  },
+  {
+    "id": "en01_048",
+    "q": "In the sentence \"Please wake up early tomorrow,\" the word 'early' is an —",
+    "options": [
+      "Adjective",
+      "Noun",
+      "Conjunction",
+      "Adverb"
+    ],
+    "ans": 3,
+    "exp": "Same Word as Adverb ('early'): এখানে 'early' কোনো Noun-কে নয়, বরং Phrasal Verb 'wake up'-এর সময় ('কখন উঠবে? — ভোরে/তাড়াতাড়ি') নির্দেশ করছে। Verb-কে modify করায় এটি Adverb of Time।"
+  },
+  {
+    "id": "en01_049",
+    "q": "In the sentence \"We don't have enough time to finish,\" the word 'enough' is a —",
+    "options": [
+      "Determiner",
+      "Pronoun",
+      "Adverb",
+      "Conjunction"
+    ],
+    "ans": 0,
+    "exp": "Determiner vs Adjective ('enough'): Noun ('time')-এর আগে বসে পরিমাণ নির্দেশ করায় প্রথাগত ব্যাকরণে 'enough'-কে Adjective এবং আধুনিক Cambridge/Oxford ব্যাকরণে 'Determiner (Quantifier)' বলা হয়।"
+  },
+  {
+    "id": "en01_050",
+    "q": "In the sentence \"She is mature enough to decide alone,\" the word 'enough' is an —",
+    "options": [
+      "Pronoun",
+      "Adverb",
+      "Determiner",
+      "Adjective"
+    ],
+    "ans": 1,
+    "exp": "Adverb Position Rule ('enough'): 'enough' যখন কোনো Adjective বা Adverb-এর ঠিক পরে বসে ('mature enough', 'fast enough'), তখন তা মাত্রা বোঝায় এবং সর্বদা Adverb of Degree হয় (কখনো আগে বসে না)।"
+  },
+  {
+    "id": "en01_051",
+    "q": "In the sentence \"I have had enough of your excuses,\" the word 'enough' is a —",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Pronoun",
+      "Preposition"
+    ],
+    "ans": 2,
+    "exp": "Pronoun ('enough'): এখানে 'enough' কোনো Noun-এর আগে বা Adjective-এর পরে বসেনি; বরং একাই Transitive Verb 'had'-এর Direct Object হিসেবে ('যথেষ্ট পরিমাণ') কাজ করছে। তাই এটি Indefinite Pronoun।"
+  },
+  {
+    "id": "en01_052",
+    "q": "In the sentence \"He plays fair even under pressure,\" the word 'fair' is an —",
+    "options": [
+      "Adjective",
+      "Noun",
+      "Verb",
+      "Adverb"
+    ],
+    "ans": 3,
+    "exp": "Flat Adverb ('fair'): এখানে 'fair' Verb 'plays'-কে modify করে 'সততার সাথে / ন্যায্যভাবে' অর্থ দিচ্ছে। 'play fair' একটি প্রতিষ্ঠিত ব্যবহার যেখানে '-ly' ছাড়াই 'fair' Flat Adverb হিসেবে কাজ করে।"
+  },
+  {
+    "id": "en01_053",
+    "q": "In the sentence \"Everyone attended the trade fair,\" the word 'fair' is a —",
+    "options": [
+      "Noun",
+      "Verb",
+      "Adjective",
+      "Adverb"
+    ],
+    "ans": 0,
+    "exp": "Same Word as Noun ('fair'): 'Trade fair' (= বাণিজ্য মেলা) যৌগিক বিশেষ্য পদের মূল Head Noun হলো 'fair' (= মেলা), যা 'the' Determiner ও 'trade' Noun-modifier-এর পর Object হিসেবে বসেছে।"
+  },
+  {
+    "id": "en01_054",
+    "q": "In the sentence \"The students observed a fast yesterday,\" the word 'fast' is a —",
+    "options": [
+      "Verb",
+      "Noun",
+      "Adjective",
+      "Adverb"
+    ],
+    "ans": 1,
+    "exp": "Same Word as Noun ('fast'): Article 'a'-এর ঠিক পরে বসে 'fast' এখানে 'উপবাস / রোজা' (a period of fasting) অর্থ দিচ্ছে এবং 'observed' Verb-এর Object হয়েছে। তাই এটি Countable Noun।"
+  },
+  {
+    "id": "en01_055",
+    "q": "In the sentence \"Devout believers fast from dawn to dusk,\" the word 'fast' is a —",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Verb",
+      "Noun"
+    ],
+    "ans": 2,
+    "exp": "Same Word as Verb ('fast'): Plural Subject 'Devout believers'-এর পর মূল Finite Verb হিসেবে বসে 'fast' এখানে 'উপবাস/রোজা রাখা' ক্রিয়াটি প্রকাশ করছে (অতীতে 'fasted' হয়)। তাই এটি Verb।"
+  },
+  {
+    "id": "en01_056",
+    "q": "In the sentence \"The cheetah moves remarkably fast,\" the word 'fast' is an —",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Verb",
+      "Adverb"
+    ],
+    "ans": 3,
+    "exp": "Zero-Suffix Adverb ('fast'): 'fast' একই বানানে Adjective ('a fast train') ও Adverb ('moves fast') হয়; ইংরেজিতে 'fastly' বলে কোনো শব্দ নেই! এখানে 'moves' ক্রিয়াকে modify করায় এটি Adverb।"
+  },
+  {
+    "id": "en01_057",
+    "q": "In the sentence \"Our neighbors are extremely friendly,\" the word 'friendly' is an —",
+    "options": [
+      "Adjective",
+      "Noun",
+      "Adverb",
+      "Verb"
+    ],
+    "ans": 0,
+    "exp": "Rule: সব '-ly' যুক্ত শব্দ Adverb নয়! Noun + ly = Adjective (friendly, lovely, lonely, cowardly, lively, elderly)। 'friendly' এখানে Subject 'neighbors'-কে বর্ণনা করায় Adjective।"
+  },
+  {
+    "id": "en01_058",
+    "q": "In the sentence \"It rained heavily for three hours,\" the word 'for' is a —",
+    "options": [
+      "Adverb",
+      "Preposition",
+      "Determiner",
+      "Conjunction"
+    ],
+    "ans": 1,
+    "exp": "Preposition ('for'): এখানে 'for'-এর পর কেবল Noun Phrase 'three hours' বসে সময়ের ব্যাপ্তি বোঝাচ্ছে, কোনো Subject + Verb-যুক্ত Clause নেই। তাই 'for' এখানে Conjunction নয়, Preposition।"
+  },
+  {
+    "id": "en01_059",
+    "q": "In the sentence \"He took a nap, for he was exhausted,\" the word 'for' is a —",
+    "options": [
+      "Interjection",
+      "Adverb",
+      "Conjunction",
+      "Preposition"
+    ],
+    "ans": 2,
+    "exp": "Coordinating Conjunction ('for'): 'for' যখন কমার পর বসে দুটি স্বাধীন Clause যুক্ত করে এবং 'কারণ' (because) অর্থ দেয়, তখন তা Coordinating Conjunction (FANBOYS-এর 'F') হিসেবে কাজ করে।"
+  },
+  {
+    "id": "en01_060",
+    "q": "In the sentence \"She studies hard every night,\" the word 'hard' is an —",
+    "options": [
+      "Preposition",
+      "Noun",
+      "Adjective",
+      "Adverb"
+    ],
+    "ans": 3,
+    "exp": "Adverb ('hard' vs 'hardly'): 'hard' এখানে 'studies' Verb-কে modify করে 'কঠোরভাবে / মন দিয়ে' অর্থ দিচ্ছে। মনে রাখবেন: 'hardly' অর্থ 'প্রায় না / কদাচিৎ', তাই 'studies hardly' লিখলে অর্থ উল্টে যাবে!"
+  },
+  {
+    "id": "en01_061",
+    "q": "In the sentence \"I could hardly hear the speaker,\" the word 'hardly' is an —",
+    "options": [
+      "Adverb",
+      "Verb",
+      "Conjunction",
+      "Adjective"
+    ],
+    "ans": 0,
+    "exp": "Negative Adverb ('hardly'): 'hardly' একটি Negative Adverb of Degree যার অর্থ 'প্রায়ই না / কষ্টেসৃষ্টে' (almost not), যা Verb 'hear'-কে সীমাবদ্ধ করছে। এর সাথে 'not' বসালে Double Negative ভুল হয়।"
+  },
+  {
+    "id": "en01_062",
+    "q": "In the sentence \"The tired travelers headed home,\" the word 'home' is an —",
+    "options": [
+      "Preposition",
+      "Adverb",
+      "Noun",
+      "Adjective"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'go/come/arrive/head home'-এ 'home'-এর আগে 'to' বসে না এবং এটি Adverb of Place হিসেবে কাজ করে। কিন্তু 'a sweet home' বা 'at home'-এ 'home' হলো Noun।"
+  },
+  {
+    "id": "en01_063",
+    "q": "In the sentence \"They bought a spacious brick home,\" the word 'home' is a —",
+    "options": [
+      "Adjective",
+      "Verb",
+      "Noun",
+      "Adverb"
+    ],
+    "ans": 2,
+    "exp": "Same Word as Noun ('home'): সাধারণত 'go home'-এ 'home' Adverb হয়, কিন্তু এখানে Article 'a' এবং Adjective 'spacious brick'-এর পর মূল বস্তু ('বাড়ি') বোঝানোয় 'home' একটি Countable Noun।"
+  },
+  {
+    "id": "en01_064",
+    "q": "In the sentence \"We drove past a stone wall,\" the word 'stone' is traditionally called an adjective, and in modern grammar a —",
+    "options": [
+      "Pronoun",
+      "Adverb",
+      "Determiner",
+      "Noun modifier"
+    ],
+    "ans": 3,
+    "exp": "Old vs Modern Note: Noun-এর আগে আরেকটি Noun বসলে ('stone wall', 'tea cup', 'bus stop') প্রথাগত ব্যাকরণে তাকে Adjective বলে, কিন্তু আধুনিক Cambridge/Oxford ব্যাকরণে তাকে 'Attributive Noun' বা 'Noun Modifier' বলা হয়।"
+  },
+  {
+    "id": "en01_065",
+    "q": "In the sentence \"The tailor used a heavy iron to press the suit,\" the word 'iron' is a —",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Verb"
+    ],
+    "ans": 0,
+    "exp": "Same Word as Noun ('iron'): 'iron' (লোহা) Material Noun হলেও Article 'a' ও Adjective 'heavy'-র পর বসে 'a heavy iron' এখানে 'ইস্ত্রি' (কাপড় ইস্ত্রি করার যন্ত্র) বোঝাচ্ছে। তাই এটি Countable Noun।"
+  },
+  {
+    "id": "en01_066",
+    "q": "In the sentence \"Just as I stepped outside, thunder cracked,\" the word 'just' is an —",
+    "options": [
+      "Preposition",
+      "Adverb",
+      "Adjective",
+      "Conjunction"
+    ],
+    "ans": 1,
+    "exp": "Focusing Adverb ('just'): এখানে 'just' শব্দের অর্থ 'ঠিক / একদম' (exactly/precisely), যা 'as I stepped outside' সময়বাচক Clause-টির ওপর জোর দিচ্ছে। তাই এটি Adverb (Adjective 'just' = ন্যায়পরায়ণ)।"
+  },
+  {
+    "id": "en01_067",
+    "q": "In the sentence \"The judge delivered a just verdict,\" the word 'just' is an —",
+    "options": [
+      "Verb",
+      "Adverb",
+      "Adjective",
+      "Noun"
+    ],
+    "ans": 2,
+    "exp": "Same Word as Adjective ('just'): Noun 'verdict'-এর ঠিক আগে বসে 'just' এখানে 'ন্যায়সঙ্গত / নিরপেক্ষ' (fair/righteous) গুণ প্রকাশ করছে। Noun-কে বিশেষায়িত করায় এটি Adjective।"
+  },
+  {
+    "id": "en01_068",
+    "q": "In the sentence \"What have you been reading lately?\" the word 'lately' is an —",
+    "options": [
+      "Adjective",
+      "Preposition",
+      "Noun",
+      "Adverb"
+    ],
+    "ans": 3,
+    "exp": "Adverb of Time ('lately'): 'lately' শব্দের অর্থ 'সম্প্রতি' (recently), যা Verb 'have been reading'-এর সময় নির্দেশ করছে। এটি 'late' (দেরি)-এর Adverb নয়, বরং স্বতন্ত্র Adverb of Time।"
+  },
+  {
+    "id": "en01_069",
+    "q": "In the sentence \"We received a late reply from the embassy,\" the word 'late' is an —",
+    "options": [
+      "Adjective",
+      "Verb",
+      "Noun",
+      "Adverb"
+    ],
+    "ans": 0,
+    "exp": "Same Word as Adjective ('late'): এখানে 'late' Noun 'reply'-এর ঠিক আগে বসে 'বিলম্বিত উত্তর' (delayed) অর্থ দিচ্ছে। Noun-কে modify করায় এটি Adjective ('arrived late'-এ এটি Adverb হতো)।"
+  },
+  {
+    "id": "en01_070",
+    "q": "In the sentence \"My brother is tall, and my sister is tall too,\" the word 'too' is an —",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Preposition",
+      "Conjunction"
+    ],
+    "ans": 1,
+    "exp": "Adverb ('too'): বাক্যের শেষে বসে 'too' এখানে 'ও / একইভাবে' (also/as well) অর্থ দিচ্ছে এবং পুরো বক্তব্যে অতিরিক্ত তথ্য যোগ করছে। তাই এটি Additive Adverb।"
+  },
+  {
+    "id": "en01_071",
+    "q": "In the sentence \"He acts like his father did,\" in modern English grammar 'like' is increasingly classified as a —",
+    "options": [
+      "Verb",
+      "Pronoun",
+      "Conjunction",
+      "Interjection"
+    ],
+    "ans": 2,
+    "exp": "Old vs Modern Note: প্রথাগত পরীক্ষায় 'like'-এর পর Clause থাকলে 'as/as if' ব্যবহার করতে বলা হয়; তবে আধুনিক কথ্য ইংরেজিতে 'like' এখানে Clause যুক্ত করে Subordinating Conjunction হিসেবে কাজ করছে।"
+  },
+  {
+    "id": "en01_072",
+    "q": "In the sentence \"I have never met anyone like her,\" the word 'like' is a —",
+    "options": [
+      "Conjunction",
+      "Verb",
+      "Adjective",
+      "Preposition"
+    ],
+    "ans": 3,
+    "exp": "Preposition ('like'): Objective Pronoun 'her'-এর ঠিক আগে বসে 'like' এখানে 'মতো / সদৃশ' (similar to) সম্পর্ক তৈরি করছে ('anyone like her')। Objective Pronoun গ্রহণ করায় এটি Preposition।"
+  },
+  {
+    "id": "en01_073",
+    "q": "In the sentence \"We may not see his like again,\" the word 'like' is a —",
+    "options": [
+      "Noun",
+      "Preposition",
+      "Verb",
+      "Adjective"
+    ],
+    "ans": 0,
+    "exp": "Same Word as Noun ('like'): Possessive Determiner 'his'-এর পর বসে 'like' এখানে 'তাঁর সমতুল্য ব্যক্তি বা দৃষ্টান্ত' (an equal/counterpart) অর্থ দিচ্ছে। Determiner-এর পর বসায় এটি Noun।"
+  },
+  {
+    "id": "en01_074",
+    "q": "In the sentence \"She spoke very little during the interview,\" the word 'little' is an —",
+    "options": [
+      "Noun",
+      "Adverb",
+      "Adjective",
+      "Determiner"
+    ],
+    "ans": 1,
+    "exp": "Adverb of Degree ('little'): এখানে 'little' কোনো Noun-এর আগে বসেনি, বরং Verb 'spoke'-কে modify করে 'খুব কম কথা বলল' অর্থ দিচ্ছে (এবং আগে Adverb 'very' নিয়েছে)। তাই এটি Adverb।"
+  },
+  {
+    "id": "en01_075",
+    "q": "In the sentence \"They longed to visit distant lands,\" the word 'longed' is a —",
+    "options": [
+      "Adjective",
+      "Noun",
+      "Verb",
+      "Adverb"
+    ],
+    "ans": 2,
+    "exp": "Same Word as Verb ('longed'): 'long' সাধারণত Adjective হলেও এখানে Past Tense '-ed' যুক্ত হয়ে 'তীব্র আকাঙ্ক্ষা করা' (yearned) অর্থে মূল Finite Verb ('longed to visit') হিসেবে ব্যবহৃত হয়েছে।"
+  },
+  {
+    "id": "en01_076",
+    "q": "In the sentence \"The workers need a long break,\" the word 'long' is an —",
+    "options": [
+      "Adverb",
+      "Verb",
+      "Noun",
+      "Adjective"
+    ],
+    "ans": 3,
+    "exp": "Same Word as Adjective ('long'): Noun 'break'-এর ঠিক আগে বসে 'long' (= দীর্ঘ) বিরতির দৈর্ঘ্য বা বৈশিষ্ট্য নির্দেশ করছে। Noun-কে modify করায় এটি Attributive Adjective।"
+  },
+  {
+    "id": "en01_077",
+    "q": "In the sentence \"She works much harder than before,\" the word 'much' is an —",
+    "options": [
+      "Adverb",
+      "Pronoun",
+      "Adjective",
+      "Determiner"
+    ],
+    "ans": 0,
+    "exp": "Adverb of Degree ('much'): Comparative Adjective বা Comparative Adverb ('harder')-এর আগে বসে মাত্রা বা জোর ('অনেক বেশি কঠোরভাবে') বোঝালে 'much' সর্বদা Adverb হয়।"
+  },
+  {
+    "id": "en01_078",
+    "q": "In the sentence \"Much of the forest was destroyed,\" the word 'much' is a —",
+    "options": [
+      "Adverb",
+      "Pronoun",
+      "Adjective",
+      "Conjunction"
+    ],
+    "ans": 1,
+    "exp": "Indefinite Pronoun ('much'): এখানে 'much' কোনো Noun-এর আগে না বসে সরাসরি 'of'-এর আগে বাক্যের Subject ('অনেকটাই ধ্বংস হয়েছে') হিসেবে কাজ করছে। তাই এটি Indefinite Pronoun।"
+  },
+  {
+    "id": "en01_079",
+    "q": "In the sentence \"The train is nearing the terminal,\" the word 'nearing' is a —",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Verb",
+      "Preposition"
+    ],
+    "ans": 2,
+    "exp": "Same Word as Verb ('nearing'): 'near' এখানে Auxiliary 'is'-এর পর '-ing' যুক্ত হয়ে 'কাছে এগিয়ে আসা' (approaching) অর্থে Present Continuous Finite Verb হিসেবে কাজ করছে।"
+  },
+  {
+    "id": "en01_080",
+    "q": "In the sentence \"The shop stands near the bridge,\" the word 'near' is a —",
+    "options": [
+      "Verb",
+      "Adverb",
+      "Adjective",
+      "Preposition"
+    ],
+    "ans": 3,
+    "exp": "Preposition ('near'): এখানে 'near'-এর ঠিক পরেই Noun Phrase 'the bridge' (Object) বসেছে এবং 'shop' ও 'bridge'-এর অবস্থানগত সম্পর্ক স্থাপন করেছে। Object থাকায় এটি Preposition।"
+  },
+  {
+    "id": "en01_081",
+    "q": "In the sentence \"He came near to losing his balance,\" the word 'near' is an —",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Preposition",
+      "Noun"
+    ],
+    "ans": 0,
+    "exp": "Adverb ('near'): 'come near to + V-ing' (= প্রায় হারিয়ে ফেলা / কাছাকাছি পৌঁছে যাওয়া)-এ 'near' সরাসরি 'came' Verb-টিকে modify করছে (কোনো Noun Object নেই)। তাই এটি Adverb।"
+  },
+  {
+    "id": "en01_082",
+    "q": "In the sentence \"She is no longer interested in the offer,\" the word 'no' is an —",
+    "options": [
+      "Noun",
+      "Adverb",
+      "Pronoun",
+      "Determiner"
+    ],
+    "ans": 1,
+    "exp": "Rule: Comparative বা 'longer/more/better'-এর আগে 'no' বসলে ('no longer', 'no better') সেটি Adverb হিসেবে কাজ করে। কিন্তু 'no money'-তে 'no' হলো Determiner/Adjective।"
+  },
+  {
+    "id": "en01_083",
+    "q": "In the sentence \"The motion passed with forty ayes and twelve noes,\" the word 'noes' is a —",
+    "options": [
+      "Determiner",
+      "Interjection",
+      "Noun",
+      "Adverb"
+    ],
+    "ans": 2,
+    "exp": "Same Word as Noun ('noes'): সংখ্যাবাচক Determiner 'twelve'-এর পর Plural '-es' যুক্ত হয়ে 'noes' এখানে 'বিপক্ষের বা না-সূচক ভোট' অর্থ দিচ্ছে ('ayes and noes')। Plural রূপ গ্রহণ করায় এটি Noun।"
+  },
+  {
+    "id": "en01_084",
+    "q": "In the sentence \"Once he finishes school, he plans to travel,\" the word 'once' is a —",
+    "options": [
+      "Pronoun",
+      "Preposition",
+      "Adverb",
+      "Conjunction"
+    ],
+    "ans": 3,
+    "exp": "Subordinating Conjunction ('once'): এখানে 'Once'-এর অর্থ 'একবার হলেই / যে মুহূর্তে' (as soon as) এবং এটি দুটি পূর্ণ Clause ('he finishes school' ও 'he plans to travel') যুক্ত করেছে। তাই এটি Conjunction।"
+  },
+  {
+    "id": "en01_085",
+    "q": "In the sentence \"The museum opens only once a month,\" the word 'once' is an —",
+    "options": [
+      "Adverb",
+      "Conjunction",
+      "Adjective",
+      "Noun"
+    ],
+    "ans": 0,
+    "exp": "Adverb of Frequency ('once'): এখানে 'once' (= একবার) জাদুঘর খোলার পৌনঃপুনিকতা বা সংখ্যা নির্দেশ করে Verb 'opens'-কে modify করছে ('কতবার খোলে? — মাসে মাত্র একবার')। তাই এটি Adverb।"
+  },
+  {
+    "id": "en01_086",
+    "q": "In the sentence \"One should always keep one's promises,\" the first 'one' is a —",
+    "options": [
+      "Adjective",
+      "Pronoun",
+      "Noun",
+      "Determiner"
+    ],
+    "ans": 1,
+    "exp": "Indefinite Pronoun ('one'): 'One' যখন নির্দিষ্ট কোনো সংখ্যা নয় বরং সাধারণ অর্থে 'যে কোনো মানুষ' (any person) বুঝিয়ে বাক্যের Subject হয় এবং 'one's' Possessive নেয়, তখন তা Indefinite Pronoun।"
+  },
+  {
+    "id": "en01_087",
+    "q": "In the sentence \"Only fools rush into danger without thinking,\" the word 'only' is an —",
+    "options": [
+      "Adverb",
+      "Conjunction",
+      "Adjective",
+      "Preposition"
+    ],
+    "ans": 2,
+    "exp": "'Only' এখানে সরাসরি Noun 'fools'-কে সীমাবদ্ধ করছে ('কেবল মূর্খরাই')। (অন্যদিকে 'only laughed'-এ Adverb।) আধুনিক ব্যাকরণে এটিকে Focusing Adverb/Determiner-ও বলা হয়, তবে প্রচলিত পরীক্ষায় Noun-এর আগে বসায় Adjective হিসেবেও চিহ্নিত হয়।"
+  },
+  {
+    "id": "en01_088",
+    "q": "In the sentence \"I would lend you the book, only I lost it yesterday,\" the word 'only' is a —",
+    "options": [
+      "Adjective",
+      "Preposition",
+      "Adverb",
+      "Conjunction"
+    ],
+    "ans": 3,
+    "exp": "Conjunction ('only'): এখানে 'only'-এর অর্থ 'কিন্তু / তবে' (but/except that) এবং এটি দুটি পূর্ণাঙ্গ Clause ('I would lend...' এবং 'I lost it...') যুক্ত করছে। তাই এটি Conjunction।"
+  },
+  {
+    "id": "en01_089",
+    "q": "In the sentence \"The referee blew the whistle to stop the over,\" the word 'over' is a —",
+    "options": [
+      "Noun",
+      "Preposition",
+      "Verb",
+      "Adverb"
+    ],
+    "ans": 0,
+    "exp": "Same Word as Noun ('over'): Article 'the'-এর ঠিক পরে বসে 'over' এখানে ক্রিকেটের ছয় বলের 'ওভার' অর্থ প্রকাশ করছে এবং Verb 'stop'-এর Direct Object হয়েছে। তাই এটি Countable Noun।"
+  },
+  {
+    "id": "en01_090",
+    "q": "In the sentence \"The meeting is finally over,\" the word 'over' is an —",
+    "options": [
+      "Conjunction",
+      "Adverb",
+      "Preposition",
+      "Noun"
+    ],
+    "ans": 1,
+    "exp": "Linking verb 'is'-এর পর 'শেষ' (finished) অর্থে বসেছে, কোনো Object নেই। প্রথাগত ব্যাকরণে Adverb (আধুনিক ব্যাকরণে Adjective বা Intransitive Preposition)।"
+  },
+  {
+    "id": "en01_091",
+    "q": "In the sentence \"Let us put the past behind us,\" the word 'past' is a —",
+    "options": [
+      "Adverb",
+      "Preposition",
+      "Noun",
+      "Adjective"
+    ],
+    "ans": 2,
+    "exp": "Same Word as Noun ('past'): Article 'the'-এর ঠিক পরে বসে 'past' এখানে 'অতীত সময়' অর্থ প্রকাশ করছে এবং 'put' Verb-এর Direct Object হিসেবে কাজ করছে। তাই এটি Noun।"
+  },
+  {
+    "id": "en01_092",
+    "q": "In the sentence \"She walked past the library without stopping,\" the word 'past' is a —",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Noun",
+      "Preposition"
+    ],
+    "ans": 3,
+    "exp": "Preposition ('past'): Noun Phrase 'the library'-এর ঠিক আগে বসে 'past' (= পাশ দিয়ে অতিক্রম করে) হাঁটার দিক ও অবস্থানগত সম্পর্ক নির্দেশ করছে। Object গ্রহণ করায় এটি Preposition।"
+  },
+  {
+    "id": "en01_093",
+    "q": "In the sentence \"We should right this historic wrong,\" the word 'right' is a —",
+    "options": [
+      "Verb",
+      "Adverb",
+      "Noun",
+      "Adjective"
+    ],
+    "ans": 0,
+    "exp": "Same Word as Verb ('right'): Modal Auxiliary 'should'-এর পর Base Form-এ বসে 'right' এখানে 'সংশোধন বা প্রতিকার করা' (rectify/correct) অর্থ দিচ্ছে এবং Object 'this historic wrong' নিয়েছে। তাই এটি Verb।"
+  },
+  {
+    "id": "en01_094",
+    "q": "In the sentence \"He defended his right to speak freely,\" the word 'right' is a —",
+    "options": [
+      "Adjective",
+      "Noun",
+      "Adverb",
+      "Verb"
+    ],
+    "ans": 1,
+    "exp": "Same Word as Noun ('right'): Possessive Determiner 'his'-এর পর বসে 'right' এখানে 'অধিকার' (legal/moral entitlement) অর্থ প্রকাশ করছে এবং 'defended'-এর Object হয়েছে। তাই এটি Noun।"
+  },
+  {
+    "id": "en01_095",
+    "q": "In the sentence \"Stand right here until I return,\" the word 'right' is an —",
+    "options": [
+      "Preposition",
+      "Noun",
+      "Adverb",
+      "Adjective"
+    ],
+    "ans": 2,
+    "exp": "Adverb ('right'): এখানে 'right' শব্দটি Place Adverb 'here'-এর আগে বসে জোর দিচ্ছে ('ঠিক এখানেই')। অন্য একটি Adverb-কে modify করায় 'right' এখানে Focusing/Degree Adverb।"
+  },
+  {
+    "id": "en01_096",
+    "q": "In the sentence \"The boxer survived the final round,\" the word 'round' is a —",
+    "options": [
+      "Adjective",
+      "Preposition",
+      "Verb",
+      "Noun"
+    ],
+    "ans": 3,
+    "exp": "Same Word as Noun ('round'): Article 'the' এবং Adjective 'final'-এর পর বসে 'round' এখানে বক্সিংয়ের 'পর্ব বা রাউন্ড' অর্থ দিচ্ছে এবং 'survived'-এর Object হয়েছে। তাই এটি Noun।"
+  },
+  {
+    "id": "en01_097",
+    "q": "In the sentence \"The Earth moves round the Sun,\" the word 'round' is a —",
+    "options": [
+      "Preposition",
+      "Adjective",
+      "Adverb",
+      "Noun"
+    ],
+    "ans": 0,
+    "exp": "Preposition ('round'): Noun Phrase 'the Sun'-এর আগে বসে 'round' (= চারপাশে) পৃথিবীর ঘূর্ণনের অবস্থানগত সম্পর্ক বোঝাচ্ছে। Object থাকায় এটি Preposition (আমেরিকান ইংরেজিতে 'around' বেশি প্রচলিত)।"
+  },
+  {
+    "id": "en01_098",
+    "q": "In the sentence \"Let's round the corner carefully,\" the word 'round' is a —",
+    "options": [
+      "Noun",
+      "Verb",
+      "Preposition",
+      "Adjective"
+    ],
+    "ans": 1,
+    "exp": "Same Word as Verb ('round'): 'Let's'-এর পর Base Form-এ বসে 'round' এখানে 'মোড় ঘুরে যাওয়া' (go around) ক্রিয়া প্রকাশ করছে এবং Object 'the corner' গ্রহণ করেছে। তাই এটি Verb।"
+  },
+  {
+    "id": "en01_099",
+    "q": "In the sentence \"Second the motion if you agree,\" the word 'second' is a —",
+    "options": [
+      "Adjective",
+      "Noun",
+      "Verb",
+      "Adverb"
+    ],
+    "ans": 2,
+    "exp": "Same Word as Verb ('second'): আনুষ্ঠানিক সভায় প্রস্তাব সমর্থন করা ('Second the motion' = প্রস্তাবটি সমর্থন করুন) অর্থে Imperative বাক্যের শুরুতে মূল ক্রিয়া হিসেবে বসায় 'second' এখানে Verb।"
+  },
+  {
+    "id": "en01_100",
+    "q": "In the sentence \"We have been waiting since morning,\" the word 'since' is a —",
+    "options": [
+      "Conjunction",
+      "Pronoun",
+      "Adverb",
+      "Preposition"
+    ],
+    "ans": 3,
+    "exp": "Preposition ('since'): এখানে 'since'-এর পর কোনো Verb-যুক্ত Clause নয় বরং কেবল একটি সময়-বিন্দুবাচক Noun ('morning') বসেছে। তাই 'since' এখানে Conjunction নয়, Preposition।"
+  },
+  {
+    "id": "en01_101",
+    "q": "In the sentence \"Since it was foggy, all flights were delayed,\" the word 'since' is a —",
+    "options": [
+      "Conjunction",
+      "Adverb",
+      "Preposition",
+      "Interjection"
+    ],
+    "ans": 0,
+    "exp": "Subordinating Conjunction ('since'): এখানে 'Since'-এর অর্থ 'যেহেতু' (because/as) এবং এর পর পূর্ণাঙ্গ Clause ('it was foggy') বসে দুটি Clause-কে যুক্ত করেছে। তাই এটি Conjunction।"
+  },
+  {
+    "id": "en01_102",
+    "q": "In the sentence \"He left Dhaka five years ago and has not returned since,\" the word 'since' is an —",
+    "options": [
+      "Conjunction",
+      "Adverb",
+      "Preposition",
+      "Adjective"
+    ],
+    "ans": 1,
+    "exp": "Adverb of Time ('since'): বাক্যের একদম শেষে কোনো Noun Object বা Clause ছাড়াই 'since' (= তারপর থেকে) Verb 'has not returned'-এর সময় নির্দেশ করছে। তাই এটি Adverb।"
+  },
+  {
+    "id": "en01_103",
+    "q": "In the sentence \"I felt sick, so I went home early,\" the word 'so' is a —",
+    "options": [
+      "Adverb",
+      "Pronoun",
+      "Conjunction",
+      "Preposition"
+    ],
+    "ans": 2,
+    "exp": "Coordinating Conjunction ('so'): এখানে 'so' (= তাই/অতএব) দুটি সম্পূর্ণ স্বাধীন Independent Clause ('I felt sick' এবং 'I went home early') যুক্ত করে ফলাফল নির্দেশ করছে। তাই এটি Conjunction।"
+  },
+  {
+    "id": "en01_104",
+    "q": "In the sentence \"Do you think it will rain? — I think so,\" the word 'so' functions as a —",
+    "options": [
+      "Preposition",
+      "Adjective",
+      "Conjunction",
+      "Pronoun substitute"
+    ],
+    "ans": 3,
+    "exp": "আধুনিক ব্যাকরণে 'think so / hope so / say so'-তে 'so' পুরো আগের Clause-টির ('that it will rain') স্থলাভিষিক্ত হয়; তাই এটি Pro-form / Pronoun substitute (প্রথাগতভাবে কখনো Adverb-ও বলা হয়)।"
+  },
+  {
+    "id": "en01_105",
+    "q": "In the sentence \"Her advice sounds reasonable,\" the word 'sounds' is a —",
+    "options": [
+      "Linking verb",
+      "Adjective",
+      "Adverb",
+      "Noun"
+    ],
+    "ans": 0,
+    "exp": "Linking Verb ('sounds'): এখানে 'sounds' কোনো শব্দ তৈরি করার কাজ বোঝাচ্ছে না, বরং Subject 'Her advice'-কে Adjective Complement 'reasonable'-এর সাথে যুক্ত করছে। তাই এটি Linking/Copular Verb।"
+  },
+  {
+    "id": "en01_106",
+    "q": "In the sentence \"The infant sleeps soundly in the cradle,\" the word 'soundly' is an —",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Noun",
+      "Verb"
+    ],
+    "ans": 1,
+    "exp": "Adverb of Manner ('soundly'): 'soundly' (= গভীরভাবে/নিশ্চিন্তে) এখানে ক্রিয়া 'sleeps'-এর ধরন নির্দেশ করছে ('কীভাবে ঘুমায়? — গভীরভাবে')। Verb-কে modify করায় এটি Adverb of Manner।"
+  },
+  {
+    "id": "en01_107",
+    "q": "In the sentence \"Still waters run deep,\" the word 'still' is an —",
+    "options": [
+      "Verb",
+      "Conjunction",
+      "Adjective",
+      "Adverb"
+    ],
+    "ans": 2,
+    "exp": "Same Word as Adjective ('still'): বিখ্যাত প্রবাদ 'Still waters run deep'-এ 'Still' (= স্থির/শান্ত) Noun 'waters'-এর ঠিক আগে বসে তার গুণ বর্ণনা করছে। তাই এটি Adjective।"
+  },
+  {
+    "id": "en01_108",
+    "q": "In the sentence \"She is still working on the report,\" the word 'still' is an —",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Conjunction",
+      "Adverb"
+    ],
+    "ans": 3,
+    "exp": "Adverb of Time ('still'): Auxiliary 'is' এবং মূল Verb 'working'-এর মাঝখানে বসে 'still' (= এখনো) কাজটির ধারাবাহিকতা নির্দেশ করে Verb-কে modify করছে। তাই এটি Adverb।"
+  },
+  {
+    "id": "en01_109",
+    "q": "In the sentence \"Mothers still their crying babies with lullabies,\" the word 'still' is a —",
+    "options": [
+      "Verb",
+      "Adjective",
+      "Noun",
+      "Adverb"
+    ],
+    "ans": 0,
+    "exp": "Same Word as Verb ('still'): Plural Subject 'Mothers'-এর পর মূল ক্রিয়া হিসেবে বসে 'still' এখানে 'শান্ত বা নীরব করা' (calm/quiet down) অর্থ দিচ্ছে এবং Object 'their crying babies' নিয়েছে। তাই এটি Verb।"
+  },
+  {
+    "id": "en01_110",
+    "q": "In the sentence \"Draw a straight line across the page,\" the word 'straight' is an —",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Preposition"
+    ],
+    "ans": 1,
+    "exp": "Same Word as Adjective ('straight'): Noun 'line'-এর ঠিক আগে বসে 'straight' (= সোজা) রেখাটির আকৃতি বর্ণনা করছে। Noun-কে বিশেষায়িত করায় এটি Attributive Adjective।"
+  },
+  {
+    "id": "en01_111",
+    "q": "In the sentence \"Please go straight down this corridor,\" the word 'straight' is an —",
+    "options": [
+      "Preposition",
+      "Verb",
+      "Adverb",
+      "Adjective"
+    ],
+    "ans": 2,
+    "exp": "Same Word as Adverb ('straight'): এখানে 'straight' কোনো Noun-কে নয়, বরং Verb 'go'-কে modify করে গতির দিক ('সরাসরি / সোজা যাও') বোঝাচ্ছে। তাই এটি Adverb।"
+  },
+  {
+    "id": "en01_112",
+    "q": "In the sentence \"I didn't know the exam would be that difficult,\" the word 'that' is an —",
+    "options": [
+      "Pronoun",
+      "Conjunction",
+      "Determiner",
+      "Adverb"
+    ],
+    "ans": 3,
+    "exp": "Adverb of Degree ('that'): 'that' এখানে Adjective 'difficult'-এর আগে বসে 'এতটা' (so / to such a degree) অর্থ প্রকাশ করছে। Adjective-এর মাত্রা বোঝানোয় এটি Adverb (Demonstrative Pronoun নয়)।"
+  },
+  {
+    "id": "en01_113",
+    "q": "In the sentence \"The chef said that the soup was ready,\" the word 'that' is a —",
+    "options": [
+      "Conjunction",
+      "Demonstrative pronoun",
+      "Relative pronoun",
+      "Determiner"
+    ],
+    "ans": 0,
+    "exp": "এখানে 'that' দুটি Clause যুক্ত করছে এবং পরের Clause-এ Subject বা Object-এর ভূমিকা নিচ্ছে না (বাদ দেওয়া যায়)। তাই এটি Subordinating Conjunction (Complementizer)।"
+  },
+  {
+    "id": "en01_114",
+    "q": "In the sentence \"The bridge that connects the islands is new,\" the word 'that' is a —",
+    "options": [
+      "Adverb",
+      "Relative pronoun",
+      "Conjunction",
+      "Demonstrative determiner"
+    ],
+    "ans": 1,
+    "exp": "Relative Pronoun ('that'): এখানে 'that' পূর্ববর্তী Antecedent Noun 'The bridge'-কে নির্দেশ করছে এবং পরের Clause-এ Verb 'connects'-এর Subject হিসেবে কাজ করছে। তাই এটি Relative Pronoun।"
+  },
+  {
+    "id": "en01_115",
+    "q": "In the sentence \"The sooner we depart, the better it will be,\" the word 'the' is an —",
+    "options": [
+      "Definite article",
+      "Conjunction",
+      "Adverb",
+      "Pronoun"
+    ],
+    "ans": 2,
+    "exp": "Rule: Comparative Degree-এর আগে জোড়া হয়ে বসলে ('The more..., the better...') 'the' কোনো Article থাকে না; এটি 'Adverb of Degree' (Instrumental/Correlative 'the') হয়ে যায়।"
+  },
+  {
+    "id": "en01_116",
+    "q": "In the sentence \"She waited till midnight for the call,\" the word 'till' is a —",
+    "options": [
+      "Adverb",
+      "Verb",
+      "Conjunction",
+      "Preposition"
+    ],
+    "ans": 3,
+    "exp": "Preposition ('till'): এখানে 'till'-এর পর কেবল একটি Noun ('midnight') বসে অপেক্ষার সময়সীমা নির্দেশ করছে, কোনো Clause নেই। তাই এটি Preposition (আনুষ্ঠানিক লেখায় 'until' বেশি পছন্দের)।"
+  },
+  {
+    "id": "en01_117",
+    "q": "In the sentence \"We climbed up the narrow staircase,\" the word 'up' is a —",
+    "options": [
+      "Preposition",
+      "Noun",
+      "Adjective",
+      "Adverb"
+    ],
+    "ans": 0,
+    "exp": "Preposition ('up'): এখানে 'up'-এর ঠিক পরেই Noun Phrase 'the narrow staircase' (Object) বসেছে এবং ওঠার দিক নির্দেশ করছে। Object গ্রহণ করায় এটি Preposition, Adverb নয়।"
+  },
+  {
+    "id": "en01_118",
+    "q": "In the sentence \"Prices have gone up sharply,\" the word 'up' is an —",
+    "options": [
+      "Conjunction",
+      "Adverb",
+      "Preposition",
+      "Adjective"
+    ],
+    "ans": 1,
+    "exp": "Adverb ('up'): এখানে 'up'-এর পর কোনো Noun Object নেই; বরং এটি Verb 'gone'-এর দিক ('ওপরে উঠে যাওয়া/বেড়ে যাওয়া') বোঝাচ্ছে। তাই প্রথাগত ব্যাকরণে Adverb (আধুনিক ব্যাকরণে Phrasal Particle)।"
+  },
+  {
+    "id": "en01_119",
+    "q": "In the sentence \"Remember to water the saplings daily,\" the word 'water' is a —",
+    "options": [
+      "Adjective",
+      "Noun",
+      "Verb",
+      "Adverb"
+    ],
+    "ans": 2,
+    "exp": "Same Word as Verb ('water'): Infinitive marker 'to'-এর পর Base Form-এ বসে 'water' এখানে 'গাছে পানি দেওয়া' (irrigate) ক্রিয়া প্রকাশ করছে এবং Object 'the saplings' নিয়েছে। তাই এটি Verb।"
+  },
+  {
+    "id": "en01_120",
+    "q": "In the sentence \"While I was cooking, the lights went out,\" the word 'while' is a —",
+    "options": [
+      "Preposition",
+      "Verb",
+      "Noun",
+      "Conjunction"
+    ],
+    "ans": 3,
+    "exp": "Subordinating Conjunction ('while'): এখানে 'While' (= যখন/যে সময়ে) দুটি পূর্ণ Clause ('I was cooking' এবং 'the lights went out') যুক্ত করেছে। তাই এটি Conjunction (কিন্তু 'for a while'-এ এটি Noun)।"
+  },
+  {
+    "id": "en01_121",
+    "q": "In the sentence \"They rested for a while under the banyan tree,\" the word 'while' is a —",
+    "options": [
+      "Noun",
+      "Adverb",
+      "Conjunction",
+      "Preposition"
+    ],
+    "ans": 0,
+    "exp": "Same Word as Noun ('while'): Article 'a'-এর পর এবং Preposition 'for'-এর Object হিসেবে বসে 'while' এখানে 'কিছু সময়' (a short period of time) অর্থ দিচ্ছে। তাই এটি Countable Noun।"
+  },
+  {
+    "id": "en01_122",
+    "q": "In the sentence \"Well, I am not sure about that plan,\" the word 'well' is an —",
+    "options": [
+      "Adverb",
+      "Interjection",
+      "Noun",
+      "Adjective"
+    ],
+    "ans": 1,
+    "exp": "Interjection / Discourse Marker ('Well'): বাক্যের শুরুতে কমা দিয়ে আলাদা বসে 'Well,' বক্তার দ্বিধা, চিন্তা বা কথার সূচনা প্রকাশ করছে। প্রথাগত ব্যাকরণে এটি Interjection (আধুনিক ব্যাকরণে Discourse Marker)।"
+  },
+  {
+    "id": "en01_123",
+    "q": "In the sentence \"I feel well enough to attend class today,\" the word 'well' is an —",
+    "options": [
+      "Adverb",
+      "Interjection",
+      "Adjective",
+      "Noun"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Well' যখন স্বাস্থ্য ভালো ('সুস্থ / in good health') অর্থ দিয়ে Linking verb ('feel/be')-এর পরে বসে, তখন সেটি Adjective। (কিন্তু 'write well'-এ Adverb।)"
+  },
+  {
+    "id": "en01_124",
+    "q": "In the sentence \"Which route takes less time?\" the word 'which' is an —",
+    "options": [
+      "Adverb",
+      "Interrogative pronoun",
+      "Relative pronoun",
+      "Interrogative determiner"
+    ],
+    "ans": 3,
+    "exp": "Interrogative Determiner ('which'): Noun 'route'-এর ঠিক আগে বসে প্রশ্ন করায় আধুনিক ব্যাকরণে এটি 'Interrogative Determiner' (এবং প্রথাগত ব্যাকরণে 'Interrogative Adjective'; Noun ছাড়া একা বসলে Pronoun হতো)।"
+  },
+  {
+    "id": "en01_125",
+    "q": "In the sentence \"He arrived late, yet he completed the paper early,\" the word 'yet' is a —",
+    "options": [
+      "Conjunction",
+      "Preposition",
+      "Interjection",
+      "Adverb"
+    ],
+    "ans": 0,
+    "exp": "Coordinating Conjunction ('yet'): এখানে 'yet'-এর অর্থ 'তবুও / তথাপি' এবং এটি কমার পর বসে দুটি স্বাধীন Clause ('He arrived late' ও 'he completed...') যুক্ত করেছে। (কিন্তু 'not yet'-এ এটি Adverb।)"
+  }
+]

@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en20_001",
+    "q": "Only a seasoned helmsman can navigate this swirling estuary. (Negative)",
+    "options": [
+      "None but a seasoned helmsman can navigate this swirling estuary.",
+      "No other a seasoned helmsman can navigate this swirling estuary.",
+      "Nothing but a seasoned helmsman can navigate this swirling estuary.",
+      "Not more than a seasoned helmsman can navigate this swirling estuary."
+    ],
+    "ans": 0,
+    "exp": "Rule ('Only / Alone' — Person): 'Only' বা 'Alone' যখন কোনো ব্যক্তি বা স্রষ্টাকে নির্দেশ করে ('a seasoned helmsman'), তখন Negative করতে বাক্যের শুরুতে 'None but' বসে। বস্তু হলে 'Nothing but' এবং সংখ্যা/বয়স হলে 'Not more than / Not less than' বসে।"
+  },
+  {
+    "id": "en20_002",
+    "q": "The shipwrecked sailors rescued only a brass compass. (Negative)",
+    "options": [
+      "The shipwrecked sailors rescued none but a brass compass.",
+      "The shipwrecked sailors rescued nothing but a brass compass.",
+      "The shipwrecked sailors did not rescue a brass compass.",
+      "The shipwrecked sailors rescued not more than a brass compass."
+    ],
+    "ans": 1,
+    "exp": "Rule ('Only' — Thing): 'only' যখন কোনো জড়বস্তুকে ('a brass compass') সীমাবদ্ধ করে, তখন Negative রূপে 'only'-এর পরিবর্তে 'nothing but' বসে। 'none but' কেবল ব্যক্তির ক্ষেত্রে বসে।"
+  },
+  {
+    "id": "en20_003",
+    "q": "The village clinic has only four oxygen cylinders. (Negative)",
+    "options": [
+      "The village clinic has none but four oxygen cylinders.",
+      "The village clinic does not have four oxygen cylinders.",
+      "The village clinic has not more than four oxygen cylinders.",
+      "The village clinic has no four oxygen cylinders."
+    ],
+    "ans": 2,
+    "exp": "Rule ('Only' — Number/Age): 'only' যখন কোনো সংখ্যা বা বয়সকে ('four oxygen cylinders') নির্দেশ করে, তখন Negative করতে 'not more than' (বা 'not less than') বসে ('has not more than four oxygen cylinders')।"
+  },
+  {
+    "id": "en20_004",
+    "q": "Every coastal district must maintain cyclone shelters. (Negative)",
+    "options": [
+      "Every coastal district must not maintain cyclone shelters.",
+      "No coastal district can maintain cyclone shelters.",
+      "Every coastal district cannot help maintain cyclone shelters.",
+      "Every coastal district cannot but maintain cyclone shelters."
+    ],
+    "ans": 3,
+    "exp": "Rule ('Must / Have to'): 'must / have to' যুক্ত Affirmative বাক্যকে Negative করতে হলে 'cannot but + V1' ('cannot but maintain') অথবা 'cannot help + V-ing' ('cannot help maintaining') বসে। তৃতীয় অপশনে 'cannot help'-এর পর V-ing না থাকায় তা ভুল।"
+  },
+  {
+    "id": "en20_005",
+    "q": "The archivist had to transcribe the fading manuscript by hand. (Negative)",
+    "options": [
+      "The archivist could not help transcribing the fading manuscript by hand.",
+      "The archivist could not but transcribing the fading manuscript by hand.",
+      "The archivist could not help to transcribe the fading manuscript by hand.",
+      "The archivist did not have to transcribe the fading manuscript by hand."
+    ],
+    "ans": 0,
+    "exp": "Rule (Past 'Had to'): অতীতের বাধ্যবাধকতা 'had to'-কে অর্থ অপরিবর্তিত রেখে Negative করলে 'could not help + V-ing' ('could not help transcribing') অথবা 'could not but + V1' ('could not but transcribe') বসে। 'did not have to' অর্থ উল্টে দেয়।"
+  },
+  {
+    "id": "en20_006",
+    "q": "Every mother cherishes her child's first smile. (Negative)",
+    "options": [
+      "No mother does not cherish her child's first smile.",
+      "There is no mother but cherishes her child's first smile.",
+      "There is no mother who cherishes her child's first smile.",
+      "Every mother does not cherish her child's first smile."
+    ],
+    "ans": 1,
+    "exp": "Rule ('Every + Noun'): 'Every + Noun + Verb'-কে Negative করার ধ্রুপদী নিয়ম হলো 'There is no + Noun + but + Verb' ('There is no mother but cherishes...') অথবা 'There is no mother who does not cherish...'।"
+  },
+  {
+    "id": "en20_007",
+    "q": "Both the syllabus and the reading list were revised. (Negative)",
+    "options": [
+      "Either the syllabus or the reading list was not revised.",
+      "Neither the syllabus nor the reading list was revised.",
+      "Not only the syllabus but also the reading list was revised.",
+      "Not only the syllabus and also the reading list were revised."
+    ],
+    "ans": 2,
+    "exp": "Rule ('Both ... and'): 'Both A and B'-কে অর্থ অটুট রেখে Negative-ধাঁচে রূপান্তর করলে 'Not only A but also B' হয় ('Neither ... nor' অর্থ পুরো উল্টে দেয়)। এবং 'Not only...but also'-তে নিকটবর্তী Singular Subject 'the reading list' অনুযায়ী 'was' বসে।"
+  },
+  {
+    "id": "en20_008",
+    "q": "As soon as the siren blared, the dockworkers cleared the pier. (Negative)",
+    "options": [
+      "Scarcely had the siren blared than the dockworkers cleared the pier.",
+      "No sooner had the siren blared when the dockworkers cleared the pier.",
+      "No sooner the siren had blared than the dockworkers cleared the pier.",
+      "No sooner had the siren blared than the dockworkers cleared the pier."
+    ],
+    "ans": 3,
+    "exp": "Rule ('As soon as' -> Negative): 'As soon as' যুক্ত Past Tense বাক্যকে Negative করলে 'No sooner had + Subject + V3 + than + Past Simple' (অথবা 'No sooner did + S + V1 + than') হয়। Inversion ও 'than' বাধ্যতামূলক।"
+  },
+  {
+    "id": "en20_009",
+    "q": "He always remembers his mentor's counsel. (Negative)",
+    "options": [
+      "He never forgets his mentor's counsel.",
+      "He does not always remember his mentor's counsel.",
+      "He never remembers his mentor's counsel.",
+      "He hardly remembers his mentor's counsel."
+    ],
+    "ans": 0,
+    "exp": "Rule ('Always'): 'always' যুক্ত Affirmative বাক্যকে Negative করতে হলে 'always' বদলে 'never' বসে এবং মূল Verb/Adjective-টির বিপরীত শব্দ (antonym: 'remembers' -> 'forgets') বসে।"
+  },
+  {
+    "id": "en20_010",
+    "q": "The mountain trail was too slippery for the pack mules to climb. (Negative)",
+    "options": [
+      "The mountain trail was very slippery that the pack mules could not climb it.",
+      "The mountain trail was so slippery that the pack mules could not climb it.",
+      "The mountain trail was so slippery that the pack mules cannot climb it.",
+      "The mountain trail was not slippery enough for the pack mules to climb."
+    ],
+    "ans": 1,
+    "exp": "Rule ('Too ... to' -> Negative): 'too + Adj + (for sb) + to + V1'-কে Negative Complex করলে 'so + Adj + that + Subject + cannot/could not + V1' হয়। প্রথম অংশ Past ('was') হওয়ায় 'could not' এবং Object 'it' যুক্ত হবে।"
+  },
+  {
+    "id": "en20_011",
+    "q": "Silver is as ductile as copper. (Negative)",
+    "options": [
+      "Silver is not more ductile than copper.",
+      "Silver is less ductile than copper.",
+      "Silver is not less ductile than copper.",
+      "Copper is not so ductile as silver."
+    ],
+    "ans": 2,
+    "exp": "Rule ('As ... as' -> Negative): 'A is as + Adj + as B'-এর অর্থ অক্ষুণ্ণ রেখে Negative রূপ হলো 'A is not less + Adj + than B' ('Silver is not less ductile than copper')। অন্য অপশনগুলো সমতার অর্থ বদলে দেয়।"
+  },
+  {
+    "id": "en20_012",
+    "q": "She is sometimes careless with lab glassware. (Negative)",
+    "options": [
+      "She is not sometimes careless with lab glassware.",
+      "She is always careful with lab glassware.",
+      "She is never careful with lab glassware.",
+      "She is not always careful with lab glassware."
+    ],
+    "ans": 3,
+    "exp": "Rule ('Sometimes' -> Negative): 'sometimes + Adj' (= মাঝে মাঝে অসতর্ক)-এর অর্থ ঠিক রেখে Negative রূপ হলো 'not always + opposite Adj' ('not always careful' = সবসময় সতর্ক নয়)। 'never careful' অর্থকে চরম করে দেয়।"
+  },
+  {
+    "id": "en20_013",
+    "q": "He has many rare stamps from colonial Bengal. (Negative)",
+    "options": [
+      "He does not have a few rare stamps from colonial Bengal.",
+      "He does not have many rare stamps from colonial Bengal.",
+      "He has no rare stamps from colonial Bengal.",
+      "He has not a little rare stamps from colonial Bengal."
+    ],
+    "ans": 0,
+    "exp": "Rule ('Many / Much' -> Negative): Countable 'many'-কে Negative-এ অর্থ ঠিক রাখতে হলে 'not a few' ('does not have a few' = অল্প নয়, অর্থাৎ অনেক) এবং Uncountable 'much'-কে 'not a little' করতে হয়!"
+  },
+  {
+    "id": "en20_014",
+    "q": "There is a little drinking water left in the cistern. (Negative)",
+    "options": [
+      "There is not many drinking water left in the cistern.",
+      "There is not much drinking water left in the cistern.",
+      "There is no drinking water left in the cistern.",
+      "There is not a little drinking water left in the cistern."
+    ],
+    "ans": 1,
+    "exp": "Rule ('A little / A few' -> Negative): Uncountable 'a little' (= সামান্য) -> 'not much' ('not much drinking water'); Countable 'a few' (= কয়েকটি) -> 'not many'।"
+  },
+  {
+    "id": "en20_015",
+    "q": "Where there is smoke, there is fire. (Negative)",
+    "options": [
+      "Neither smoke nor fire exists together.",
+      "There is smoke without no fire.",
+      "There can be no smoke without fire.",
+      "Where there is no smoke, there is fire."
+    ],
+    "ans": 2,
+    "exp": "Rule (Proverb Affirmative -> Negative): 'Where there is smoke, there is fire' (= কারণ ছাড়া কার্য হয় না)-এর প্রমিত Negative রূপ হলো 'There can be no smoke without fire' (অথবা 'There is no smoke without fire')।"
+  },
+  {
+    "id": "en20_016",
+    "q": "All citizens are mortal. (Negative)",
+    "options": [
+      "No citizen is mortal.",
+      "Not a single citizen is mortal.",
+      "All citizens are not immortal.",
+      "No citizen is immortal."
+    ],
+    "ans": 3,
+    "exp": "Rule ('All / Every + Universal Truth'): 'All citizens are mortal'-এর সঠিক Negative রূপ হলো 'No citizen is immortal' (Subject 'All' -> 'No' এবং 'mortal' -> বিপরীত শব্দ 'immortal')। 'All ... not' মানে 'সবাই নয়' (আংশিক)।"
+  },
+  {
+    "id": "en20_017",
+    "q": "None but a licensed surgeon may perform this delicate operation. (Affirmative)",
+    "options": [
+      "Only a licensed surgeon may perform this delicate operation.",
+      "Every licensed surgeon may perform this delicate operation.",
+      "No licensed surgeon may perform this delicate operation.",
+      "Not only a licensed surgeon may perform this delicate operation."
+    ],
+    "ans": 0,
+    "exp": "Rule (Negative -> Affirmative): 'None but' তুলে দিয়ে বাক্যের শুরুতে 'Only' (বা 'Alone') বসালেই অর্থ অক্ষুণ্ণ রেখে প্রমিত Affirmative বাক্য তৈরি হয় ('Only a licensed surgeon may perform...')।"
+  },
+  {
+    "id": "en20_018",
+    "q": "I shall never forget your timely kindness. (Affirmative)",
+    "options": [
+      "I shall ever forget your timely kindness.",
+      "I shall always remember your timely kindness.",
+      "I shall sometimes remember your timely kindness.",
+      "I shall remember your unkindness forever."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'never' বদলে 'always' এবং Verb 'forget'-এর বিপরীত শব্দ 'remember' বসালে অর্থ হুবহু অটুট থাকে ('I shall always remember your timely kindness')।"
+  },
+  {
+    "id": "en20_019",
+    "q": "No sooner did the whistle blow than the runners sprinted. (Affirmative)",
+    "options": [
+      "When the whistle blows, the runners sprinted.",
+      "Hardly did the whistle blow than the runners sprinted.",
+      "As soon as the whistle blew, the runners sprinted.",
+      "As soon as the whistle had blown, the runners had sprinted."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'No sooner did + S + V1 + than + Past Simple'-কে Affirmative করলে 'As soon as + S + V2 (Past Simple), Past Simple' ('As soon as the whistle blew, the runners sprinted') হয়।"
+  },
+  {
+    "id": "en20_020",
+    "q": "Everyone admitted that the ferry captain acted bravely. (Negative)",
+    "options": [
+      "Nobody admitted that the ferry captain acted bravely.",
+      "Everyone did not admit that the ferry captain acted bravely.",
+      "Nobody denied that the ferry captain acted cowardly.",
+      "Nobody denied that the ferry captain acted bravely."
+    ],
+    "ans": 3,
+    "exp": "Rule: Subject 'Everyone' -> 'Nobody' এবং Verb 'admitted'-এর বিপরীত শব্দ 'denied' বসালে অর্থ সম্পূর্ণ অপরিবর্তিত থাকে ('Nobody denied that... acted bravely')। শেষ অপশনে 'cowardly' বসানোয় অর্থ উল্টে গেছে।"
+  },
+  {
+    "id": "en20_021",
+    "q": "Only twenty rupees were left in the petty-cash tin. (Negative)",
+    "options": [
+      "Not more than twenty rupees were left in the petty-cash tin.",
+      "No twenty rupees were left in the petty-cash tin.",
+      "Nothing but twenty rupees were not left in the petty-cash tin.",
+      "None but twenty rupees were left in the petty-cash tin."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'only' যখন নির্দিষ্ট সংখ্যা বা অর্থমূল্যের ('twenty rupees') আগে বসে, তখন Negative করতে 'Not more than' (বা 'Not less than') ব্যবহৃত হয় ('Not more than twenty rupees were left')।"
+  },
+  {
+    "id": "en20_022",
+    "q": "The coastal lighthouse is visible from ten miles away. (Negative)",
+    "options": [
+      "The coastal lighthouse is not visible from ten miles away.",
+      "The coastal lighthouse is not invisible from ten miles away.",
+      "The coastal lighthouse is barely visible from ten miles away.",
+      "No coastal lighthouse is visible from ten miles away."
+    ],
+    "ans": 1,
+    "exp": "Rule (Double Negation / Antonym Rule): সাধারণ Affirmative Adjective ('visible')-কে Negative করতে 'not + Antonym' ('not invisible') বসাতে হয়, যাতে অর্থের কোনো পরিবর্তন না ঘটে।"
+  },
+  {
+    "id": "en20_023",
+    "q": "Everybody respects an incorruptible magistrate. (Interrogative)",
+    "options": [
+      "Does everybody respect an incorruptible magistrate?",
+      "Whom does not respect an incorruptible magistrate?",
+      "Who does not respect an incorruptible magistrate?",
+      "Who respects an incorruptible magistrate?"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Everybody / Everyone / All' -> Interrogative): 'Everybody + Verb' যুক্ত Assertive বাক্যকে অর্থ ঠিক রেখে Rhetorical Interrogative করতে হলে 'Who + does not / did not + V1?' ('Who does not respect...?') বসে।"
+  },
+  {
+    "id": "en20_024",
+    "q": "Nobody can deny the ecological value of the Sundarbans. (Interrogative)",
+    "options": [
+      "Can nobody deny the ecological value of the Sundarbans?",
+      "Who cannot deny the ecological value of the Sundarbans?",
+      "Does anybody cannot deny the ecological value of the Sundarbans?",
+      "Who can deny the ecological value of the Sundarbans?"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Nobody / None / No one' -> Interrogative): নেতিবাচক Subject ('Nobody / None') থাকলে Interrogative করতে তা বদলে 'Who' বসে এবং Verb ইতিবাচক থাকে ('Who can deny...?' অথবা 'Can anybody deny...?')।"
+  },
+  {
+    "id": "en20_025",
+    "q": "Their glory can never fade. (Interrogative)",
+    "options": [
+      "Can their glory ever fade?",
+      "Cannot their glory ever fade?",
+      "Can their glory never fade?",
+      "When can their glory never fade?"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Never' -> Interrogative): Assertive বাক্যে 'never' থাকলে তা Negative অর্থ দেয়; তাই Interrogative করার সময় Auxiliary ('Can') শুরুতে এনে 'never'-কে 'ever' করতে হয় ('Can their glory ever fade?') — আবার 'not' বসানো ভুল।"
+  },
+  {
+    "id": "en20_026",
+    "q": "There is nothing finer than fresh mango in June. (Interrogative)",
+    "options": [
+      "Is there nothing finer than fresh mango in June?",
+      "Is there anything finer than fresh mango in June?",
+      "Isn't there anything finer than fresh mango in June?",
+      "What is nothing finer than fresh mango in June?"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Nothing' -> Interrogative): নেতিবাচক 'nothing' থাকলে Interrogative করতে Verb আগে এনে 'nothing'-কে 'anything' ('Is there anything finer...?') অথবা 'What' ('What is finer...?') করতে হয়।"
+  },
+  {
+    "id": "en20_027",
+    "q": "It does not matter much if we miss the early launch. (Interrogative)",
+    "options": [
+      "What if we do not miss the early launch?",
+      "Does it not matter much if we miss the early launch?",
+      "What though we miss the early launch?",
+      "Why does it matter if we miss the early launch?"
+    ],
+    "ans": 2,
+    "exp": "Classic Transformation Rule! 'It does not matter (much) if / though...' কাঠামোকে Rhetorical Interrogative করলে 'What though + Clause?' (অথবা 'Does it matter if...?') হয়!"
+  },
+  {
+    "id": "en20_028",
+    "q": "There is no use crying over spilt milk. (Interrogative)",
+    "options": [
+      "Is there no use crying over spilt milk?",
+      "Isn't there any use crying over spilt milk?",
+      "Why is there any use crying over spilt milk?",
+      "What is the use of crying over spilt milk?"
+    ],
+    "ans": 3,
+    "exp": "Rule ('There is no use...' -> Interrogative): 'There is no use + V-ing'-কে Rhetorical Interrogative করতে 'What is the use of + V-ing?' অথবা 'Is there any use + V-ing?' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en20_029",
+    "q": "Honesty brings lasting peace of mind. (Interrogative)",
+    "options": [
+      "Doesn't honesty bring lasting peace of mind?",
+      "Does honesty bring lasting peace of mind?",
+      "Isn't honesty brings lasting peace of mind?",
+      "Didn't honesty bring lasting peace of mind?"
+    ],
+    "ans": 0,
+    "exp": "Rule (Affirmative Assertive -> Interrogative): ইতিবাচক Assertive বাক্যে Auxiliary না থাকলে Tense ও Subject অনুযায়ী 'Don't / Doesn't / Didn't + Subject + V1?' বসে ('Doesn't honesty bring...?')।"
+  },
+  {
+    "id": "en20_030",
+    "q": "Who could ever forget the sacrifice of the language martyrs? (Assertive)",
+    "options": [
+      "Anybody could ever forget the sacrifice of the language martyrs.",
+      "Nobody could ever forget the sacrifice of the language martyrs.",
+      "Somebody could forget the sacrifice of the language martyrs.",
+      "Everybody could ever forget the sacrifice of the language martyrs."
+    ],
+    "ans": 1,
+    "exp": "Rule (Interrogative -> Assertive): 'Who + Affirmative Verb?' (= কেউ পারে না) → Assertive করতে 'Who' বদলে 'Nobody / No one / None' বসে ('Nobody could ever forget...')।"
+  },
+  {
+    "id": "en20_031",
+    "q": "Isn't prevention better than cure? (Assertive)",
+    "options": [
+      "Is prevention really better than cure.",
+      "Prevention is not better than cure.",
+      "Prevention is better than cure.",
+      "No prevention is better than cure."
+    ],
+    "ans": 2,
+    "exp": "Rule: Negative-Interrogative Rhetorical Question ('Isn't...?' = অবশ্যই হ্যাঁ)-কে Assertive করলে তা Affirmative বিবৃতি হয় ('Prevention is better than cure')।"
+  },
+  {
+    "id": "en20_032",
+    "q": "Can a leopard change its spots? (Assertive)",
+    "options": [
+      "Every leopard can change its spots.",
+      "A leopard always changes its spots.",
+      "A leopard can change its spots.",
+      "A leopard cannot change its spots."
+    ],
+    "ans": 3,
+    "exp": "Rule: Affirmative Rhetorical Question ('Can a leopard change its spots?' = কখনোই পারে না)-কে Assertive করলে Negative Statement ('A leopard cannot change its spots') হয়।"
+  },
+  {
+    "id": "en20_033",
+    "q": "The terracotta reliefs at Kantajew Temple are remarkably intricate. (Exclamatory)",
+    "options": [
+      "How intricate the terracotta reliefs at Kantajew Temple are!",
+      "How remarkably intricate are the terracotta reliefs at Kantajew Temple!",
+      "What intricate the terracotta reliefs at Kantajew Temple are!",
+      "What an intricate terracotta reliefs at Kantajew Temple are!"
+    ],
+    "ans": 0,
+    "exp": "Rule (Assertive -> Exclamatory): Article 'a/an' না থাকলে 'very / remarkably / extremely' বাদ দিয়ে 'How + Adjective + Subject + Verb!' বসে ('How intricate the terracotta reliefs ... are!')। Exclamatory-তে Inversion ('are the reliefs') হয় না।"
+  },
+  {
+    "id": "en20_034",
+    "q": "It was a very serene boat ride across Tanguar Haor. (Exclamatory)",
+    "options": [
+      "What serene boat ride across Tanguar Haor it was!",
+      "What a serene boat ride across Tanguar Haor it was!",
+      "How a serene boat ride across Tanguar Haor it was!",
+      "What a serene boat ride across Tanguar Haor was it!"
+    ],
+    "ans": 1,
+    "exp": "Rule: Singular Countable Noun-এর আগে 'a very / an extremely' থাকলে 'What + a/an + Adj + Noun Phrase + Subject + Verb!' বসে ('What a serene boat ride ... it was!')। কখনোই 'How a ...' বসে না।"
+  },
+  {
+    "id": "en20_035",
+    "q": "I wish I had the wings of a kingfisher. (Exclamatory)",
+    "options": [
+      "What wings of a kingfisher I had!",
+      "If I have the wings of a kingfisher!",
+      "Had I the wings of a kingfisher!",
+      "Oh that I have the wings of a kingfisher!"
+    ],
+    "ans": 2,
+    "exp": "Rule ('I wish + S + had / were' -> Exclamatory): 'I wish' বাদ দিয়ে 'Had + Subject + ...!' ('Had I the wings...!') অথবা 'If + S + had/were...!' অথবা 'Would that + S + had/were...!' হয়। (Tense অবশ্যই Past থাকবে, 'have' নয়।)"
+  },
+  {
+    "id": "en20_036",
+    "q": "I wish I were a skilled classical flutist. (Exclamatory)",
+    "options": [
+      "Were I am a skilled classical flutist!",
+      "How I were a skilled classical flutist!",
+      "If I am a skilled classical flutist!",
+      "If I were a skilled classical flutist!"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'I wish I were...' -> Exclamatory: 'If I were...!' অথবা 'Were I...!' অথবা 'Would that I were...!'। 'am' বসানো যাবে না, কারণ এটি অবাস্তব ইচ্ছা।"
+  },
+  {
+    "id": "en20_037",
+    "q": "It is a matter of great joy that our rowing team won the championship. (Exclamatory)",
+    "options": [
+      "Hurrah! Our rowing team has won the championship.",
+      "How joy that our rowing team won the championship!",
+      "Alas! Our rowing team won the championship.",
+      "Bravo! Our rowing team lost the championship."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'It is a matter of joy that...' -> Exclamatory করতে 'Hurrah!' (বা 'Bravo!') + মূল Clause বসে। ('It is a matter of sorrow' হলে 'Alas!' এবং 'shame' হলে 'Fie!' বসে।)"
+  },
+  {
+    "id": "en20_038",
+    "q": "It is very pathetic that the historic jute mill burned down. (Exclamatory)",
+    "options": [
+      "Hurrah! The historic jute mill burned down.",
+      "Alas! The historic jute mill burned down.",
+      "Fie! The historic jute mill burned down.",
+      "What pathetic the historic jute mill burned down!"
+    ],
+    "ans": 1,
+    "exp": "Rule: দুঃখ বা করুণ ঘটনা ('It is very sad/pathetic that...')-কে Exclamatory করলে 'Alas!' + মূল Clause বসে ('Alas! The historic jute mill burned down.')।"
+  },
+  {
+    "id": "en20_039",
+    "q": "What a terrible drought the northern farmers endured! (Assertive)",
+    "options": [
+      "The northern farmers endured a great terrible drought.",
+      "The northern farmers endured very terrible drought.",
+      "The northern farmers endured a very terrible drought.",
+      "The northern farmers did endure what terrible drought."
+    ],
+    "ans": 2,
+    "exp": "Rule (Exclamatory -> Assertive): 'What a/an + Adj + Noun + S + V!' -> 'S + V + a/an + very + Adj + Noun' ('endured a very terrible drought')। (লক্ষ্য করুন: শুধু Noun থাকলে 'great' বসে, যেমন 'What a pity!' -> 'It is a great pity'!)"
+  },
+  {
+    "id": "en20_040",
+    "q": "What a fool he was to ignore the storm bulletin! (Assertive)",
+    "options": [
+      "He was much fool to ignore the storm bulletin.",
+      "He was a very fool to ignore the storm bulletin.",
+      "He was so fool to ignore the storm bulletin.",
+      "He was a great fool to ignore the storm bulletin."
+    ],
+    "ans": 3,
+    "exp": "Classic Exam Trap! 'fool' হলো Noun, Adjective নয়! তাই 'What a fool!' কে Assertive করলে 'a very fool' নয়, বরং 'a great fool' বসে ('He was a great fool...')!"
+  },
+  {
+    "id": "en20_041",
+    "q": "How melodiously the baul singer rendered the folk ballad! (Assertive)",
+    "options": [
+      "The baul singer rendered the folk ballad very melodiously.",
+      "The baul singer rendered very melodiously the folk ballad.",
+      "The baul singer rendered a very melodious folk balladly.",
+      "The baul singer was very melodiously rendered the folk ballad."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'How + Adverb ('melodiously') + S + V + O!' -> 'S + V + O + very + Adverb' ('rendered the folk ballad very melodiously')। Verb ও Object-এর মাঝে Adverb বসানো যাবে না!"
+  },
+  {
+    "id": "en20_042",
+    "q": "Had I the wisdom of my grandfather! (Assertive)",
+    "options": [
+      "I had the wisdom of my grandfather.",
+      "I wish I had the wisdom of my grandfather.",
+      "I wish I have the wisdom of my grandfather.",
+      "I had wished the wisdom of my grandfather."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Had I ...!' (Exclamatory wish) -> Assertive করতে 'I wish I had ...' বসাতে হয়। শুধু 'I had...' লিখলে অবাস্তব ইচ্ছার বদলে বাস্তব মালিকানা বোঝাবে, যা অর্থ নষ্ট করে।"
+  },
+  {
+    "id": "en20_043",
+    "q": "Fie! You deceived an elderly neighbor. (Assertive)",
+    "options": [
+      "You are glad that you deceived an elderly neighbor.",
+      "It is surprising that you did not deceive an elderly neighbor.",
+      "It is shameful that you deceived an elderly neighbor.",
+      "It is a matter of joy that you deceived an elderly neighbor."
+    ],
+    "ans": 2,
+    "exp": "Rule: লজ্জা বা ধিক্কারসূচক Interjection 'Fie!' যুক্ত Exclamatory বাক্যকে অর্থ অক্ষুণ্ণ রেখে Assertive করতে 'It is shameful that...' বা 'It is a matter of shame that...' বসে।"
+  },
+  {
+    "id": "en20_044",
+    "q": "Nothing can surpass a mother's selfless love. (Interrogative)",
+    "options": [
+      "What cannot surpass a mother's selfless love?",
+      "Who can surpass a mother's selfless love?",
+      "Can nothing surpass a mother's selfless love?",
+      "What can surpass a mother's selfless love?"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Nothing' as Subject -> Interrogative): 'Nothing' বাক্যের Subject হলে তা বদলে 'What' বসে এবং Verb Affirmative থাকে ('What can surpass...?')। ('Who' কেবল ব্যক্তির জন্য বসে।)"
+  },
+  {
+    "id": "en20_045",
+    "q": "In spite of the torrential monsoon rain, the volunteers delivered the rations. (Complex)",
+    "options": [
+      "Although the monsoon rain was torrential, the volunteers delivered the rations.",
+      "Despite the monsoon rain being torrential, the volunteers delivered the rations.",
+      "The monsoon rain was torrential, yet the volunteers delivered the rations.",
+      "Although the monsoon rain was torrential, but the volunteers delivered the rations."
+    ],
+    "ans": 0,
+    "exp": "Rule (Simple -> Complex): Simple-এর 'In spite of / Despite + Noun Phrase' বদলে Complex-এ 'Although / Though + Subject + Verb' ('Although the monsoon rain was torrential, ...') বসে। দ্বিতীয় অপশনে 'Although...but' ভুল এবং তৃতীয়টি Compound।"
+  },
+  {
+    "id": "en20_046",
+    "q": "Although the bridge tolls increased, highway freight traffic continued to grow. (Compound)",
+    "options": [
+      "In spite of the increased bridge tolls, highway freight traffic continued to grow.",
+      "The bridge tolls increased, yet highway freight traffic continued to grow.",
+      "Because the bridge tolls increased, highway freight traffic continued to grow.",
+      "Though the bridge tolls increased, and highway freight traffic continued to grow."
+    ],
+    "ans": 1,
+    "exp": "Rule (Complex -> Compound): 'Although / Though' বাদ দিয়ে দুটি Independent Clause-কে Coordinating Conjunction ', but' বা ', yet' দিয়ে যুক্ত করলে Compound Sentence হয়। দ্বিতীয় অপশনটি Simple।"
+  },
+  {
+    "id": "en20_047",
+    "q": "Because the culvert was clogged with silt, the marketplace flooded within an hour. (Simple)",
+    "options": [
+      "The culvert was clogged with silt, so the marketplace flooded within an hour.",
+      "As the culvert was clogged, the marketplace flooded within an hour.",
+      "Because of the culvert being clogged with silt, the marketplace flooded within an hour.",
+      "Since the culvert clogged with silt, the marketplace flooded within an hour."
+    ],
+    "ans": 2,
+    "exp": "Rule (Complex -> Simple): কারণসূচক 'Because / Since / As + Clause'-কে Simple করতে 'Because of / Owing to / Due to + Noun Phrase / Possessive + V-ing' বসে। দ্বিতীয়টি Compound এবং তৃতীয়-চতুর্থটি Complex।"
+  },
+  {
+    "id": "en20_048",
+    "q": "Working tirelessly for ten months, the engineers restored the historic clock tower. (Complex)",
+    "options": [
+      "After working tirelessly for ten months, the engineers restored the clock tower.",
+      "The engineers worked tirelessly for ten months and restored the historic clock tower.",
+      "By working tirelessly for ten months, the engineers restored the clock tower.",
+      "Since they worked tirelessly for ten months, the engineers restored the historic clock tower."
+    ],
+    "ans": 3,
+    "exp": "Rule: Participial Phrase ('Working tirelessly...')-কে Subject + Finite Verb দিয়ে Subordinate Clause ('Since / As / After they worked...')-এ পরিণত করলে Complex Sentence হয়। বাকি তিনটি Compound বা Simple।"
+  },
+  {
+    "id": "en20_049",
+    "q": "By practicing vocal exercises daily, you will build remarkable clarity. (Compound)",
+    "options": [
+      "Practice vocal exercises daily, and you will build remarkable clarity.",
+      "You practice vocal exercises daily so that you will build remarkable clarity.",
+      "If you practice vocal exercises daily, you will build remarkable clarity.",
+      "Practice vocal exercises daily, or you will build remarkable clarity."
+    ],
+    "ans": 0,
+    "exp": "Rule ('By + V-ing' -> Compound): Simple-এ 'By + V-ing' ↔ Complex-এ 'If + Affirmative Clause' ↔ Compound-এ 'Imperative Clause + , and + Future Clause' ('Practice ... daily, and you will...')। (', or' বসে 'Without + V-ing'-এর জন্য!)"
+  },
+  {
+    "id": "en20_050",
+    "q": "Without conserving freshwater now, coastal towns will face severe scarcity. (Complex)",
+    "options": [
+      "Conserve freshwater now, or coastal towns will face severe scarcity.",
+      "Unless coastal towns conserve freshwater now, they will face severe scarcity.",
+      "Coastal towns must conserve freshwater now, otherwise they will face scarcity.",
+      "If coastal towns conserve freshwater now, they will face severe scarcity."
+    ],
+    "ans": 1,
+    "exp": "Rule ('Without + V-ing' -> Complex): Simple-এ 'Without + V-ing' ↔ Complex-এ 'Unless + Affirmative Clause' (বা 'If ... do not') ↔ Compound-এ 'Imperative/Modal + , or + Future'! দ্বিতীয় ও চতুর্থটি Compound এবং তৃতীয়টির অর্থ উল্টো।"
+  },
+  {
+    "id": "en20_051",
+    "q": "Unless you verify the wiring diagram, you may short-circuit the inverter. (Compound)",
+    "options": [
+      "Verify the wiring diagram, and you may short-circuit the inverter.",
+      "Without verifying the wiring diagram, you may short-circuit the inverter.",
+      "Verify the wiring diagram, or you may short-circuit the inverter.",
+      "If you do not verify the wiring diagram, you may short-circuit the inverter."
+    ],
+    "ans": 2,
+    "exp": "Rule ('Unless' -> Compound): নেতিবাচক শর্ত 'Unless'-কে Compound করতে 'Imperative + , or + Result Clause' ('Verify ..., or you may...') বসে। তৃতীয়টি Simple এবং চতুর্থটি Complex।"
+  },
+  {
+    "id": "en20_052",
+    "q": "He traveled to Kyoto so that he could study seismic-resistant timber joinery. (Simple)",
+    "options": [
+      "He traveled to Kyoto in order that he might study timber joinery.",
+      "He traveled to Kyoto because he wanted to study timber joinery.",
+      "He traveled to Kyoto, and he studied seismic-resistant timber joinery.",
+      "He traveled to Kyoto to study seismic-resistant timber joinery."
+    ],
+    "ans": 3,
+    "exp": "Rule ('So that' -> Simple): উদ্দেশ্যসূচক 'so that / in order that + S + could/may + V1'-কে Simple করতে 'to / in order to + V1' ('to study...') বসে। দ্বিতীয়টি Compound এবং বাকি দুটি Complex।"
+  },
+  {
+    "id": "en20_053",
+    "q": "We set out at dawn to avoid the scorching midday heat. (Complex)",
+    "options": [
+      "We set out at dawn so that we might avoid the scorching midday heat.",
+      "We set out at dawn for avoiding the scorching midday heat.",
+      "We set out at dawn and avoided the scorching midday heat.",
+      "Setting out at dawn, we avoided the scorching midday heat."
+    ],
+    "ans": 0,
+    "exp": "Rule ('To + V1' -> Complex): Simple-এর Purpose Infinitive ('to avoid')-কে Complex করতে 'so that / in order that + Subject + can/could/may/might + V1' বসে। Main Verb Past ('set out') হওয়ায় 'might avoid' সঠিক।"
+  },
+  {
+    "id": "en20_054",
+    "q": "The river was so turbulent that no country boat dared to cross it. (Simple)",
+    "options": [
+      "The river was very turbulent, and no country boat dared to cross it.",
+      "The river was too turbulent for any country boat to cross.",
+      "Because of the turbulent river, no country boat that crossed it.",
+      "The river was too turbulent so no country boat crossed it."
+    ],
+    "ans": 1,
+    "exp": "Rule ('So ... that ... not' -> Simple): 'so + Adj + that + (ভিন্ন Subject) + cannot/could not + V1'-কে Simple করতে 'too + Adj + for + Object + to + V1' ('too turbulent for any country boat to cross') হয়। (দ্বিতীয়টি Compound।)"
+  },
+  {
+    "id": "en20_055",
+    "q": "The antique ledger was too fragile to be handled without cotton gloves. (Compound)",
+    "options": [
+      "The antique ledger was so fragile that it could not be handled without cotton gloves.",
+      "Because the antique ledger was fragile, it was handled with cotton gloves.",
+      "The antique ledger was very fragile, and it could not be handled without cotton gloves.",
+      "Being too fragile, the antique ledger was not handled without gloves."
+    ],
+    "ans": 2,
+    "exp": "Rule ('Too ... to' -> Compound): Simple 'too ... to' ↔ Complex 'so ... that' ↔ Compound 'very + Adj + , and + S + cannot/could not + V1' ('was very fragile, and it could not be handled...')।"
+  },
+  {
+    "id": "en20_056",
+    "q": "A drowning person catches at a straw. (Complex)",
+    "options": [
+      "While drowning, a person catches at a straw.",
+      "A person drowns and catches at a straw.",
+      "Because of drowning, a person catches at a straw.",
+      "A person who is drowning catches at a straw."
+    ],
+    "ans": 3,
+    "exp": "Rule (Present Participle Adjective -> Complex): Simple বাক্যে Noun-এর আগে বসা Participle Adjective ('A drowning person')-কে Relative Clause ('A person who is drowning') করলে নিখুঁত Complex Sentence হয়।"
+  },
+  {
+    "id": "en20_057",
+    "q": "The bridge which was built during the colonial era was replaced last year. (Simple)",
+    "options": [
+      "The bridge built during the colonial era was replaced last year.",
+      "Because the bridge was built during the colonial era, it was replaced.",
+      "The bridge was built during the colonial era, and it was replaced last year.",
+      "Building during the colonial era, the bridge was replaced last year."
+    ],
+    "ans": 0,
+    "exp": "Rule (Passive Relative Clause -> Simple): 'which was + V3' সংক্ষিপ্ত করে সরাসরি Past Participle Phrase ('The bridge built during the colonial era...') বসালে Simple Sentence হয়। 'Building' Active হওয়ায় ভুল।"
+  },
+  {
+    "id": "en20_058",
+    "q": "I saw a lone fisherman mending his net by lantern light. (Complex)",
+    "options": [
+      "I saw a lone fisherman, and he mended his net by lantern light.",
+      "I saw a lone fisherman who was mending his net by lantern light.",
+      "Seeing a lone fisherman, he was mending his net by lantern light.",
+      "I saw a lone fisherman to mend his net by lantern light."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Verb + Object + V-ing' ('saw a fisherman mending')-কে Complex করতে Object-এর পর Relative Clause ('who was mending') বা 'while'-Clause বসাতে হয়। দ্বিতীয়টি Compound।"
+  },
+  {
+    "id": "en20_059",
+    "q": "When the monsoon ended, the farmers repaired the earthen dikes. (Simple)",
+    "options": [
+      "As soon as the monsoon ended, the farmers repaired the dikes.",
+      "After the monsoon had ended, the farmers repaired the dikes.",
+      "At the end of the monsoon, the farmers repaired the earthen dikes.",
+      "The monsoon ended, and the farmers repaired the earthen dikes."
+    ],
+    "ans": 2,
+    "exp": "Rule (Time Clause -> Simple): ভিন্ন Subject-যুক্ত 'When + Clause'-কে Simple করতে 'At the time of / At the end of + Noun Phrase' বা Nominative Absolute ('The monsoon having ended, ...') বসে। দ্বিতীয়টি Compound, তৃতীয়-চতুর্থটি Complex।"
+  },
+  {
+    "id": "en20_060",
+    "q": "Having completed the hydrographic survey, the vessel returned to Mongla port. (Compound)",
+    "options": [
+      "The vessel returned to Mongla port after completing the survey.",
+      "After the vessel completed the hydrographic survey, it returned to Mongla port.",
+      "When the vessel completed the survey, it returned to Mongla port.",
+      "The vessel completed the hydrographic survey, and it returned to Mongla port."
+    ],
+    "ans": 3,
+    "exp": "Rule (Perfect Participle -> Compound): 'Having + V3' দিয়ে দুটি ক্রমান্বয়ে ঘটা কাজ বোঝালে Compound করতে দুটি Independent Clause-কে ', and' দিয়ে যুক্ত করতে হয় ('The vessel completed ..., and it returned...')। বাকি তিনটি Complex বা Simple।"
+  },
+  {
+    "id": "en20_061",
+    "q": "He confessed his guilt before the magistrate. (Complex)",
+    "options": [
+      "He confessed that he was guilty before the magistrate.",
+      "He confessed his guilt, and the magistrate listened.",
+      "Confessing his guilt, he stood before the magistrate.",
+      "He confessed because of his guilt before the magistrate."
+    ],
+    "ans": 0,
+    "exp": "Rule (Noun Phrase -> Noun Clause): Simple বাক্যের Object 'his guilt'-কে 'that + Subject + Verb' ('that he was guilty') Noun Clause-এ রূপান্তর করলে Complex Sentence হয়!"
+  },
+  {
+    "id": "en20_062",
+    "q": "Tell me where the archaeological archive is located. (Simple)",
+    "options": [
+      "Tell me where to locate the archive that is archaeological.",
+      "Tell me the location of the archaeological archive.",
+      "Tell me where the archaeological archive is.",
+      "Tell me, and I will find the archaeological archive."
+    ],
+    "ans": 1,
+    "exp": "Rule (Noun Clause -> Simple): Wh-Noun Clause ('where the archaeological archive is located')-কে একক Noun Phrase ('the location of the archaeological archive') করলে Simple Sentence হয়।"
+  },
+  {
+    "id": "en20_063",
+    "q": "Health is wealth. (Complex)",
+    "options": [
+      "Being healthy means being wealthy.",
+      "Health, a priceless asset, is wealth.",
+      "It is health which is wealth.",
+      "Health is wealth, and everyone knows it."
+    ],
+    "ans": 2,
+    "exp": "Rule (Short Simple -> Complex via Cleft): 'Health is wealth' বা 'Knowledge is power'-এর মতো সংক্ষিপ্ত Simple বাক্যকে Complex করার প্রমিত উপায় হলো It-cleft ('It is health which/that is wealth')। বাকিগুলো Compound বা Simple।"
+  },
+  {
+    "id": "en20_064",
+    "q": "She is sure that she will win the doctoral fellowship. (Simple)",
+    "options": [
+      "She is sure, and she will win the doctoral fellowship.",
+      "She is sure if she will win the doctoral fellowship.",
+      "She is sure to have won the doctoral fellowship yesterday.",
+      "She is sure of winning the doctoral fellowship."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'sure that + S + will + V1'-কে Simple করতে 'sure of + V-ing' ('sure of winning') বা 'sure to + V1' ('sure to win') বসে। তৃতীয় অপশনে 'yesterday' অর্থ ও কাল বদলে দিয়েছে।"
+  },
+  {
+    "id": "en20_065",
+    "q": "If you do not back up your research files, you risk losing months of data. (Compound)",
+    "options": [
+      "Back up your research files, or you risk losing months of data.",
+      "Back up your research files, and you risk losing months of data.",
+      "Without backing up your research files, you risk losing months of data.",
+      "Unless you back up your research files, you risk losing months of data."
+    ],
+    "ans": 0,
+    "exp": "Rule ('If ... not' -> Compound): নেতিবাচক শর্তকে Compound করতে 'Imperative + , or + Warning Clause' ('Back up ..., or you risk...') বসে। চতুর্থ অপশনে 'and' বসানোয় অর্থ সম্পূর্ণ উল্টে গেছে!"
+  },
+  {
+    "id": "en20_066",
+    "q": "The cyclist who was injured in the spill was taken to the clinic. (Simple)",
+    "options": [
+      "Injuring in the spill, the cyclist was taken to the clinic.",
+      "The injured cyclist was taken to the clinic.",
+      "The cyclist was injured in the spill, and he was taken to the clinic.",
+      "Because the cyclist was injured, he was taken to the clinic."
+    ],
+    "ans": 1,
+    "exp": "Rule: Passive Relative Clause ('who was injured')-কে একক Past Participle Adjective ('The injured cyclist') করলে Simple Sentence হয়। 'Injuring' Active হওয়ায় অশুদ্ধ।"
+  },
+  {
+    "id": "en20_067",
+    "q": "We heard of her sudden resignation this morning. (Complex)",
+    "options": [
+      "We heard about her sudden resignation this morning.",
+      "Hearing of her sudden resignation, we met this morning.",
+      "We heard this morning that she had resigned suddenly.",
+      "We heard of her sudden resignation, and we were stunned."
+    ],
+    "ans": 2,
+    "exp": "Rule (Noun Phrase -> Noun Clause): Simple বাক্যের Prepositional Object 'of her sudden resignation'-কে Subordinate Noun Clause ('that she had resigned suddenly') করলে Complex Sentence তৈরি হয়।"
+  },
+  {
+    "id": "en20_068",
+    "q": "Not only did the solar grid reduce diesel bills, but it also cut carbon emissions. (Simple)",
+    "options": [
+      "Although the solar grid reduced diesel bills, it cut carbon emissions.",
+      "The solar grid reduced diesel bills because it cut carbon emissions.",
+      "Since the solar grid reduced diesel bills, it cut carbon emissions.",
+      "Besides reducing diesel bills, the solar grid cut carbon emissions."
+    ],
+    "ans": 3,
+    "exp": "Rule ('Not only ... but also' -> Simple): Compound-এর 'Not only ... but also'-কে Simple করতে 'Besides + V-ing' ('Besides reducing diesel bills, ...') বা 'In addition to + V-ing' বসে। বাকিগুলো Complex এবং অর্থও বদলে গেছে।"
+  },
+  {
+    "id": "en20_069",
+    "q": "Besides being a gifted botanist, Dr. Mitra writes lucid travel essays. (Compound)",
+    "options": [
+      "Dr. Mitra is not only a gifted botanist, but he also writes lucid travel essays.",
+      "Dr. Mitra, who is a gifted botanist, writes lucid travel essays.",
+      "Because Dr. Mitra is a gifted botanist, he writes lucid travel essays.",
+      "Although Dr. Mitra is a gifted botanist, he writes lucid travel essays."
+    ],
+    "ans": 0,
+    "exp": "Rule ('Besides + V-ing' -> Compound): 'Besides being X, S + V' -> Compound করতে দুটি Independent Clause-কে 'not only ... but also' বা 'and' দিয়ে যুক্ত করতে হয়।"
+  },
+  {
+    "id": "en20_070",
+    "q": "At the age of seven, she began learning the esraj. (Complex)",
+    "options": [
+      "She was seven years old, and she began learning the esraj.",
+      "When she was seven years old, she began learning the esraj.",
+      "Being seven years old, she began learning the esraj.",
+      "During her seventh year, she began learning the esraj."
+    ],
+    "ans": 1,
+    "exp": "Rule ('At the age of + number' -> Complex): Simple-এর বয়সবাচক Phrase-কে Complex করতে 'When + Subject + was + age' ('When she was seven years old, ...') বসে। দ্বিতীয়টি Compound, বাকি দুটি Simple।"
+  },
+  {
+    "id": "en20_071",
+    "q": "Though he is poor, he is fiercely honest. (Simple)",
+    "options": [
+      "He is poor, yet he is fiercely honest.",
+      "Even if he is poor, he is fiercely honest.",
+      "Despite his poverty, he is fiercely honest.",
+      "Being poor, he is not honest."
+    ],
+    "ans": 2,
+    "exp": "Rule ('Though + S + be + Adj' -> Simple): Adjective 'poor'-কে Abstract Noun 'poverty' করে 'Despite / In spite of + Possessive + Noun' ('Despite his poverty, ...') বসালে Simple হয়। দ্বিতীয়টি Compound।"
+  },
+  {
+    "id": "en20_072",
+    "q": "I know his birthplace. (Complex)",
+    "options": [
+      "I know the place of his birth.",
+      "I know him, and I know his birthplace.",
+      "Knowing his birthplace, I visited it.",
+      "I know where he was born."
+    ],
+    "ans": 3,
+    "exp": "Rule: Noun Phrase 'his birthplace'-কে Noun Clause 'where he was born' করলে একটি Principal + একটি Subordinate Clause তৈরি হয়ে Complex Sentence হয়। (চতুর্থটিও Simple।)"
+  },
+  {
+    "id": "en20_073",
+    "q": "He worked very hard, yet he could not clear the final barrier. (Simple)",
+    "options": [
+      "In spite of working very hard, he could not clear the final barrier.",
+      "Although he worked very hard, he could not clear the final barrier.",
+      "Because of working very hard, he could not clear the barrier.",
+      "Working very hard, he cleared the final barrier."
+    ],
+    "ans": 0,
+    "exp": "Rule (Compound 'yet/but' -> Simple): 'yet/but' যুক্ত Compound বাক্যকে Simple করতে 'In spite of / Despite + V-ing' ('In spite of working very hard, ...') বসে। দ্বিতীয়টি Complex।"
+  },
+  {
+    "id": "en20_074",
+    "q": "Since the fog lifted early, the river launches resumed service on schedule. (Compound)",
+    "options": [
+      "When the fog lifted early, the launches resumed service on schedule.",
+      "The fog lifted early, so the river launches resumed service on schedule.",
+      "The fog having lifted early, the river launches resumed service.",
+      "Because of the early lifting of fog, the launches resumed service."
+    ],
+    "ans": 1,
+    "exp": "Rule (Complex 'Since/Because' -> Compound): 'Since' বাদ দিয়ে দুটি Independent Clause-কে ফলাফলসূচক Coordinating Conjunction ', so' (বা ', and therefore') দিয়ে যুক্ত করলে Compound হয়।"
+  },
+  {
+    "id": "en20_075",
+    "q": "Uneasy lies the head wearing a crown. (Complex)",
+    "options": [
+      "Wearing a crown, the head lies uneasy.",
+      "The head wears a crown, and it lies uneasy.",
+      "Uneasy lies the head that wears a crown.",
+      "Because of wearing a crown, the head lies uneasy."
+    ],
+    "ans": 2,
+    "exp": "Rule (Participle Phrase -> Relative Clause): Simple বাক্যের Present Participial Phrase 'wearing a crown'-কে Defining Adjective Clause ('that wears a crown') করলে বাক্যটি Complex হয়।"
+  },
+  {
+    "id": "en20_076",
+    "q": "He is a scholar who enjoys global admiration. (Simple)",
+    "options": [
+      "He is a scholar enjoying admiration which is global.",
+      "He is a scholar, and he enjoys global admiration.",
+      "As he is a scholar, he enjoys global admiration.",
+      "He is a globally admired scholar."
+    ],
+    "ans": 3,
+    "exp": "Rule: Defining Relative Clause ('who enjoys global admiration')-কে সংক্ষিপ্ত Modifier ('globally admired') করে Noun 'scholar'-এর আগে বসালে পরিচ্ছন্ন Simple Sentence হয়।"
+  },
+  {
+    "id": "en20_077",
+    "q": "Although the committee debated for six hours, they reached no consensus. (Compound)",
+    "options": [
+      "The committee debated for six hours, but they reached no consensus.",
+      "In spite of debating for six hours, the committee reached no consensus.",
+      "Debating for six hours, the committee reached no consensus.",
+      "Even though the committee debated for six hours, no consensus was reached."
+    ],
+    "ans": 0,
+    "exp": "Rule: Concessive Complex ('Although...') -> Compound করতে ', but' বা ', yet' দিয়ে দুটি Independent Clause যুক্ত করতে হয়। বাকিগুলো Simple বা Complex।"
+  },
+  {
+    "id": "en20_078",
+    "q": "It is certain that the coastal ferry will dock before noon. (Simple)",
+    "options": [
+      "The coastal ferry will dock before noon, and it is certain.",
+      "The coastal ferry will certainly dock before noon.",
+      "Certainly that the coastal ferry will dock before noon.",
+      "Because it is certain, the coastal ferry will dock before noon."
+    ],
+    "ans": 1,
+    "exp": "Rule ('It is certain that...' -> Simple): Dummy 'It is certain that'-কে একক Adverb 'certainly' (বা 'surely') করে মূল Clause-এর ভেতর বসালে Simple Sentence হয়!"
+  },
+  {
+    "id": "en20_079",
+    "q": "Follow the compass bearing, and you will reach the northern ridge. (Complex)",
+    "options": [
+      "By following the compass bearing, you will reach the northern ridge.",
+      "Follow the compass bearing so as to reach the northern ridge.",
+      "If you follow the compass bearing, you will reach the northern ridge.",
+      "Following the compass bearing, you will reach the northern ridge."
+    ],
+    "ans": 2,
+    "exp": "Rule (Compound 'Imperative + , and' -> Complex): শর্তসূচক Compound বাক্য 'Imperative + , and + Future'-কে Complex করলে 'If + you + Present Simple, you will...' হয়। বাকি তিনটি Simple।"
+  },
+  {
+    "id": "en20_080",
+    "q": "When he heard the distress flare, the coastguard captain launched the rescue boat. (Simple)",
+    "options": [
+      "Having heard the distress flare, so the captain launched the rescue boat.",
+      "The coastguard captain heard the distress flare and launched the rescue boat.",
+      "As soon as he heard the distress flare, the captain launched the boat.",
+      "On hearing the distress flare, the coastguard captain launched the rescue boat."
+    ],
+    "ans": 3,
+    "exp": "Rule (Same Subject 'When' -> Simple): উভয় Clause-এর Subject একই হলে 'When + S + V2'-কে 'On / Upon + V-ing' ('On hearing...') বা 'Hearing...' করে Simple Sentence করা হয়। (চতুর্থটিতে 'so' ভুল।)"
+  },
+  {
+    "id": "en20_081",
+    "q": "They saw a derelict barge drifting toward the bridge pier. (Complex)",
+    "options": [
+      "They saw a derelict barge which was drifting toward the bridge pier.",
+      "They saw a derelict barge, and it drifted toward the bridge pier.",
+      "Seeing a derelict barge drifting, they watched the bridge pier.",
+      "A derelict barge was seen drifting toward the bridge pier."
+    ],
+    "ans": 0,
+    "exp": "Rule: Object 'a derelict barge'-এর পরের Participial Phrase ('drifting...')-কে Relative Clause ('which was drifting...') করলে Complex Sentence হয়।"
+  },
+  {
+    "id": "en20_082",
+    "q": "So fierce was the tidal bore that it snapped two steel mooring cables. (Simple)",
+    "options": [
+      "The tidal bore was very fierce, and it snapped two steel mooring cables.",
+      "The tidal bore was fierce enough to snap two steel mooring cables.",
+      "Because the tidal bore was fierce, it snapped two steel cables.",
+      "The tidal bore was too fierce to snap two steel mooring cables."
+    ],
+    "ans": 1,
+    "exp": "Rule (Affirmative 'So ... that' -> Simple): ফলাফলটি ইতিবাচক/ঘটেছে ('it snapped') হলে 'too ... to' (যা নেতিবাচক অর্থ দেয়!) নয়, বরং 'Adjective + enough + to + V1' ('fierce enough to snap') বসে!"
+  },
+  {
+    "id": "en20_083",
+    "q": "Although she had a slight fever, she completed her viva without faltering. (Compound)",
+    "options": [
+      "Despite her slight fever, she completed her viva without faltering.",
+      "Even though she had a slight fever, she completed her viva.",
+      "She had a slight fever, yet she completed her viva without faltering.",
+      "Having a slight fever, she completed her viva without faltering."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Although'-যুক্ত Complex বাক্যকে Compound করতে 'Although' বাদ দিয়ে দুটি Independent Clause-কে ', yet' (বা ', but') দিয়ে যুক্ত করতে হয়।"
+  },
+  {
+    "id": "en20_084",
+    "q": "Only honest citizens deserve public office. (Complex)",
+    "options": [
+      "None but honest citizens deserve public office.",
+      "Being honest, citizens deserve public office.",
+      "Honest citizens deserve public office, and everyone agrees.",
+      "It is only honest citizens who deserve public office."
+    ],
+    "ans": 3,
+    "exp": "Rule: Simple বাক্যকে জোরালো Complex করার অন্যতম মানক পদ্ধতি হলো It-cleft ('It is only honest citizens who deserve...') — এতে দুটি Finite Verb ('is' ও 'deserve') তৈরি হয়। (তৃতীয়টি Negative Simple।)"
+  },
+  {
+    "id": "en20_085",
+    "q": "The Sundarbans is the largest mangrove forest in the world. (Positive)",
+    "options": [
+      "No other mangrove forest in the world is as large as the Sundarbans.",
+      "Very few mangrove forests in the world are as large as the Sundarbans.",
+      "The Sundarbans is not larger than any other mangrove forest in the world.",
+      "No other mangrove forests in the world are as large as the Sundarbans."
+    ],
+    "ans": 0,
+    "exp": "Rule (Superlative 'the + est' -> Positive): 'the + Superlative' (একক শ্রেষ্ঠত্ব) থাকলে Positive-এ 'No other + Singular Noun + Singular Verb + as/so + Positive + as + Subject' বসে। ('No other'-এর পর Plural Noun ভুল!)"
+  },
+  {
+    "id": "en20_086",
+    "q": "Lake Baikal is the deepest freshwater lake on Earth. (Comparative)",
+    "options": [
+      "Lake Baikal is deeper than most other freshwater lakes on Earth.",
+      "Lake Baikal is deeper than any other freshwater lake on Earth.",
+      "Lake Baikal is deeper than any freshwater lake on Earth.",
+      "Lake Baikal is more deeper than any other freshwater lake on Earth."
+    ],
+    "ans": 1,
+    "exp": "Rule (Superlative 'the + est' -> Comparative): একক শ্রেষ্ঠত্বে 'Subject + Verb + Comparative + than any other + Singular Noun' (অথবা 'than all other + Plural Noun') বসে। 'other' বাদ দিলে যৌক্তিক ভুল হয়।"
+  },
+  {
+    "id": "en20_087",
+    "q": "Padma hilsa is one of the most prized river fish in South Asia. (Positive)",
+    "options": [
+      "No other river fish in South Asia is as prized as Padma hilsa.",
+      "Few other river fish in South Asia are more prized than Padma hilsa.",
+      "Very few river fish in South Asia are as prized as Padma hilsa.",
+      "Very few river fish in South Asia is as prized as Padma hilsa."
+    ],
+    "ans": 2,
+    "exp": "Rule ('One of the + Superlative' -> Positive): 'one of the' থাকলে Positive শুরু হয় 'Very few + Plural Noun + Plural Verb ('are') + as + Positive + as + Subject' দিয়ে ('No other' নয়!)।"
+  },
+  {
+    "id": "en20_088",
+    "q": "Cox's Bazar is one of the longest natural sea beaches on Earth. (Comparative)",
+    "options": [
+      "Cox's Bazar is longer than any other natural sea beach on Earth.",
+      "Cox's Bazar is more longer than most other natural sea beaches on Earth.",
+      "Cox's Bazar is as long as most other natural sea beaches on Earth.",
+      "Cox's Bazar is longer than most other natural sea beaches on Earth."
+    ],
+    "ans": 3,
+    "exp": "Rule ('One of the + Superlative' -> Comparative): 'one of the' যুক্ত Superlative-কে Comparative করলে 'than most other + Plural Noun' (বা 'than many other + Plural Noun') বসে, 'than any other' নয়!"
+  },
+  {
+    "id": "en20_089",
+    "q": "Very few Bengali novelists are as perceptive as Bibhutibhushan. (Superlative)",
+    "options": [
+      "Bibhutibhushan is one of the most perceptive Bengali novelists.",
+      "Bibhutibhushan is the most perceptive Bengali novelist.",
+      "Bibhutibhushan is one of the most perceptive Bengali novelist.",
+      "Bibhutibhushan is more perceptive than any other Bengali novelist."
+    ],
+    "ans": 0,
+    "exp": "Rule ('Very few' -> Superlative): 'Very few' ↔ 'one of the + Superlative + Plural Noun' ('one of the most perceptive Bengali novelists')। শেষ অপশনে Singular 'novelist' থাকায় ভুল।"
+  },
+  {
+    "id": "en20_090",
+    "q": "No other port in Bangladesh is as busy as Chattogram. (Superlative)",
+    "options": [
+      "Chattogram is busier than any other port in Bangladesh.",
+      "Chattogram is the busiest port in Bangladesh.",
+      "Chattogram is one of the busiest ports in Bangladesh.",
+      "Chattogram is busiest port in Bangladesh."
+    ],
+    "ans": 1,
+    "exp": "Rule ('No other' -> Superlative): 'No other' একক শ্রেষ্ঠত্ব বোঝায়; তাই Superlative-এ 'the + Superlative + Singular Noun' ('the busiest port') বসে ('one of the' নয়, এবং 'the' বাদ দেওয়া ভুল)।"
+  },
+  {
+    "id": "en20_091",
+    "q": "A train is not as fast as an airplane. (Comparative)",
+    "options": [
+      "A train is faster than an airplane.",
+      "An airplane is not faster than a train.",
+      "An airplane is faster than a train.",
+      "An airplane is the fastest of all trains."
+    ],
+    "ans": 2,
+    "exp": "Rule (Two-Entity Negative Positive -> Comparative): 'A is not as/so + Positive + as B' → B এগিয়ে আছে; তাই Comparative করলে 'B is + Comparative + than A' ('An airplane is faster than a train') হয় (Negative 'not' উঠে যায়!)।"
+  },
+  {
+    "id": "en20_092",
+    "q": "Copper conducts heat better than iron. (Positive)",
+    "options": [
+      "Copper does not conduct heat so well as iron.",
+      "Iron conducts heat as well as copper.",
+      "No other metal conducts heat as well as copper.",
+      "Iron does not conduct heat so well as copper."
+    ],
+    "ans": 3,
+    "exp": "Rule (Two-Entity Comparative -> Positive): 'A + Verb + Comparative + than B' → Positive-এ B আগে এনে নেতিবাচক করতে হয়: 'B + does not + V1 + so/as + Positive ('well') + as A' ('Iron does not conduct heat so well as copper')।"
+  },
+  {
+    "id": "en20_093",
+    "q": "Gold is as precious as platinum in traditional jewelry. (Comparative)",
+    "options": [
+      "Platinum is not more precious than gold in traditional jewelry.",
+      "Platinum is less precious than gold in traditional jewelry.",
+      "Platinum is more precious than gold in traditional jewelry.",
+      "Gold is more precious than platinum in traditional jewelry."
+    ],
+    "ans": 0,
+    "exp": "Rule (Two-Entity Affirmative 'as ... as' -> Comparative): দুটি জিনিস সমান ('A is as Adj as B') হলে Comparative-এ 'B is not + Comparative + than A' ('Platinum is not more precious than gold') হয়।"
+  },
+  {
+    "id": "en20_094",
+    "q": "Dhaka is not cooler than Khulna in April. (Positive)",
+    "options": [
+      "Khulna is less cool than Dhaka in April.",
+      "Dhaka is at least as warm as Khulna in April.",
+      "Dhaka is as cool as Khulna in April.",
+      "Khulna is not as cool as Dhaka in April."
+    ],
+    "ans": 1,
+    "exp": "Rule ('A is not + Comparative + than B' -> Positive): 'Dhaka is not cooler than Khulna' = ঢাকা খুলনার চেয়ে বেশি ঠান্ডা নয় → অর্থাৎ ঢাকা অন্তত খুলনার সমান গরম ('at least as warm as') বা খুলনা অন্তত ঢাকার সমান ঠান্ডা ('Khulna is at least as cool as Dhaka')।"
+  },
+  {
+    "id": "en20_095",
+    "q": "Mount Everest is higher than all other peaks in the Himalayas. (Superlative)",
+    "options": [
+      "Mount Everest is one of the highest peaks in the Himalayas.",
+      "No other peak in the Himalayas is higher than Mount Everest.",
+      "Mount Everest is the highest peak in the Himalayas.",
+      "Mount Everest is the highest of all other peaks in the Himalayas."
+    ],
+    "ans": 2,
+    "exp": "Rule ('than all other + Plural Noun' -> Superlative): 'than all other' একক শ্রেষ্ঠত্ব বোঝায়; তাই Superlative হলো 'the highest peak' (অথবা 'the highest of all peaks' — কিন্তু Superlative-এ কখনোই 'other' বসে না, তাই তৃতীয়টি ভুল!)।"
+  },
+  {
+    "id": "en20_096",
+    "q": "Prevention is better than cure. (Positive)",
+    "options": [
+      "Prevention is not so good as cure.",
+      "No other thing is as good as prevention.",
+      "Cure is as good as prevention.",
+      "Cure is not so good as prevention."
+    ],
+    "ans": 3,
+    "exp": "Rule: দুটি বিষয়ের ('Prevention' বনাম 'cure') Comparative 'A is better than B' → Positive-এ B-কে আগে এনে Negative করতে হয়: 'B is not so/as good as A' ('Cure is not so good as prevention')।"
+  },
+  {
+    "id": "en20_097",
+    "q": "Very few rivers in Asia are as wide as the Padma. (Comparative)",
+    "options": [
+      "The Padma is wider than most other rivers in Asia.",
+      "The Padma is wider than any other river in Asia.",
+      "The Padma is the widest river in Asia.",
+      "Most other rivers in Asia are wider than the Padma."
+    ],
+    "ans": 0,
+    "exp": "Rule ('Very few' -> Comparative): 'Very few + Plural Noun + as ... as' → 'Subject + Verb + Comparative + than most other + Plural Noun' ('wider than most other rivers')।"
+  },
+  {
+    "id": "en20_098",
+    "q": "This solar ferry is quieter than any other vessel on the route. (Superlative)",
+    "options": [
+      "This solar ferry is one of the quietest vessels on the route.",
+      "This solar ferry is the quietest vessel on the route.",
+      "No other vessel on the route is as quiet as this solar ferry.",
+      "This solar ferry is the most quietest vessel on the route."
+    ],
+    "ans": 1,
+    "exp": "Rule ('than any other' -> Superlative): 'than any other + Singular Noun' → 'the + Superlative + Singular Noun' ('the quietest vessel')। 'most quietest' Double Superlative ভুল।"
+  },
+  {
+    "id": "en20_099",
+    "q": "She is less anxious today than she was yesterday. (Positive)",
+    "options": [
+      "She is as anxious today as she was yesterday.",
+      "Yesterday she was less anxious than today.",
+      "She is not so anxious today as she was yesterday.",
+      "She was not so anxious yesterday as she is today."
+    ],
+    "ans": 2,
+    "exp": "Rule ('less + Adj + than' -> Positive): 'A is less + Adj + than B' সরাসরি 'A is not so/as + Adj + as B' হয় ('She is not so anxious today as she was yesterday') — এখানে Subject-এর স্থান বদলাতে হয় না!"
+  },
+  {
+    "id": "en20_100",
+    "q": "No other mathematician in the college solves proofs as swiftly as Tariq. (Comparative)",
+    "options": [
+      "Tariq solves proofs swiftlier than any other mathematician in the college.",
+      "Tariq solves proofs more swiftly than most other mathematicians in the college.",
+      "Tariq is the most swift mathematician in the college.",
+      "Tariq solves proofs more swiftly than any other mathematician in the college."
+    ],
+    "ans": 3,
+    "exp": "Rule (Adverb Degree Transformation): '-ly' যুক্ত Adverb ('swiftly')-এর Comparative হলো 'more swiftly' ('swiftlier' ভুল) এবং 'No other' থাকায় 'than any other + Singular Noun' বসবে।"
+  },
+  {
+    "id": "en20_101",
+    "q": "The pen is mightier than the sword. (Positive)",
+    "options": [
+      "The sword is not so mighty as the pen.",
+      "The sword is as mighty as the pen.",
+      "The pen is not so mighty as the sword.",
+      "No other weapon is as mighty as the pen."
+    ],
+    "ans": 0,
+    "exp": "Rule (Two-Entity Comparative -> Positive): দুটি জিনিসের তুলনা 'A is mightier than B' হলে Positive-এ B আগে এসে Negative হয়: 'B is not so/as mighty as A' ('The sword is not so mighty as the pen')।"
+  },
+  {
+    "id": "en20_102",
+    "q": "Jibanananda Das is more lyrical than most other modern Bengali poets. (Superlative)",
+    "options": [
+      "Jibanananda Das is one of the most lyrical modern Bengali poet.",
+      "Jibanananda Das is one of the most lyrical modern Bengali poets.",
+      "Jibanananda Das is the most lyrical modern Bengali poet.",
+      "Very few modern Bengali poets are as lyrical as Jibanananda Das."
+    ],
+    "ans": 1,
+    "exp": "Rule ('than most other' -> Superlative): 'than most other + Plural Noun' → 'one of the + Superlative + Plural Noun' ('one of the most lyrical modern Bengali poets')।"
+  },
+  {
+    "id": "en20_103",
+    "q": "Dinajpur lychees are not less sweet than Ishwardi lychees. (Positive)",
+    "options": [
+      "Dinajpur lychees are less sweet than Ishwardi lychees.",
+      "Dinajpur lychees are sweeter than all other lychees.",
+      "Dinajpur lychees are at least as sweet as Ishwardi lychees.",
+      "Ishwardi lychees are sweeter than Dinajpur lychees."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'not less sweet than' (= কম মিষ্টি নয়) অর্থ প্রকাশ করে 'অন্তত সমান মিষ্টি' ('at least as sweet as')। অন্য তিনটি অপশনই দুটি অঞ্চলের লিচুর মিষ্টতার তুলনাটি উল্টে বা বিকৃত করে দিচ্ছে।"
+  },
+  {
+    "id": "en20_104",
+    "q": "He is the wisest of all the counselors in the chamber. (Positive)",
+    "options": [
+      "He is wiser than all other counselors in the chamber.",
+      "Very few counselors in the chamber are as wise as he.",
+      "No other counselors in the chamber are as wise as him.",
+      "No other counselor in the chamber is as wise as he."
+    ],
+    "ans": 3,
+    "exp": "Rule ('the + Superlative + of all' -> Positive): 'the wisest of all' একক শ্রেষ্ঠত্ব বোঝায়; তাই Positive-এ 'No other + Singular Noun ('counselor') + is + as wise as he' সঠিক।"
+  },
+  {
+    "id": "en20_105",
+    "q": "Nothing travels so fast as light. (Comparative)",
+    "options": [
+      "Light travels faster than anything else.",
+      "Light travels faster than nothing else.",
+      "Light travels faster than anything.",
+      "Light is the fastest of all else."
+    ],
+    "ans": 0,
+    "exp": "Rule ('Nothing ... as/so + Adv + as' -> Comparative): 'Nothing' বদলে Comparative-এ 'anything else' বসে ('Light travels faster than anything else') — 'else' বাদ দিলে আলো নিজেকেই ছাড়িয়ে গেছে এমন যৌক্তিক ভুল হয়!"
+  },
+  {
+    "id": "en20_106",
+    "q": "Farhana writes more concisely than anyone else in the newsroom. (Positive)",
+    "options": [
+      "Very few people in the newsroom write as concisely as Farhana.",
+      "No one else in the newsroom writes so concisely as Farhana.",
+      "Farhana writes the most concisely in the newsroom.",
+      "Anyone else in the newsroom does not write concisely as Farhana."
+    ],
+    "ans": 1,
+    "exp": "Rule ('than anyone else' -> Positive): 'anyone else' একক শ্রেষ্ঠত্ব বোঝায়; তাই Positive-এ 'No one else / Nobody else + Singular Verb + so/as + Positive + as' বসে।"
+  },
+  {
+    "id": "en20_107",
+    "q": "No other season in Bengal is as vibrant as spring. (Superlative)",
+    "options": [
+      "Spring is more vibrant than any other season in Bengal.",
+      "Spring is one of the most vibrant seasons in Bengal.",
+      "Spring is the most vibrant season in Bengal.",
+      "Spring is most vibrant season in Bengal."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'No other + Singular Noun' → 'Subject + be + the + Superlative + Singular Noun' ('the most vibrant season')। চতুর্থ অপশনে 'the' বাদ পড়ায় তা ভুল।"
+  },
+  {
+    "id": "en20_108",
+    "q": "Chattogram is one of the oldest maritime gateways in the Bay of Bengal. (Positive)",
+    "options": [
+      "No other maritime gateway in the Bay of Bengal is as old as Chattogram.",
+      "Very few maritime gateway in the Bay of Bengal is as old as Chattogram.",
+      "Chattogram is older than most other maritime gateways in the Bay of Bengal.",
+      "Very few maritime gateways in the Bay of Bengal are as old as Chattogram."
+    ],
+    "ans": 3,
+    "exp": "Rule ('one of the' -> Positive): 'one of the oldest + Plural Noun' বদলে 'Very few + Plural Noun ('maritime gateways') + Plural Verb ('are') + as old as + Subject' বসে। ('No other' একক শ্রেষ্ঠত্বে বসে।)"
+  },
+  {
+    "id": "en20_109",
+    "q": "He is no less diligent than his elder sister. (Positive)",
+    "options": [
+      "He is as diligent as his elder sister.",
+      "He is not so diligent as his elder sister.",
+      "His elder sister is more diligent than he.",
+      "He is more diligent than his elder sister."
+    ],
+    "ans": 0,
+    "exp": "Rule ('no less + Adj + than'): 'no less diligent than' (= কোনো অংশে কম পরিশ্রমী নয়) ঠিক সমতা বোঝায়; তাই এর সঠিক সমতুল্য Positive রূপ হলো 'He is as diligent as his elder sister'।"
+  },
+  {
+    "id": "en20_110",
+    "q": "Diamond is harder than any other natural mineral. (Superlative)",
+    "options": [
+      "Diamond is one of the hardest natural minerals.",
+      "Diamond is the hardest natural mineral.",
+      "No other natural mineral is as hard as diamond.",
+      "Diamond is the hardest of any other natural mineral."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Comparative + than any other + Singular Noun' → 'the + Superlative + Singular Noun' ('the hardest natural mineral')। Superlative-এ কখনোই 'any other' বসে না।"
+  },
+  {
+    "id": "en20_111",
+    "q": "The northern bypass is twice as wide as the old market road. (Equivalent)",
+    "options": [
+      "The old market road is not wide like the northern bypass.",
+      "The old market road is twice narrower than the northern bypass.",
+      "The old market road is half as wide as the northern bypass.",
+      "The northern bypass is wider than any other market road."
+    ],
+    "ans": 2,
+    "exp": "Rule (Proportional Transformation): 'A is twice as wide as B' (= A, B-এর দ্বিগুণ চওড়া) ↔ এর নিখুঁত অর্থসমতুল্য রূপ হলো 'B is half as wide as A' (= B, A-এর অর্ধেক চওড়া)।"
+  },
+  {
+    "id": "en20_112",
+    "q": "This antique manuscript is the most fragile item in the entire vault. (Comparative)",
+    "options": [
+      "This antique manuscript is more fragile than any item in the entire vault.",
+      "This antique manuscript is more fragile than most other items in the entire vault.",
+      "This antique manuscript is fragiler than any other item in the entire vault.",
+      "This antique manuscript is more fragile than any other item in the entire vault."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'fragile'-এর প্রমিত Comparative হলো 'more fragile' ('fragiler' অপ্রমিত) এবং 'the most fragile' একক শ্রেষ্ঠত্ব হওয়ায় 'than any other + Singular Noun ('item')' বসবে।"
+  }
+]

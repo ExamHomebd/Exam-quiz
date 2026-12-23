@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "en15_001",
+    "q": "Every citizen must abide _____ the traffic laws to keep highways safe.",
+    "options": [
+      "by",
+      "to",
+      "with",
+      "in"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'abide by' = মেনে চলা (rules, laws, decisions)। বিপরীতে কোনো স্থানে বসবাস করা বোঝাতে 'abide in' (সাহিত্যিক) এবং কারো সাথে থাকা বোঝাতে 'abide with' বসে।"
+  },
+  {
+    "id": "en15_002",
+    "q": "The northern haor wetlands abound _____ migratory waterfowl in January.",
+    "options": [
+      "of",
+      "with",
+      "in to",
+      "by"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Abound in' vs 'Abound with'): কোনো স্থান কোনো প্রাণী/বস্তুতে পরিপূর্ণ থাকলে 'abound with / in' বসে ('wetlands abound with/in birds'); আর প্রাণী/বস্তুটি প্রচুর পরিমাণে কোথাও থাকলে 'abound in' বসে ('Fish abound in this river')। এখানে 'with' একমাত্র শুদ্ধ অপশন।"
+  },
+  {
+    "id": "en15_003",
+    "q": "The doctor advised the patient to abstain _____ all processed sugars.",
+    "options": [
+      "with",
+      "against",
+      "from",
+      "of"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'abstain from' = বিরত থাকা (খাবার, পানীয়, ভোটদান ইত্যাদি থেকে: 'abstain from smoking / from voting')। একই অর্থে 'refrain from' বসে।"
+  },
+  {
+    "id": "en15_004",
+    "q": "The witness was eventually acquitted _____ every single charge of fraud.",
+    "options": [
+      "from",
+      "with",
+      "by",
+      "of"
+    ],
+    "ans": 3,
+    "exp": "Exam Favorite Trap! 'acquit someone of a charge' (= অভিযোগ থেকে খালাস দেওয়া) — অনেকেই বাংলা 'অভিযোগ থেকে' ভেবে ভুল করে 'from' বসান, কিন্তু সঠিক Preposition সর্বদা 'of'! (একইভাবে: 'accuse of', 'convict of')।"
+  },
+  {
+    "id": "en15_005",
+    "q": "The management finally acceded _____ the workers' demand for safer ventilation.",
+    "options": [
+      "to",
+      "on",
+      "for",
+      "with"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'accede to' = কোনো দাবি, অনুরোধ বা প্রস্তাব মেনে নেওয়া / সম্মত হওয়া ('accede to a request / demand / treaty')। 'accede with' বা 'accede for' সম্পূর্ণ অশুদ্ধ।"
+  },
+  {
+    "id": "en15_006",
+    "q": "Her tireless research was completely absorbed _____ decoding ancient copperplate inscriptions.",
+    "options": [
+      "into",
+      "in",
+      "with",
+      "at"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'absorbed in' = গভীরভাবে মগ্ন বা নিমগ্ন থাকা ('absorbed in study / in decoding')। একই অর্থে 'engrossed in' এবং 'immersed in' বসে ('absorbed with' অপ্রমিত)।"
+  },
+  {
+    "id": "en15_007",
+    "q": "She is remarkably adept _____ resolving complex disputes without raising her voice.",
+    "options": [
+      "on",
+      "to",
+      "at",
+      "with"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'adept at / in' = কোনো কাজে অত্যন্ত দক্ষ ('adept at resolving disputes', 'adept in diplomacy')। প্রদত্ত অপশনগুলোর মধ্যে 'at' একমাত্র প্রমিত উত্তর।"
+  },
+  {
+    "id": "en15_008",
+    "q": "The hospital staff must adhere strictly _____ the sterilization protocol.",
+    "options": [
+      "on",
+      "with",
+      "by",
+      "to"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'adhere to' = কোনো নীতি, নিয়ম বা আদর্শে অটল থাকা / মেনে চলা ('adhere to principles / to protocol')। বাংলায় 'মেনে চলা' ভেবে 'by' বা 'with' বসালে ভুল হবে।"
+  },
+  {
+    "id": "en15_009",
+    "q": "Our new botanical greenhouse sits adjacent _____ the central science block.",
+    "options": [
+      "to",
+      "with",
+      "beside",
+      "from"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'adjacent to' = সংলগ্ন / ঠিক পাশেই অবস্থিত ('adjacent to the library / to the block')। 'adjacent with' বা 'adjacent beside' ব্যাকরণগতভাবে অশুদ্ধ।"
+  },
+  {
+    "id": "en15_010",
+    "q": "Despite his mild asthma, he is strongly averse _____ taking unnecessary steroids.",
+    "options": [
+      "of",
+      "to",
+      "from",
+      "against"
+    ],
+    "ans": 1,
+    "exp": "Exam Favorite Trap! 'averse to' (= বিমুখ / অনিচ্ছুক: 'averse to risk / to taking') সর্বদা 'to' (+ Noun/V-ing) গ্রহণ করে — 'from' বা 'against' বসালে ভুল হবে!"
+  },
+  {
+    "id": "en15_011",
+    "q": "The magistrate showed no affinity _____ partisan rhetoric during the inquiry.",
+    "options": [
+      "into",
+      "from",
+      "for",
+      "by"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'affinity for / with' = স্বাভাবিক আকর্ষণ বা সাদৃশ্য ('affinity for music / with nature')। প্রদত্ত অপশনগুলোতে 'for' একমাত্র শুদ্ধ।"
+  },
+  {
+    "id": "en15_012",
+    "q": "The coastal embankments were severely afflicted _____ saltwater intrusion after the cyclone.",
+    "options": [
+      "of",
+      "for",
+      "from",
+      "with"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'afflicted with' (বা 'by') = কোনো রোগ, দুঃখ বা দুর্যোগে আক্রান্ত/পীড়িত ('afflicted with grief / with malaria / with salinity')।"
+  },
+  {
+    "id": "en15_013",
+    "q": "The veteran diplomat remained aloof _____ the bitter factional feud.",
+    "options": [
+      "from",
+      "with",
+      "of",
+      "to"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'aloof from' = দূরে বা বিচ্ছিন্ন থাকা ('keep aloof from gossip / from politics / from feuds')। 'aloof to' বা 'aloof of' প্রমিত ইংরেজিতে অশুদ্ধ।"
+  },
+  {
+    "id": "en15_014",
+    "q": "The auditors were appalled _____ the lack of fire exits in the garment warehouse.",
+    "options": [
+      "from",
+      "at",
+      "to",
+      "for"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'appalled at / by' = কোনো ভয়াবহ দৃশ্য বা পরিস্থিতিতে স্তম্ভিত/আতঙ্কিত হওয়া ('appalled at the negligence')। প্রদত্ত অপশনগুলোতে 'at' সঠিক।"
+  },
+  {
+    "id": "en15_015",
+    "q": "The scholarship is open to anyone who has a genuine aptitude _____ quantitative modeling.",
+    "options": [
+      "in",
+      "at",
+      "for",
+      "with"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'aptitude for' = কোনো বিষয়ের প্রতি স্বাভাবিক ঝোঁক বা দক্ষতা ('aptitude for mathematics / for languages')। 'aptitude in' বা 'at' অপ্রমিত।"
+  },
+  {
+    "id": "en15_016",
+    "q": "The jury refused to ascribe the bridge failure _____ mere monsoon rainfall.",
+    "options": [
+      "on",
+      "for",
+      "with",
+      "to"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'ascribe / attribute something to' = কোনো ফলাফলকে নির্দিষ্ট কারণের ওপর আরোপ করা ('ascribe success to hard work / failure to rainfall')।"
+  },
+  {
+    "id": "en15_017",
+    "q": "Every aspiring civil servant must be fully aware _____ constitutional safeguards.",
+    "options": [
+      "of",
+      "with",
+      "for",
+      "about to"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'aware of' = অবগত/সচেতন ('aware of the risks')। একইভাবে 'conscious of', 'ignorant of', 'mindful of' সবগুলোই 'of' নেয়।"
+  },
+  {
+    "id": "en15_018",
+    "q": "The drought left the highland pastures completely bereft _____ green foliage.",
+    "options": [
+      "with",
+      "of",
+      "without",
+      "from"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'bereft of' = বঞ্চিত/শূন্য ('bereft of hope / of vegetation')। একইভাবে 'devoid of', 'deprived of', 'destitute of' — সবগুলোই 'of' নেয়!"
+  },
+  {
+    "id": "en15_019",
+    "q": "True leaders never boast _____ their personal wealth or family pedigree.",
+    "options": [
+      "on",
+      "with",
+      "of",
+      "for"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'boast of / about' = দম্ভ বা অহংকার করা ('boast of one's achievements')। বিপরীতে 'pride oneself on' এবং 'proud of' বসে।"
+  },
+  {
+    "id": "en15_020",
+    "q": "The express freight ship is bound _____ Singapore via Colombo.",
+    "options": [
+      "toward",
+      "to",
+      "into",
+      "for"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'bound for' = কোনো গন্তব্যের উদ্দেশ্যে যাত্রারত ('a train bound for Rajshahi', 'bound for Singapore')। ('bound to + V1' মানে 'অবশ্যম্ভাবী/বাধ্য')।"
+  },
+  {
+    "id": "en15_021",
+    "q": "Even under relentless questioning, the young scientist remained confident _____ her calculations.",
+    "options": [
+      "of",
+      "for",
+      "at",
+      "with"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'confident of' (বা 'about') = কোনো বিষয়ে আত্মবিশ্বাসী ('confident of success')। কিন্তু Verb 'confide' হলে 'confide in (a person)' (বিশ্বাস করে গোপন কথা বলা) হয়!"
+  },
+  {
+    "id": "en15_022",
+    "q": "She knew she could safely confide _____ her elder sister.",
+    "options": [
+      "to",
+      "in",
+      "of",
+      "with"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Confide in' vs 'Confide to'): কোনো ব্যক্তির ওপর আস্থা রেখে মনের কথা বলা = 'confide in (a person)'; আর কোনো গোপন তথ্য কারো কাছে প্রকাশ করা = 'confide (a secret) to (someone)'।"
+  },
+  {
+    "id": "en15_023",
+    "q": "The court convicted the rogue broker _____ embezzling client deposits.",
+    "options": [
+      "with",
+      "for",
+      "of",
+      "by"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'convict someone of a crime' (= অপরাধে দোষী সাব্যস্ত করা) — 'for' নয়, সর্বদা 'of' বসে! একই পরিবারে: 'accuse of', 'acquit of', 'guilty of', 'suspected of'।"
+  },
+  {
+    "id": "en15_024",
+    "q": "All construction blueprints must conform _____ the updated seismic safety code.",
+    "options": [
+      "by",
+      "with",
+      "on",
+      "to"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'conform to' = কোনো নিয়ম, মানদণ্ড বা প্রথার সাথে সামঞ্জস্য রাখা/মেনে চলা ('conform to standards / rules')। (আমেরিকান ইংরেজিতে কখনো 'conform with'-ও চলে, তবে 'conform to' সর্বজনীন মানক।)"
+  },
+  {
+    "id": "en15_025",
+    "q": "The coastal highway is fully capable _____ handling heavy container traffic.",
+    "options": [
+      "of",
+      "for",
+      "to",
+      "in"
+    ],
+    "ans": 0,
+    "exp": "Exam Classic Trap! 'capable of + V-ing / Noun' ('capable of handling'), কিন্তু 'able to + V1' ('able to handle')! 'capable to' মারাত্মক ভুল এবং 'for/in' এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en15_026",
+    "q": "The mediator congratulated the two unions _____ reaching a fair wage accord.",
+    "options": [
+      "about",
+      "on",
+      "for",
+      "to"
+    ],
+    "ans": 1,
+    "exp": "Exam Favorite Trap! 'congratulate someone on something / on V-ing' (= অভিনন্দন জানানো) — বাংলায় 'জন্য' মনে করে অনেকেই 'for' বসান, কিন্তু প্রমিত ও পরীক্ষার ইংরেজিতে সর্বদা 'on' (UK/US উভয়েই মানক) বসে!"
+  },
+  {
+    "id": "en15_027",
+    "q": "Every contractor must comply _____ the environmental clearance guidelines.",
+    "options": [
+      "to",
+      "by",
+      "with",
+      "on"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'comply with' = কোনো নির্দেশ, আইন বা শর্ত পালন করা ('comply with regulations')। লক্ষ্য করুন: 'adhere to / conform to / abide by / comply with'!"
+  },
+  {
+    "id": "en15_028",
+    "q": "The humid greenhouse climate is highly conducive _____ cultivating rare orchids.",
+    "options": [
+      "with",
+      "of",
+      "for",
+      "to"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'conducive to' = সহায়ক/অনুকূল ('conducive to health / to learning / to cultivating') — 'for' নয়, সর্বদা 'to' (+ Noun/V-ing) বসে!"
+  },
+  {
+    "id": "en15_029",
+    "q": "Our new solar microgrid will allow the clinic to dispense _____ noisy diesel generators.",
+    "options": [
+      "with",
+      "from",
+      "of",
+      "off"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'dispense with' = কোনো কিছু ছাড়াই কাজ চালানো বা বর্জন করা ('do without': 'dispense with formalities / with noisy generators')। 'dispense from/of' ভুল।"
+  },
+  {
+    "id": "en15_030",
+    "q": "We must carefully distinguish authentic archival coins _____ modern tourist replicas.",
+    "options": [
+      "to",
+      "from",
+      "against",
+      "with"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'distinguish A from B' (= পার্থক্য নির্ণয় করা)। আর দুটি বস্তুকে একসাথে উল্লেখ করলে 'distinguish between A and B' বসে।"
+  },
+  {
+    "id": "en15_031",
+    "q": "The veteran coach always had deep compassion _____ struggling novice athletes.",
+    "options": [
+      "with",
+      "to",
+      "for",
+      "on"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'compassion for' = করুণা বা গভীর সহানুভূতি ('have compassion for the poor')। একইভাবে 'sympathy for', 'pity for', 'affection for' সবই 'for' নেয়।"
+  },
+  {
+    "id": "en15_032",
+    "q": "The patient's sudden recovery was completely contrary _____ the gloomy initial prognosis.",
+    "options": [
+      "from",
+      "with",
+      "against",
+      "to"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'contrary to' = বিপরীত/বিরুদ্ধ ('contrary to expectations / to popular belief')। 'contrary from' বা 'contrary against' অশুদ্ধ।"
+  },
+  {
+    "id": "en15_033",
+    "q": "The dry winter soil was totally devoid _____ essential nitrogen nutrients.",
+    "options": [
+      "of",
+      "without",
+      "from",
+      "with"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'devoid of' = সম্পূর্ণ বর্জিত বা শূন্য ('devoid of common sense / of nutrients')। বাংলা 'ছাড়া/থেকে' ভেবে 'from' বা 'without' বসালে ভুল হবে।"
+  },
+  {
+    "id": "en15_034",
+    "q": "Unchecked industrial runoff is severely detrimental _____ freshwater fisheries.",
+    "options": [
+      "for",
+      "to",
+      "against",
+      "with"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'detrimental to' = ক্ষতিকর ('harmful to / injurious to / detrimental to health and fisheries')। 'for' নয়, সর্বদা 'to' বসে!"
+  },
+  {
+    "id": "en15_035",
+    "q": "The tribunal refused to deviate _____ the written terms of the charter.",
+    "options": [
+      "of",
+      "out",
+      "from",
+      "to"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'deviate from' = বিচ্যুত হওয়া বা সরে যাওয়া ('deviate from the path / from the rule')। একইভাবে 'depart from', 'diverge from' সবই 'from' নেয়।"
+  },
+  {
+    "id": "en15_036",
+    "q": "No one should ever despair _____ achieving a worthwhile goal after a single setback.",
+    "options": [
+      "from",
+      "with",
+      "at",
+      "of"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'despair of' = নিরাশ বা হতাশ হওয়া ('despair of success / of winning / of achieving')। 'despair from' বা 'despair at' প্রমিত ইংরেজিতে অশুদ্ধ।"
+  },
+  {
+    "id": "en15_037",
+    "q": "She is well endowed _____ both musical intuition and mathematical precision.",
+    "options": [
+      "with",
+      "by",
+      "of",
+      "in"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'endowed with' = প্রাকৃতিক গুণ, প্রতিভা বা সম্পদে ভূষিত/অধিকারী ('endowed with talent / with natural beauty')। 'endowed by' ভুল।"
+  },
+  {
+    "id": "en15_038",
+    "q": "The retired archivist was deeply engrossed _____ restoring a seventeenth-century map.",
+    "options": [
+      "into",
+      "in",
+      "with",
+      "at"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'engrossed in' = সম্পূর্ণভাবে নিমগ্ন/মগ্ন ('engrossed in reading / in restoring')। একই অর্থে 'absorbed in' এবং 'immersed in' বসে।"
+  },
+  {
+    "id": "en15_039",
+    "q": "Senior citizens over sixty-five are exempt _____ paying the municipal ferry toll.",
+    "options": [
+      "against",
+      "of",
+      "from",
+      "to"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'exempt from' = অব্যাহতিপ্রাপ্ত বা মুক্ত ('exempt from tax / from military service / from paying')। 'exempt of' বা 'exempt to' ভুল।"
+  },
+  {
+    "id": "en15_040",
+    "q": "Do not let temporary jealousy make you envious _____ a colleague's hard-earned promotion.",
+    "options": [
+      "with",
+      "to",
+      "at",
+      "of"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'envious of' এবং 'jealous of' (= ঈর্ষান্বিত) সর্বদা 'of' নেয় ('envious of her success / of a promotion')। 'to', 'at' বা 'with' এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en15_041",
+    "q": "Every full-time employee is legally entitled _____ twenty days of paid annual leave.",
+    "options": [
+      "to",
+      "of",
+      "for",
+      "with"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'entitled to' = আইনগত বা ন্যায্যভাবে অধিকারী ('entitled to a pension / to compensation / to leave')। 'entitled for' বহুল প্রচলিত ভুল!"
+  },
+  {
+    "id": "en15_042",
+    "q": "The mountain village was completely cut off and exposed _____ freezing northern gales.",
+    "options": [
+      "from",
+      "to",
+      "for",
+      "with"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'exposed to' = অরক্ষিত বা উন্মুক্ত ('exposed to danger / to radiation / to cold winds')। 'exposed from' বা 'exposed for' ব্যাকরণগতভাবে ভুল।"
+  },
+  {
+    "id": "en15_043",
+    "q": "His reckless driving nearly proved fatal _____ three pedestrians crossing the avenue.",
+    "options": [
+      "of",
+      "with",
+      "to",
+      "for"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'fatal to' = প্রাণঘাতী বা মারাত্মক ('fatal to life / to the plan')। (যদিও কথ্য ইংরেজিতে 'for' কখনো শোনা যায়, প্রমিত পরীক্ষায় 'fatal to' সর্বদা প্রথম পছন্দ।)"
+  },
+  {
+    "id": "en15_044",
+    "q": "The artisan remained faithful _____ the traditional brass-casting methods of his ancestors.",
+    "options": [
+      "with",
+      "for",
+      "in",
+      "to"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'faithful to' এবং 'loyal to' (= বিশ্বস্ত/অনুগত) সর্বদা 'to' গ্রহণ করে ('faithful to one's promise / to tradition')। 'faithful with' ভুল।"
+  },
+  {
+    "id": "en15_045",
+    "q": "After thirty years of research, the botanist is still fascinated _____ Sundarbans mangrove ecology.",
+    "options": [
+      "by",
+      "from",
+      "to",
+      "of"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'fascinated by / with' = মুগ্ধ বা আকৃষ্ট ('fascinated by nature / by mangrove ecology')। এখানে প্রদত্ত অপশনগুলোতে 'by' একমাত্র শুদ্ধ উত্তর।"
+  },
+  {
+    "id": "en15_046",
+    "q": "The antique ceramic bowl was filled _____ freshly harvested jasmine blossoms.",
+    "options": [
+      "in",
+      "with",
+      "by",
+      "of"
+    ],
+    "ans": 1,
+    "exp": "Exam Classic Pair! Verb/Participle 'filled' সর্বদা 'with' নেয় ('filled with blossoms'), কিন্তু Adjective 'full' নেয় 'of' ('full of blossoms')! 'filled of' ভুল!"
+  },
+  {
+    "id": "en15_047",
+    "q": "The orchard in spring was full _____ sweet fragrances and buzzing honeybees.",
+    "options": [
+      "by",
+      "with",
+      "of",
+      "from"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: Adjective 'full'-এর পর সর্বদা 'of' বসে ('full of fragrance / full of energy')। বিপরীতে Verb 'fill' হলে 'filled with' বসত ('full with' ভুল)।"
+  },
+  {
+    "id": "en15_048",
+    "q": "The investigative reporter remained completely impervious _____ political intimidation.",
+    "options": [
+      "with",
+      "from",
+      "against",
+      "to"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'impervious to' = অপ্রভাবিত/অভেদ্য ('impervious to criticism / to water / to intimidation')। একই পরিবারে 'immune to' এবং 'indifferent to'।"
+  },
+  {
+    "id": "en15_049",
+    "q": "How can anyone stay indifferent _____ the suffering of displaced river-erosion families?",
+    "options": [
+      "to",
+      "with",
+      "for",
+      "from"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'indifferent to' = উদাসীন বা নির্বিকার ('indifferent to praise or blame / to suffering')। 'indifferent of' বা 'indifferent for' অশুদ্ধ।"
+  },
+  {
+    "id": "en15_050",
+    "q": "The rural hospital is deeply indebted _____ diaspora doctors for donating two ventilators.",
+    "options": [
+      "for",
+      "to",
+      "with",
+      "of"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'indebted to (a person) for (a favor)' = কারো কাছে কোনো উপকারের জন্য ঋণী বা কৃতজ্ঞ ('indebted to the doctors for donating')।"
+  },
+  {
+    "id": "en15_051",
+    "q": "The prosecutor warned that the witness's refusal to testify was tantamount _____ obstructing justice.",
+    "options": [
+      "for",
+      "with",
+      "to",
+      "of"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'tantamount to' = সমতুল্য/সমান ('tantamount to a confession / to obstructing justice') — 'to' এখানে Preposition হওয়ায় পরে V-ing বসে।"
+  },
+  {
+    "id": "en15_052",
+    "q": "The senior botanist was entirely ignorant _____ the newly drafted export tariff.",
+    "options": [
+      "with",
+      "to",
+      "from",
+      "of"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'ignorant of' = অজ্ঞ বা অবহিত নয় ('ignorant of the law / of the facts')। বিপরীতে 'aware of' ও 'informed of/about' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en15_053",
+    "q": "Vaccination renders young children immune _____ several once-deadly viral infections.",
+    "options": [
+      "to",
+      "with",
+      "against",
+      "of"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'immune to' = রোগ-প্রতিরোধী বা মুক্ত ('immune to measles / immune to criticism')। (আইনি বা করমুক্তি বোঝাতে 'immune from prosecution' বসে।)"
+  },
+  {
+    "id": "en15_054",
+    "q": "The strict dean insisted _____ punctuality from both faculty and undergraduates.",
+    "options": [
+      "for",
+      "on",
+      "in",
+      "to"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'insist on / upon' = জোর দেওয়া বা জেদ করা ('insist on punctuality / on paying')। 'insist in', 'insist to' বা 'insist for' ব্যাকরণগতভাবে ভুল।"
+  },
+  {
+    "id": "en15_055",
+    "q": "Prolonged exposure to loud factory machinery is injurious _____ human hearing.",
+    "options": [
+      "with",
+      "against",
+      "to",
+      "for"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'injurious to' = ক্ষতিকর ('Smoking is injurious to health', 'injurious to hearing') — বাংলায় 'জন্য' ভেবে 'for' বসানো মারাত্মক ভুল, সর্বদা 'to' বসে!"
+  },
+  {
+    "id": "en15_056",
+    "q": "The inquiry panel refused to interfere _____ the internal editorial decisions of the journal.",
+    "options": [
+      "to",
+      "on",
+      "into",
+      "with"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Interfere in' vs 'Interfere with'): কারো ব্যক্তিগত বিষয়ে অযাচিত নাক গলানো = 'interfere in (someone's affairs)'; আর কোনো প্রক্রিয়া/যন্ত্র/সিদ্ধান্তে বাধা সৃষ্টি বা বিকৃতি ঘটানো = 'interfere with (decisions / equipment / work)'। এখানে প্রদত্ত অপশনগুলোতে 'with' একমাত্র প্রমিত উত্তর।"
+  },
+  {
+    "id": "en15_057",
+    "q": "Do not meddle _____ confidential personnel records that do not concern your unit.",
+    "options": [
+      "in",
+      "to",
+      "from",
+      "at"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'meddle in / with' = অযাচিত হস্তক্ষেপ বা ঘাঁটাঘাঁটি করা ('meddle in someone's affairs / in records')। প্রদত্ত অপশনগুলোতে 'in' একমাত্র শুদ্ধ উত্তর।"
+  },
+  {
+    "id": "en15_058",
+    "q": "The patient's recovery is inherently linked _____ consistent physical therapy.",
+    "options": [
+      "from",
+      "to",
+      "for",
+      "of"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'linked to / with' = যুক্ত বা সম্পর্কিত ('linked to therapy / to climate change')। প্রদত্ত অপশনগুলোতে 'to' একমাত্র প্রমিত ও ব্যাকরণগতভাবে সঠিক।"
+  },
+  {
+    "id": "en15_059",
+    "q": "The reckless contractor was held liable _____ the structural cracks in the culvert.",
+    "options": [
+      "with",
+      "of",
+      "for",
+      "at"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Liable for' vs 'Liable to'): কোনো ক্ষতি বা কাজের জন্য আইনগতভাবে দায়ী = 'liable for (damages / cracks)'; আর কোনো রোগ বা সমস্যার প্রবণতা থাকা = 'liable to (flooding / colds / fines)'!"
+  },
+  {
+    "id": "en15_060",
+    "q": "Low-lying coastal farmlands are particularly liable _____ flash flooding during high tide.",
+    "options": [
+      "for",
+      "with",
+      "of",
+      "to"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'liable to' (= ঝুঁকিপূর্ণ / প্রবণ: 'liable to flooding, liable to error, liable to a fine')। কোনো ক্ষতির আইনগত দায়ভার বোঝালে 'liable for' বসত।"
+  },
+  {
+    "id": "en15_061",
+    "q": "She has an insatiable thirst _____ rare historical biographies.",
+    "options": [
+      "for",
+      "with",
+      "of",
+      "to"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'thirst for', 'hunger for', 'craving for', 'passion for', 'zest for', 'appetite for' — তীব্র আকাঙ্ক্ষা বোঝানো সব Noun-ই সর্বদা 'for' নেয়!"
+  },
+  {
+    "id": "en15_062",
+    "q": "The village cooperative has no intention _____ selling its ancestral rice mill.",
+    "options": [
+      "to",
+      "of",
+      "for",
+      "in"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'intention of + V-ing' ('have no intention of selling') — তবে Verb 'intend' হলে 'intend to + V1' ('do not intend to sell') বসে!"
+  },
+  {
+    "id": "en15_063",
+    "q": "He was immediately dismissed _____ negligence after leaving the laboratory unlocked.",
+    "options": [
+      "to",
+      "of",
+      "for",
+      "with"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Dismiss from' vs 'Dismiss for'): চাকরি বা পদ থেকে বরখাস্ত করা = 'dismiss from (a post/service)'; কিন্তু কোনো দোষ বা কারণের জন্য বরখাস্ত করা = 'dismiss for (negligence/misconduct)'।"
+  },
+  {
+    "id": "en15_064",
+    "q": "The customs officer deprived the smuggler _____ the undeclared ivory carvings.",
+    "options": [
+      "from",
+      "with",
+      "out",
+      "of"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'deprive someone of something' (= বঞ্চিত বা বাজেয়াপ্ত করা) — বাংলা 'থেকে' ভেবে 'from' বসানো মারাত্মক ভুল, সর্বদা 'of' বসে!"
+  },
+  {
+    "id": "en15_065",
+    "q": "The chief engineer takes immense pride _____ the flood resilience of the new embankment.",
+    "options": [
+      "in",
+      "on",
+      "of",
+      "for"
+    ],
+    "ans": 0,
+    "exp": "Exam Classic Trio! Noun 'pride' = 'take pride in'; Verb 'pride' = 'pride oneself on'; Adjective 'proud' = 'proud of'! এই তিনটি আলাদা করে মনে রাখলে কখনো ভুল হবে না।"
+  },
+  {
+    "id": "en15_066",
+    "q": "The villagers are understandably proud _____ their community-built library.",
+    "options": [
+      "in",
+      "of",
+      "on",
+      "with"
+    ],
+    "ans": 1,
+    "exp": "Rule: Adjective 'proud'-এর পর সর্বদা 'of' বসে ('proud of their library')। বিপরীতে Noun 'pride' নিলে 'take pride in' এবং Verb 'pride' নিলে 'pride oneself on' বসে।"
+  },
+  {
+    "id": "en15_067",
+    "q": "The veteran diplomat presided _____ the regional water-sharing negotiations.",
+    "options": [
+      "on",
+      "at",
+      "over",
+      "upon"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'preside over' = কোনো সভা, সম্মেলন বা আলোচনার সভাপতিত্ব করা ('preside over a meeting / negotiations')। 'preside on' বা 'upon' অশুদ্ধ।"
+  },
+  {
+    "id": "en15_068",
+    "q": "Ultimately, quiet diplomacy prevailed _____ hostile threats during the border talks.",
+    "options": [
+      "upon",
+      "against",
+      "with",
+      "over"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Prevail over' vs 'Prevail upon'): জয়ী হওয়া বা প্রাধান্য পাওয়া = 'prevail over / against' ('Truth prevails over falsehood'); কিন্তু কাউকে রাজি করানো = 'prevail on / upon (someone) to do something'!"
+  },
+  {
+    "id": "en15_069",
+    "q": "His friends finally prevailed _____ him to apply for the overseas fellowship.",
+    "options": [
+      "upon",
+      "with",
+      "over",
+      "into"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'prevail upon / on (someone) to do something' = অনুরোধ বা যুক্তি দিয়ে কাউকে রাজি করানো ('persuade')। এখানে 'prevail over' (জয়ী হওয়া) অসঙ্গত।"
+  },
+  {
+    "id": "en15_070",
+    "q": "The local clinic is strictly prohibited _____ prescribing expired antibiotics.",
+    "options": [
+      "to",
+      "from",
+      "of",
+      "against"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'prohibit / prevent / ban / bar / restrain + someone + from + V-ing' — সব নিষেধমূলক Verb-ই সর্বদা 'from + V-ing' নেয় ('prohibited to' ভুল!)।"
+  },
+  {
+    "id": "en15_071",
+    "q": "Good nutrition is indispensable _____ healthy childhood cognitive development.",
+    "options": [
+      "from",
+      "of",
+      "to",
+      "with"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'indispensable to / for' = অপরিহার্য ('indispensable to health / to childhood development')। প্রদত্ত অপশনগুলোতে 'to' একমাত্র শুদ্ধ উত্তর।"
+  },
+  {
+    "id": "en15_072",
+    "q": "The coastal lighthouse keeper is keenly observant _____ subtle shifts in wind direction.",
+    "options": [
+      "with",
+      "at",
+      "to",
+      "of"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'observant of' = তীক্ষ্ণ দৃষ্টিসম্পন্ন/সতর্ক ('observant of rules / of changes')। একইভাবে 'mindful of', 'heedless of', 'careful of' সবই 'of' নেয়।"
+  },
+  {
+    "id": "en15_073",
+    "q": "The museum's rare terracotta collection is completely unique _____ the Bengal delta.",
+    "options": [
+      "to",
+      "with",
+      "for",
+      "of"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'unique to' = কেবল কোনো নির্দিষ্ট স্থান বা গোষ্ঠীর নিজস্ব/একচেটিয়া বৈশিষ্ট্য ('species unique to the Sundarbans')। একইভাবে 'indigenous to', 'native to', 'peculiar to'।"
+  },
+  {
+    "id": "en15_074",
+    "q": "The Sundari mangrove tree is native _____ the tidal forests of southern Bangladesh.",
+    "options": [
+      "of",
+      "to",
+      "in",
+      "from"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'native to' (Adjective) = কোনো স্থানের আদি নিবাসী বা স্থানীয় উদ্ভিদ/প্রাণী ('native to Bangladesh')। (কিন্তু Noun হলে 'a native of Sylhet' — 'of' বসে!)"
+  },
+  {
+    "id": "en15_075",
+    "q": "The apprentice remained oblivious _____ the ringing fire alarm while wearing noise-canceling headphones.",
+    "options": [
+      "from",
+      "with",
+      "to",
+      "for"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'oblivious to / of' = কোনো কিছু সম্পর্কে সম্পূর্ণ বেখবর/অচেতন ('oblivious to danger / to the alarm')। এখানে 'to' একমাত্র প্রমিত অপশন।"
+  },
+  {
+    "id": "en15_076",
+    "q": "The defense counsel objected strongly _____ the admissibility of the unverified recording.",
+    "options": [
+      "against",
+      "on",
+      "for",
+      "to"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'object to' = আপত্তি জানানো ('object to the proposal / to paying')। বাংলায় 'বিরুদ্ধে' ভেবে 'object against' লেখা মারাত্মক ভুল!"
+  },
+  {
+    "id": "en15_077",
+    "q": "The new bridge is fully operational and open _____ commercial trucks around the clock.",
+    "options": [
+      "to",
+      "with",
+      "into",
+      "for of"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'open to' = সবার জন্য উন্মুক্ত বা গ্রহণযোগ্য ('open to traffic / open to suggestions / open to the public')। 'open with' বা 'open into' এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en15_078",
+    "q": "The coastal farmers are deeply pessimistic _____ this winter's mustard harvest.",
+    "options": [
+      "with",
+      "about",
+      "to",
+      "for"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'pessimistic about' এবং 'optimistic about' (= নিরাশাবাদী/আশাবাদী) সর্বদা 'about' গ্রহণ করে ('pessimistic for / to / with' অশুদ্ধ)।"
+  },
+  {
+    "id": "en15_079",
+    "q": "Her calm temperament makes her ideally suited _____ emergency room nursing.",
+    "options": [
+      "with",
+      "of",
+      "for",
+      "by"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'suited for / to' = কোনো কাজের বা পরিবেশের জন্য উপযুক্ত ('suited for the role / to the climate')। প্রদত্ত অপশনগুলোতে 'for' একমাত্র শুদ্ধ।"
+  },
+  {
+    "id": "en15_080",
+    "q": "The old lighthouse stands as a poignant reminder _____ nineteenth-century maritime trade.",
+    "options": [
+      "with",
+      "for",
+      "about to",
+      "of"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'reminder of' (এবং Verb 'remind someone of') = কোনো কিছুর স্মারক বা মনে করিয়ে দেওয়া ('a reminder of the past / of maritime trade')।"
+  },
+  {
+    "id": "en15_081",
+    "q": "The committee finally arrived _____ a unanimous consensus after six hours of debate.",
+    "options": [
+      "at",
+      "on",
+      "to",
+      "in"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: কোনো সিদ্ধান্ত, সমঝোতা বা উপসংহারে পৌঁছানো বোঝাতে সর্বদা 'arrive at' বসে ('arrive at a decision / at a consensus / at a conclusion') — 'arrive in/to' ভুল!"
+  },
+  {
+    "id": "en15_082",
+    "q": "She is widely renowned _____ her watercolor landscapes of rural Bengal.",
+    "options": [
+      "of",
+      "for",
+      "by",
+      "with"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'renowned for', 'famous for', 'noted for', 'celebrated for', 'notorious for' — খ্যাতি বা কুখ্যাতির কারণ বোঝাতে সবগুলোই 'for' নেয় ('renowned by' ভুল)!"
+  },
+  {
+    "id": "en15_083",
+    "q": "The rural artisan was fiercely protective _____ his family's traditional dye recipe.",
+    "options": [
+      "to",
+      "for",
+      "of",
+      "with"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'protective of' (বা 'toward') = রক্ষণশীল বা আগলে রাখা ('protective of her children / of the recipe')। 'protective for' ভুল।"
+  },
+  {
+    "id": "en15_084",
+    "q": "The young violinist showed remarkable perseverance _____ perfecting the difficult raga.",
+    "options": [
+      "for",
+      "with",
+      "at",
+      "in"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'perseverance in' (এবং Verb 'persevere in') = কোনো কাজে অধ্যবসায় বজায় রাখা ('perseverance in study / in perfecting')। 'at' বা 'for' অশুদ্ধ।"
+  },
+  {
+    "id": "en15_085",
+    "q": "The customs inspector was suspicious _____ the unusually heavy brass suitcase.",
+    "options": [
+      "of",
+      "with",
+      "for",
+      "about to"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'suspicious of' (= সন্দিহান: 'suspicious of strangers / of his motives / of the suitcase') সর্বদা 'of' গ্রহণ করে ('suspicious with' ভুল)।"
+  },
+  {
+    "id": "en15_086",
+    "q": "No honest journalist should ever pander _____ sensational rumors for clicks.",
+    "options": [
+      "for",
+      "to",
+      "on",
+      "with"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'pander to' = কারো হীন রুচি বা অন্যায্য চাহিদা তুষ্ট করা ('pander to public prejudice / to sensational rumors')। 'pander for' অশুদ্ধ।"
+  },
+  {
+    "id": "en15_087",
+    "q": "The municipality must provide clean drinking water _____ every flood shelter.",
+    "options": [
+      "by",
+      "of",
+      "to",
+      "with"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Provide with' vs 'Provide to/for'): 'provide someone with something' ('provide the shelters with water'), কিন্তু বস্তুটি আগে বসলে 'provide something to / for someone' ('provide clean water to every shelter')!"
+  },
+  {
+    "id": "en15_088",
+    "q": "The Red Crescent provided every displaced household _____ dry rations and solar lamps.",
+    "options": [
+      "to",
+      "of",
+      "for",
+      "with"
+    ],
+    "ans": 3,
+    "exp": "Rule: প্রাপক ব্যক্তি বা পরিবার ('every displaced household') আগে থাকলে 'provide + recipient + with + item' ('provided ... with dry rations') বসে ('to/for' তখন ভুল)।"
+  },
+  {
+    "id": "en15_089",
+    "q": "The judge remained deeply perplexed _____ the two contradictory eyewitness maps.",
+    "options": [
+      "by",
+      "to",
+      "of",
+      "from"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'perplexed by / at' = বিভ্রান্ত বা হতবুদ্ধি ('perplexed by the contradiction / by the maps')। প্রদত্ত অপশনগুলোতে 'by' একমাত্র প্রমিত।"
+  },
+  {
+    "id": "en15_090",
+    "q": "The treaty is completely parallel _____ the maritime accord signed in 2014.",
+    "options": [
+      "by",
+      "to",
+      "from",
+      "of"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'parallel to' (বা 'with') = সমান্তরাল বা অনুরূপ ('parallel to the coastline / to the maritime accord')। প্রদত্ত অপশনগুলোতে 'to' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en15_091",
+    "q": "The botanical expedition is poised _____ a major breakthrough in salt-tolerant crops.",
+    "options": [
+      "to of",
+      "by",
+      "for",
+      "with"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'poised for + Noun' (= কোনো বড় অর্জনের দ্বারপ্রান্তে প্রস্তুত: 'poised for success / for a breakthrough') অথবা 'poised to + V1' ('poised to launch')।"
+  },
+  {
+    "id": "en15_092",
+    "q": "He had a strong predilection _____ quiet coastal villages over bustling capitals.",
+    "options": [
+      "with",
+      "to",
+      "of",
+      "for"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'predilection for' = বিশেষ পছন্দ বা পক্ষপাত ('a predilection for classical poetry')। একই অর্থে 'preference for', 'penchant for', 'propensity for'।"
+  },
+  {
+    "id": "en15_093",
+    "q": "The coastal highway project is fraught _____ engineering challenges due to soft alluvial clay.",
+    "options": [
+      "with",
+      "from",
+      "by",
+      "of"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'fraught with' = বিপদ, সমস্যা বা উদ্বেগে পরিপূর্ণ ('fraught with danger / with risk / with challenges') — 'of' নয়, সর্বদা 'with' বসে!"
+  },
+  {
+    "id": "en15_094",
+    "q": "The visiting astronomer lectured passionately _____ the lifecycle of neutron stars.",
+    "options": [
+      "to",
+      "on",
+      "with",
+      "into"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'lecture on / about' = কোনো বিষয়ের ওপর বক্তৃতা দেওয়া ('lecture on astronomy')। আর শ্রোতাদের বোঝাতে 'lecture to students' বসে ('lecture on' এখানে সঠিক)।"
+  },
+  {
+    "id": "en15_095",
+    "q": "The young doctor is fully qualified _____ lead the rural vaccination drive.",
+    "options": [
+      "by",
+      "for of",
+      "to",
+      "with"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Qualified to' vs 'Qualified for'): Verb-এর আগে 'qualified to + V1' ('qualified to lead'); আর Noun-এর আগে 'qualified for + Noun' ('qualified for the post') বসে।"
+  },
+  {
+    "id": "en15_096",
+    "q": "No amount of flattery could reconcile the former partners _____ the unfair buyout.",
+    "options": [
+      "against",
+      "for",
+      "with",
+      "to"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Reconcile with' vs 'Reconcile to'): কোনো ব্যক্তির সাথে পুনরায় মীমাংসা/মিলন = 'reconcile with (a person)'; কিন্তু কোনো অপ্রীতিকর বাস্তবতা বা ক্ষতির সাথে মানিয়ে নেওয়া = 'reconcile (oneself/someone) to (a loss / buyout)'!"
+  },
+  {
+    "id": "en15_097",
+    "q": "The audit report is directly relevant _____ the upcoming municipal budget hearing.",
+    "options": [
+      "to",
+      "for",
+      "of",
+      "with"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'relevant to' = প্রাসঙ্গিক ('relevant to the topic / to the budget hearing')। 'relevant with' বা 'relevant for' প্রমিত পরীক্ষায় পরিহার্য।"
+  },
+  {
+    "id": "en15_098",
+    "q": "Every passenger must rely _____ official maritime bulletins during cyclone season.",
+    "options": [
+      "to",
+      "on",
+      "with",
+      "in"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'rely on / upon', 'depend on / upon', 'count on' — নির্ভর করা বোঝানো এই সব Verb-ই সর্বদা 'on' (বা 'upon') নেয় ('rely to/in' ভুল)।"
+  },
+  {
+    "id": "en15_099",
+    "q": "The veteran playwright drew inspiration reminiscent _____ nineteenth-century folk ballads.",
+    "options": [
+      "from",
+      "with",
+      "of",
+      "to"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'reminiscent of' = কোনো অতীতের জিনিসের কথা মনে করিয়ে দেয় এমন ('reminiscent of folk ballads / of childhood')। 'reminiscent to/from' ভুল।"
+  },
+  {
+    "id": "en15_100",
+    "q": "The defendant expressed genuine remorse _____ misleading the inquiry committee.",
+    "options": [
+      "to",
+      "of",
+      "with",
+      "for"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'remorse for' = অনুশোচনা বা গভীর দুঃখ ('remorse for a crime / for misleading')। একইভাবে 'regret for', 'apology for' সবই 'for' নেয়।"
+  },
+  {
+    "id": "en15_101",
+    "q": "The highland pine forests are richly resonant _____ traditional tribal legends.",
+    "options": [
+      "with",
+      "of to",
+      "from",
+      "by"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'resonant with' = ধ্বনিত বা পরিপূর্ণ ('resonant with history / with traditional legends')। প্রদত্ত অপশনগুলোর মধ্যে 'with' একমাত্র শুদ্ধ উত্তর।"
+  },
+  {
+    "id": "en15_102",
+    "q": "The hospital refuses to resort _____ unverified herbal remedies in critical trauma cases.",
+    "options": [
+      "on",
+      "to",
+      "with",
+      "for"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'resort to' = শেষ উপায় হিসেবে কোনো পন্থা অবলম্বন করা ('resort to violence / to legal action / to remedies')। 'resort for/with' অশুদ্ধ।"
+  },
+  {
+    "id": "en15_103",
+    "q": "The coastal estuary is now completely restored _____ its natural tidal flow.",
+    "options": [
+      "with",
+      "for",
+      "to",
+      "into"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'restore something to' = পূর্বের অবস্থায় বা মালিকের কাছে ফিরিয়ে আনা ('restored to health / to its natural tidal flow')। 'restored into' ভুল।"
+  },
+  {
+    "id": "en15_104",
+    "q": "The new ferry schedule is far more responsive _____ commuter feedback.",
+    "options": [
+      "of",
+      "with",
+      "for",
+      "to"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'responsive to' = সাড়াদানকারী বা সংবেদনশীল ('responsive to treatment / to feedback')। একইভাবে 'sensitive to', 'receptive to' সবই 'to' নেয়।"
+  },
+  {
+    "id": "en15_105",
+    "q": "The curator was understandably skeptical _____ the dealer's claim that the coin was Mauryan.",
+    "options": [
+      "of",
+      "with",
+      "for",
+      "to"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'skeptical / sceptical of (or about)' = সন্দেহপ্রবণ ('skeptical of the claim / of rumors')। প্রদত্ত অপশনগুলোতে 'of' একমাত্র প্রমিত উত্তর।"
+  },
+  {
+    "id": "en15_106",
+    "q": "The delicate silk scroll is highly susceptible _____ fungal damage in monsoon humidity.",
+    "options": [
+      "from",
+      "to",
+      "for",
+      "with"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'susceptible to' = সহজে আক্রান্ত হয় এমন / সংবেদনশীল ('susceptible to infection / to flattery / to fungal damage')। একইভাবে 'vulnerable to', 'prone to'।"
+  },
+  {
+    "id": "en15_107",
+    "q": "The tireless nurse finally succumbed _____ exhaustion after thirty-six hours on duty.",
+    "options": [
+      "under",
+      "by",
+      "to",
+      "from"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'succumb to' = হার মানা / মৃত্যুবরণ করা ('succumb to injuries / to temptation / to exhaustion') — 'from' নয়, সর্বদা 'to' বসে!"
+  },
+  {
+    "id": "en15_108",
+    "q": "The investigative journalist has a keen eye _____ subtle inconsistencies in balance sheets.",
+    "options": [
+      "at",
+      "with",
+      "to",
+      "for"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'have an eye for' = কোনো কিছুর গুণাগুণ বা সূক্ষ্ম ত্রুটি চেনার তীক্ষ্ণ দৃষ্টি থাকা ('an eye for detail / for beauty / for inconsistencies')।"
+  },
+  {
+    "id": "en15_109",
+    "q": "The mountain pass is notorious _____ sudden rockfalls after heavy afternoon showers.",
+    "options": [
+      "for",
+      "by",
+      "with",
+      "of"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'notorious for' = কুখ্যাত ('notorious for traffic jams / for rockfalls')। ('famous for'-এর নেতিবাচক প্রতিশব্দ হিসেবে সর্বদা 'for' নেয়।)"
+  },
+  {
+    "id": "en15_110",
+    "q": "The visiting delegation was deeply touched _____ the villagers' handmade gifts.",
+    "options": [
+      "to",
+      "by",
+      "of",
+      "from"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'touched by' (বা 'moved by') = আবেগাপ্লুত বা অভিভূত ('touched by their kindness / by the handmade gifts')। 'touched from/of' অশুদ্ধ।"
+  },
+  {
+    "id": "en15_111",
+    "q": "Her scholarly thesis is thoroughly grounded _____ original Bengali archival manuscripts.",
+    "options": [
+      "into",
+      "of",
+      "in",
+      "to"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'grounded in' = কোনো ভিত্তির ওপর সুপ্রতিষ্ঠিত ('grounded in facts / in research / in original manuscripts')। 'grounded into' বা 'of' ভুল।"
+  },
+  {
+    "id": "en15_112",
+    "q": "The elderly botanist is still remarkably versed _____ classical Sanskrit plant taxonomy.",
+    "options": [
+      "on",
+      "with",
+      "at",
+      "in"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'versed in / well-versed in' = কোনো শাস্ত্র বা বিষয়ে গভীরভাবে পারদর্শী ('well-versed in law / in plant taxonomy')। 'versed at/with' ভুল।"
+  },
+  {
+    "id": "en15_113",
+    "q": "Coastal mudflats are especially vulnerable _____ rapid erosion during spring cyclones.",
+    "options": [
+      "to",
+      "for",
+      "from",
+      "against"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'vulnerable to' = অরক্ষিত বা ঝুঁকিপূর্ণ ('vulnerable to attack / to erosion / to floods')। 'for', 'against' বা 'from' এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en15_114",
+    "q": "The auditor remained wary _____ accepting undocumented cash receipts.",
+    "options": [
+      "with",
+      "of",
+      "from",
+      "to"
+    ],
+    "ans": 1,
+    "exp": "Appropriate Preposition: 'wary of' = সতর্ক বা সন্দিহান ('wary of strangers / of promises / of accepting')। একইভাবে 'cautious of/about', 'chary of' সর্বদা 'of' নেয়।"
+  },
+  {
+    "id": "en15_115",
+    "q": "After years in exile, the poet yearned _____ the monsoon rains of his boyhood village.",
+    "options": [
+      "to",
+      "of",
+      "for",
+      "with"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'yearn for' = গভীরভাবে আকুল হওয়া বা কামনা করা ('yearn for peace / for home / for rain')। একই অর্থে 'long for', 'pine for', 'hanker after'।"
+  },
+  {
+    "id": "en15_116",
+    "q": "The apprentice displayed genuine zeal _____ preserving endangered river-dolphin habitats.",
+    "options": [
+      "of",
+      "to",
+      "with",
+      "for"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'zeal for' = প্রবল উৎসাহ/আগ্রহ ('zeal for reform / for work')। (কিন্তু Adjective 'zealous' হলে 'zealous in a cause' বা 'zealous for liberty' বসে।)"
+  },
+  {
+    "id": "en15_117",
+    "q": "Every clause of the new labor bill must be consistent _____ international safety conventions.",
+    "options": [
+      "with",
+      "of",
+      "for",
+      "to"
+    ],
+    "ans": 0,
+    "exp": "Appropriate Preposition: 'consistent with' = সামঞ্জস্যপূর্ণ বা সংগতিপূর্ণ ('consistent with the evidence / with conventions')। একইভাবে 'compatible with', 'consonant with'।"
+  },
+  {
+    "id": "en15_118",
+    "q": "The charity is entirely independent _____ any political party or corporate sponsor.",
+    "options": [
+      "from",
+      "of",
+      "with",
+      "to"
+    ],
+    "ans": 1,
+    "exp": "Exam Favorite Trap! 'dependent on', কিন্তু 'independent of' ('independent of political influence')! অনেকেই ভুল করে 'independent from' লেখেন, তবে প্রমিত ও পরীক্ষার ইংরেজিতে সর্বদা 'independent of' সঠিক।"
+  },
+  {
+    "id": "en15_119",
+    "q": "The ancient copperplate charter is still intact and free _____ corrosion.",
+    "options": [
+      "to",
+      "with",
+      "from",
+      "by"
+    ],
+    "ans": 2,
+    "exp": "Appropriate Preposition: 'free from' (কোনো ক্ষতিকর জিনিস/বিপদ/ত্রুটি থেকে মুক্ত: 'free from danger / from corrosion / from guilt'); আর 'free of charge / tax-free' মূলত খরচের ক্ষেত্রে ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en15_120",
+    "q": "The senior fellow was justly commended _____ her calm leadership during the power failure.",
+    "options": [
+      "with",
+      "to",
+      "of",
+      "for"
+    ],
+    "ans": 3,
+    "exp": "Appropriate Preposition: 'commend / praise / applaud someone for something' (= কোনো কাজের জন্য প্রশংসা করা) — সর্বদা 'for' গ্রহণ করে ('commended of/with' অশুদ্ধ)।"
+  }
+]

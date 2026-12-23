@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en24_001",
+    "q": "I am scheduled to present the coastal water report first, _____?",
+    "options": [
+      "aren't I",
+      "don't I",
+      "amn't I",
+      "isn't I"
+    ],
+    "ans": 0,
+    "exp": "Rule ('I am' Tag Exception): ইতিবাচক 'I am'-এর প্রমিত Tag Question সর্বদা 'aren't I?' (অথবা অত্যন্ত আনুষ্ঠানিক 'am I not?')। 'amn't I' প্রমিত ইংরেজিতে ব্যবহৃত হয় না। কিন্তু নেতিবাচক 'I am not' হলে Tag হয় 'am I?'!"
+  },
+  {
+    "id": "en24_002",
+    "q": "I am not responsible for the missing fuel voucher, _____?",
+    "options": [
+      "aren't I",
+      "am I",
+      "are I",
+      "am not I"
+    ],
+    "ans": 1,
+    "exp": "Rule ('I am not' -> Tag): মূল বাক্যটি নেতিবাচক ('I am not...') হওয়ায় Tag অবশ্যই ইতিবাচক হবে — আর 'I'-এর সাথে ইতিবাচক Be-Verb হলো 'am I?' ('aren't I' কেবল ইতিবাচক 'I am'-এর ক্ষেত্রেই বসে)।"
+  },
+  {
+    "id": "en24_003",
+    "q": "Let's inspect the earthen embankment before sunset, _____?",
+    "options": [
+      "don't we",
+      "shan't we",
+      "shall we",
+      "will we"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Let's / Let us' — Proposal): 'Let's' (= চলো করি) প্রস্তাব বোঝালে এর Tag সর্বদা 'shall we?' হয় — তা বাক্যটি ইতিবাচক হোক বা নেতিবাচক ('Let's not argue, shall we?')।"
+  },
+  {
+    "id": "en24_004",
+    "q": "Let the stranded passengers enter the waiting room, _____?",
+    "options": [
+      "shall we",
+      "shan't you",
+      "don't they",
+      "will you"
+    ],
+    "ans": 3,
+    "exp": "Crucial 'Let' Distinction! 'Let's' (প্রস্তাব) → 'shall we?'; কিন্তু 'Let me / Let him / Let them / Let us (অনুমতি চাওয়া: আমাদের যেতে দাও)' আদেশ বা অনুরোধ বোঝায়, তাই এদের Tag সর্বদা 'will you?' (বা 'won't you?') হয়!"
+  },
+  {
+    "id": "en24_005",
+    "q": "Don't leave the optical microscope uncovered, _____?",
+    "options": [
+      "will you",
+      "do you",
+      "won't you",
+      "don't you"
+    ],
+    "ans": 0,
+    "exp": "Rule (Negative Imperative Tag): 'Don't + V1' দিয়ে শুরু হওয়া নেতিবাচক Imperative বাক্যের Tag সর্বদা ইতিবাচক 'will you?' হয় — কখনোই 'won't you?' বা 'do you?' নয়।"
+  },
+  {
+    "id": "en24_006",
+    "q": "Pass me the brass caliper from that tray, _____?",
+    "options": [
+      "shall you",
+      "will you",
+      "do you",
+      "aren't you"
+    ],
+    "ans": 1,
+    "exp": "Rule (Affirmative Imperative Tag): সাধারণ ইতিবাচক Imperative বাক্যের Tag 'will you?' বা 'won't you?' (কখনো ভদ্র অনুরোধে 'would you / could you?') হয়; 'shall you' বা 'do you' ভুল।"
+  },
+  {
+    "id": "en24_007",
+    "q": "Rafi scarcely misses a single morning lecture, _____?",
+    "options": [
+      "doesn't he",
+      "isn't he",
+      "does he",
+      "did he"
+    ],
+    "ans": 2,
+    "exp": "Golden Exam Trap (Semi-Negatives)! 'hardly, scarcely, barely, rarely, seldom, little, few, never, neither, nothing, nobody' — এগুলো বাক্যকে অর্থগতভাবে নেতিবাচক করে; তাই এদের Tag সর্বদা AFFIRMATIVE ('does he?') হয়!"
+  },
+  {
+    "id": "en24_008",
+    "q": "There is little hope of repairing the corroded turbine, _____?",
+    "options": [
+      "is it",
+      "isn't there",
+      "isn't it",
+      "is there"
+    ],
+    "ans": 3,
+    "exp": "Exam Classic Pair! 'little' (a ছাড়া = প্রায় নেই বললেই চলে → নেতিবাচক), তাই Tag ইতিবাচক 'is there?'। (আর Subject 'There' থাকলে Tag-এর শেষে Pronoun হিসেবে 'there'-ই বসে, 'it' নয়!)"
+  },
+  {
+    "id": "en24_009",
+    "q": "There is a little distilled water left in the flask, _____?",
+    "options": [
+      "isn't there",
+      "is there",
+      "doesn't there",
+      "isn't it"
+    ],
+    "ans": 0,
+    "exp": "Rule ('A little / A few' = ইতিবাচক): 'a little' ও 'a few' ইতিবাচক অর্থ দেয় ('কিছুটা আছে'); তাই এদের Tag সর্বদা NEGATIVE ('isn't there?') হয়! এখানে 'there' Subject অপরিবর্তিত থাকে।"
+  },
+  {
+    "id": "en24_010",
+    "q": "Everybody in the auditorium applauded the folk singer, _____?",
+    "options": [
+      "did they",
+      "didn't they",
+      "didn't he",
+      "wasn't he"
+    ],
+    "ans": 1,
+    "exp": "Rule (Indefinite Person Pronouns): 'everybody, everyone, somebody, someone, anybody, anyone, nobody, no one' Verb হিসেবে Singular নিলেও Tag Question-এ এদের Pronoun সর্বদা Plural 'they' হয়! এখানে Past Simple 'applauded' হওয়ায় 'didn't they?' সঠিক।"
+  },
+  {
+    "id": "en24_011",
+    "q": "Nobody remembers the original password for that terminal, _____?",
+    "options": [
+      "don't they",
+      "does they",
+      "do they",
+      "doesn't he"
+    ],
+    "ans": 2,
+    "exp": "Double Trap! (১) 'Nobody' নেতিবাচক হওয়ায় Tag হবে ইতিবাচক; (২) Tag-এর Pronoun হলো Plural 'they', তাই Singular 'does' বদলে Plural Auxiliary 'do' বসবে → 'do they?'!"
+  },
+  {
+    "id": "en24_012",
+    "q": "Nothing could deter the coastal rescue crew, _____?",
+    "options": [
+      "couldn't it",
+      "could they",
+      "couldn't they",
+      "could it"
+    ],
+    "ans": 3,
+    "exp": "Rule (Indefinite Thing Pronouns): 'everything, something, anything, nothing' জড়বস্তু বা বিষয় বোঝানোয় এদের Tag Pronoun সর্বদা Singular 'it' হয় ('they' নয়!)। আর 'Nothing' নেতিবাচক হওয়ায় Tag ইতিবাচক 'could it?' সঠিক।"
+  },
+  {
+    "id": "en24_013",
+    "q": "Everything in the historic archive was cataloged properly, _____?",
+    "options": [
+      "wasn't it",
+      "was it",
+      "weren't they",
+      "didn't it"
+    ],
+    "ans": 0,
+    "exp": "Rule (Indefinite Thing Pronoun): 'Everything' বস্তুবাচক হওয়ায় Tag Pronoun সর্বদা Singular 'it' হবে ('they' নয়) এবং ইতিবাচক 'was' থাকায় Tag হবে নেতিবাচক 'wasn't it?'।"
+  },
+  {
+    "id": "en24_014",
+    "q": "That was an unforgettable monsoon voyage, _____?",
+    "options": [
+      "isn't that",
+      "wasn't it",
+      "wasn't that",
+      "was it"
+    ],
+    "ans": 1,
+    "exp": "Rule ('This / That' -> 'it', 'These / Those' -> 'they'): Subject হিসেবে 'this' বা 'that' থাকলে Tag-এ Pronoun হয় 'it' ('wasn't it?'); আর 'these' বা 'those' থাকলে Tag-এ Pronoun হয় 'they' ('aren't they?')।"
+  },
+  {
+    "id": "en24_015",
+    "q": "Those handwoven silk scarves look exquisite, _____?",
+    "options": [
+      "do they",
+      "don't those",
+      "don't they",
+      "aren't they"
+    ],
+    "ans": 2,
+    "exp": "Rule: Subject 'Those ... scarves' Plural হওয়ায় Tag Pronoun 'they' হবে ('those' নয়!) এবং Present Simple মূল Verb 'look' থাকায় Auxiliary 'don't' বসবে ('don't they?')।"
+  },
+  {
+    "id": "en24_016",
+    "q": "One should verify original sources before citing them, _____?",
+    "options": [
+      "shouldn't they",
+      "oughtn't he",
+      "should one",
+      "shouldn't one"
+    ],
+    "ans": 3,
+    "exp": "Rule ('One' Subject Tag): ব্রিটিশ প্রমিত ও পরীক্ষার ব্যাকরণে Indefinite Subject 'One'-এর Tag Pronoun 'one'-ই থাকে ('shouldn't one?')। (কিন্তু 'One of the students' হলে 'the students' নির্দিষ্ট হওয়ায় 'he/she/they' বসে।)"
+  },
+  {
+    "id": "en24_017",
+    "q": "You'd better renew your ferry pass today, _____?",
+    "options": [
+      "hadn't you",
+      "shouldn't you",
+      "wouldn't you",
+      "didn't you"
+    ],
+    "ans": 0,
+    "exp": "Exam Classic Pair! 'You'd better' = 'You had better' → Tag: 'hadn't you?'। বিপরীতে 'You'd rather' = 'You would rather' → Tag: 'wouldn't you?'! দুটির পার্থক্য ভালো করে মনে রাখুন।"
+  },
+  {
+    "id": "en24_018",
+    "q": "She'd rather take the overnight train to Sylhet, _____?",
+    "options": [
+      "didn't she",
+      "wouldn't she",
+      "hadn't she",
+      "doesn't she"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'She'd rather' = 'She would rather'; তাই Modal Auxiliary 'would' অনুযায়ী Tag হবে 'wouldn't she?' ('hadn't she' কেবল 'had better'-এর ক্ষেত্রে বসে)।"
+  },
+  {
+    "id": "en24_019",
+    "q": "The old clock tower used to chime every hour, _____?",
+    "options": [
+      "wasn't it",
+      "hasn't it",
+      "didn't it",
+      "doesn't it"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Used to' Tag): আধুনিক প্রমিত ইংরেজিতে 'used to'-এর Tag Question সর্বদা 'didn't + Subject?' ('didn't it?') হয়। (পুরোনো ব্রিটিশ 'usedn't it?' এখন প্রায় অপ্রচলিত।)"
+  },
+  {
+    "id": "en24_020",
+    "q": "The municipality has three amphibious rescue boats, _____?",
+    "options": [
+      "isn't it",
+      "has it",
+      "didn't it",
+      "doesn't it"
+    ],
+    "ans": 3,
+    "exp": "Rule (Main Verb 'have / has / had'): 'has' যখন Auxiliary নয় বরং মালিকানা বা কাজ ('has a car, has breakfast, had a meeting') বোঝানো মূল Verb হয়, তখন আধুনিক ব্রিটিশ ও আমেরিকান ইংরেজিতে 'doesn't / don't / didn't' ('doesn't it?') সবচেয়ে প্রমিত।"
+  },
+  {
+    "id": "en24_021",
+    "q": "They had a productive seminar in Chattogram last week, _____?",
+    "options": [
+      "didn't they",
+      "weren't they",
+      "don't they",
+      "hadn't they"
+    ],
+    "ans": 0,
+    "exp": "Rule: এখানে 'had' কোনো Past Perfect Auxiliary নয়, বরং 'held/experienced' অর্থে মূল Past Simple Verb; তাই Tag হবে 'didn't they?' ('hadn't they?' এখানে ভুল!)।"
+  },
+  {
+    "id": "en24_022",
+    "q": "Every auditor has to sign the confidentiality pledge, _____?",
+    "options": [
+      "hasn't he",
+      "doesn't he",
+      "does he",
+      "isn't he"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Have to / Has to / Had to'): এগুলো মূল Verb-এর মতো আচরণ করে; তাই Tag-এ 'don't / doesn't / didn't' বসে ('doesn't he?' বা gender-neutral 'don't they?') — 'hasn't he' ভুল!"
+  },
+  {
+    "id": "en24_023",
+    "q": "The botanist has already cataloged the orchids, _____?",
+    "options": [
+      "isn't she",
+      "doesn't she",
+      "hasn't she",
+      "didn't she"
+    ],
+    "ans": 2,
+    "exp": "Rule (Perfect Auxiliary 'has'): এখানে 'has' হলো Present Perfect-এর Auxiliary Verb (পরে V3 'cataloged' আছে); তাই Tag সরাসরি ওই Auxiliary দিয়েই গঠিত হবে: 'hasn't she?'।"
+  },
+  {
+    "id": "en24_024",
+    "q": "I think the express launch has already departed, _____?",
+    "options": [
+      "didn't I",
+      "don't I",
+      "has it",
+      "hasn't it"
+    ],
+    "ans": 3,
+    "exp": "Golden Complex-Sentence Tag Rule! 'I think / I believe / I suppose / I expect / It seems' দিয়ে মতামত শুরু হলে Tag কখনোই 'don't I?' হয় না — বরং পরের মূল বক্তব্য Clause ('the express launch has already departed') অনুযায়ী 'hasn't it?' হয়!"
+  },
+  {
+    "id": "en24_025",
+    "q": "I don't think the northern pass will reopen before dusk, _____?",
+    "options": [
+      "will it",
+      "do I",
+      "don't I",
+      "won't it"
+    ],
+    "ans": 0,
+    "exp": "Crucial High-Level Trap! 'I don't think...' বাক্যে Negation-টি 'I think'-এ স্থানান্তরিত (Transferred Negation) হলেও অর্থগতভাবে পুরো পরের Clause-টিই নেতিবাচক; তাই পরের Clause ('will reopen') অনুযায়ী Tag হবে AFFIRMATIVE 'will it?'!"
+  },
+  {
+    "id": "en24_026",
+    "q": "He thinks the bridge tolls are too high, _____?",
+    "options": [
+      "does he",
+      "doesn't he",
+      "aren't they",
+      "are they"
+    ],
+    "ans": 1,
+    "exp": "Nuance Rule! Subject 'I / We' হলে ('I think...') Tag হয় দ্বিতীয় Clause অনুযায়ী; কিন্তু Subject ৩য় পুরুষ ('He thinks / She believes...') হলে মূল কথাটি তার বিশ্বাস সম্পর্কে — তাই Principal Clause অনুযায়ী 'doesn't he?' হয়!"
+  },
+  {
+    "id": "en24_027",
+    "q": "Although the wind was fierce, the boatman reached the jetty safely, _____?",
+    "options": [
+      "was it",
+      "did he",
+      "didn't he",
+      "wasn't it"
+    ],
+    "ans": 2,
+    "exp": "Rule (Complex Sentence Tag): সাধারণ Complex Sentence-এ Tag সর্বদা PRINCIPAL Clause ('the boatman reached the jetty safely') অনুযায়ী গঠিত হয়, Subordinate Clause ('Although the wind was fierce') অনুযায়ী নয়! তাই 'didn't he?' সঠিক।"
+  },
+  {
+    "id": "en24_028",
+    "q": "Neither of the two witnesses recognized the intruder, _____?",
+    "options": [
+      "didn't they",
+      "did he",
+      "didn't he",
+      "did they"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Neither of them'): 'Neither of the two witnesses' নেতিবাচক হওয়ায় Tag অবশ্যই ইতিবাচক হবে এবং 'Neither of + plural' Tag-এ Plural Pronoun 'they' গ্রহণ করে → 'did they?'!"
+  },
+  {
+    "id": "en24_029",
+    "q": "None of us expected such sudden hail in March, _____?",
+    "options": [
+      "did we",
+      "didn't we",
+      "did they",
+      "didn't they"
+    ],
+    "ans": 0,
+    "exp": "Rule ('... of us / you / them'): 'All of us / None of us / Most of us'-এ Tag Pronoun হয় 'we' (এবং '...of you' হলে 'you', '...of them' হলে 'they')। 'None' নেতিবাচক হওয়ায় 'did we?' সঠিক!"
+  },
+  {
+    "id": "en24_030",
+    "q": "All of you have submitted your field journals, _____?",
+    "options": [
+      "have you",
+      "haven't you",
+      "haven't they",
+      "don't you"
+    ],
+    "ans": 1,
+    "exp": "Rule ('All of you'): 'All of you'-তে শ্রোতা 'you' থাকায় Tag Pronoun 'you' হবে ('they' নয়!) এবং ইতিবাচক 'have submitted' থাকায় নেতিবাচক Tag 'haven't you?' সঠিক।"
+  },
+  {
+    "id": "en24_031",
+    "q": "We needn't wear heavy coats in Dhaka during November, _____?",
+    "options": [
+      "needn't we",
+      "do we",
+      "need we",
+      "don't we"
+    ],
+    "ans": 2,
+    "exp": "Rule (Modal 'Needn't'): 'needn't' যখন Modal Auxiliary হিসেবে বসে (পরে 'to' ছাড়া V1 'wear'), তখন তার Tag হয় 'need we?'। (আর 'don't need to wear' হলে 'do we?' হতো।)"
+  },
+  {
+    "id": "en24_032",
+    "q": "The ferry lights are off; the last vessel must have docked already, _____?",
+    "options": [
+      "isn't it",
+      "didn't it",
+      "mustn't it",
+      "hasn't it"
+    ],
+    "ans": 3,
+    "exp": "High-Level Deduction Tag! 'must have + V3' যখন অতীতের যৌক্তিক অনুমান (deduction) বোঝায়, তখন Tag 'mustn't it?' না হয়ে ভেতরের Perfect Auxiliary 'hasn't it?' (বা Past হলে 'didn't it?') হয়!"
+  },
+  {
+    "id": "en24_033",
+    "q": "We ought to protect the freshwater dolphins in the Halda River, _____?",
+    "options": [
+      "oughtn't we",
+      "ought we",
+      "don't we",
+      "aren't we"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Ought to' Tag): প্রমিত ব্রিটিশ ও পরীক্ষার ব্যাকরণে 'ought to'-এর Tag হলো 'oughtn't + Subject?' ('oughtn't we?', অথবা আমেরিকান ও আধুনিক বিকল্পে 'shouldn't we?')। এখানে 'oughtn't we' একমাত্র শুদ্ধ।"
+  },
+  {
+    "id": "en24_034",
+    "q": "What a serene sunrise over Kuakata beach, _____?",
+    "options": [
+      "aren't they",
+      "isn't it",
+      "is it",
+      "wasn't that"
+    ],
+    "ans": 1,
+    "exp": "Rule (Exclamatory Tag): 'What a serene sunrise [it is]!' — উহ্য 'it is' ধরে নিয়ে ইতিবাচক বিস্ময়বাক্যের Tag হয় 'isn't it?' ('that' কখনো Tag Pronoun হয় না)।"
+  },
+  {
+    "id": "en24_035",
+    "q": "The Moon hides her silver face behind the monsoon clouds, _____?",
+    "options": [
+      "isn't she",
+      "doesn't it",
+      "doesn't she",
+      "does she"
+    ],
+    "ans": 2,
+    "exp": "Classic Literary Exam Rule! 'The Moon, Mother Nature, a ship, one's motherland' যখন বাক্যে স্পষ্টভাবে নারীসত্তায় ('her silver face') Personified হয়, তখন Tag Pronoun 'she' বসে ('doesn't she?')!"
+  },
+  {
+    "id": "en24_036",
+    "q": "The patriot in him stirred at the anthem's opening notes, _____?",
+    "options": [
+      "didn't he",
+      "did it",
+      "wasn't he",
+      "didn't it"
+    ],
+    "ans": 3,
+    "exp": "Golden Exam Classic! 'The patriot in him / The mother in her / The beast in him' কোনো ব্যক্তি নয় বরং Abstract গুণ (দেশপ্রেম / মাতৃত্ব / পশুত্ব) বোঝায়; তাই এর Tag Pronoun সর্বদা 'it' হয় ('didn't it?')!"
+  },
+  {
+    "id": "en24_037",
+    "q": "Few residents in the valley have ever seen snowfall, _____?",
+    "options": [
+      "have they",
+      "haven't they",
+      "do they",
+      "have it"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Few' vs 'A few'): 'Few' (Article 'a' ছাড়া = প্রায় কেউই না → নেতিবাচক) + Plural 'residents' → ইতিবাচক Tag 'have they?'। ('A few residents' হলে 'haven't they?' হতো।)"
+  },
+  {
+    "id": "en24_038",
+    "q": "A few delegates arrived from Rajshahi by the morning train, _____?",
+    "options": [
+      "did they",
+      "didn't they",
+      "haven't they",
+      "weren't they"
+    ],
+    "ans": 1,
+    "exp": "Rule ('A few' = ইতিবাচক): 'A few' ইতিবাচক অর্থ ('কয়েকজন') দেয় এবং 'arrived' Past Simple হওয়ায় নেতিবাচক Tag 'didn't they?' একমাত্র ব্যাকরণগতভাবে সঠিক উত্তর।"
+  },
+  {
+    "id": "en24_039",
+    "q": "Hardly anything was damaged during the mild tremor, _____?",
+    "options": [
+      "were they",
+      "weren't they",
+      "was it",
+      "wasn't it"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Hardly anything'): 'Hardly' বাক্যটিকে নেতিবাচক করে এবং 'anything' জড়বস্তুবাচক হওয়ায় Tag Pronoun হয় 'it' — তাই ইতিবাচক Singular Tag 'was it?' সঠিক।"
+  },
+  {
+    "id": "en24_040",
+    "q": "Reading classic poetry before sleep calms the mind, _____?",
+    "options": [
+      "does it",
+      "don't they",
+      "isn't it",
+      "doesn't it"
+    ],
+    "ans": 3,
+    "exp": "Rule: Gerund Phrase ('Reading classic poetry before sleep') বা Infinitive Phrase বা Noun Clause যখন Subject হয়, তখন Tag Pronoun সর্বদা Singular 'it' হয় → 'doesn't it?'।"
+  },
+  {
+    "id": "en24_041",
+    "q": "The merchant shut the shutter before the storm hit, _____?",
+    "options": [
+      "didn't he",
+      "wasn't he",
+      "doesn't he",
+      "did he"
+    ],
+    "ans": 0,
+    "exp": "Tricky Tense Trap! 'The merchant' 3rd Person Singular; Present Simple হলে 'shuts' (-s যুক্ত) হতো! যেহেতু '-s' নেই ('shut'), এটি নিশ্চিতভাবে Past Simple (V2) — তাই Tag হবে 'didn't he?' ('doesn't he' ভুল!)।"
+  },
+  {
+    "id": "en24_042",
+    "q": "She read the entire dossier yesterday evening, _____?",
+    "options": [
+      "hasn't she",
+      "didn't she",
+      "did she",
+      "doesn't she"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'She' 3rd Person Singular হওয়া সত্ত্বেও 'read'-এ '-s' নেই এবং 'yesterday evening' অতীত নির্দেশ করছে; তাই 'read' এখানে Past Simple (/red/) এবং Tag হবে 'didn't she?'।"
+  },
+  {
+    "id": "en24_043",
+    "q": "There used to be an indigo factory near this river bend, _____?",
+    "options": [
+      "wasn't there",
+      "usedn't it",
+      "didn't there",
+      "didn't it"
+    ],
+    "ans": 2,
+    "exp": "Rule ('There used to be'): Subject 'There' হলে Tag-এ Pronoun হিসেবে 'there'-ই থাকে ('it' নয়!) এবং 'used to'-এর আধুনিক প্রমিত Auxiliary হলো 'didn't' → 'didn't there?'।"
+  },
+  {
+    "id": "en24_044",
+    "q": "The committee might revise the stipend next quarter, _____?",
+    "options": [
+      "didn't it",
+      "mayn't it",
+      "won't it",
+      "mightn't it"
+    ],
+    "ans": 3,
+    "exp": "Rule (Modal 'might' Tag): ইতিবাচক Modal 'might' এবং একক সংস্থা হিসেবে Singular Collective Subject 'The committee' ('it') থাকায় প্রমিত Tag হলো 'mightn't it?'।"
+  },
+  {
+    "id": "en24_045",
+    "q": "Somebody has left a blue umbrella on the ferry bench, _____?",
+    "options": [
+      "haven't they",
+      "have they",
+      "hasn't he",
+      "hasn't they"
+    ],
+    "ans": 0,
+    "exp": "Double Trap! 'Somebody' ইতিবাচক, কিন্তু Tag Pronoun হলো Plural 'they' — আর 'they'-এর সাথে 'hasn't' নয় বরং Plural Auxiliary 'haven't' বসে ('haven't they?')!"
+  },
+  {
+    "id": "en24_046",
+    "q": "No one was injured when the awning collapsed, _____?",
+    "options": [
+      "weren't they",
+      "were they",
+      "was he",
+      "was they"
+    ],
+    "ans": 1,
+    "exp": "Double Trap! (১) 'No one' নেতিবাচক → ইতিবাচক Tag; (২) Pronoun 'they' Plural হওয়ায় 'was' বদলে Plural 'were' বসে → 'were they?'! ('was they' মারাত্মক ভুল।)"
+  },
+  {
+    "id": "en24_047",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The northern highway was submerged; relief trucks, using the river route.",
+      "The northern highway was submerged; and consequently relief trucks used the river route.",
+      "The northern highway was submerged; consequently, relief trucks used the river route.",
+      "Because the northern highway was submerged; relief trucks used the river route."
+    ],
+    "ans": 2,
+    "exp": "Rule (Semicolon Usage): সেমিকোলন (;) কেবল দুটি পূর্ণ Independent Clause যুক্ত করে — সরাসরি ('A; B') অথবা Conjunctive Adverb-এর আগে ('A; consequently, B')। Subordinate Clause-এর পরে বা 'and'-এর আগে সাধারণত সেমিকোলন বসে না।"
+  },
+  {
+    "id": "en24_048",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The delegation visited Bogura, Bangladesh, Kyoto, Japan, and Delft, the Netherlands.",
+      "The delegation visited; Bogura, Bangladesh; Kyoto, Japan; and Delft, the Netherlands.",
+      "The delegation visited: Bogura; Bangladesh, Kyoto; Japan, and Delft; the Netherlands.",
+      "The delegation visited Bogura, Bangladesh; Kyoto, Japan; and Delft, the Netherlands."
+    ],
+    "ans": 3,
+    "exp": "Rule (Super-Comma Semicolon): তালিকার প্রতিটি আইটেমের ভেতরে ইতিমধ্যেই কমা থাকলে ('Bogura, Bangladesh') বিভ্রান্তি এড়াতে আইটেমগুলো আলাদা করতে সেমিকোলন (;) ব্যবহার করতে হয় — তবে Verb 'visited'-এর ঠিক পরে সেমিকোলন/কোলন বসে না!"
+  },
+  {
+    "id": "en24_049",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The expedition packed three essential instruments: a compass, a barometer, and a sextant.",
+      "The expedition packed: a compass, a barometer, and a sextant.",
+      "The expedition's essential instruments were: a compass, a barometer, and a sextant.",
+      "The expedition needed tools such as: a compass, a barometer, and a sextant."
+    ],
+    "ans": 0,
+    "exp": "Golden Colon Rule! কোলন (:)-এর আগে অবশ্যই একটি ব্যাকরণগতভাবে সম্পূর্ণ স্বাধীন বাক্য (Independent Clause) থাকতে হবে ('The expedition packed three essential instruments:')। কখনোই Verb ('packed:', 'were:') বা Preposition ('such as:')-এর ঠিক পরে কোলন বসানো যাবে না!"
+  },
+  {
+    "id": "en24_050",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "I dedicated my monograph to my mentors, Professor Sen and Dr. Karim.",
+      "I dedicated my monograph to my mentors, Professor Sen, and Dr. Karim.",
+      "I dedicated my monograph to: my mentors, Professor Sen, and Dr. Karim.",
+      "I dedicated, my monograph to my mentors, Professor Sen, and Dr. Karim."
+    ],
+    "ans": 1,
+    "exp": "Modern Punctuation Rule (Oxford / Serial Comma): দ্বিতীয় বাক্যে কমা না থাকায় মনে হতে পারে 'Professor Sen and Dr. Karim'-ই আমার mentors (Appositive)। কিন্তু ৩টি আলাদা গোষ্ঠী/ব্যক্তি বোঝাতে 'and'-এর আগে Oxford Comma ('my mentors, Professor Sen, and Dr. Karim') দ্ব্যর্থতা দূর করে।"
+  },
+  {
+    "id": "en24_051",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The farmer's cooperatives built three shared cold-storage depots for all members.",
+      "The farmers's cooperatives built three shared cold-storage depots.",
+      "The farmers' cooperatives built three shared cold-storage depots.",
+      "The farmers cooperatives' built three shared cold-storage depots."
+    ],
+    "ans": 2,
+    "exp": "Rule (Plural Possessive Apostrophe): '-s' যুক্ত Regular Plural Noun ('farmers, students, girls')-এর Possessive করতে শুধু শেষে Apostrophe (') বসে ('farmers' cooperatives')। (আর Irregular Plural যেমন 'children, men, women' হলে 'children's, women's' হয়।)"
+  },
+  {
+    "id": "en24_052",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The municipal hospital opened a new childrens' respiratory ward.",
+      "The municipal hospital opened a new childrens's respiratory ward.",
+      "The municipal hospital opened a new children respiratory's ward.",
+      "The municipal hospital opened a new children's respiratory ward."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'children, men, women, people, mice' যেহেতু '-s' দিয়ে শেষ হয় না, তাই এদের Possessive সর্বদা '-s' সহ হয়: 'children's', 'women's', 'men's' ('childrens'' মারাত্মক ভুল!)।"
+  },
+  {
+    "id": "en24_053",
+    "q": "_____ joint research paper won the national hydrology award.",
+    "options": [
+      "Rafi and Maya's",
+      "Rafi's and Maya's",
+      "Rafis and Mayas'",
+      "Rafi's and Maya"
+    ],
+    "ans": 0,
+    "exp": "Rule (Joint vs Separate Possession): দুজনের যৌথ মালিকানা (একটিই যৌথ গবেষণাপত্র) বোঝালে কেবল শেষের নামের সাথে ('s) বসে ('Rafi and Maya's joint paper')। আর দুজনের আলাদা দুটি জিনিস হলে উভয়ের সাথে ('s) বসে ('Rafi's and Maya's separate laptops')!"
+  },
+  {
+    "id": "en24_054",
+    "q": "_____ individual theses were bound in separate volumes.",
+    "options": [
+      "Tariqs' and Farhanas'",
+      "Tariq's and Farhana's",
+      "Tariq and Farhana's",
+      "Tariq's and Farhana"
+    ],
+    "ans": 1,
+    "exp": "Rule (Separate Possession): 'individual theses' ও 'separate volumes' স্পষ্টত আলাদা আলাদা মালিকানা বোঝাচ্ছে; তাই উভয় নামের সাথেই Apostrophe + s ('Tariq's and Farhana's') বসাতে হবে।"
+  },
+  {
+    "id": "en24_055",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "Its clear that the lighthouse has lost it's rotating mirror.",
+      "It's clear that the lighthouse has lost it's rotating mirror.",
+      "It's clear that the lighthouse has lost its rotating mirror.",
+      "Its' clear that the lighthouse has lost its rotating mirror."
+    ],
+    "ans": 2,
+    "exp": "Exam Classic Trap! 'It's' = 'It is / It has' (Contraction); আর 'its' (Apostrophe ছাড়া!) হলো Possessive Determiner ('its rotating mirror')। ইংরেজিতে 'its'' বলে কোনো শব্দ নেই!"
+  },
+  {
+    "id": "en24_056",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "This well-known botanist is also well-known-for her watercolor sketches.",
+      "This well known botanist is also well-known for her watercolor sketches.",
+      "This well-known-botanist is also well known for her sketches.",
+      "This well-known botanist is also well known for her watercolor sketches."
+    ],
+    "ans": 3,
+    "exp": "Modern Punctuation Rule (Compound Modifiers): Noun-এর ঠিক আগে বসলে Compound Adjective-এ হাইফেন বসে ('a well-known botanist', 'a five-year plan'); কিন্তু Linking Verb-এর পরে Predicate হিসেবে বসলে সাধারণত হাইফেন বসে না ('is well known')।"
+  },
+  {
+    "id": "en24_057",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "She delivered a remarkably lucid keynote at the urban planning summit.",
+      "She delivered a, remarkably lucid, keynote at the urban planning summit.",
+      "She delivered a remarkably-lucid keynote at the urban planning summit.",
+      "She delivered a remarkably-lucid-keynote at the urban planning summit."
+    ],
+    "ans": 0,
+    "exp": "Golden Hyphen Rule! '-ly' যুক্ত Adverb ('remarkably, highly, newly, widely') এবং তার পরের Adjective-এর মাঝে কখনোই হাইফেন বসে না ('remarkably lucid', 'highly regarded' — 'remarkably-lucid' ভুল!)।"
+  },
+  {
+    "id": "en24_058",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "Three deltaic rivers—the Padma; the Meghna; and the Jamuna—shape Bangladesh's geography.",
+      "Three deltaic rivers—the Padma, the Meghna, and the Jamuna—shape Bangladesh's geography.",
+      "Three deltaic rivers, the Padma, the Meghna, and the Jamuna—shape Bangladesh's geography.",
+      "Three deltaic rivers—the Padma, the Meghna, and the Jamuna, shape Bangladesh's geography."
+    ],
+    "ans": 1,
+    "exp": "Rule (Paired Em Dashes): বাক্যের মাঝখানে কোনো ব্যাখ্যা বা তালিকা ঢোকালে দুপাশেই সমজোড়া চিহ্ন ('— ... —') রাখতে হয়; একপাশে ড্যাশ আর অন্যপাশে কমা বসানো অশুদ্ধ।"
+  },
+  {
+    "id": "en24_059",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "Kazi Nazrul Islam, the rebel poet of Bengal composed over three thousand songs.",
+      "Kazi Nazrul Islam; the rebel poet of Bengal; composed over three thousand songs.",
+      "Kazi Nazrul Islam, the rebel poet of Bengal, composed over three thousand songs.",
+      "Kazi Nazrul Islam the rebel poet of Bengal, composed over three thousand songs."
+    ],
+    "ans": 2,
+    "exp": "Rule (Paired Commas for Appositives): অতিরিক্ত পরিচয়সূচক Appositive Phrase ('the rebel poet of Bengal')-এর শুরু এবং শেষ দুই প্রান্তেই কমা বসাতে হয় — যেকোনো এক পাশের কমা বাদ দিলে মূল Subject ও Verb বিচ্ছিন্ন হয়ে ভুল হয়!"
+  },
+  {
+    "id": "en24_060",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The newly constructed coastal embankment, withstood the entire cyclone season.",
+      "The newly constructed coastal embankment; withstood the entire cyclone season.",
+      "The newly constructed, coastal embankment, withstood the entire cyclone season.",
+      "The newly constructed coastal embankment withstood the entire cyclone season."
+    ],
+    "ans": 3,
+    "exp": "Rule (No Single Comma Between Subject & Verb): Subject ('The newly constructed coastal embankment') এবং তার মূল Verb ('withstood')-এর মাঝখানে কখনোই একটি একক কমা বা সেমিকোলন বসানো যায় না!"
+  },
+  {
+    "id": "en24_061",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The ferry captain announced, \"All passengers must wear life jackets on deck.\"",
+      "The ferry captain announced; \"All passengers must wear life jackets on deck.\"",
+      "The ferry captain announced \"All passengers must wear life jackets on deck.\"",
+      "The ferry captain announced, \"all passengers must wear life jackets on deck.\""
+    ],
+    "ans": 0,
+    "exp": "Rule (Direct Speech Punctuation): Reporting Verb ('announced')-এর পর কমা (,), তারপর উদ্বরণ চিহ্নের ভেতর বড় হাতের অক্ষর ('All...'), এবং শেষে ফুলস্টপ দিয়ে উদ্বরণ চিহ্ন বন্ধ করতে হয়।"
+  },
+  {
+    "id": "en24_062",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "\"If the fog thickens,\" the pilot warned, \"We will divert to Sylhet.\"",
+      "\"If the fog thickens,\" the pilot warned, \"we will divert to Sylhet.\"",
+      "\"If the fog thickens\", the pilot warned; \"we will divert to Sylhet.\"",
+      "\"If the fog thickens\" the pilot warned, \"we will divert to Sylhet.\""
+    ],
+    "ans": 1,
+    "exp": "Rule (Split Quotation): একটিই বাক্যকে Reporting Tag ('the pilot warned') দিয়ে দুভাগ করলে প্রথম অংশের শেষে কমা, Tag-এর পরে কমা, এবং দ্বিতীয় অংশের শুরুতে ছোট হাতের অক্ষর ('we', কারণ একই বাক্য চলছে!) বসে।"
+  },
+  {
+    "id": "en24_063",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "\"The tide is rising fast.\" the boatman shouted, \"Untie the bow rope now!\"",
+      "\"The tide is rising fast,\" the boatman shouted, \"untie the bow rope now!\"",
+      "\"The tide is rising fast,\" the boatman shouted. \"Untie the bow rope now!\"",
+      "\"The tide is rising fast,\" the boatman shouted; \"Untie the bow rope now!\""
+    ],
+    "ans": 2,
+    "exp": "Rule: দ্বিতীয় অংশটি যদি সম্পূর্ণ নতুন একটি স্বাধীন বাক্য ('Untie the bow rope now!') হয়, তবে Reporting Tag-এর পর কমা নয় বরং ফুলস্টপ ('shouted.') বসে এবং পরের উদ্ধৃতি বড় হাতের অক্ষরে শুরু হয়!"
+  },
+  {
+    "id": "en24_064",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "Did the curator really say? \"This bronze statue dates from the eighth century.\"",
+      "Did the curator really say, \"This bronze statue dates from the eighth century\"?.",
+      "Did the curator really say, \"This bronze statue dates from the eighth century?\"",
+      "Did the curator really say, \"This bronze statue dates from the eighth century\"?"
+    ],
+    "ans": 3,
+    "exp": "Logical Quotation Rule! ভেতরের উদ্ধৃত কথাটি নিজে প্রশ্ন নয় বরং একটি বিবৃতি ('This bronze statue dates...'), কিন্তু পুরো বাইরের বাক্যটি ('Did the curator really say...?') একটি প্রশ্ন — তাই প্রশ্নবোধক চিহ্নটি (?) অবশ্যই closing quotation mark-এর বাইরে বসবে!"
+  },
+  {
+    "id": "en24_065",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The archive preserves rare maps from the 1960s and copies of three PhDs.",
+      "The archive preserves rare maps from the 1960s' and copies of three PhD's.",
+      "The archive preserves rare map's from the 1960s and copies of three PhDs.",
+      "The archive preserves rare maps from the 1960's and copies of three PhD's."
+    ],
+    "ans": 0,
+    "exp": "Modern Style Rule (Oxford / Chicago / APA): দশক ('1960s, 1990s') এবং সংক্ষিপ্ত শব্দের বহুবচন ('PhDs, MPs, PDFs') লিখতে Apostrophe বসে না — কেবল সরাসরি '-s' যোগ হয়! (শুধু একক ছোট অক্ষরের বহুবচনে যেমন 'dot your i's and cross your t's'-এ Apostrophe বসে।)"
+  },
+  {
+    "id": "en24_066",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "Let's review, the harvest data together, Tariq.",
+      "Let's review the harvest data together, Tariq.",
+      "Let's review the harvest data together; Tariq.",
+      "Let's review the harvest data together Tariq."
+    ],
+    "ans": 1,
+    "exp": "Rule (Vocative Comma): কাউকে সরাসরি নাম ধরে সম্বোধন করলে ('Tariq, please sit' বা 'Please sit, Tariq') সেই নামটিকে অবশ্যই কমা দিয়ে আলাদা করতে হয়! (বিখ্যাত উদাহরণ: 'Let's eat, Grandma!' বনাম 'Let's eat Grandma!'।)"
+  },
+  {
+    "id": "en24_067",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "Volunteers moved all livestock to the shelter, before the cyclone made landfall.",
+      "Before the cyclone made landfall volunteers moved, all livestock to the shelter.",
+      "Before the cyclone made landfall, volunteers moved all livestock to the shelter.",
+      "Before, the cyclone made landfall, volunteers moved all livestock to the shelter."
+    ],
+    "ans": 2,
+    "exp": "Rule: Subordinate Adverbial Clause ('Before the cyclone made landfall') বাক্যের শুরুতে বসলে তার ঠিক পরে একটি কমা বসে। (কিন্তু ওই Clause-টি বাক্যের শেষে বসলে সাধারণত আগে কমা বসে না!)"
+  },
+  {
+    "id": "en24_068",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "An antique, brass, compass lay on the desk.",
+      "A dark, wooden, bookshelf stood in the corner.",
+      "A cool fragrant, breeze drifted across the veranda at dusk.",
+      "A cool, fragrant breeze drifted across the veranda at dusk."
+    ],
+    "ans": 3,
+    "exp": "Rule (Coordinate vs Cumulative Adjectives): দুটি Adjective-এর মাঝে 'and' বসালে এবং ক্রম উল্টে দিলে অর্থ স্বাভাবিক থাকলে ('cool and fragrant breeze' / 'fragrant, cool breeze') মাঝে কমা বসে। কিন্তু 'dark wooden bookshelf' বা 'antique brass compass' Cumulative হওয়ায় মাঝে কমা বসে না!"
+  },
+  {
+    "id": "en24_069",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The solar panel, however, continued generating power despite the haze.",
+      "The solar panel, however continued generating power despite the haze.",
+      "The solar panel however, continued generating power despite the haze.",
+      "The solar panel; however; continued generating power despite the haze."
+    ],
+    "ans": 0,
+    "exp": "Rule (Parenthetical 'however'): 'however, therefore, moreover, indeed' যখন একটি Clause-এর মাঝখানে Interrupter হিসেবে বসে, তখন তার আগে এবং পরে—উভয় পাশে কমা বসাতে হয় (', however,')।"
+  },
+  {
+    "id": "en24_070",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The charter states, \"Every coastal district ...... shall maintain emergency food reserves.\"",
+      "The charter states, \"Every coastal district ... shall maintain emergency food reserves.\"",
+      "The charter states, \"Every coastal district ;;; shall maintain emergency food reserves.\"",
+      "The charter states, \"Every coastal district .. shall maintain emergency food reserves.\""
+    ],
+    "ans": 1,
+    "exp": "Rule (Ellipsis): কোনো উদ্ধৃতি থেকে মাঝখানের কিছু শব্দ বাদ দেওয়া বোঝাতে প্রমিত ইংরেজিতে ঠিক তিনটি বিন্দু ('...') ব্যবহার করা হয় — ২টি বা ৬টি বিন্দু প্রমিত নয়।"
+  },
+  {
+    "id": "en24_071",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The witness wrote, \"He ;the harbor warden; ordered the gates shut at nine.\"",
+      "The witness wrote, \"He —the harbor warden— ordered the gates shut at nine.\"",
+      "The witness wrote, \"He [the harbor warden] ordered the gates shut at nine.\"",
+      "The witness wrote, \"He /the harbor warden/ ordered the gates shut at nine.\""
+    ],
+    "ans": 2,
+    "exp": "Modern Academic Punctuation Rule: কারো সরাসরি উদ্ধৃতির ভেতর সম্পাদক বা লেখক নিজের পক্ষ থেকে কোনো ব্যাখ্যা বা নাম যোগ করলে তা অবশ্যই Square Brackets ('[ ]')-এর ভেতর দিতে হয়।"
+  },
+  {
+    "id": "en24_072",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "Several deltaic fruits, e.g; mangoes, lychees, and jackfruits, peak in summer.",
+      "Several deltaic fruits e.g. mangoes, lychees, and jackfruits peak in summer.",
+      "Several deltaic fruits: e.g., mangoes, lychees, and jackfruits peak in summer.",
+      "Several deltaic fruits, e.g., mangoes, lychees, and jackfruits, peak in summer."
+    ],
+    "ans": 3,
+    "exp": "Rule ('e.g.' & 'i.e.'): 'e.g.' (for example) এবং 'i.e.' (that is)-এ দুটি বিন্দু থাকে এবং আধুনিক আমেরিকান ও আন্তর্জাতিক পরীক্ষায় এদের আগে ও পরে কমা বসে (', e.g., ...')।"
+  },
+  {
+    "id": "en24_073",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "Could you please forward the revised lab schedule by Friday?",
+      "Please tell me when the revised lab schedule will arrive?",
+      "I asked whether you could forward the revised lab schedule by Friday?",
+      "She wondered why the revised lab schedule had been delayed?"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Could you please...?' গঠনগতভাবে সরাসরি প্রশ্নবোধক হওয়ায় শেষে '?' বসে। কিন্তু বাকি তিনটি বাক্য ('I asked...', 'Please tell me...', 'She wondered...') Indirect Question বা Imperative — এগুলোর শেষে '?' বসানো ভুল, ফুলস্টপ বসবে!"
+  },
+  {
+    "id": "en24_074",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The rescue operation succeeded for: every village volunteer knew the evacuation route.",
+      "The rescue operation succeeded for one clear reason: every village volunteer knew the evacuation route.",
+      "The rescue operation succeeded for one clear reason; because every volunteer knew the route.",
+      "The rescue operation succeeded, for one clear reason: every volunteer knew the route."
+    ],
+    "ans": 1,
+    "exp": "Rule (Explanatory Colon): প্রথম Independent Clause-এ কোনো ঘোষণা বা সূচনা ('for one clear reason') থাকলে তার ব্যাখ্যাস্বরূপ দ্বিতীয় Independent Clause-এর আগে কোলন (:) বসে।"
+  },
+  {
+    "id": "en24_075",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The port authority granted a two week's extension after a days' delay.",
+      "The port authority granted a two weeks extension' after a days delay.",
+      "The port authority granted a two weeks' extension after a day's delay.",
+      "The port authority granted a two-weeks's extension after a day's delay."
+    ],
+    "ans": 2,
+    "exp": "Rule (Time/Measure Possessive): একবচন সময়ের ক্ষেত্রে 'a day's delay, an hour's drive' এবং বহুবচন সময়ের ক্ষেত্রে 'two weeks' extension, three years' experience' (s-এর পরে Apostrophe) প্রমিত!"
+  },
+  {
+    "id": "en24_076",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "That brass astrolabe is hers', whereas the wooden compass is yours'.",
+      "That brass astrolabe is hers, whereas the wooden compass is your's.",
+      "That brass astrolabe is her's, whereas the wooden compass is your's.",
+      "That brass astrolabe is hers, whereas the wooden compass is yours."
+    ],
+    "ans": 3,
+    "exp": "Golden Rule: Possessive Pronouns ('hers, yours, ours, theirs, its, whose')-এ কখনোই কোনো Apostrophe বসে না! ('her's, your's, their's, our's' মারাত্মক ভুল।)"
+  },
+  {
+    "id": "en24_077",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "Twenty-four marine biologists attended the thirty-six-hour coastal workshop.",
+      "Twenty-four-marine biologists attended the thirty six-hour coastal workshop.",
+      "Twenty four marine biologists attended the thirty six hour coastal workshop.",
+      "Twenty-four marine biologists attended the thirty-six hour-coastal workshop."
+    ],
+    "ans": 0,
+    "exp": "Rule (Numbers & Measurement Hyphens): ২১ থেকে ৯৯ পর্যন্ত যৌগিক সংখ্যায় ('twenty-four, thirty-six') এবং Noun-এর আগে Compound Measurement-এ ('thirty-six-hour workshop') হাইফেন বসে।"
+  },
+  {
+    "id": "en24_078",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "Please read chapters 4;7 and attend the 9:00:11:30 AM seminar.",
+      "Please read chapters 4–7 and attend the 9:00–11:30 AM seminar.",
+      "Please read chapters 4,7 and attend the 9:00,11:30 AM seminar.",
+      "Please read chapters 4—7 and attend the 9:00—11:30 AM seminar."
+    ],
+    "ans": 1,
+    "exp": "Modern Typography & Punctuation Rule: সংখ্যা, তারিখ বা সময়ের ব্যাপ্তি ('to / through': 'pages 12–45', '1952–1971', '9:00–11:30 AM') বোঝাতে En Dash ('–') ব্যবহৃত হয়, দীর্ঘ Em Dash ('—') নয়।"
+  },
+  {
+    "id": "en24_079",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "Nadia enjoys classical sitar recitals; and her brother enjoys them too.",
+      "Nadia enjoys classical sitar recitals, and her brother, enjoys them too.",
+      "Nadia enjoys classical sitar recitals, and her brother enjoys them, too.",
+      "Nadia enjoys classical sitar recitals, and her brother enjoys them; too."
+    ],
+    "ans": 2,
+    "exp": "Rule: বাক্যের শেষে 'too' (= also) বসলে তার আগে সাধারণত কমা বসে (আধুনিক ইংরেজিতে ঐচ্ছিক হলেও কমা সম্পূর্ণ প্রমিত) এবং দুটি Independent Clause যুক্ত করতে ', and' বসে ('; and' ভুল)।"
+  },
+  {
+    "id": "en24_080",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "We need sustainable drainage planning not, temporary sandbags.",
+      "We need sustainable drainage planning; not temporary sandbags.",
+      "We need sustainable drainage planning: not, temporary sandbags.",
+      "We need sustainable drainage planning, not temporary sandbags."
+    ],
+    "ans": 3,
+    "exp": "Rule: বাক্যের ভেতরে বা শেষে 'not + Phrase' দিয়ে সরাসরি বৈপরীত্য বোঝালে তার আগে একটি কমা বসে (', not temporary sandbags')। যেহেতু 'not temporary sandbags' পূর্ণ Clause নয়, তাই আগে সেমিকোলন বসে না।"
+  },
+  {
+    "id": "en24_081",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The ferry departs at 6:30 a.m.",
+      "The ferry departs at 6:30 a.m. .",
+      "The ferry departs at 6:30 a.m..",
+      "The ferry departs at 6:30 a,m."
+    ],
+    "ans": 0,
+    "exp": "Rule (Double Period Ban): বাক্যের একদম শেষে বিন্দুযুক্ত Abbreviation ('a.m., p.m., etc., U.S.A.') থাকলে শেষে আলাদা করে দ্বিতীয় ফুলস্টপ ('..') দেওয়া হয় না — একটি বিন্দুই উভয়ের কাজ করে! (তবে প্রশ্নবোধক বা বিস্ময়চিহ্ন থাকলে তা বসে: 'Does it leave at 6:30 a.m.?')"
+  },
+  {
+    "id": "en24_082",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "Staple deltaic crops; such as rice and jute; thrive in alluvial silt.",
+      "Staple deltaic crops such as rice and jute thrive in alluvial silt.",
+      "Staple deltaic crops such as, rice and jute, thrive in alluvial silt.",
+      "Staple deltaic crops, such as: rice and jute, thrive in alluvial silt."
+    ],
+    "ans": 1,
+    "exp": "Rule ('Such as' Punctuation): 'such as'-এর পরে কখনোই কমা বা কোলন ('such as,' বা 'such as:') বসে না! আর উদাহরণগুলো মূল Noun-এর অর্থ সীমাবদ্ধ করলে (Restrictive) 'such as'-এর আগেও কমা বসে না।"
+  },
+  {
+    "id": "en24_083",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The ferry schedule of course, depends on river visibility.",
+      "The ferry schedule; of course; depends on river visibility.",
+      "The ferry schedule, of course, depends on river visibility.",
+      "The ferry schedule, of course depends on river visibility."
+    ],
+    "ans": 2,
+    "exp": "Rule (Parenthetical Interrupter): বাক্যের মাঝখানে বসা Interrupter ('of course, in fact, after all, for example')-এর উভয় পাশে কমা বসাতে হয় (', of course,'); একপাশে বাদ দিলে ভুল হয়।"
+  },
+  {
+    "id": "en24_084",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "Rabindranath captured the spirit of fearlessness: \"Where the mind is without fear.\"",
+      "Rabindranath wrote; \"Where the mind is without fear and the head is held high.\"",
+      "Rabindranath said: \"Where the mind is without fear,\" in one line.",
+      "Rabindranath captured the spirit of fearlessness in one memorable line: \"Where the mind is without fear and the head is held high.\""
+    ],
+    "ans": 3,
+    "exp": "Rule: কোনো সম্পূর্ণ Independent Clause ('captured the spirit ... in one memorable line') দিয়ে আনুষ্ঠানিক উদ্ধৃতির সূচনা করলে তার পর কোলন (:) বসে। (সাধারণ 'said'-এর পর কমা বসে, কোলন নয়।)"
+  },
+  {
+    "id": "en24_085",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "Every monsoon, heavy clouds gather and dozens of ferries drop anchor.",
+      "Every monsoon, heavy cloud's gather and dozens of ferrie's drop anchor.",
+      "Every monsoon, heavy clouds gather's and dozen's of ferries drop anchor.",
+      "Every monsoon, heavy clouds' gather and dozens of ferries drop anchor."
+    ],
+    "ans": 0,
+    "exp": "Rule: সাধারণ বহুবচন Noun ('clouds, dozens, ferries') বা 3rd Person Singular Verb-এ কখনোই Apostrophe বসে না; Apostrophe কেবল মালিকানা (Possession) বা অক্ষর লোপ (Contraction)-এর জন্য।"
+  },
+  {
+    "id": "en24_086",
+    "q": "Choose the correctly punctuated sentence.",
+    "options": [
+      "The botanist whose' monograph won the medal is the one who's speaking tonight.",
+      "The botanist whose monograph won the medal is the one who's speaking tonight.",
+      "The botanist who's monograph won the medal is the one whose speaking tonight.",
+      "The botanist whos monograph won the medal is the one who's speaking tonight."
+    ],
+    "ans": 1,
+    "exp": "Rule ('Whose' vs 'Who's'): 'whose' (Apostrophe ছাড়া) = যার (Possessive Relative Pronoun: 'whose monograph'); আর 'who's' = 'who is / who has' (Contraction: 'who's speaking')।"
+  },
+  {
+    "id": "en24_087",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "She is studying Physics, bengali literature, and history 204 this semester.",
+      "She is studying physics, Bengali literature, and history 204 this semester.",
+      "She is studying physics, Bengali literature, and History 204 this semester.",
+      "She is studying Physics, Bengali Literature, and History 204 this semester."
+    ],
+    "ans": 2,
+    "exp": "Golden Capitalization Rule! সাধারণ বিষয়ের নাম ('physics, mathematics, economics, history') ছোট হাতের হয়; কিন্তু (১) ভাষার নাম ('Bengali, English, French') এবং (২) নির্দিষ্ট কোর্স-কোডযুক্ত নাম ('History 204, Economics 101') সর্বদা Capitalized হয়!"
+  },
+  {
+    "id": "en24_088",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "We drove north from Dhaka to explore the History of Northern bengal.",
+      "We drove North from Dhaka to explore the history of northern Bengal.",
+      "We drove North from Dhaka to explore the history of Northern Bengal.",
+      "We drove north from Dhaka to explore the history of Northern Bengal."
+    ],
+    "ans": 3,
+    "exp": "Rule (Directions vs Regions): দিকনির্দেশনা বোঝালে 'north, south, east, west' ছোট হাতের হয় ('drove north'); কিন্তু কোনো নির্দিষ্ট ভৌগোলিক বা সাংস্কৃতিক অঞ্চলের নাম হলে Capitalized হয় ('Northern Bengal, the Middle East, South Asia')!"
+  },
+  {
+    "id": "en24_089",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "The coastal fair takes place every winter, usually in late December.",
+      "The coastal fair takes place every winter, usually in late december.",
+      "The coastal fair takes place every Winter, usually in late december.",
+      "The coastal fair takes place every Winter, usually in late December."
+    ],
+    "ans": 0,
+    "exp": "Rule (Seasons vs Months/Days): মাস ('December'), বার ('Tuesday') ও উৎসব ('Eid-ul-Fitr') সর্বদা Capitalized হয়; কিন্তু ঋতুর নাম ('spring, summer, autumn, winter') সাধারণ বাক্যে কখনোই Capitalized হয় না! (শুধু কবিতায় Personified হলে বা শিরোনামের অংশ হলে ব্যতিক্রম।)"
+  },
+  {
+    "id": "en24_090",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "I told mother that my Uncle from Dinajpur is visiting next Friday.",
+      "I told Mother that my uncle from Dinajpur is visiting next Friday.",
+      "I told my Mother that Uncle from Dinajpur is visiting next friday.",
+      "I told Mother that my Uncle from Dinajpur is visiting next Friday."
+    ],
+    "ans": 1,
+    "exp": "Rule (Kinship Capitalization): Possessive ('my, her, his') ছাড়া সরাসরি নামের বদলে বসলে 'Mother, Father, Uncle Karim' Capitalized হয় ('I told Mother'); কিন্তু আগে 'my / our / the' থাকলে ('my uncle, her mother') ছোট হাতের হয়!"
+  },
+  {
+    "id": "en24_091",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "Mayor Chowdhury met the Municipal President after President Karim's address.",
+      "Mayor Chowdhury met the municipal president after president Karim's address.",
+      "Mayor Chowdhury met the municipal president after President Karim's address.",
+      "mayor Chowdhury met the Municipal President after president Karim's address."
+    ],
+    "ans": 2,
+    "exp": "Rule (Official Titles): কোনো পদবি যখন নির্দিষ্ট নামের ঠিক আগে বসে ('Mayor Chowdhury, President Karim, Professor Sen'), তখন Capitalized হয়; কিন্তু নামের পরে বা সাধারণ পদবি হিসেবে একা বসলে ('the municipal president') ছোট হাতের হয়!"
+  },
+  {
+    "id": "en24_092",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "Astronomers measure the distance between earth and Mars, yet farmers simply till the Earth.",
+      "Astronomers measure the distance between Earth and Mars, yet farmers simply till the Earth.",
+      "Astronomers measure the distance between the Earth and mars, yet farmers till the Earth.",
+      "Astronomers measure the distance between Earth and Mars, yet farmers simply till the earth."
+    ],
+    "ans": 3,
+    "exp": "Modern Style Rule: জ্যোতির্বিজ্ঞানে অন্যান্য গ্রহের ('Mars, Venus') সাথে গ্রহ হিসেবে বসলে 'Earth' (Article ছাড়া) Capitalized হয়; কিন্তু মাটি বা সাধারণ 'on earth / the earth' অর্থে ছোট হাতের 'earth' লেখা হয়।"
+  },
+  {
+    "id": "en24_093",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "She reviewed the essay \"Rivers of the Bengal Delta in Modern Fiction\" for the journal.",
+      "She reviewed the essay \"rivers of the Bengal delta in modern fiction\" for the journal.",
+      "She reviewed the essay \"Rivers Of The Bengal Delta In Modern Fiction\" for the journal.",
+      "She reviewed the essay \"Rivers of The Bengal Delta in modern Fiction\" for the journal."
+    ],
+    "ans": 0,
+    "exp": "Rule (Title Case): শিরোনামের প্রথম ও শেষ শব্দ এবং সব প্রধান শব্দ (Noun, Verb, Adjective, Adverb, Pronoun) Capitalized হয়; কিন্তু মাঝের ছোট Articles ('a, an, the'), Coordinating Conjunctions ('and, but, or') ও ছোট Prepositions ('of, in, on, to, for') ছোট হাতের হয়।"
+  },
+  {
+    "id": "en24_094",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "The exhibition compares the Mughal Empire with developments in the Nineteenth century.",
+      "The exhibition compares the Mughal Empire with developments in the nineteenth century.",
+      "The exhibition compares the mughal Empire with developments in the nineteenth century.",
+      "The exhibition compares the Mughal empire with developments in the Nineteenth Century."
+    ],
+    "ans": 1,
+    "exp": "Rule: সুনির্দিষ্ট ঐতিহাসিক যুগ, সাম্রাজ্য ও ঘটনা ('the Mughal Empire, the Renaissance, World War II') Capitalized হয়; কিন্তু সাধারণ শতাব্দী বা দশকের নাম ('the nineteenth century, the fifties') ছোট হাতের হয়।"
+  },
+  {
+    "id": "en24_095",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "We ordered French Toast, Darjeeling Tea, and handmade terracotta cups.",
+      "We ordered french toast, darjeeling tea, and handmade Terracotta cups.",
+      "We ordered French toast, Darjeeling tea, and handmade terracotta cups.",
+      "We ordered French toast, Darjeeling tea, and handmade Terracotta Cups."
+    ],
+    "ans": 2,
+    "exp": "Rule: স্থান বা জাতির নাম থেকে উদ্ভূত Proper Adjective ('French, Darjeeling, Bengali, Shakespearean') Capitalized হয়, কিন্তু তার পরের সাধারণ বস্তুর নাম ('toast, tea, cups') ছোট হাতের থাকে।"
+  },
+  {
+    "id": "en24_096",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "Both the padma River and the jamuna River nourish countless smaller rivers.",
+      "Both the Padma River and the Jamuna River nourish countless smaller Rivers.",
+      "Both the Padma river and the Jamuna river nourish countless smaller Rivers.",
+      "Both the Padma River and the Jamuna River nourish countless smaller rivers."
+    ],
+    "ans": 3,
+    "exp": "Rule: নির্দিষ্ট ভৌগোলিক নামের অবিচ্ছেদ্য অংশ হলে 'River, Sea, Mountain, Bridge' Capitalized হয় ('the Padma River, the Bay of Bengal'); কিন্তু সাধারণ বহুবচন বা একা বসলে ('smaller rivers') ছোট হাতের হয়।"
+  },
+  {
+    "id": "en24_097",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "The Parliament of Bangladesh debated the flood bill while local parliaments watched closely.",
+      "The Parliament of Bangladesh debated the Flood Bill while Local Parliaments watched.",
+      "The parliament of Bangladesh debated the flood bill while local Parliaments watched closely.",
+      "The Parliament of bangladesh debated the flood bill while local parliaments watched."
+    ],
+    "ans": 0,
+    "exp": "Rule: নির্দিষ্ট সরকারি সংস্থা বা প্রতিষ্ঠানের পূর্ণ নাম ('the Parliament of Bangladesh, the Supreme Court') Capitalized হয়; কিন্তু সাধারণ বা বহুবচন অর্থে ('local parliaments, courts') ছোট হাতের হয়।"
+  },
+  {
+    "id": "en24_098",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "She earned a Bachelor's degree in botany before completing her ph.d. in Ecology.",
+      "She earned a bachelor's degree in botany before completing her PhD in ecology.",
+      "She earned a bachelor's degree in Botany before completing her PhD in ecology.",
+      "She earned a Bachelor's Degree in Botany before completing her phd in Ecology."
+    ],
+    "ans": 1,
+    "exp": "Modern Style Rule (Chicago / AP): সাধারণভাবে 'bachelor's degree / master's degree' (এবং বিষয়ের নাম 'botany, ecology') ছোট হাতের হয়; কিন্তু সংক্ষিপ্ত ডিগ্রি ('BA, MSc, PhD') Capitalized হয়!"
+  },
+  {
+    "id": "en24_099",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "The rule is simple: Never Cross A Swollen River After Dusk.",
+      "The rule is simple: Never cross, a swollen river after dusk.",
+      "The rule is simple: never cross a swollen river after dusk.",
+      "The rule is simple; Never cross a swollen river after dusk."
+    ],
+    "ans": 2,
+    "exp": "Rule: কোলন (:)-এর পর ব্যাখ্যাটি একটিমাত্র সাধারণ বাক্য হলে ছোট হাতের অক্ষর ('never cross...') ব্রিটিশ (Oxford/Cambridge) এবং Chicago Manual of Style উভয়েই প্রমিত। (আর সেমিকোলনের পর কখনোই Capital Letter বসে না, Proper Noun ছাড়া।)"
+  },
+  {
+    "id": "en24_100",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "On Wednesday, Families prepared festive sweets ahead of durga Puja and eid-ul-Adha.",
+      "On wednesday, families prepared festive sweets ahead of Durga puja and Eid-ul-adha.",
+      "On Wednesday, families prepared Festive Sweets ahead of Durga Puja and Eid-ul-Adha.",
+      "On Wednesday, families prepared festive sweets ahead of Durga Puja and Eid-ul-Adha."
+    ],
+    "ans": 3,
+    "exp": "Rule: বারের নাম ('Wednesday') এবং ধর্মীয়/জাতীয় উৎসবের পূর্ণ নাম ('Durga Puja, Eid-ul-Adha, Pohela Boishakh') সর্বদা Capitalized হয়, কিন্তু সাধারণ Noun ('families, festive sweets') ছোট হাতের থাকে।"
+  },
+  {
+    "id": "en24_101",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "The poet sang, \"O mighty Padma, I bow before your timeless current!\"",
+      "The poet sang, \"o mighty Padma, i bow before your timeless current!\"",
+      "The poet sang, \"Oh mighty padma, I bow before your timeless current!\"",
+      "The poet sang, \"O Mighty Padma, I bow before your Timeless Current!\""
+    ],
+    "ans": 0,
+    "exp": "Rule: Pronoun 'I' এবং কাব্যিক সম্বোধনসূচক Interjection 'O' বাক্যের যেখানেই বসুক না কেন, সর্বদা Capitalized হয়! (বিপরীতে 'oh' বাক্যের মাঝখানে বসলে ছোট হাতের হয়।)"
+  },
+  {
+    "id": "en24_102",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "The symposium welcomed Bengali, japanese, and Norwegian marine researchers.",
+      "The symposium welcomed Bengali, Japanese, and Norwegian marine researchers.",
+      "The symposium welcomed Bengali, Japanese, and Norwegian Marine Researchers.",
+      "The symposium welcomed bengali, japanese, and norwegian marine researchers."
+    ],
+    "ans": 1,
+    "exp": "Rule: জাতি, ভাষা ও জাতীয়তার নাম ('Bengali, Japanese, Norwegian') সর্বদা Capitalized হয়; তবে সাধারণ পেশাগত শব্দ ('marine researchers') ছোট হাতের হয়।"
+  },
+  {
+    "id": "en24_103",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "Tourists photographed the shaheed minar before walking past two older Monuments.",
+      "Tourists photographed the Shaheed Minar before walking past two older Monuments.",
+      "Tourists photographed the Shaheed Minar before walking past two older monuments.",
+      "Tourists photographed the Shaheed minar before walking past two older monuments."
+    ],
+    "ans": 2,
+    "exp": "Rule: সুনির্দিষ্ট স্মৃতিসৌধ বা স্থাপনার নাম ('the Shaheed Minar, the National Parliament House') Capitalized হয়, কিন্তু সাধারণ Noun ('older monuments') ছোট হাতের হয়।"
+  },
+  {
+    "id": "en24_104",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "She sketched the Village Bazaar using a Staedtler Pencil and an ordinary sketchbook.",
+      "She sketched the village bazaar using a staedtler Pencil and an ordinary Sketchbook.",
+      "She sketched the village bazaar using a Staedtler pencil and an Ordinary Sketchbook.",
+      "She sketched the village bazaar using a Staedtler pencil and an ordinary sketchbook."
+    ],
+    "ans": 3,
+    "exp": "Rule: নিবন্ধিত ব্র্যান্ড বা ট্রেডমার্কের নাম ('Staedtler, Adobe, Google') Capitalized হয়, কিন্তু সাধারণ পণ্যের নাম ('pencil, sketchbook, village bazaar') ছোট হাতের থাকে।"
+  },
+  {
+    "id": "en24_105",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "He graduated from the University of Dhaka, the oldest public university in Bangladesh.",
+      "He graduated from the University of Dhaka, the oldest Public University in Bangladesh.",
+      "He graduated from the University Of Dhaka, the oldest public university in Bangladesh.",
+      "He graduated from the university of Dhaka, the oldest Public University in Bangladesh."
+    ],
+    "ans": 0,
+    "exp": "Rule: নির্দিষ্ট প্রতিষ্ঠানের পূর্ণ নামে ('the University of Dhaka') 'University' Capitalized হয় ('of' ছোট হাতের); কিন্তু সাধারণ Noun হিসেবে ('the oldest public university') ছোট হাতের হয়।"
+  },
+  {
+    "id": "en24_106",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "The editorial was titled \"flood-resilient Architecture for low-lying Islands.\"",
+      "The editorial was titled \"Flood-Resilient Architecture for Low-Lying Islands.\"",
+      "The editorial was titled \"Flood-resilient Architecture for Low-lying Islands.\"",
+      "The editorial was titled \"Flood-Resilient architecture For Low-Lying islands.\""
+    ],
+    "ans": 1,
+    "exp": "Rule (Hyphenated Title Case): Title Case-এ হাইফেনযুক্ত যৌগিক শব্দের উভয় প্রধান অংশ ('Flood-Resilient', 'Low-Lying') Capitalized হয়, আর ছোট Preposition 'for' ছোট হাতের থাকে।"
+  },
+  {
+    "id": "en24_107",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "The rural clinic screened elderly residents for diabetes, hypertension, and alzheimer's disease.",
+      "The rural clinic screened elderly residents for Diabetes, hypertension, and Alzheimer's disease.",
+      "The rural clinic screened elderly residents for diabetes, hypertension, and Alzheimer's disease.",
+      "The rural clinic screened elderly residents for Diabetes, Hypertension, and Alzheimer's Disease."
+    ],
+    "ans": 2,
+    "exp": "Modern Medical/Editorial Rule: সাধারণ রোগের নাম ('diabetes, hypertension, malaria, pneumonia') ছোট হাতের হয়; কিন্তু কোনো ব্যক্তির নামানুসারে রোগের নাম হলে কেবল ব্যক্তির নামটুকু ('Alzheimer's disease, Parkinson's disease, Down syndrome') Capitalized হয়!"
+  },
+  {
+    "id": "en24_108",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "Our bookbindery moved from elephant Road to a quieter road near Shahbagh.",
+      "Our bookbindery moved from Elephant Road to a quieter Road near shahbagh.",
+      "Our bookbindery moved from Elephant road to a quieter Road near Shahbagh.",
+      "Our bookbindery moved from Elephant Road to a quieter road near Shahbagh."
+    ],
+    "ans": 3,
+    "exp": "Rule: নির্দিষ্ট সড়কের নামের অংশ হলে 'Road, Avenue, Street, Lane' Capitalized হয় ('Elephant Road'); কিন্তু সাধারণ অর্থে ('a quieter road') ছোট হাতের হয়।"
+  },
+  {
+    "id": "en24_109",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "Rural students now access free digital libraries on the internet using Android phones.",
+      "Rural students now access free Digital Libraries on the Internet using android Phones.",
+      "Rural students now access Free Digital Libraries on the internet using Android phones.",
+      "Rural students now access free digital libraries on the internet using android phones."
+    ],
+    "ans": 0,
+    "exp": "Modern Updated Style Rule (AP 2016+ & Oxford): আধুনিক স্টাইল গাইডে 'internet' সাধারণ Noun হিসেবে ছোট হাতের লেখা প্রমিত হয়েছে, কিন্তু নিবন্ধিত প্ল্যাটফর্ম/ব্র্যান্ডের নাম ('Android') অবশ্যই Capitalized রাখতে হয়!"
+  },
+  {
+    "id": "en24_110",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "Through the Observatory lens, Jupiter's four largest moons glowed beside Saturn.",
+      "Through the observatory lens, Jupiter's four largest moons glowed beside Saturn.",
+      "Through the observatory lens, jupiter's four largest Moons glowed beside saturn.",
+      "Through the observatory lens, Jupiter's four largest Moons glowed beside Saturn."
+    ],
+    "ans": 1,
+    "exp": "Rule: নির্দিষ্ট গ্রহ-নক্ষত্রের নাম ('Jupiter, Saturn, Sirius') Capitalized হয়; কিন্তু সাধারণ অর্থে 'moons' (অন্য গ্রহের উপগ্রহ) এবং 'observatory' ছোট হাতের হয়।"
+  },
+  {
+    "id": "en24_111",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "The lecturer compared the magna carta with the constitution of Bangladesh.",
+      "The lecturer compared the Magna carta with the Constitution of bangladesh.",
+      "The lecturer compared the Magna Carta with the Constitution of Bangladesh.",
+      "The lecturer compared the Magna Carta with the Constitution Of Bangladesh."
+    ],
+    "ans": 2,
+    "exp": "Rule: ঐতিহাসিক দলিল ও সংবিধানের আনুষ্ঠানিক নাম ('the Magna Carta, the Constitution of Bangladesh') Capitalized হয়, কিন্তু মাঝের Preposition 'of' ছোট হাতের থাকে।"
+  },
+  {
+    "id": "en24_112",
+    "q": "Choose the correctly capitalized sentence.",
+    "options": [
+      "The report warned that coastal erosion had reached a \"Tipping point of irreversible loss.\"",
+      "The report warned that coastal erosion had reached a \"Tipping Point Of Irreversible Loss.\"",
+      "The report warned that coastal erosion had reached, \"Tipping point of irreversible loss.\"",
+      "The report warned that coastal erosion had reached a \"tipping point of irreversible loss.\""
+    ],
+    "ans": 3,
+    "exp": "Rule (Partial Quotation): মূল বাক্যের ব্যাকরণের সাথে মিশে যাওয়া আংশিক উদ্ধৃতি ('reached a \"tipping point...\"') পূর্ণ বাক্য নয়; তাই এর শুরুতে কমা বা Capital Letter বসে না!"
+  }
+]

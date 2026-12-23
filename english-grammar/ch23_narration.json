@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en23_001",
+    "q": "Rafi said, \"I write field reports every Thursday.\"",
+    "options": [
+      "Rafi said that he wrote field reports every Thursday.",
+      "Rafi said that I wrote field reports every Thursday.",
+      "Rafi told that he wrote field reports every Thursday.",
+      "Rafi said that he writes field reports every Thursday yesterday."
+    ],
+    "ans": 0,
+    "exp": "Rule (Present Simple -> Past Simple): Reporting Verb Past ('said') হলে Direct-এর Present Simple ('write') ব্যাকশিফট হয়ে Past Simple ('wrote') হয় এবং 1st person 'I' Speaker 'Rafi' অনুযায়ী 'he' হয়। (লক্ষ্য করুন: 'told'-এর পর Object না থাকায় 'Rafi told that...' ভুল!)"
+  },
+  {
+    "id": "en23_002",
+    "q": "Maya said to me, \"I am proofreading your thesis chapter now.\"",
+    "options": [
+      "Maya said me that she was proofreading my thesis chapter then.",
+      "Maya told me that she was proofreading my thesis chapter then.",
+      "Maya told to me that she was proofreading my thesis chapter then.",
+      "Maya told me that she is proofreading your thesis chapter now."
+    ],
+    "ans": 1,
+    "exp": "Rule (Present Continuous -> Past Continuous): 'said to me' → 'told me' ('told to me' ও 'said me' উভয়ই মারাত্মক ভুল!); 'am proofreading' → 'was proofreading'; 'your' (listener 'me') → 'my'; এবং 'now' → 'then'।"
+  },
+  {
+    "id": "en23_003",
+    "q": "The curator said, \"We have restored three terracotta panels.\"",
+    "options": [
+      "The curator said that we have restored three terracotta panels.",
+      "The curator said that they restored three terracotta panels.",
+      "The curator said that they had restored three terracotta panels.",
+      "The curator told that they had restored three terracotta panels."
+    ],
+    "ans": 2,
+    "exp": "Rule (Present Perfect -> Past Perfect): 'have restored' → 'had restored' এবং 'We' → 'they'। 'said' এর পর Object না থাকায় 'said that' বসবে, 'told that' নয়।"
+  },
+  {
+    "id": "en23_004",
+    "q": "Tariq said, \"I have been waiting at Kamalapur since dawn.\"",
+    "options": [
+      "Tariq said that he has been waiting at Kamalapur since dawn.",
+      "Tariq said that he was waiting at Kamalapur since dawn.",
+      "Tariq said that he had waited at Kamalapur since dawn.",
+      "Tariq said that he had been waiting at Kamalapur since dawn."
+    ],
+    "ans": 3,
+    "exp": "Rule (Present Perfect Continuous -> Past Perfect Continuous): 'have been waiting' → 'had been waiting'। সময়-বিন্দু 'since dawn' অপরিবর্তিত থাকে।"
+  },
+  {
+    "id": "en23_005",
+    "q": "She said, \"I met the visiting botanist yesterday.\"",
+    "options": [
+      "She said that she had met the visiting botanist the previous day.",
+      "She said that she has met the visiting botanist the previous day.",
+      "She said that she had met the visiting botanist yesterday.",
+      "She said that she met the visiting botanist yesterday."
+    ],
+    "ans": 0,
+    "exp": "Rule (Past Simple -> Past Perfect + Adverbial): Direct-এ Past Simple ('met') → Indirect-এ Past Perfect ('had met'), এবং 'yesterday' → 'the previous day' (বা 'the day before') হয়।"
+  },
+  {
+    "id": "en23_006",
+    "q": "He said, \"The ferry was crossing the Padma when the squall hit.\"",
+    "options": [
+      "He said that the ferry was crossing the Padma when the squall had hit.",
+      "He said that the ferry had been crossing the Padma when the squall hit.",
+      "He said that the ferry is crossing the Padma when the squall hit.",
+      "He said that the ferry has been crossing the Padma when the squall hit."
+    ],
+    "ans": 1,
+    "exp": "Rule (Past Continuous -> Past Perfect Continuous): স্বাধীন/মূল Past Continuous ('was crossing') ব্যাকশিফট হয়ে 'had been crossing' হয়; আর 'when'-যুক্ত Time Clause-এর Past Simple ('hit') প্রায়ই অপরিবর্তিত থাকে।"
+  },
+  {
+    "id": "en23_007",
+    "q": "The engineer said, \"I had already inspected the valve before noon.\"",
+    "options": [
+      "The engineer said that he has already inspected the valve before noon.",
+      "The engineer said that he would have inspected the valve before noon.",
+      "The engineer said that he had already inspected the valve before noon.",
+      "The engineer said that he already inspected the valve before noon."
+    ],
+    "ans": 2,
+    "exp": "Rule (No Further Backshift): Direct Speech ইতিমধ্যেই Past Perfect ('had inspected') বা Past Perfect Continuous হলে Indirect-এ Tense-এর আর কোনো পরিবর্তন হয় না — কেবল Pronoun ('I' -> 'he') বদলায়।"
+  },
+  {
+    "id": "en23_008",
+    "q": "Nadia said, \"I will submit the revised budget tomorrow.\"",
+    "options": [
+      "Nadia said that she would submit the revised budget tomorrow.",
+      "Nadia said that she should submit the revised budget the next day.",
+      "Nadia said that she will submit the revised budget the next day.",
+      "Nadia said that she would submit the revised budget the next day."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'will' → 'would' এবং 'tomorrow' → 'the next day / the following day'। ('will' রেখে দেওয়া বা 'tomorrow' অপরিবর্তিত রাখা প্রমিত পরীক্ষায় ভুল।)"
+  },
+  {
+    "id": "en23_009",
+    "q": "He said to her, \"I shall never forget this serene island.\"",
+    "options": [
+      "He told her that he would never forget that serene island.",
+      "He told to her that he would never forget that serene island.",
+      "He said her that he would never forget that serene island.",
+      "He told her that he should never forget this serene island."
+    ],
+    "ans": 0,
+    "exp": "Crucial 'Shall' Rule! Direct-এ 'I shall' সাধারণ ভবিষ্যৎ বোঝালে Indirect-এ Subject 'he/she' হয়ে গেলে 'should' নয়, বরং 'would' বসে ('he would never forget')! ('should' কেবল তখনই বসে যখন 'shall' দিয়ে পরামর্শ/বাধ্যবাধকতা বোঝায়।) এবং 'this' → 'that'।"
+  },
+  {
+    "id": "en23_010",
+    "q": "The doctor said, \"You can resume light jogging next week.\"",
+    "options": [
+      "The doctor said that I could resume light jogging next week.",
+      "The doctor said that I could resume light jogging the following week.",
+      "The doctor told that I could resume light jogging the following week.",
+      "The doctor said that I can resume light jogging the following week."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'can' → 'could' এবং 'next week' → 'the following week'। (অবজেক্ট উহ্য থাকায় শ্রোতা হিসেবে 'I/he/she' গ্রহণযোগ্য; এখানে প্রথম অপশনই একমাত্র ব্যাকরণগতভাবে সম্পূর্ণ শুদ্ধ।)"
+  },
+  {
+    "id": "en23_011",
+    "q": "The meteorologist said, \"Heavy fog may delay flights tonight.\"",
+    "options": [
+      "The meteorologist said that heavy fog might delay flights tonight.",
+      "The meteorologist said that heavy fog may delay flights that night.",
+      "The meteorologist said that heavy fog might delay flights that night.",
+      "The meteorologist said that heavy fog would delay flights that night."
+    ],
+    "ans": 2,
+    "exp": "Rule (Modal & Time Backshift): Reporting Verb Past ('said') হওয়ায় Direct-এর 'may' বদলে 'might' এবং 'tonight' বদলে 'that night' হয় ('would' অর্থ পাল্টে দেয়)।"
+  },
+  {
+    "id": "en23_012",
+    "q": "Farhana says, \"I have finished drafting the charter.\"",
+    "options": [
+      "Farhana said that she has finished drafting the charter.",
+      "Farhana says that I have finished drafting the charter.",
+      "Farhana says that she had finished drafting the charter.",
+      "Farhana says that she has finished drafting the charter."
+    ],
+    "ans": 3,
+    "exp": "Rule (Present/Future Reporting Verb): Reporting Verb Present ('says / has said') বা Future ('will say') হলে Reported Speech-এর Tense কখনোই Past-এ ব্যাকশিফট হয় না! কেবল Pronoun ('I' -> 'she') ও সেই অনুযায়ী 'have' -> 'has' হয়।"
+  },
+  {
+    "id": "en23_013",
+    "q": "The spokesperson will say, \"The coastal bridge is completely safe.\"",
+    "options": [
+      "The spokesperson will say that the coastal bridge is completely safe.",
+      "The spokesperson will say that the coastal bridge was completely safe.",
+      "The spokesperson will tell that the coastal bridge is completely safe.",
+      "The spokesperson would say that the coastal bridge was completely safe."
+    ],
+    "ans": 0,
+    "exp": "Rule (Future Reporting Verb): Reporting Verb Future ('will say') হলে Reported Speech-এর Tense ('is') কখনো Past-এ ব্যাকশিফট হয় না এবং Object না থাকায় 'tell' নয়, 'will say' থাকে।"
+  },
+  {
+    "id": "en23_014",
+    "q": "He said, \"I bought this brass lamp two years ago.\"",
+    "options": [
+      "He said that he bought that brass lamp two years ago.",
+      "He said that he had bought that brass lamp two years before.",
+      "He said that he had bought this brass lamp two years ago.",
+      "He said that he had bought that brass lamp two years after."
+    ],
+    "ans": 1,
+    "exp": "Rule (Past Simple + Adverbials): Direct-এর 'bought' (Past Simple) → Indirect-এ 'had bought' (Past Perfect), 'this' → 'that', এবং 'ago' → 'before' ('two years before') হয়।"
+  },
+  {
+    "id": "en23_015",
+    "q": "She said, \"These orchids bloom here every spring.\"",
+    "options": [
+      "She said that those orchids had bloomed here every spring.",
+      "She said that these orchids bloomed here every spring.",
+      "She said that those orchids bloomed there every spring.",
+      "She said that those orchids bloom there every spring yesterday."
+    ],
+    "ans": 2,
+    "exp": "Rule (Demonstrative & Place Shift): Reporting Verb Past ('said') হওয়ায় 'These' → 'those', 'here' → 'there', এবং Present Simple 'bloom' → Past Simple 'bloomed' হয়।"
+  },
+  {
+    "id": "en23_016",
+    "q": "The courier said to me, \"I will come to your office today.\"",
+    "options": [
+      "The courier told me that he would have gone to my office that day.",
+      "The courier said me that he would go to my office that day.",
+      "The courier told me that he will come to my office today.",
+      "The courier told me that he would go to my office that day."
+    ],
+    "ans": 3,
+    "exp": "Rule: দূরবর্তী অবস্থানে যাওয়া বোঝাতে প্রথাগত পরীক্ষায় 'come' → 'go' (যদি বক্তা সেই স্থানে না থাকে), 'will' → 'would', 'your' → 'my', এবং 'today' → 'that day' হয়।"
+  },
+  {
+    "id": "en23_017",
+    "q": "Kamal said to Jamal, \"She has already left for Bogura.\"",
+    "options": [
+      "Kamal told Jamal that she had already left for Bogura.",
+      "Kamal asked Jamal that she had already left for Bogura.",
+      "Kamal told Jamal that he had already left for Bogura.",
+      "Kamal told Jamal that she has already left for Bogura."
+    ],
+    "ans": 0,
+    "exp": "Rule (SON Pronoun Formula): 1st person → Subject অনুযায়ী, 2nd person → Object অনুযায়ী, কিন্তু 3rd person ('he, she, it, they') কখনোই বদলায় না! আর 'has left' → 'had left'।"
+  },
+  {
+    "id": "en23_018",
+    "q": "She said, \"You must verify the totals.\"",
+    "options": [
+      "She said that you must have verified the totals.",
+      "She said that I had to verify the totals.",
+      "She said to that I had to verify the totals.",
+      "She told that I must verify the totals."
+    ],
+    "ans": 1,
+    "exp": "Rule: Reporting Verb-এর Object উল্লেখ না থাকলে 'you'-কে শ্রোতা অনুযায়ী 'I' (বা 'he/she') ধরা হয় এবং বাধ্যবাধকতার 'must' → 'had to' হয়। বাকি অপশনগুলোতে 'told that' / 'said to that' ভুল।"
+  },
+  {
+    "id": "en23_019",
+    "q": "The watchman said, \"The siren rang last night.\"",
+    "options": [
+      "The watchman said that the siren had rang the previous night.",
+      "The watchman said that the siren rang last night.",
+      "The watchman said that the siren had rung the previous night.",
+      "The watchman said that the siren has rung the previous night."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'rang' (V2) → 'had rung' (Past Perfect — লক্ষ্য করুন 'ring-rang-rung', 'had rang' ভুল!) এবং 'last night' → 'the previous night / the night before'।"
+  },
+  {
+    "id": "en23_020",
+    "q": "They said, \"We cannot finish the survey by tomorrow.\"",
+    "options": [
+      "They said that we could not finish the survey by tomorrow.",
+      "They said that they cannot finish the survey by the next day.",
+      "They told that they could not finish the survey by the next day.",
+      "They said that they could not finish the survey by the next day."
+    ],
+    "ans": 3,
+    "exp": "Rule (Pronoun, Modal & Time Shift): 'We' Speaker 'They' অনুযায়ী 'they', 'cannot' ব্যাকশিফট হয়ে 'could not', এবং 'tomorrow' বদলে 'the next day' হয় ('told that' Object ছাড়া ভুল)।"
+  },
+  {
+    "id": "en23_021",
+    "q": "The clerk said to the auditor, \"I am sorry I made a calculation slip.\"",
+    "options": [
+      "The clerk apologized to the auditor for having made a calculation slip.",
+      "The clerk said the auditor that he was sorry for make a slip.",
+      "The clerk apologized the auditor that he had made a calculation slip.",
+      "The clerk told the auditor that I am sorry I made a calculation slip."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'I am sorry...' যুক্ত দুঃখপ্রকাশকে Indirect-এ 'apologized to (someone) for (V-ing / having + V3)' দিয়ে সংক্ষিপ্ত ও প্রমিতভাবে প্রকাশ করা হয় ('apologized the auditor' — 'to' ছাড়া ভুল)।"
+  },
+  {
+    "id": "en23_022",
+    "q": "He said, \"I shall be traveling to Dinajpur at this time tomorrow.\"",
+    "options": [
+      "He said that he should be traveling to Dinajpur at this time tomorrow.",
+      "He said that he would be traveling to Dinajpur at that time the next day.",
+      "He said that he would have traveled to Dinajpur at that time the next day.",
+      "He said that he will be traveling to Dinajpur at that time the next day."
+    ],
+    "ans": 1,
+    "exp": "Rule (Future Continuous Backshift): সাধারণ ভবিষ্যৎ 'I shall be traveling' → 3rd person 'he'-এর সাথে 'would be traveling' ('should' নয়), 'this time' → 'that time', এবং 'tomorrow' → 'the next day'।"
+  },
+  {
+    "id": "en23_023",
+    "q": "The principal said to the faculty, \"We must uphold academic honesty.\"",
+    "options": [
+      "The principal said the faculty that they must uphold academic honesty.",
+      "The principal told to the faculty that they must upheld academic honesty.",
+      "The principal told the faculty that they had to uphold academic honesty.",
+      "The principal told the faculty that we had to uphold academic honesty."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'said to the faculty' → 'told the faculty'; এখানে কর্তব্য/বাধ্যবাধকতার 'must' → 'had to' (অথবা চিরন্তন নৈতিক কর্তব্য হিসেবে 'must' অপরিবর্তিত — এখানে প্রথম অপশনই একমাত্র ব্যাকরণগতভাবে ত্রুটিহীন, কারণ অন্যগুলোতে 'told to', 'said the faculty', ও 'we' ভুল!)।"
+  },
+  {
+    "id": "en23_024",
+    "q": "She said, \"I may be late for the afternoon briefing.\"",
+    "options": [
+      "She said that she could have been late for the afternoon briefing.",
+      "She said that she may be late for the afternoon briefing yesterday.",
+      "She told that she might be late for the afternoon briefing.",
+      "She said that she might be late for the afternoon briefing."
+    ],
+    "ans": 3,
+    "exp": "Rule (Modal Backshift): Reporting Verb Past ('said') হওয়ায় 'may' বদলে 'might' এবং 1st person 'I' বদলে 'she' হয়। Object না থাকায় 'told that' অশুদ্ধ এবং 'could have been' অর্থ পাল্টে দেয়।"
+  },
+  {
+    "id": "en23_025",
+    "q": "The fisherman said, \"I have never seen such a high tidal bore.\"",
+    "options": [
+      "The fisherman said that he had never seen such a high tidal bore.",
+      "The fisherman said that I had never seen such a high tidal bore.",
+      "The fisherman said that he never saw such a high tidal bore.",
+      "The fisherman said that he has never seen such a high tidal bore."
+    ],
+    "ans": 0,
+    "exp": "Rule (Present Perfect -> Past Perfect): Reporting Verb Past ('said') হওয়ায় 'have never seen' ব্যাকশিফট হয়ে 'had never seen' এবং 'I' Speaker অনুযায়ী 'he' হয়।"
+  },
+  {
+    "id": "en23_026",
+    "q": "He said to me, \"You have helped my family immensely.\"",
+    "options": [
+      "He told me that you had helped his family immensely.",
+      "He told me that I had helped his family immensely.",
+      "He said to me that he had helped my family immensely.",
+      "He told me that I have helped my family immensely."
+    ],
+    "ans": 1,
+    "exp": "Rule (SON Pronoun + Backshift): 'You' (Object 'me' অনুযায়ী) → 'I'; 'my' (Subject 'He' অনুযায়ী) → 'his'; এবং Present Perfect 'have helped' → Past Perfect 'had helped' হয়।"
+  },
+  {
+    "id": "en23_027",
+    "q": "The astronomer said, \"The Moon revolves around the Earth.\"",
+    "options": [
+      "The astronomer said that the Moon had revolved around the Earth.",
+      "The astronomer said that the Moon revolved around the Earth.",
+      "The astronomer said that the Moon revolves around the Earth.",
+      "The astronomer said that the Moon would revolve around the Earth."
+    ],
+    "ans": 2,
+    "exp": "Golden Exception (Universal Truth): Reported Speech-এ চিরন্তন সত্য, বৈজ্ঞানিক নিয়ম বা প্রবাদ থাকলে Reporting Verb Past ('said') হওয়া সত্ত্বেও Tense-এর কোনো পরিবর্তন হয় না — সর্বদা Present Simple ('revolves') থাকে!"
+  },
+  {
+    "id": "en23_028",
+    "q": "My grandmother said, \"Time and tide waits for none.\"",
+    "options": [
+      "My grandmother said that time and tide had waited for none.",
+      "My grandmother said that time and tide waited for none.",
+      "My grandmother told that time and tide waits for none.",
+      "My grandmother said that time and tide waits for none."
+    ],
+    "ans": 3,
+    "exp": "Rule (Proverb Exception): প্রবাদ বা নীতিবাক্য চিরন্তন সত্য হওয়ায় Reporting Verb Past ('said') থাকলেও Indirect Speech-এ Present Simple ('waits') অপরিবর্তিত থাকে ('told that' Object ছাড়া ভুল)।"
+  },
+  {
+    "id": "en23_029",
+    "q": "The lecturer said, \"Bangladesh gained independence in 1971.\"",
+    "options": [
+      "The lecturer said that Bangladesh gained independence in 1971.",
+      "The lecturer said that Bangladesh gains independence in 1971.",
+      "The lecturer told that Bangladesh had gained independence in 1971.",
+      "The lecturer said that Bangladesh has gained independence in 1971."
+    ],
+    "ans": 0,
+    "exp": "Rule (Historical Fact Exception): নির্দিষ্ট ঐতিহাসিক সাল ('in 1971')-যুক্ত ঐতিহাসিক ঘটনার Past Simple ('gained') Indirect Speech-এ অপরিবর্তিত থাকে (Past Perfect করা বাধ্যতামূলক নয় এবং Present করা ভুল)।"
+  },
+  {
+    "id": "en23_030",
+    "q": "She said, \"I walk five kilometers every morning.\"",
+    "options": [
+      "She told that she walked five kilometers every morning.",
+      "She said that she walks five kilometers every morning.",
+      "She said that I walk five kilometers every morning.",
+      "She said that she had walked five kilometers every morning."
+    ],
+    "ans": 1,
+    "exp": "Modern Rule (Still-True Habit): বক্তার কোনো অভ্যাস বা সত্য যদি রিপোর্ট করার সময়ও বর্তমান ও সত্য থাকে, তবে আধুনিক Cambridge/Oxford ব্যাকরণে Present Simple ('walks') রাখা সম্পূর্ণ শুদ্ধ (কিংবা 'walked'-ও চলে; এখানে 'walks' একমাত্র ত্রুটিহীন অপশন)।"
+  },
+  {
+    "id": "en23_031",
+    "q": "The teacher said, \"We must respect our parents.\"",
+    "options": [
+      "The teacher told that we must respect our parents.",
+      "The teacher said that we must respected our parents.",
+      "The teacher said that we must respect our parents.",
+      "The teacher said that they had to respect their parents yesterday."
+    ],
+    "ans": 2,
+    "exp": "Rule ('Must' Exception 1 — Permanent Moral Duty): চিরন্তন নৈতিক কর্তব্য বা নিয়ম বোঝালে 'must' Indirect Speech-এ পরিবর্তিত হয়ে 'had to' হয় না, বরং 'must' অপরিবর্তিত থাকে! এবং সমগ্র মানবজাতি বোঝালে 'we' অপরিবর্তিত থাকে।"
+  },
+  {
+    "id": "en23_032",
+    "q": "He said, \"The porch lights are off; they must be asleep.\"",
+    "options": [
+      "He said that the porch lights were off and they had to be asleep.",
+      "He said that the porch lights are off and they had to be asleep.",
+      "He said that the porch lights were off and they musted be asleep.",
+      "He said that the porch lights were off and they must be asleep."
+    ],
+    "ans": 3,
+    "exp": "Rule ('Must' Exception 2 — Logical Deduction): 'must' যখন বাধ্যবাধকতা নয় বরং অনুমান (logical deduction: 'নিশ্চয়ই ঘুমিয়ে পড়েছে') বোঝায়, তখন Indirect-এ কখনোই 'had to' হয় না — সর্বদা 'must' অপরিবর্তিত থাকে!"
+  },
+  {
+    "id": "en23_033",
+    "q": "She said, \"I must submit the tax return next Monday.\"",
+    "options": [
+      "She said that she would have to submit the tax return the following Monday.",
+      "She said that she musted submit the tax return the following Monday.",
+      "She said that she will have to submit the tax return next Monday.",
+      "She said that she had submitted the tax return the following Monday."
+    ],
+    "ans": 0,
+    "exp": "Rule (Future Obligation 'Must'): 'next Monday' ভবিষ্যতের বাধ্যবাধকতা বোঝানোয় 'must' Indirect Speech-এ 'would have to' (বা 'had to') হয়। এখানে 'would have to ... the following Monday' নিখুঁত।"
+  },
+  {
+    "id": "en23_034",
+    "q": "He said, \"I could swim across the river at age ten.\"",
+    "options": [
+      "He said that he can swim across the river at age ten.",
+      "He said that he could swim across the river at age ten.",
+      "He said that he could have swum across the river at age ten.",
+      "He said that he had could swim across the river at age ten."
+    ],
+    "ans": 1,
+    "exp": "Rule (Past Modals): Direct Speech-এ 'could, would, should, might, ought to, used to, had better' থাকলে Indirect Speech-এ এদের আর কোনো Tense পরিবর্তন হয় না ('could swim' অপরিবর্তিত থাকে)!"
+  },
+  {
+    "id": "en23_035",
+    "q": "The guide said to us, \"You had better carry flashlights.\"",
+    "options": [
+      "The guide said us that we had better carry flashlights.",
+      "The guide told us that we would better carry flashlights.",
+      "The guide told us that we had better carry flashlights.",
+      "The guide told us that we had had better carry flashlights."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'had better' Indirect Speech-এ অপরিবর্তিত থাকে ('told us that we had better carry...', অথবা 'advised us to carry...'). 'had had better' বা 'would better' ভুল।"
+  },
+  {
+    "id": "en23_036",
+    "q": "She said, \"If I had a studio, I would paint large murals.\"",
+    "options": [
+      "She said that if she had a studio, she will paint large murals.",
+      "She said that if she has a studio, she will paint large murals.",
+      "She said that if she had had a studio, she would have painted large murals.",
+      "She said that if she had a studio, she would paint large murals."
+    ],
+    "ans": 3,
+    "exp": "High-Level Exam Rule! 2nd Conditional (অবাস্তব বর্তমান কল্পনা) এবং 3rd Conditional Indirect Speech-এ কখনোই Tense বদলায় না! শুধু Pronoun বদলায় ('if she had a studio, she would paint...'). (ব্যাকশিফট করে 3rd Conditional বানালে অর্থ বদলে অতীত হয়ে যাবে!)"
+  },
+  {
+    "id": "en23_037",
+    "q": "He said, \"If I had checked the timetable, I wouldn't have missed the launch.\"",
+    "options": [
+      "He said that if he had checked the timetable, he wouldn't have missed the launch.",
+      "He said that if he had checked the timetable, he won't have missed the launch.",
+      "He said that if he checked the timetable, he wouldn't miss the launch.",
+      "He told that if he had checked the timetable, he wouldn't have missed the launch."
+    ],
+    "ans": 0,
+    "exp": "Rule: 3rd Conditional ('had checked ... wouldn't have missed') ইতিমধ্যেই সর্বোচ্চ Past স্তরে থাকায় Indirect-এ কেবল Pronoun ('I' -> 'he') বদলায়, Tense অপরিবর্তিত থাকে।"
+  },
+  {
+    "id": "en23_038",
+    "q": "He said, \"I wish I knew her current phone number.\"",
+    "options": [
+      "He said that he wished he knows her current phone number.",
+      "He said that he wished he knew her current phone number.",
+      "He said that he wishes he knew her current phone number.",
+      "He said that he wished he had known her current phone number yesterday."
+    ],
+    "ans": 1,
+    "exp": "Rule (Unreal Past after 'wish / it is time / would rather'): মূল Verb 'wish' ব্যাকশিফট হয়ে 'wished' হয়, কিন্তু পরের অবাস্তব Subjunctive Past ('knew') অপরিবর্তিত থাকে!"
+  },
+  {
+    "id": "en23_039",
+    "q": "The mayor said, \"It is high time we dredged the canals.\"",
+    "options": [
+      "The mayor said that it is high time we dredge the canals.",
+      "The mayor said that it was high time they had dredged the canals.",
+      "The mayor said that it was high time they dredged the canals.",
+      "The mayor told that it was high time they dredged the canals."
+    ],
+    "ans": 2,
+    "exp": "Rule (Unreal Past after 'It is high time'): 'It is high time' ব্যাকশিফট হয়ে 'it was high time' হয়, কিন্তু পরের Past Subjunctive Verb ('dredged') কখনো Past Perfect হয় না — 'dredged' অপরিবর্তিত থাকে!"
+  },
+  {
+    "id": "en23_040",
+    "q": "My uncle said, \"We used to travel by paddle steamer.\"",
+    "options": [
+      "My uncle said that we were used to travel by paddle steamer.",
+      "My uncle said that they use to travel by paddle steamer.",
+      "My uncle said that they had used to travel by paddle steamer.",
+      "My uncle said that they used to travel by paddle steamer."
+    ],
+    "ans": 3,
+    "exp": "Rule ('Used to' Exception): Semi-modal 'used to' Indirect Speech-এ কখনোই 'had used to' বা 'use to' হয় না — সর্বদা 'used to' অপরিবর্তিত থাকে এবং কেবল Pronoun ('We' -> 'they') বদলায়।"
+  },
+  {
+    "id": "en23_041",
+    "q": "The dean said to the interns, \"You ought to verify every citation.\"",
+    "options": [
+      "The dean told the interns that they ought to verify every citation.",
+      "The dean told the interns that they had ought to verify every citation.",
+      "The dean said the interns that they ought to verify every citation.",
+      "The dean told the interns that they oughted to verify every citation."
+    ],
+    "ans": 0,
+    "exp": "Rule ('Ought to' Exception): Modal 'ought to'-এর কোনো আলাদা Past রূপ নেই; তাই Indirect Speech-এ 'ought to' অপরিবর্তিত থাকে ('told the interns that they ought to verify...')।"
+  },
+  {
+    "id": "en23_042",
+    "q": "She said, \"If it rains, I will cancel the field survey.\"",
+    "options": [
+      "She said that if it rained, she will cancel the field survey.",
+      "She said that if it rained, she would cancel the field survey.",
+      "She said that if it rains, she would cancel the field survey.",
+      "She said that if it had rained, she would have canceled the field survey."
+    ],
+    "ans": 1,
+    "exp": "Rule: 2nd ও 3rd Conditional না বদলালেও 1st Conditional ('If + Present Simple, will + V1') Reporting Verb Past হলে ব্যাকশিফট হয়ে 2nd Conditional-এর রূপ ('if it rained, she would cancel') নেয়!"
+  },
+  {
+    "id": "en23_043",
+    "q": "He said, \"I was sketching while Maya was taking notes.\"",
+    "options": [
+      "He said that he sketched while Maya takes notes.",
+      "He said that he is sketching while Maya is taking notes.",
+      "He said that he was sketching while Maya was taking notes.",
+      "He told that he was sketching while Maya was taking notes."
+    ],
+    "ans": 2,
+    "exp": "Modern Rule: দুটি অতীত কাজ 'while' দিয়ে সমান্তরালভাবে যুক্ত থাকলে ('was sketching while Maya was taking notes') Indirect-এও উভয় Past Continuous অপরিবর্তিত রাখাই প্রমিত ও স্বাভাবিক।"
+  },
+  {
+    "id": "en23_044",
+    "q": "The philosopher said, \"We are all guests on this planet.\"",
+    "options": [
+      "The philosopher told that we are all guests on this planet.",
+      "The philosopher said that we were all guests on that planet.",
+      "The philosopher said that they were all guests on that planet.",
+      "The philosopher said that we are all guests on this planet."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'We' যখন বক্তা ও শ্রোতাসহ সমগ্র মানবজাতিকে বোঝায় এবং বক্তব্যটি চিরন্তন সত্য হয়, তখন 'we' ও Present Simple ('are') উভয়ই অপরিবর্তিত থাকে!"
+  },
+  {
+    "id": "en23_045",
+    "q": "She said to me, \"Are you attending the astronomy seminar tonight?\"",
+    "options": [
+      "She asked me if I was attending the astronomy seminar that night.",
+      "She asked me if was I attending the astronomy seminar that night.",
+      "She asked me that if I was attending the astronomy seminar that night.",
+      "She asked me was I attending the astronomy seminar that night."
+    ],
+    "ans": 0,
+    "exp": "Golden Interrogative Narration Rules: (১) 'said to' → 'asked'; (২) Yes/No প্রশ্নে 'if / whether' বসে (কখনোই 'that if' নয়!); (৩) বাক্যটি Assertive ক্রমে আসে ('I was attending', 'was I attending' নয়!); (৪) শেষে ফুলস্টপ বসে।"
+  },
+  {
+    "id": "en23_046",
+    "q": "The inspector said to the driver, \"Did you check the brake fluid this morning?\"",
+    "options": [
+      "The inspector asked the driver whether did he check the brake fluid that morning.",
+      "The inspector asked the driver whether he had checked the brake fluid that morning.",
+      "The inspector asked to the driver whether he had checked the brake fluid that morning.",
+      "The inspector asked the driver whether he checked the brake fluid this morning."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Did + S + V1' (Past Simple Question) → 'whether/if + S + had + V3' ('whether he had checked'); 'did' বাদ পড়ে এবং 'this morning' → 'that morning' হয়। ('asked to' মারাত্মক ভুল!)"
+  },
+  {
+    "id": "en23_047",
+    "q": "He said to her, \"Where does your elder brother work?\"",
+    "options": [
+      "He asked her where did her elder brother work.",
+      "He asked her that where her elder brother worked.",
+      "He asked her where her elder brother worked.",
+      "He asked her where worked her elder brother."
+    ],
+    "ans": 2,
+    "exp": "Rule (Wh-Question): Wh-শব্দটি নিজেই Linker হয় (তাই 'that where' ভুল!); Auxiliary 'does' বাদ পড়ে, Subject-এর পর মূল Verb-এর Past Simple ('worked') বসে এবং Statement Order বজায় থাকে।"
+  },
+  {
+    "id": "en23_048",
+    "q": "The journalist asked the minister, \"When will the coastal embankment be completed?\"",
+    "options": [
+      "The journalist asked the minister when will the coastal embankment be completed.",
+      "The journalist asked the minister that when the coastal embankment would be completed.",
+      "The journalist asked the minister when would the coastal embankment be completed.",
+      "The journalist asked the minister when the coastal embankment would be completed."
+    ],
+    "ans": 3,
+    "exp": "Rule: Wh-Question Passive-এ 'when + Subject ('the coastal embankment') + would be completed' (Statement Order) হবে; 'when would the embankment...' প্রশ্নবোধক ক্রম Indirect-এ ভুল!"
+  },
+  {
+    "id": "en23_049",
+    "q": "She said to him, \"Who gave you this antique brass astrolabe?\"",
+    "options": [
+      "She asked him who had given him that antique brass astrolabe.",
+      "She asked him that who had given him that antique brass astrolabe.",
+      "She asked him whom had given him that antique brass astrolabe.",
+      "She asked him who gave him this antique brass astrolabe."
+    ],
+    "ans": 0,
+    "exp": "Rule ('Who' Subject Question): 'Who' নিজেই Subject থাকায় 'whom' হবে না; Past Simple 'gave' → Past Perfect 'had given', 'you' → 'him', 'this' → 'that', এবং কখনো 'that who' বসবে না।"
+  },
+  {
+    "id": "en23_050",
+    "q": "The librarian said to the student, \"Have you returned the reference atlas?\"",
+    "options": [
+      "The librarian told the student if he had returned the reference atlas.",
+      "The librarian asked the student if he had returned the reference atlas.",
+      "The librarian asked the student had he returned the reference atlas.",
+      "The librarian asked the student if he has returned the reference atlas."
+    ],
+    "ans": 1,
+    "exp": "Rule: Present Perfect Yes/No Question ('Have you returned?') → 'asked ... if/whether + S + had + V3' ('if he had returned...'). 'told ... if' অশুদ্ধ।"
+  },
+  {
+    "id": "en23_051",
+    "q": "The intern said to the dean, \"Shall I open the laboratory windows?\"",
+    "options": [
+      "The intern asked the dean if he would open the laboratory windows.",
+      "The intern told the dean that he should open the laboratory windows.",
+      "The intern asked the dean if he should open the laboratory windows.",
+      "The intern asked the dean whether shall he open the laboratory windows."
+    ],
+    "ans": 2,
+    "exp": "Crucial 'Shall' Distinction! 'Shall I...?' যখন ভবিষ্যৎ তথ্য নয় বরং প্রস্তাব বা অনুমতি ('আমি কি জানালাটা খুলে দেব?') বোঝায়, তখন Indirect-এ 'would' নয়, বরং সর্বদা 'should' বসে ('if he should open...')!"
+  },
+  {
+    "id": "en23_052",
+    "q": "He said, \"Shall I ever see my childhood river again?\"",
+    "options": [
+      "He wondered if he will ever see his childhood river again.",
+      "He asked that would he ever see his childhood river again.",
+      "He wondered if he should ever see his childhood river again.",
+      "He wondered if he would ever see his childhood river again."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Shall I ever see...?' এখানে প্রস্তাব বা অনুমতি নয়, বরং ভবিষ্যৎ নিয়ে আবেগঘন অনিশ্চয়তা/কৌতূহল ('আমি কি আর কখনো দেখতে পাব?')। তাই এখানে 'would' ('wondered if he would ever see...') সঠিক!"
+  },
+  {
+    "id": "en23_053",
+    "q": "My friend said to me, \"Why don't you apply for the Kyoto fellowship?\"",
+    "options": [
+      "My friend suggested that I should apply for the Kyoto fellowship.",
+      "My friend ordered me why I did not apply for the Kyoto fellowship.",
+      "My friend suggested me to apply for the Kyoto fellowship.",
+      "My friend asked me why didn't I apply for the Kyoto fellowship."
+    ],
+    "ans": 0,
+    "exp": "Modern Functional Reporting! 'Why don't you + V1?' প্রকৃত প্রশ্ন নয় বরং পরামর্শ/প্রস্তাব; তাই 'suggested that I (should) apply' বা 'advised me to apply' সবচেয়ে নিখুঁত। (লক্ষ্য করুন: 'suggested me to apply' মারাত্মক ব্যাকরণগত ভুল!)"
+  },
+  {
+    "id": "en23_054",
+    "q": "She said to the clerk, \"Could you stamp this clearance form, please?\"",
+    "options": [
+      "She requested to the clerk to stamp that clearance form.",
+      "She asked the clerk to stamp that clearance form.",
+      "She asked the clerk if could he stamp this clearance form please.",
+      "She told the clerk whether he could stamp that clearance form."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Could you / Would you ... please?' দেখতে প্রশ্নবোধক হলেও এটি ভদ্র অনুরোধ; তাই Indirect-এ 'asked / requested + Object + to + V1' ('asked the clerk to stamp...') হয় ('requested to the clerk' ভুল!)।"
+  },
+  {
+    "id": "en23_055",
+    "q": "He said to me, \"Do you know where the nearest ferry terminal is?\"",
+    "options": [
+      "He asked me that if I knew where the nearest ferry terminal was.",
+      "He asked me if I knew where was the nearest ferry terminal.",
+      "He asked me if I knew where the nearest ferry terminal was.",
+      "He asked me did I know where the nearest ferry terminal was."
+    ],
+    "ans": 2,
+    "exp": "Rule: মূল প্রশ্ন ('Do you know') -> 'if I knew' এবং ভেতরের Embedded Clause ('where the nearest ferry terminal is') ব্যাকশিফট হয়ে Statement Order-এ 'where the nearest ferry terminal was' হবে।"
+  },
+  {
+    "id": "en23_056",
+    "q": "The doctor asked the patient, \"How long have you been experiencing this fever?\"",
+    "options": [
+      "The doctor asked the patient how long he was experiencing this fever.",
+      "The doctor asked the patient that how long he had been experiencing that fever.",
+      "The doctor asked the patient how long had he been experiencing that fever.",
+      "The doctor asked the patient how long he had been experiencing that fever."
+    ],
+    "ans": 3,
+    "exp": "Rule (Wh-Question Statement Order): 'How long + have you been experiencing' ব্যাকশিফট হয়ে Assertive ক্রমে 'how long he had been experiencing' এবং 'this' → 'that' হয়।"
+  },
+  {
+    "id": "en23_057",
+    "q": "The teacher said to the class, \"Which of you solved the bonus proof?\"",
+    "options": [
+      "The teacher asked the class which of them had solved the bonus proof.",
+      "The teacher asked the class that which of them had solved the bonus proof.",
+      "The teacher asked the class which of them solved the bonus proof yesterday.",
+      "The teacher asked the class which of you had solved the bonus proof."
+    ],
+    "ans": 0,
+    "exp": "Rule (Wh-Subject Question): Plural শ্রোতা 'the class' অনুযায়ী 'you' → 'them', Past Simple 'solved' → Past Perfect 'had solved', এবং Wh-শব্দের আগে 'that' বসে না।"
+  },
+  {
+    "id": "en23_058",
+    "q": "She said to her cousin, \"Do you prefer green tea or black coffee?\"",
+    "options": [
+      "She told her cousin whether he preferred green tea or black coffee.",
+      "She asked her cousin whether he preferred green tea or black coffee.",
+      "She asked her cousin whether did he prefer green tea or black coffee.",
+      "She asked her cousin did he prefer green tea or black coffee."
+    ],
+    "ans": 1,
+    "exp": "Rule: দুটি বিকল্প ('or') থাকলে 'whether' সবচেয়ে মানানসই, 'do' বাদ পড়ে 'prefer' -> 'preferred' হয় এবং 'asked' বসে ('told ... whether' ভুল)।"
+  },
+  {
+    "id": "en23_059",
+    "q": "The tourist said to the guide, \"How far is Mahasthangarh from Bogura town?\"",
+    "options": [
+      "The tourist asked the guide that how far Mahasthangarh is from Bogura town.",
+      "The tourist inquired the guide how far Mahasthangarh was from Bogura town.",
+      "The tourist asked the guide how far Mahasthangarh was from Bogura town.",
+      "The tourist asked the guide how far was Mahasthangarh from Bogura town."
+    ],
+    "ans": 2,
+    "exp": "Rule: Statement Order 'how far Mahasthangarh was...' (অথবা ভৌগোলিক স্থায়ী দূরত্ব হিসেবে 'is'-ও চলে); কিন্তু 'how far was Mahasthangarh' (Inversion) এবং 'inquired the guide' ('of' ছাড়া) ভুল!"
+  },
+  {
+    "id": "en23_060",
+    "q": "He said to me, \"Why are you looking so worried today?\"",
+    "options": [
+      "He asked to me why I was looking so worried that day.",
+      "He asked me why was I looking so worried that day.",
+      "He asked me why I am looking so worried today.",
+      "He asked me why I was looking so worried that day."
+    ],
+    "ans": 3,
+    "exp": "Rule (Wh-Question Backshift): 'said to me' → 'asked me' ('asked to me' ভুল!), প্রশ্নবোধক ক্রম ভেঙে 'why I was looking', এবং সময়বাচক 'today' → 'that day' হয়।"
+  },
+  {
+    "id": "en23_061",
+    "q": "My uncle said to me, \"Will you accompany me to Dinajpur next Friday?\"",
+    "options": [
+      "My uncle asked me if I would accompany him to Dinajpur the following Friday.",
+      "My uncle asked me if would I accompany him to Dinajpur the following Friday.",
+      "My uncle asked me whether I should accompany me to Dinajpur the following Friday.",
+      "My uncle asked me if I will accompany him to Dinajpur next Friday."
+    ],
+    "ans": 0,
+    "exp": "Rule (Future Yes/No Question): 'Will you' → Statement Order + Backshift 'if I would', 1st person 'me' (speaker 'My uncle') → 'him', এবং 'next Friday' → 'the following Friday'।"
+  },
+  {
+    "id": "en23_062",
+    "q": "The judge asked the witness, \"Were you standing near the pier at midnight?\"",
+    "options": [
+      "The judge asked the witness that if he had been standing near the pier.",
+      "The judge asked the witness whether he had been standing near the pier at midnight.",
+      "The judge asked the witness whether he was standing near the pier yesterday.",
+      "The judge asked the witness had he been standing near the pier at midnight."
+    ],
+    "ans": 1,
+    "exp": "Rule: Past Continuous Question ('Were you standing?') → 'whether + Subject + had been standing' (Past Perfect Continuous + Statement Order)।"
+  },
+  {
+    "id": "en23_063",
+    "q": "She said to him, \"Can't you postpone the inspection until Monday?\"",
+    "options": [
+      "She asked him if couldn't he postpone the inspection until Monday.",
+      "She asked him whether he can't postpone the inspection until Monday.",
+      "She asked him if he couldn't postpone the inspection until Monday.",
+      "She told him if he couldn't postpone the inspection until Monday."
+    ],
+    "ans": 2,
+    "exp": "Rule (Negative Modal Question): 'Can't you...?' Indirect-এ 'asked him' ('told ... if' ভুল) এবং Assertive ক্রম ও Backshift হয়ে 'if he couldn't postpone...' হয়।"
+  },
+  {
+    "id": "en23_064",
+    "q": "He said to me, \"Whose notebook is lying on the laboratory bench?\"",
+    "options": [
+      "He asked me whose notebook is lying on the laboratory bench yesterday.",
+      "He asked me was whose notebook lying on the laboratory bench.",
+      "He asked me that whose notebook was lying on the laboratory bench.",
+      "He asked me whose notebook was lying on the laboratory bench."
+    ],
+    "ans": 3,
+    "exp": "Rule (Possessive Wh-Subject): 'Whose notebook' নিজেই Subject হওয়ায় ক্রম অপরিবর্তিত থাকে, কেবল 'is lying' → 'was lying' ব্যাকশিফট হয় এবং 'that whose' কখনো বসে না।"
+  },
+  {
+    "id": "en23_065",
+    "q": "The commander said to the cadets, \"March straight to the northern ridge.\"",
+    "options": [
+      "The commander ordered the cadets to march straight to the northern ridge.",
+      "The commander said the cadets to march straight to the northern ridge.",
+      "The commander ordered the cadets that they march straight to the northern ridge.",
+      "The commander ordered to the cadets to march straight to the northern ridge."
+    ],
+    "ans": 0,
+    "exp": "Rule (Imperative -> Indirect): আদেশ বোঝালে 'ordered / commanded + Object + to + V1' ('ordered the cadets to march') বসে। 'ordered to the cadets' বা 'said the cadets to' অশুদ্ধ।"
+  },
+  {
+    "id": "en23_066",
+    "q": "The doctor said to the patient, \"Do not skip your evening antibiotics.\"",
+    "options": [
+      "The doctor advised the patient to not skip his evening antibiotics in traditional exams.",
+      "The doctor advised the patient not to skip his evening antibiotics.",
+      "The doctor advised the patient do not skip his evening antibiotics.",
+      "The doctor forbade the patient not to skip his evening antibiotics."
+    ],
+    "ans": 1,
+    "exp": "Rule (Negative Imperative): 'Do not + V1' → 'advised / told / warned + Object + not to + V1' ('not to skip')। (চতুর্থ অপশনে 'forbade ... not to' মারাত্মক Double Negative ভুল!)"
+  },
+  {
+    "id": "en23_067",
+    "q": "The librarian said to the visitors, \"Do not touch the fragile palm-leaf manuscripts.\"",
+    "options": [
+      "The librarian forbade the visitors from to touch the manuscripts.",
+      "The librarian forbade the visitors not to touch the fragile palm-leaf manuscripts.",
+      "The librarian forbade the visitors to touch the fragile palm-leaf manuscripts.",
+      "The librarian forbade to the visitors to touch the manuscripts."
+    ],
+    "ans": 2,
+    "exp": "Exam Classic Trap! 'forbade' (= নিষেধ করলেন) নিজেই নেতিবাচক; তাই এর পর কখনোই 'not' বসে না! প্রমিত গঠন: 'forbade + Object + to + V1' ('forbade the visitors to touch...') অথবা 'prohibited ... from touching'।"
+  },
+  {
+    "id": "en23_068",
+    "q": "The traveler said to the ferryman, \"Please wait two more minutes for my sister.\"",
+    "options": [
+      "The traveler requested to the ferryman to wait two more minutes for his sister.",
+      "The traveler asked the ferryman that he wait two more minutes.",
+      "The traveler requested the ferryman please to wait two more minutes.",
+      "The traveler requested the ferryman to wait two more minutes for his sister."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Please / Kindly' থাকলে তা বাদ দিয়ে 'requested + Object + to + V1' বসে। 'requested to + person' লেখা মারাত্মক ভুল, কারণ 'request' Transitive Verb!"
+  },
+  {
+    "id": "en23_069",
+    "q": "Nadia said to her classmates, \"Let us organize a book drive for rural schools.\"",
+    "options": [
+      "Nadia proposed to her classmates that they should organize a book drive for rural schools.",
+      "Nadia suggested her classmates to organize a book drive for rural schools.",
+      "Nadia told her classmates to let them organize a book drive for rural schools.",
+      "Nadia proposed her classmates that they should organize a book drive for rural schools."
+    ],
+    "ans": 0,
+    "exp": "Golden Exam Rule ('Let us / Let's')! 'Let us' প্রস্তাব বোঝালে: (১) 'proposed / suggested + to + Object + that + they/we + should + V1' (লক্ষ্য করুন: 'propose/suggest'-এর পর ব্যক্তি-Object বসলে 'to' বাধ্যতামূলক: 'proposed to her classmates'!), অথবা (২) 'suggested organizing...'।"
+  },
+  {
+    "id": "en23_070",
+    "q": "Tariq said to me, \"Let's inspect the flood barrier at dawn.\"",
+    "options": [
+      "Tariq suggested me to inspect the flood barrier at dawn.",
+      "Tariq suggested to me that we should inspect the flood barrier at dawn.",
+      "Tariq suggested to me that they should inspect the flood barrier at dawn.",
+      "Tariq ordered me that we should inspect the flood barrier at dawn."
+    ],
+    "ans": 1,
+    "exp": "Crucial Pronoun Rule! 'Let's' বাক্যে Reporting Verb-এর Subject বা Object-এর মধ্যে ১ম পুরুষ ('I / me / we / us') থাকলে Indirect-এ 'that we should...' বসে ('they' নয়, কারণ 'me' দলটির অন্তর্ভুক্ত!)।"
+  },
+  {
+    "id": "en23_071",
+    "q": "The tired messenger said to the officer, \"Let me rest for ten minutes.\"",
+    "options": [
+      "The tired messenger proposed to the officer that they should rest for ten minutes.",
+      "The tired messenger told the officer that he must rest for ten minutes.",
+      "The tired messenger requested the officer that he might be allowed to rest for ten minutes.",
+      "The tired messenger ordered the officer to let him rested for ten minutes."
+    ],
+    "ans": 2,
+    "exp": "Rule ('Let me / Let him' — NOT a proposal): 'Let us' ছাড়া 'Let me / Let him / Let them' অনুমতি বা ইচ্ছা বোঝালে 'requested/wished + that + Subject + might / might be allowed to + V1' (অথবা 'asked ... to let him rest') হয়, 'proposed ... should' নয়!"
+  },
+  {
+    "id": "en23_072",
+    "q": "The judge said, \"Let the defendant speak without interruption.\"",
+    "options": [
+      "The judge asked if the defendant spoke without interruption.",
+      "The judge told that let the defendant speak without interruption.",
+      "The judge proposed that the defendant should speak without interruption.",
+      "The judge ordered that the defendant might be allowed to speak without interruption."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Let the defendant speak' নির্দেশ/অনুমতি বোঝাচ্ছে; তাই প্রমিত Indirect রূপ 'ordered that the defendant might be allowed to speak...' (বা 'ordered that the defendant be allowed to speak...')।"
+  },
+  {
+    "id": "en23_073",
+    "q": "The captain said, \"Let there be no panic on deck.\"",
+    "options": [
+      "The captain ordered that there should be no panic on deck.",
+      "The captain asked if there was no panic on deck.",
+      "The captain requested there might be no panic on deck.",
+      "The captain told to be no panic on deck."
+    ],
+    "ans": 0,
+    "exp": "Rule ('Let there be'): কোনো দৃঢ় নির্দেশ বা সিদ্ধান্ত ('Let there be no panic') Indirect-এ 'ordered / commanded / wished that there should be...' দিয়ে প্রকাশ করা হয়।"
+  },
+  {
+    "id": "en23_074",
+    "q": "The electrician said to us, \"Never touch a wet switchboard with bare hands.\"",
+    "options": [
+      "The electrician forbade us never to touch a wet switchboard with bare hands.",
+      "The electrician warned us never to touch a wet switchboard with bare hands.",
+      "The electrician warned us that never touch a wet switchboard.",
+      "The electrician warned us to never touched a wet switchboard with bare hands."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Never + V1' সতর্কতামূলক Imperative → 'warned / advised + Object + never to + V1' ('warned us never to touch...')। ('forbade ... never' Double Negative ভুল!)"
+  },
+  {
+    "id": "en23_075",
+    "q": "The coach said to the runners, \"Do try to pace yourselves on the uphill stretch.\"",
+    "options": [
+      "The coach told the runners that they did try to pace themselves.",
+      "The coach ordered to the runners to pace yourselves.",
+      "The coach urged the runners to try to pace themselves on the uphill stretch.",
+      "The coach urged the runners did try to pace themselves on the uphill stretch."
+    ],
+    "ans": 2,
+    "exp": "Rule (Emphatic 'Do' Imperative): Imperative-এ জোর দেওয়ার 'Do' ('Do come in', 'Do try') Indirect করার সময় উঠে গিয়ে শক্তিশালী Reporting Verb ('urged / entreated / implored + Object + to + V1') বসে।"
+  },
+  {
+    "id": "en23_076",
+    "q": "She said to her brother, \"Please don't leave the archive door ajar.\"",
+    "options": [
+      "She requested to her brother not to leave the archive door ajar.",
+      "She requested her brother to don't leave the archive door ajar.",
+      "She forbade her brother not to leave the archive door ajar.",
+      "She requested her brother not to leave the archive door ajar."
+    ],
+    "ans": 3,
+    "exp": "Rule (Negative Polite Imperative): 'Please don't + V1' → 'requested + Object + not to + V1' ('requested her brother not to leave...'). 'requested to' এবং 'forbade ... not to' উভয়ই অশুদ্ধ।"
+  },
+  {
+    "id": "en23_077",
+    "q": "The mentor said to the apprentice, \"Always double-check your laboratory measurements.\"",
+    "options": [
+      "The mentor advised the apprentice to always double-check his laboratory measurements.",
+      "The mentor advised the apprentice always double-checked his measurements.",
+      "The mentor said the apprentice always to double-check his measurements.",
+      "The mentor ordered to the apprentice to double-check his measurements."
+    ],
+    "ans": 0,
+    "exp": "Rule: উপদেশমূলক 'Always + V1' → 'advised + Object + always to + V1 / to always + V1' (আধুনিক ইংরেজিতে 'to always double-check' সম্পূর্ণ প্রমিত ও স্বাভাবিক)।"
+  },
+  {
+    "id": "en23_078",
+    "q": "Maya said, \"Let's take the river ferry instead of the highway.\"",
+    "options": [
+      "Maya proposed taking to the river ferry instead of the highway.",
+      "Maya suggested taking the river ferry instead of the highway.",
+      "Maya suggested to take the river ferry instead of the highway.",
+      "Maya told taking the river ferry instead of the highway."
+    ],
+    "ans": 1,
+    "exp": "Modern Rule: 'suggest + V-ing' ('suggested taking the river ferry') হলো 'Let's'-এর সবচেয়ে সংক্ষিপ্ত ও আধুনিক প্রমিত রূপ! (কখনোই 'suggested to take' বা 'suggested me to take' লেখা যাবে না!)"
+  },
+  {
+    "id": "en23_079",
+    "q": "The sentry shouted, \"Halt!\"",
+    "options": [
+      "The sentry shouted that halt.",
+      "The sentry told to halt.",
+      "The sentry ordered them to halt.",
+      "The sentry asked them if they halted."
+    ],
+    "ans": 2,
+    "exp": "Rule (One-Word Command): এক শব্দের আদেশ ('Halt!', 'Stop!', 'Run!') Indirect করতে অর্থ অনুযায়ী উপযুক্ত Object ('him/them') যোগ করে 'ordered / commanded + Object + to + V1' বসে।"
+  },
+  {
+    "id": "en23_080",
+    "q": "He said to me, \"Let him say whatever he likes.\"",
+    "options": [
+      "He proposed to me that he should say whatever he liked.",
+      "He requested me to let him said whatever he liked.",
+      "He asked me if he liked whatever he said.",
+      "He told me that he did not care what the man said."
+    ],
+    "ans": 3,
+    "exp": "Idiomatic 'Let' Rule: 'Let him say whatever he likes' (= সে যা খুশি বলুক, আমার কিছু যায় আসে না) এখানে প্রস্তাব বা অনুরোধ নয়, বরং উদাসীনতা প্রকাশ করছে; তাই ভাবানুযায়ী 'told me that he did not care...' (অথবা 'said that he might say whatever he liked') প্রমিত।"
+  },
+  {
+    "id": "en23_081",
+    "q": "The nurse said to the child, \"Be brave and hold still for a second.\"",
+    "options": [
+      "The nurse encouraged the child to be brave and hold still for a second.",
+      "The nurse ordered the child that be brave and hold still.",
+      "The nurse told to the child to be brave and hold still.",
+      "The nurse asked the child if he was brave and held still."
+    ],
+    "ans": 0,
+    "exp": "Rule (Coordinated Imperative): দুটি Imperative ক্রিয়া ('Be brave and hold still') 'and' দিয়ে যুক্ত থাকলে 'encouraged / advised + Object + to + V1 and V1' হয় ('told to the child' ভুল)।"
+  },
+  {
+    "id": "en23_082",
+    "q": "The host said to the guests, \"Have another cup of Sylhet tea.\"",
+    "options": [
+      "The host ordered the guests that they had another cup of tea.",
+      "The host invited the guests to have another cup of Sylhet tea.",
+      "The host asked the guests did they have another cup of tea.",
+      "The host told to the guests to have another cup of Sylhet tea."
+    ],
+    "ans": 1,
+    "exp": "Rule (Hospitality Imperative): আতিথেয়তার আমন্ত্রণমূলক Imperative ('Have a seat / Have another cup of tea') Indirect-এ 'invited / offered + Object + to + V1' দিয়ে প্রকাশ করা হয়।"
+  },
+  {
+    "id": "en23_083",
+    "q": "The elderly woman said to me, \"May you prosper in your noble mission!\"",
+    "options": [
+      "The elderly woman prayed me that I might prosper in my noble mission.",
+      "The elderly woman wished that I may prosper in my noble mission.",
+      "The elderly woman prayed that I might prosper in my noble mission.",
+      "The elderly woman asked that I might prosper in my noble mission."
+    ],
+    "ans": 2,
+    "exp": "Rule (Optative -> Indirect): 'May + S + V1!' → 'prayed / wished + that + S + might + V1' ('prayed that I might prosper...'). লক্ষণীয়: 'pray'-এর পর সরাসরি ব্যক্তি-Object ('prayed me') বসে না ('prayed for me' হতে পারে)!"
+  },
+  {
+    "id": "en23_084",
+    "q": "The crowd shouted, \"Long live our mother tongue!\"",
+    "options": [
+      "The crowd prayed that our mother tongue lived long.",
+      "The crowd exclaimed that long lived their mother tongue.",
+      "The crowd ordered that their mother tongue must live long.",
+      "The crowd wished that their mother tongue might live long."
+    ],
+    "ans": 3,
+    "exp": "Rule ('Long live...' Optative): 'Long live...' শুভকামনা বোঝালে Indirect-এ 'wished / prayed that + Subject + might live long' বসে এবং 'our' বক্তা অনুযায়ী 'their' হয়।"
+  },
+  {
+    "id": "en23_085",
+    "q": "My mother said to me, \"May God protect you from every harm.\"",
+    "options": [
+      "My mother prayed that God might protect me from every harm.",
+      "My mother told me that God would protect you from every harm.",
+      "My mother wished that God may protect me from every harm.",
+      "My mother prayed me that God might protect me from every harm."
+    ],
+    "ans": 0,
+    "exp": "Rule: স্রষ্টার কাছে প্রার্থনা বোঝালে 'prayed that + God + might + V1' বসে — 'prayed me' (সরাসরি ব্যক্তি-Object) অশুদ্ধ এবং 'may' ব্যাকশিফট হয়ে অবশ্যই 'might' হয়।"
+  },
+  {
+    "id": "en23_086",
+    "q": "Rafi said to his professor, \"Good morning, sir.\"",
+    "options": [
+      "Rafi said his professor good morning respectfully.",
+      "Rafi respectfully wished his professor good morning.",
+      "Rafi told his professor that it was a good morning.",
+      "Rafi respectfully bade his professor good morning."
+    ],
+    "ans": 1,
+    "exp": "Rule (Greetings): দেখা হওয়ার সম্ভাষণ ('Good morning / Good afternoon / Good evening / Happy New Year') → 'wished + Object + greeting'! কিন্তু বিদায়ের সম্ভাষণ ('Goodbye / Good night / Farewell') → 'bade + Object + farewell'! আর 'sir' → 'respectfully'।"
+  },
+  {
+    "id": "en23_087",
+    "q": "She said to her host, \"Good night and thank you for the warm hospitality.\"",
+    "options": [
+      "She exclaimed good night and thanked her host.",
+      "She told her host good night and thanked him for the hospitality.",
+      "She bade her host good night and thanked him for the warm hospitality.",
+      "She wished her host good night and said thank you for the hospitality."
+    ],
+    "ans": 2,
+    "exp": "Rule (Farewell + Thanks): বিদায়ের 'Good night / Goodbye' থাকলে 'wished' নয় বরং 'bade + Object + good night/goodbye' এবং 'Thank you' → সরাসরি Verb 'thanked + Object + for...' হয়।"
+  },
+  {
+    "id": "en23_088",
+    "q": "The fisherman cried, \"Alas! The cyclone has shattered my only boat.\"",
+    "options": [
+      "The fisherman exclaimed with sorrow that the cyclone has shattered his only boat.",
+      "The fisherman cried alas that the cyclone had shattered his only boat.",
+      "The fisherman exclaimed with joy that the cyclone had shattered his only boat.",
+      "The fisherman exclaimed with sorrow that the cyclone had shattered his only boat."
+    ],
+    "ans": 3,
+    "exp": "Rule (Exclamatory -> Indirect): 'Alas!' (শোক) বাদ দিয়ে 'exclaimed with sorrow / grief + that + Assertive Clause (Backshifted)' বসে ('has shattered' → 'had shattered', 'my' → 'his')।"
+  },
+  {
+    "id": "en23_089",
+    "q": "The students shouted, \"Hurrah! We have won the regional robotics trophy!\"",
+    "options": [
+      "The students exclaimed with joy that they had won the regional robotics trophy.",
+      "The students exclaimed with joy that we have won the regional robotics trophy.",
+      "The students shouted hurrah that they won the regional robotics trophy.",
+      "The students prayed with joy that they had won the regional robotics trophy."
+    ],
+    "ans": 0,
+    "exp": "Rule ('Hurrah!' Exclamation): আনন্দসূচক 'Hurrah!' বাদ দিয়ে 'exclaimed with joy / delight + that' বসে এবং Pronoun 'We' → 'they' ও 'have won' → 'had won' ব্যাকশিফট হয়।"
+  },
+  {
+    "id": "en23_090",
+    "q": "The visitor said, \"What a magnificent mosque this is!\"",
+    "options": [
+      "The visitor asked what a magnificent mosque that was.",
+      "The visitor exclaimed with wonder that it was a very magnificent mosque.",
+      "The visitor exclaimed that what a magnificent mosque it was.",
+      "The visitor exclaimed that it was a great magnificent mosque."
+    ],
+    "ans": 1,
+    "exp": "Rule ('What a + Adj + Noun'): 'What' উঠে গিয়ে Assertive ক্রমে Adjective-এর আগে 'very' বসে ('that it was a very magnificent mosque')। 'asked' বা 'that what' অশুদ্ধ!"
+  },
+  {
+    "id": "en23_091",
+    "q": "She said, \"What a pity you missed the boat race!\"",
+    "options": [
+      "She asked what a pity I had missed the boat race.",
+      "She exclaimed that it was a very pity I had missed the boat race.",
+      "She exclaimed that it was a great pity I had missed the boat race.",
+      "She exclaimed that what a pity I had missed the boat race."
+    ],
+    "ans": 2,
+    "exp": "Exam Classic Trap! 'What a pity / What a fool / What a shame'-এ Noun-এর আগে কোনো Adjective না থাকায় Indirect-এ 'very' নয়, বরং 'great' বসে ('a great pity')!"
+  },
+  {
+    "id": "en23_092",
+    "q": "He said, \"How swiftly the river rises during July!\"",
+    "options": [
+      "He asked how swiftly the river rose during July.",
+      "He exclaimed that how swiftly the river rose during July.",
+      "He exclaimed that the river rises very swiftlyly during July.",
+      "He exclaimed that the river rose very swiftly during July."
+    ],
+    "ans": 3,
+    "exp": "Rule ('How + Adverb'): বিস্ময়সূচক 'How' উঠে গিয়ে Assertive বাক্যে Adverb-টির আগে 'very' বসে ('the river rose very swiftly') — কখনোই 'that how' বা 'asked' বসে না।"
+  },
+  {
+    "id": "en23_093",
+    "q": "The coach said to the goalkeeper, \"Bravo! You saved the decisive penalty.\"",
+    "options": [
+      "The coach applauded the goalkeeper, saying that he had saved the decisive penalty.",
+      "The coach shouted bravo to the goalkeeper that he saved the penalty.",
+      "The coach exclaimed with sorrow that he had saved the decisive penalty.",
+      "The coach asked the goalkeeper if he had saved the decisive penalty."
+    ],
+    "ans": 0,
+    "exp": "Rule ('Bravo!' Exclamation): প্রশংসা বা উৎসাহসূচক 'Bravo!' থাকলে তা বাদ দিয়ে 'applauded / praised + Object + saying that...' বসে এবং 'saved' → 'had saved' ব্যাকশিফট হয়।"
+  },
+  {
+    "id": "en23_094",
+    "q": "My cousin said to me, \"Congratulations on winning the scholarship!\"",
+    "options": [
+      "My cousin wished me congratulations for winning the scholarship.",
+      "My cousin congratulated me on winning the scholarship.",
+      "My cousin said congratulations to me on winning the scholarship.",
+      "My cousin congratulated me for winning the scholarship."
+    ],
+    "ans": 1,
+    "exp": "Rule ('Congratulations!'): সরাসরি Verb 'congratulated + Object + on + V-ing/Noun' ('congratulated me on winning the scholarship') বসে — 'congratulate'-এর সাথে কখনো 'for' নয়, সর্বদা 'on' বসে!"
+  },
+  {
+    "id": "en23_095",
+    "q": "The accused said, \"By God, I did not alter the invoice.\"",
+    "options": [
+      "The accused prayed to God that he might not alter the invoice.",
+      "The accused exclaimed with God that he had not altered the invoice.",
+      "Swearing by God, the accused declared that he had not altered the invoice.",
+      "The accused said by God that he did not alter the invoice."
+    ],
+    "ans": 2,
+    "exp": "Rule (Oath / Swearing): 'By God / By Jove / By Heaven' দিয়ে শপথ করলে 'Swearing by God, Subject + said/declared that...' বসে এবং 'did not alter' → 'had not altered' হয়।"
+  },
+  {
+    "id": "en23_096",
+    "q": "The captain said, \"Friends, we must brace for the storm.\"",
+    "options": [
+      "Calling them as friends, the captain said they must braced for the storm.",
+      "The captain told friends that we must brace for the storm.",
+      "The captain said that friends they had to brace for the storm.",
+      "Addressing them as friends, the captain said that they had to brace for the storm."
+    ],
+    "ans": 3,
+    "exp": "Rule (Vocative in Passage Narration): সম্বোধন পদ ('Friends, Brothers, My dear son') থাকলে Indirect-এ 'Addressing + Object + as + vocative, ...' বসে। (উল্লেখ্য: 'Calling them as friends' ভুল কারণ 'call'-এর পর 'as' বসে না!)"
+  },
+  {
+    "id": "en23_097",
+    "q": "I asked him if he had read the draft. He said, \"Yes.\"",
+    "options": [
+      "He replied in the affirmative.",
+      "He replied that he yes.",
+      "He answered in affirmative yes.",
+      "He said that yes."
+    ],
+    "ans": 0,
+    "exp": "Rule (Passage Narration — Yes/No): সংক্ষিপ্ত 'Yes' উত্তরের Indirect রূপ 'replied in the affirmative' (অথবা 'replied that he had') এবং 'No'-এর Indirect রূপ 'replied in the negative' (বা 'replied that he hadn't')। কখনোই 'said that yes' হয় না!"
+  },
+  {
+    "id": "en23_098",
+    "q": "The applicant said to the officer, \"Sir, I have attached all attested copies.\"",
+    "options": [
+      "The applicant informed the officer that sir had attached all attested copies.",
+      "The applicant respectfully informed the officer that he had attached all attested copies.",
+      "The applicant called the officer sir and said he attached copies.",
+      "The applicant told the officer sir that he had attached all attested copies."
+    ],
+    "ans": 1,
+    "exp": "Rule ('Sir / Madam'): সম্বোধন 'Sir / Madam' Indirect Speech-এ হুবহু রাখা যায় না — এর পরিবর্তে 'respectfully / politely' বসে ('respectfully informed / replied') এবং 'have attached' → 'had attached' হয়।"
+  },
+  {
+    "id": "en23_099",
+    "q": "She asked me if I had ever visited Sundarbans before.",
+    "options": [
+      "She said to me, \"Had I ever visited Sundarbans before?\"",
+      "She told me, \"If you have ever visited Sundarbans before?\"",
+      "She said to me, \"Have you ever visited Sundarbans before?\"",
+      "She said to me, \"Did you ever visited Sundarbans before?\""
+    ],
+    "ans": 2,
+    "exp": "Rule (Indirect -> Direct): 'asked me if I had ever visited...' → Direct-এ 'ever' + 'before' অভিজ্ঞতা বোঝানোয় Present Perfect Question: 'She said to me, \"Have you ever visited Sundarbans before?\"' সঠিক!"
+  },
+  {
+    "id": "en23_100",
+    "q": "The doctor advised the elderly hiker not to climb in the afternoon heat.",
+    "options": [
+      "The doctor said to the elderly hiker, \"Not to climb in the afternoon heat.\"",
+      "The doctor asked the elderly hiker, \"Will you not climb in the heat?\"",
+      "The doctor advised the elderly hiker, \"You did not climb in the afternoon heat.\"",
+      "The doctor said to the elderly hiker, \"Do not climb in the afternoon heat.\""
+    ],
+    "ans": 3,
+    "exp": "Rule (Indirect Imperative -> Direct): 'advised ... not to + V1' → Direct-এ Negative Imperative 'Do not + V1' ('Do not climb in the afternoon heat.') হয়; 'Not to climb' Fragment ভুল।"
+  },
+  {
+    "id": "en23_101",
+    "q": "He exclaimed with sorrow that he had lost his grandfather's pocket watch.",
+    "options": [
+      "He said, \"Alas! I have lost my grandfather's pocket watch.\"",
+      "He said, \"Hurrah! I lost my grandfather's pocket watch.\"",
+      "He exclaimed, \"Alas! He had lost his grandfather's pocket watch.\"",
+      "He said, \"What a pocket watch I have lost!\""
+    ],
+    "ans": 0,
+    "exp": "Rule (Indirect Exclamatory -> Direct): 'exclaimed with sorrow' → 'Alas!', 3rd person 'he/his' → 1st person 'I/my', এবং Past Perfect 'had lost' → Present Perfect 'have lost' (বা Past Simple 'lost')।"
+  },
+  {
+    "id": "en23_102",
+    "q": "Maya told me that she would return my dictionary the following day.",
+    "options": [
+      "Maya said to me, \"I will return your dictionary the following day.\"",
+      "Maya said to me, \"I will return your dictionary tomorrow.\"",
+      "Maya said to me, \"She will return my dictionary tomorrow.\"",
+      "Maya told to me, \"I would return your dictionary tomorrow.\""
+    ],
+    "ans": 1,
+    "exp": "Rule (Indirect -> Direct): 'told me' → 'said to me', 'she' → 'I', 'would' → 'will', 'my' → 'your', এবং 'the following day' বদলে আবার 'tomorrow' হয়।"
+  },
+  {
+    "id": "en23_103",
+    "q": "The principal prayed that the graduates might lead purposeful lives.",
+    "options": [
+      "The principal prayed, \"The graduates should lead purposeful lives.\"",
+      "The principal said, \"Might the graduates lead purposeful lives!\"",
+      "The principal said, \"May the graduates lead purposeful lives!\"",
+      "The principal said, \"Let the graduates leading purposeful lives!\""
+    ],
+    "ans": 2,
+    "exp": "Rule (Indirect Optative -> Direct): 'prayed that ... might + V1' → Direct-এ Optative কাঠামো 'May + Subject + V1!' ('May the graduates lead purposeful lives!') বসে।"
+  },
+  {
+    "id": "en23_104",
+    "q": "Tariq proposed to his friends that they should row across the lake.",
+    "options": [
+      "Tariq said to his friends, \"Let them row across the lake.\"",
+      "Tariq told his friends, \"We must row across the lake.\"",
+      "Tariq said to his friends, \"Should we row across the lake?\"",
+      "Tariq said to his friends, \"Let us row across the lake.\""
+    ],
+    "ans": 3,
+    "exp": "Rule ('proposed ... that they should' -> Direct): প্রস্তাবমূলক Indirect বাক্যকে Direct করলে 'said to + Object, \"Let us / Let's + V1.\"' ('Let us row across the lake.') হয়।"
+  },
+  {
+    "id": "en23_105",
+    "q": "He said, \"I am exhausted. I need an hour's rest.\"",
+    "options": [
+      "He said that he was exhausted and added that he needed an hour's rest.",
+      "He said that he was exhausted, he needed an hour's rest.",
+      "He said that he is exhausted and added that he needs an hour's rest.",
+      "He told that he was exhausted and also he needed an hour's rest."
+    ],
+    "ans": 0,
+    "exp": "Rule (Passage Narration — Multiple Statements): একই বক্তা পরপর দুটি Assertive বাক্য বললে দ্বিতীয়টির সাথে 'and added that / and further said that' যুক্ত করে সুন্দরভাবে বাঁধা হয়। (দ্বিতীয় অপশনে Comma Splice ভুল।)"
+  },
+  {
+    "id": "en23_106",
+    "q": "She said to me, \"I forgot my map. Can I borrow yours?\"",
+    "options": [
+      "She told me that she had forgotten her map and asked if could she borrow mine.",
+      "She told me that she had forgotten her map and asked if she could borrow mine.",
+      "She told me she forgot her map and asked if she can borrow mine.",
+      "She asked me that she had forgotten her map and if she could borrow yours."
+    ],
+    "ans": 1,
+    "exp": "Rule (Passage Narration — Mixed Types): প্রথম অংশ Assertive হওয়ায় 'told me that she had forgotten her map' এবং পরের অংশ Question হওয়ায় 'and asked if she could borrow mine' (Statement Order + Backshift + 'yours' -> 'mine')।"
+  },
+  {
+    "id": "en23_107",
+    "q": "The ranger said to the campers, \"You must not light campfires here.\"",
+    "options": [
+      "The ranger forbade the campers not to light campfires there.",
+      "The ranger told the campers that they did not have to light campfires there.",
+      "The ranger told the campers that they must not light campfires there.",
+      "The ranger told the campers that they must not lit campfires here."
+    ],
+    "ans": 2,
+    "exp": "Crucial 'Must not' Trap! ইতিবাচক 'must' -> 'had to' হলেও নিষেধাজ্ঞামূলক 'must not' কখনোই 'did not have to' হয় না (কারণ 'did not have to' মানে 'প্রয়োজন ছিল না', নিষেধ নয়!)। তাই Indirect-এ 'must not' (অথবা 'were not to') অপরিবর্তিত থাকে!"
+  },
+  {
+    "id": "en23_108",
+    "q": "He said to me, \"The ferry leaves at six, doesn't it?\"",
+    "options": [
+      "He asked me that the ferry leaves at six or not.",
+      "He told me that the ferry left at six, didn't it?",
+      "He asked me if the ferry left at six, didn't it.",
+      "He asked me if the ferry left at six."
+    ],
+    "ans": 3,
+    "exp": "Rule (Tag Question -> Indirect): Direct Speech-এ Tag Question থাকলে Indirect করার সময় Tag অংশটি ('doesn't it?') সম্পূর্ণ বাদ দিয়ে সাধারণ Yes/No Question-এর মতো 'asked ... if/whether' বা 'asked ... for confirmation whether...' করা হয়!"
+  },
+  {
+    "id": "en23_109",
+    "q": "The archivist cried, \"Good heavens! Someone has torn page nine!\"",
+    "options": [
+      "The archivist exclaimed in horror that someone had torn page nine.",
+      "The archivist prayed to heavens that someone had torn page nine.",
+      "The archivist asked in horror if someone had torn page nine.",
+      "The archivist cried good heavens that someone has torn page nine."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Good heavens!' (বিস্ময়/আতঙ্ক) বাদ দিয়ে 'exclaimed in horror / with surprise + that + Assertive Backshifted Clause' ('someone had torn page nine') বসে।"
+  },
+  {
+    "id": "en23_110",
+    "q": "The villagers said to the relief doctors, \"Welcome to our island!\"",
+    "options": [
+      "The villagers told the relief doctors welcome to their island.",
+      "The villagers welcomed the relief doctors to their island.",
+      "The villagers exclaimed welcome to the relief doctors.",
+      "The villagers wished the relief doctors that welcome to our island."
+    ],
+    "ans": 1,
+    "exp": "Rule ('Welcome!' -> Indirect): 'Welcome!' সরাসরি Reporting Verb 'welcomed + Object + to...' হয়ে যায় ('The villagers welcomed the relief doctors to their island') এবং 'our' → 'their' হয়।"
+  },
+  {
+    "id": "en23_111",
+    "q": "The poet sighed, \"Had I a quiet cottage by the Kopotakkho!\"",
+    "options": [
+      "The poet asked if he had a quiet cottage by the Kopotakkho.",
+      "The poet said that he had had a quiet cottage by the Kopotakkho.",
+      "The poet wished that he had a quiet cottage by the Kopotakkho.",
+      "The poet told that he wished to having a quiet cottage."
+    ],
+    "ans": 2,
+    "exp": "Rule (Exclamatory Wish 'Had I...!'): অবাস্তব ইচ্ছা 'Had I...!' Indirect করলে 'wished / longed that he had...' হয় ('had' এখানে Past Subjunctive, তাই 'had had' হয় না!)।"
+  },
+  {
+    "id": "en23_112",
+    "q": "She said to her colleague, \"Need we attend the optional afternoon drill?\"",
+    "options": [
+      "She told her colleague if they needed attend the optional drill.",
+      "She asked her colleague if did they need attend the optional drill.",
+      "She asked her colleague whether need they attend the optional drill.",
+      "She asked her colleague if they had to attend the optional afternoon drill."
+    ],
+    "ans": 3,
+    "exp": "Rule (Modal 'Need' in Question -> Indirect): 'Need we + V1?' (= আমাদের কি উপস্থিত হতেই হবে?) প্রশ্নবোধক বাধ্যবাধকতা বোঝায়; তাই Indirect-এ 'if they had to + V1' (বা 'if they needed to + V1') বসে। ('needed attend' — 'to' ছাড়া ভুল।)"
+  }
+]

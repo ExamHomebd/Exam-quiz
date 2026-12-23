@@ -1,0 +1,1382 @@
+[
+  {
+    "id": "en04_001",
+    "q": "She earned a scholarship at _____ European university.",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "no article"
+    ],
+    "ans": 0,
+    "exp": "Rule: Article 'a/an' বানানের ওপর নয়, উচ্চারণের (sound) ওপর নির্ভর করে। 'European'-এর উচ্চারণ /ˌjʊərəˈpiːən/ ('ইউ' বা /j/ ব্যঞ্জনধ্বনি); তাই 'a' বসে।"
+  },
+  {
+    "id": "en04_002",
+    "q": "It was _____ unanimous decision by the panel.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+    ],
+    "ans": 1,
+    "exp": "Pronunciation Rule ('u' = /juː/): 'Unanimous' বানান 'u' (vowel) দিয়ে শুরু হলেও এর প্রথম ধ্বনি হলো /juː/ ('ইউ' — অর্ধস্বর /j/ ব্যঞ্জনধ্বনি)। তাই 'an' নয়, 'a unanimous decision' সঠিক।"
+  },
+  {
+    "id": "en04_003",
+    "q": "He noticed _____ ewe grazing peacefully on the hillside.",
+    "options": [
+      "no article",
+      "an",
+      "a",
+      "the"
+    ],
+    "ans": 2,
+    "exp": "Pronunciation Rule ('ewe'): 'Ewe' (= স্ত্রী ভেড়া) শব্দটির উচ্চারণ হুবহু 'you' (/juː/)-এর মতো — অর্থাৎ শুরুতে /j/ ব্যঞ্জনধ্বনি রয়েছে। তাই 'an ewe' ভুল এবং 'a ewe' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en04_004",
+    "q": "This road is _____ one-way street during rush hour.",
+    "options": [
+      "the",
+      "an",
+      "no article",
+      "a"
+    ],
+    "ans": 3,
+    "exp": "Pronunciation Rule ('o' = /w/): 'One' শব্দের প্রথম ধ্বনি /wʌn/ ('ওয়া' — /w/ ব্যঞ্জনধ্বনি)। তাই 'o' vowel হওয়া সত্ত্বেও সর্বদা 'a one-way street, a one-eyed man, a one-taka note' বসে।"
+  },
+  {
+    "id": "en04_005",
+    "q": "She wrote _____ eulogy for her late mentor.",
+    "options": [
+      "a",
+      "no article",
+      "an",
+      "the"
+    ],
+    "ans": 0,
+    "exp": "Pronunciation Rule ('eu' = /juː/): 'Eulogy' (= প্রশস্তিবাচন)-এর উচ্চারণ /ˈjuːlədʒi/ ('ইউ' — ব্যঞ্জনধ্বনি /j/)। তাই 'a eulogy' সঠিক; একইভাবে 'a European', 'a euphemism'।"
+  },
+  {
+    "id": "en04_006",
+    "q": "The applicant must have _____ honest character.",
+    "options": [
+      "the",
+      "an",
+      "no article",
+      "a"
+    ],
+    "ans": 1,
+    "exp": "Silent 'h' Rule ('honest'): 'Honest' শব্দের শুরুতে 'h' অনুচ্চারিত থাকে, ফলে প্রথম উচ্চারিত ধ্বনিটি হলো স্বরধ্বনি /ɒ/ ('অনেস্ট')। তাই 'a honest' ভুল এবং 'an honest character' সঠিক।"
+  },
+  {
+    "id": "en04_007",
+    "q": "She waited almost _____ hour for the ferry.",
+    "options": [
+      "a",
+      "no article",
+      "an",
+      "the"
+    ],
+    "ans": 2,
+    "exp": "Silent 'h' Rule ('hour'): 'Hour' শব্দে 'h' সম্পূর্ণ অনুচ্চারিত (/aʊər/) এবং প্রথম ধ্বনি স্বরধ্বনি। তাই সর্বদা 'an hour', 'an hourly bus' বসে ('a hour' ব্যাকরণগতভাবে অশুদ্ধ)।"
+  },
+  {
+    "id": "en04_008",
+    "q": "He is _____ heir to a vast tea estate.",
+    "options": [
+      "no article",
+      "a",
+      "the",
+      "an"
+    ],
+    "ans": 3,
+    "exp": "Silent 'h' Rule ('heir'): 'Heir' (= উত্তরাধিকারী; উচ্চারণ /eər/) শব্দে 'h' অনুচ্চারিত হওয়ায় 'an heir' বসে। (কিন্তু 'hair' = চুল শব্দে 'h' উচ্চারিত হয় বলে 'a hair' বসে — দুটির পার্থক্য মনে রাখুন!)"
+  },
+  {
+    "id": "en04_009",
+    "q": "Which article is standard before 'herb' in American versus British English?",
+    "options": [
+      "'An herb' in US English; 'a herb' in UK English",
+      "'A herb' in US English; 'an herb' in UK English",
+      "'The herb' in both exclusively",
+      "Zero article always"
+    ],
+    "ans": 0,
+    "exp": "Modern UK vs US Rule: আমেরিকান ইংরেজিতে 'herb'-এর 'h' অনুচ্চারিত (/ɜːrb/), তাই 'an herb'। ব্রিটিশ ইংরেজিতে 'h' উচ্চারিত হয় (/hɜːb/), তাই 'a herb'।"
+  },
+  {
+    "id": "en04_010",
+    "q": "Which article is strongly preferred before 'hotel' and 'historical' in modern standard English?",
+    "options": [
+      "no article",
+      "a",
+      "the",
+      "an"
+    ],
+    "ans": 1,
+    "exp": "Updated Modern Rule: পুরোনো লেখায় কখনো 'an hotel / an historical' দেখা গেলেও আধুনিক Cambridge/Oxford/Chicago স্টাইলে 'h' উচ্চারিত হওয়ায় 'a hotel' এবং 'a historical event' মানক ও সঠিক।"
+  },
+  {
+    "id": "en04_011",
+    "q": "She earned _____ MBA from Dhaka.",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "no article"
+    ],
+    "ans": 2,
+    "exp": "Abbreviation Sound Rule ('MBA'): সংক্ষিপ্ত শব্দের প্রথম অক্ষরের উচ্চারণ দেখতে হয়: 'M'-এর উচ্চারণ /em/ ('এম' — স্বরধ্বনি /e/)। তাই 'an MBA, an MP, an MA, an MBBS, an MSc' সঠিক।"
+  },
+  {
+    "id": "en04_012",
+    "q": "The witness filed _____ FIR at the nearest station.",
+    "options": [
+      "the",
+      "a",
+      "no article",
+      "an"
+    ],
+    "ans": 3,
+    "exp": "Abbreviation Sound Rule ('FIR'): 'F' অক্ষরের উচ্চারণ /ef/ ('এফ' — শুরুতে স্বরধ্বনি /e/)। তাই 'a FIR' ভুল এবং 'an FIR' (First Information Report) একমাত্র প্রমিত রূপ।"
+  },
+  {
+    "id": "en04_013",
+    "q": "The sinking ship sent out _____ SOS signal.",
+    "options": [
+      "an",
+      "a",
+      "no article",
+      "the"
+    ],
+    "ans": 0,
+    "exp": "Abbreviation Sound Rule ('SOS'): 'S' অক্ষরের উচ্চারণ /es/ ('এস' — শুরুতে স্বরধ্বনি /e/)। তাই 'an SOS signal', 'an SMS', 'an SP' বসে ('a SOS' ব্যাকরণগতভাবে অশুদ্ধ)।"
+  },
+  {
+    "id": "en04_014",
+    "q": "He works for _____ NGO that promotes literacy.",
+    "options": [
+      "the",
+      "an",
+      "no article",
+      "a"
+    ],
+    "ans": 1,
+    "exp": "Abbreviation Sound Rule ('NGO'): 'N' অক্ষরের উচ্চারণ /en/ ('এন' — শুরুতে স্বরধ্বনি /e/)। তাই 'an NGO' সঠিক। (তবে পূর্ণরূপে লিখলে 'a non-governmental organization' — 'a' বসবে!)"
+  },
+  {
+    "id": "en04_015",
+    "q": "My cousin holds _____ LLB degree.",
+    "options": [
+      "the",
+      "no article",
+      "an",
+      "a"
+    ],
+    "ans": 2,
+    "exp": "Abbreviation Sound Rule ('LLB'): 'L' অক্ষরের উচ্চারণ /el/ ('এল' — শুরুতে স্বরধ্বনি /e/)। তাই 'an LLB degree', 'an LCD screen' সঠিক ('a LLB' ভুল)।"
+  },
+  {
+    "id": "en04_016",
+    "q": "They spotted _____ UFO above the paddy field.",
+    "options": [
+      "the",
+      "an",
+      "no article",
+      "a"
+    ],
+    "ans": 3,
+    "exp": "Abbreviation Sound Rule ('UFO'): 'U' অক্ষরের উচ্চারণ /juː/ ('ইউ' — ব্যঞ্জনধ্বনি /j/)। তাই 'a UFO' সঠিক — যদিও পূর্ণরূপে 'an unidentified flying object' ('an') বসে!"
+  },
+  {
+    "id": "en04_017",
+    "q": "Bangladesh joined _____ UNESCO heritage committee.",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "no article"
+    ],
+    "ans": 0,
+    "exp": "Acronym Sound Rule ('UNESCO'): 'UNESCO' অক্ষর ভেঙে নয় বরং একক শব্দ হিসেবে /juːˈneskəʊ/ ('ইউনেস্কো' — /j/ ব্যঞ্জনধ্বনি) উচ্চারিত হয়। তাই 'a UNESCO committee', 'a UNICEF project' সঠিক।"
+  },
+  {
+    "id": "en04_018",
+    "q": "Paste _____ URL into the browser address bar.",
+    "options": [
+      "an",
+      "a",
+      "no article",
+      "the"
+    ],
+    "ans": 1,
+    "exp": "Tech Abbreviation Rule ('URL'): 'U' অক্ষরের উচ্চারণ /juː/ ('ইউ' — ব্যঞ্জনধ্বনি /j/), স্বরধ্বনি নয়। তাই আধুনিক ইংরেজিতে 'a URL', 'a USB drive' সঠিক ('an URL' বহুল প্রচলিত ভুল!)।"
+  },
+  {
+    "id": "en04_019",
+    "q": "The doctor examined _____ X-ray of his ribs.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+    ],
+    "ans": 2,
+    "exp": "Abbreviation Sound Rule ('X-ray'): 'X' অক্ষরের উচ্চারণ /eks/ ('এক্স' — শুরুতে স্বরধ্বনি /e/)। তাই 'an X-ray' সঠিক। একইভাবে: 'an Xbox', 'an XML file'।"
+  },
+  {
+    "id": "en04_020",
+    "q": "She completed the assignment in half _____ hour.",
+    "options": [
+      "a",
+      "the",
+      "no article",
+      "an"
+    ],
+    "ans": 3,
+    "exp": "Predeterminer 'Half' + Silent 'h': 'half + a/an + singular noun' কাঠামোতে 'hour'-এর 'h' অনুচ্চারিত (vowel sound) হওয়ায় 'half an hour' (আধা ঘণ্টা) সঠিক ('a half hour' আমেরিকান ইংরেজিতেও চলে)।"
+  },
+  {
+    "id": "en04_021",
+    "q": "We waited _____ year before moving abroad.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "ans": 0,
+    "exp": "Consonant Glide Trap ('year'): 'Year'-এর প্রথম ধ্বনি স্বরধ্বনি 'ই' নয়, বরং ব্যঞ্জনধ্বনি /j/ ('ইয়ার' /jɪər/)। তাই সর্বদা 'a year' বসে — 'an year' ইংরেজির অন্যতম সাধারণ ভুল!"
+  },
+  {
+    "id": "en04_022",
+    "q": "The speaker delivered _____ honorary lecture at the hall.",
+    "options": [
+      "no article",
+      "an",
+      "the",
+      "a"
+    ],
+    "ans": 1,
+    "exp": "Silent 'h' Rule ('honorary'): 'Honorary' (= অবৈতনিক/সম্মানসূচক; উচ্চারণ /ˈɒnərəri/) শব্দে 'h' অনুচ্চারিত থাকায় প্রথম ধ্বনি স্বরধ্বনি; তাই 'an honorary lecture / an honorary doctorate' সঠিক।"
+  },
+  {
+    "id": "en04_023",
+    "q": "He is _____ PhD candidate in robotics.",
+    "options": [
+      "no article",
+      "the",
+      "a",
+      "an"
+    ],
+    "ans": 2,
+    "exp": "Abbreviation Sound Rule ('PhD'): 'P' অক্ষরের উচ্চারণ /piː/ (ব্যঞ্জনধ্বনি /p/)। তাই 'a PhD candidate', 'a BA', 'a BSc', 'a PDF file' — সবগুলোর আগেই 'a' বসে।"
+  },
+  {
+    "id": "en04_024",
+    "q": "She bought _____ unique painting at the auction.",
+    "options": [
+      "the",
+      "an",
+      "no article",
+      "a"
+    ],
+    "ans": 3,
+    "exp": "Pronunciation Rule ('unique'): 'Unique' (/juːˈniːk/) শব্দটি 'u' দিয়ে শুরু হলেও প্রথম ধ্বনি /j/ ('ইউ' — ব্যঞ্জনধ্বনি)। তাই 'an unique' ভুল এবং 'a unique painting / a university' সঠিক।"
+  },
+  {
+    "id": "en04_025",
+    "q": "It is _____ honor to represent our department.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ],
+    "ans": 0,
+    "exp": "Silent 'h' Rule ('honor/honour'): ব্রিটিশ 'honour' এবং আমেরিকান 'honor'—উভয় বানানেই শুরুর 'h' অনুচ্চারিত (vowel sound)। তাই সর্বদা 'an honor / an honour' বসে ('a honor' ভুল)।"
+  },
+  {
+    "id": "en04_026",
+    "q": "He drew _____ ugly sketch on the chalkboard.",
+    "options": [
+      "no article",
+      "an",
+      "a",
+      "the"
+    ],
+    "ans": 1,
+    "exp": "Vowel Sound 'u' = /ʌ/: এখানে 'ugly'-এর 'u'-এর উচ্চারণ /juː/ নয়, বরং স্বরধ্বনি /ʌ/ ('আগলি')। তাই 'an ugly sketch', 'an umbrella', 'an uncle', 'an urgent letter' সবগুলোর আগে 'an' বসে।"
+  },
+  {
+    "id": "en04_027",
+    "q": "The journalist interviewed _____ heirless baron.",
+    "options": [
+      "no article",
+      "a",
+      "an",
+      "the"
+    ],
+    "ans": 2,
+    "exp": "Silent 'h' Rule ('heirless'): 'heir' থেকে গঠিত 'heirless' (= উত্তরাধিকারীহীন) শব্দেও শুরুর 'h' অনুচ্চারিত থাকে (/ˈeələs/)। তাই প্রথম ধ্বনি স্বরধ্বনি হওয়ায় 'an heirless baron' সঠিক।"
+  },
+  {
+    "id": "en04_028",
+    "q": "He owns _____ yellow hatchback.",
+    "options": [
+      "no article",
+      "an",
+      "the",
+      "a"
+    ],
+    "ans": 3,
+    "exp": "Initial 'y' Rule ('yellow'): ইংরেজিতে শব্দের শুরুতে 'y' বসলে তা সর্বদা ব্যঞ্জনধ্বনি /j/ তৈরি করে ('yellow, young, yacht, year')। তাই 'an yellow' ভুল এবং 'a yellow hatchback' সঠিক।"
+  },
+  {
+    "id": "en04_029",
+    "q": "What _____ wonderful performance you gave tonight!",
+    "options": [
+      "a",
+      "an",
+      "no article",
+      "the"
+    ],
+    "ans": 0,
+    "exp": "Exclamatory 'What + a/an': বিস্ময়বোধক বাক্যে Singular Countable Noun ('performance') থাকলে 'What + a/an + Adjective + Noun' বসে ('What a wonderful performance!'), 'a' বাদ দিলে অশুদ্ধ হয়।"
+  },
+  {
+    "id": "en04_030",
+    "q": "What _____ terrible weather we are having!",
+    "options": [
+      "an",
+      "no article",
+      "a",
+      "the"
+    ],
+    "ans": 1,
+    "exp": "Exclamatory + Uncountable Noun: 'weather' Uncountable Noun হওয়ায় এর আগে কখনোই 'a/an' বসে না! তাই Exclamatory বাক্যে 'What terrible weather!' সঠিক ('What a terrible weather!' মারাত্মক ভুল)।"
+  },
+  {
+    "id": "en04_031",
+    "q": "He drives ninety kilometers _____ hour on the expressway.",
+    "options": [
+      "a",
+      "no article",
+      "an",
+      "the"
+    ],
+    "ans": 2,
+    "exp": "Indefinite Article = 'per': গতি, মূল্য, হার বা পুনরাবৃত্তি বোঝাতে 'per'-এর পরিবর্তে 'a/an' বসে ('ninety kilometers an hour', 'twice a week', '500 taka a kilo')। 'hour' silent 'h' বলে 'an' বসেছে।"
+  },
+  {
+    "id": "en04_032",
+    "q": "It was too difficult _____ puzzle for a toddler to solve.",
+    "options": [
+      "an",
+      "no article",
+      "the",
+      "a"
+    ],
+    "ans": 3,
+    "exp": "Word Order ('too + Adj + a/an + Noun'): 'so, too, as, how'-এর পর Singular Countable Noun এলে Article 'a/an' Adjective-এর পরে বসে: 'too difficult a puzzle', 'so fine a day', 'how brave a deed'!"
+  },
+  {
+    "id": "en04_033",
+    "q": "Choose the accurate word order with 'so'.",
+    "options": [
+      "So brave a soldier",
+      "Brave so a soldier",
+      "A so brave soldier",
+      "So a brave soldier"
+    ],
+    "ans": 0,
+    "exp": "Word Order ('so + Adj + a/an + Noun'): 'so' Degree Adverb-এর পর প্রমিত ক্রম হলো 'so + Adjective + a/an + Singular Noun' ('So brave a soldier')। ('A so brave' বা 'So a brave' অশুদ্ধ ক্রম।)"
+  },
+  {
+    "id": "en04_034",
+    "q": "_____ Mr. Kabir called while you were away.",
+    "options": [
+      "An",
+      "A",
+      "No article",
+      "The"
+    ],
+    "ans": 1,
+    "exp": "Indefinite Article Before Proper Name: বক্তার অপরিচিত কোনো ব্যক্তির নামের আগে 'a/an' বসলে তার অর্থ হয় 'জনৈক / কোনো এক' (a certain person named Kabir — 'A Mr. Kabir called')।"
+  },
+  {
+    "id": "en04_035",
+    "q": "Birds of _____ feather flock together.",
+    "options": [
+      "no article",
+      "an",
+      "a",
+      "the"
+    ],
+    "ans": 2,
+    "exp": "Indefinite Article = 'the same': কিছু প্রবাদ ও বাগধারায় 'a/an' এর অর্থ হয় 'একই রকম' (the same) — যেমন 'Birds of a feather flock together' (= একই স্বভাবের মানুষ একসাথে মেলে) বা 'two of a kind'।"
+  },
+  {
+    "id": "en04_036",
+    "q": "My elder sister is _____ architect in Khulna.",
+    "options": [
+      "a",
+      "the",
+      "no article",
+      "an"
+    ],
+    "ans": 3,
+    "exp": "Article Before Professions: কোনো ব্যক্তির একক পেশা, ধর্ম বা সামাজিক পরিচয় বোঝাতে Linking Verb 'be'-এর পর সর্বদা 'a/an' বসে ('is an architect, is a physician') — Article বাদ দেওয়া ভুল।"
+  },
+  {
+    "id": "en04_037",
+    "q": "Do not make _____ noise in the reading room.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "ans": 0,
+    "exp": "Fixed Indefinite Collocation: 'make a noise' (= গোলমাল করা) একটি স্থায়ী ইংরেজি Collocation। একইভাবে 'a' বসে: 'in a hurry', 'in a temper', 'take a rest', 'have a bath', 'tell a lie'।"
+  },
+  {
+    "id": "en04_038",
+    "q": "I caught _____ cold while cycling in the drizzle.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ],
+    "ans": 1,
+    "exp": "Rule: সাধারণ কিছু শারীরিক অসুস্থতায় 'a' বসে ('a cold, a cough, a headache, a fever, a sore throat')। (UK/US-এ 'toothache'-এর ক্ষেত্রে ভিন্নতা থাকলেও 'a cold' সর্বত্র প্রমিত।)"
+  },
+  {
+    "id": "en04_039",
+    "q": "She possesses _____ deep knowledge of classical music.",
+    "options": [
+      "an",
+      "the",
+      "a",
+      "no article"
+    ],
+    "ans": 2,
+    "exp": "Exam Classic Rule: 'knowledge' সাধারণত Uncountable ('knowledge is power'), কিন্তু 'knowledge of something'-কে বিশেষায়িত করলে ('a good/deep knowledge of...') 'a' বসে।"
+  },
+  {
+    "id": "en04_040",
+    "q": "It is _____ pity that he missed the final interview.",
+    "options": [
+      "no article",
+      "an",
+      "the",
+      "a"
+    ],
+    "ans": 3,
+    "exp": "Fixed Idiomatic Expressions: 'It is a pity', 'What a shame', 'It is a pleasure', 'It is a relief' — এই স্থায়ী প্রকাশভঙ্গিগুলোতে Abstract Noun-এর আগেও সর্বদা 'a' বসে।"
+  },
+  {
+    "id": "en04_041",
+    "q": "I saw _____ black and _____ white kitten sleeping together.",
+    "options": [
+      "a, no article",
+      "no article, a",
+      "the, the",
+      "a, a"
+    ],
+    "ans": 0,
+    "exp": "Rule: একই প্রাণীর দুটি রঙ বোঝাতে শুধু প্রথম Adjective-এর আগে Article বসে ('a black and white kitten' = ১টি সাদাকালো বিড়ালছানা; 'a black and a white kitten' = ২টি আলাদা বিড়ালছানা)।"
+  },
+  {
+    "id": "en04_042",
+    "q": "Choose the right sentence implying TWO separate animals.",
+    "options": [
+      "She adopted a brown and grey puppy.",
+      "She adopted a brown and a grey puppy.",
+      "She adopted brown and grey puppy.",
+      "She adopted the brown and grey puppy."
+    ],
+    "ans": 1,
+    "exp": "Article Repetition Rule: দুটি Adjective-এর আগে কেবল একবার 'a' বসলে একটি প্রাণী ('a brown and grey puppy' = ১টি); কিন্তু দুটির আগেই আলাদা 'a' বসলে দুটি ভিন্ন প্রাণী বোঝায় ('a brown and a grey puppy' = ২টি)।"
+  },
+  {
+    "id": "en04_043",
+    "q": "Rather _____ odd request, don't you think?",
+    "options": [
+      "the",
+      "no article",
+      "an",
+      "a"
+    ],
+    "ans": 2,
+    "exp": "Word Order with 'Rather': 'rather'-এর পর Singular Countable Noun এলে 'rather + a/an + Adj + Noun' ('Rather an odd request') এবং 'a rather odd request'—উভয়ই আধুনিক প্রমিত ইংরেজিতে বৈধ।"
+  },
+  {
+    "id": "en04_044",
+    "q": "Please give me _____ moment to check the file.",
+    "options": [
+      "no article",
+      "an",
+      "the",
+      "a"
+    ],
+    "ans": 3,
+    "exp": "Countable Singular Noun ('moment'): 'moment' একটি Singular Countable Noun; তাই কোনো Determiner ছাড়া একা বসতে পারে না — 'give me a moment / wait a moment' একমাত্র প্রমিত রূপ।"
+  },
+  {
+    "id": "en04_045",
+    "q": "After _____ brief silence, the jury spoke.",
+    "options": [
+      "a",
+      "the",
+      "no article",
+      "an"
+    ],
+    "ans": 0,
+    "exp": "Modified Abstract Noun ('a brief silence'): সাধারণভাবে 'silence' Uncountable হলেও Adjective ('brief, awkward, long') দ্বারা বিশেষায়িত করে একটি নির্দিষ্ট নীরবতার বিরতি বোঝাতে 'a brief silence' বসে।"
+  },
+  {
+    "id": "en04_046",
+    "q": "They faced _____ fierce storm on the return voyage.",
+    "options": [
+      "no article",
+      "a",
+      "the",
+      "an"
+    ],
+    "ans": 1,
+    "exp": "Singular Countable Noun ('storm'): 'storm' হলো Singular Countable Noun; তাই এর আগে Determiner/Article বাধ্যতামূলক ('a fierce storm')। 'fierce' ব্যঞ্জনধ্বনি দিয়ে শুরু হওয়ায় 'a' সঠিক।"
+  },
+  {
+    "id": "en04_047",
+    "q": "Information travels instantaneously across _____ internet.",
+    "options": [
+      "an",
+      "no article",
+      "the",
+      "a"
+    ],
+    "ans": 2,
+    "exp": "Modern Style ('the internet'): আধুনিক Oxford, Cambridge ও AP স্টাইল গাইডে 'internet' সাধারণত ছোট হাতের অক্ষরে লেখা হয় এবং একক বৈশ্বিক নেটওয়ার্ক হিসেবে এর আগে 'the' বসে ('on/across the internet')।"
+  },
+  {
+    "id": "en04_048",
+    "q": "We sailed across _____ Bay of Bengal last winter.",
+    "options": [
+      "an",
+      "no article",
+      "a",
+      "the"
+    ],
+    "ans": 3,
+    "exp": "Geographical 'The' (Water Bodies): নদী, সাগর, মহাসাগর, উপসাগর, প্রণালি ও খালের নামের আগে সর্বদা 'the' বসে ('the Bay of Bengal, the Padma, the Indian Ocean, the Suez Canal')।"
+  },
+  {
+    "id": "en04_049",
+    "q": "Mountaineers dream of scaling _____ Himalayas, especially _____ Mount Everest.",
+    "options": [
+      "the, no article",
+      "no article, the",
+      "the, the",
+      "no article, no article"
+    ],
+    "ans": 0,
+    "exp": "Rule: পর্বতমালা (mountain range — 'the Himalayas, the Alps, the Andes')-এর আগে 'the' বসে; কিন্তু একক পর্বতশৃঙ্গের ('Mount Everest, Kilimanjaro') আগে কোনো Article বসে না।"
+  },
+  {
+    "id": "en04_050",
+    "q": "He traveled from _____ Netherlands to _____ Japan.",
+    "options": [
+      "no article, no article",
+      "the, no article",
+      "no article, the",
+      "the, the"
+    ],
+    "ans": 1,
+    "exp": "Rule: বহুবচন বা প্রজাতন্ত্র/রাজ্যসূচক দেশের নামের আগে 'the' বসে ('the Netherlands, the Philippines, the USA, the UK, the Maldives'); সাধারণ দেশের নামে ('Japan, Bangladesh') Article বসে না।"
+  },
+  {
+    "id": "en04_051",
+    "q": "Which form of the Eastern European country name is standard in modern English?",
+    "options": [
+      "an Ukraine",
+      "a Ukraine",
+      "Ukraine",
+      "the Ukraine"
+    ],
+    "ans": 2,
+    "exp": "Updated Modern Rule: সোভিয়েত আমলে 'the Ukraine' বলা হলেও ১৯৯১-এর স্বাধীনতার পর আধুনিক আন্তর্জাতিক ও একাডেমিক ইংরেজিতে কেবল 'Ukraine' (Zero article) ব্যবহার করা প্রমিত।"
+  },
+  {
+    "id": "en04_052",
+    "q": "They spent their honeymoon in _____ Maldives.",
+    "options": [
+      "a",
+      "no article",
+      "an",
+      "the"
+    ],
+    "ans": 3,
+    "exp": "দ্বীপপুঞ্জ বা plural island group ('the Maldives, the West Indies, the Bahamas')-এর আগে 'the' বসে; তবে একক দ্বীপের ('Sri Lanka, Java, St. Martin's Island') আগে বসে না।"
+  },
+  {
+    "id": "en04_053",
+    "q": "The treaty was reported on the front page of _____ Daily Star.",
+    "options": [
+      "the",
+      "a",
+      "no article",
+      "an"
+    ],
+    "ans": 0,
+    "exp": "Newspapers & Periodicals ('the'): সংবাদপত্র ও প্রসিদ্ধ সাময়িকীর নামের আগে সর্বদা 'the' বসে ('the Daily Star, the Prothom Alo, the Guardian, the Economist')।"
+  },
+  {
+    "id": "en04_054",
+    "q": "She has learned to play _____ violin remarkably well.",
+    "options": [
+      "a",
+      "the",
+      "no article",
+      "an"
+    ],
+    "ans": 1,
+    "exp": "Rule: প্রথাগত ব্রিটিশ ইংরেজিতে বাদ্যযন্ত্র বাজানোর ক্ষেত্রে 'play the + instrument' ('play the violin/piano/flute') বসে। (Modern Note: আমেরিকান ইংরেজিতে কখনো জ্যাজ/পপ প্রসঙ্গে 'the' বাদ দেওয়া যায়, তবে পরীক্ষায় 'the' সঠিক।)"
+  },
+  {
+    "id": "en04_055",
+    "q": "_____ telephone transformed global communication.",
+    "options": [
+      "An",
+      "A",
+      "The",
+      "No article"
+    ],
+    "ans": 2,
+    "exp": "Generic Inventions ('the'): কোনো বৈজ্ঞানিক আবিষ্কারকে সামগ্রিক শ্রেণি হিসেবে নির্দেশ করতে Singular Noun-এর আগে 'the' বসে ('The telephone transformed...', 'Who invented the telescope?')।"
+  },
+  {
+    "id": "en04_056",
+    "q": "The compass needle points toward _____ north.",
+    "options": [
+      "no article",
+      "a",
+      "an",
+      "the"
+    ],
+    "ans": 3,
+    "exp": "Preposition-এর পর দিক বোঝাতে 'the' বসে ('in the east, to the north')। কিন্তু Verb-এর পর সরাসরি Adverb হিসেবে বসলে Article বসে না ('Drive north')।"
+  },
+  {
+    "id": "en04_057",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The river flows east into the sea.",
+      "The river flows an east into the sea.",
+      "The river flows the east into the sea.",
+      "The river flows to east into the sea."
+    ],
+    "ans": 0,
+    "exp": "Adverb of Direction (Zero Article): Preposition-এর পর দিক বোঝালে 'the' বসে ('in the east, to the east'); কিন্তু এখানে 'east' সরাসরি Verb 'flows'-কে modify করে Adverb হিসেবে বসায় কোনো 'the' বা 'to' বসবে না।"
+  },
+  {
+    "id": "en04_058",
+    "q": "Of the two brothers, Rafi is _____ taller.",
+    "options": [
+      "an",
+      "the",
+      "no article",
+      "a"
+    ],
+    "ans": 1,
+    "exp": "Rule: ঠিক 'দুইয়ের মধ্যে' ('of the two') তুলনা বোঝালে Comparative Degree-এর আগেও 'the' বসে ('the taller of the two', 'the better option of the two')।"
+  },
+  {
+    "id": "en04_059",
+    "q": "_____ harder you practice, _____ more confident you become.",
+    "options": [
+      "No article, no article",
+      "A, a",
+      "The, the",
+      "The, a"
+    ],
+    "ans": 2,
+    "exp": "Double Comparative ('The ... the ...'): সমানুপাতিক বৃদ্ধি বা হ্রাস বোঝানো Double Comparative কাঠামোতে উভয় Comparative-এর শুরুতেই অবশ্যই 'the' বসে ('The harder you practice, the more confident you become')।"
+  },
+  {
+    "id": "en04_060",
+    "q": "The thief struck the guard on _____ shoulder.",
+    "options": [
+      "a",
+      "his",
+      "no article",
+      "the"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'hit / strike / catch / pull + person + preposition + the + body part' কাঠামোতে Possessive ('his')-এর চেয়ে 'the' বেশি প্রমিত ('caught him by the collar', 'patted him on the back')।"
+  },
+  {
+    "id": "en04_061",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The chairman and treasurer has arrived.",
+      "Chairman and the treasurer has arrived.",
+      "The chairman and the treasurer has arrived.",
+      "The chairman and treasurer have arrived."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'and' দ্বারা যুক্ত দুটি পদবির কেবল প্রথমটির আগে 'the' থাকলে একজন ব্যক্তিকে বোঝায় এবং Singular Verb ('has') বসে। দুটির আগেই 'the' থাকলে দুজন ব্যক্তি ও Plural Verb ('have') হয়।"
+  },
+  {
+    "id": "en04_062",
+    "q": "_____ French are famous for their culinary traditions.",
+    "options": [
+      "An",
+      "The",
+      "A",
+      "No article"
+    ],
+    "ans": 1,
+    "exp": "Nationalities with 'The': '-ch, -sh, -ese' যুক্ত জাতিবাচক শব্দের আগে 'the' বসলে তা সমগ্র জাতিকে (Plural) বোঝায় ('the French, the British, the Japanese, the Dutch') এবং Plural Verb ('are') নেয়।"
+  },
+  {
+    "id": "en04_063",
+    "q": "Her uncle works at _____ University of Dhaka.",
+    "options": [
+      "no article",
+      "a",
+      "the",
+      "an"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'the + University/College/Institution + of + Name' ('the University of Dhaka', 'the University of Oxford') — এখানে 'the' বাধ্যতামূলক; কিন্তু 'Dhaka University' বললে কোনো Article বসে না!"
+  },
+  {
+    "id": "en04_064",
+    "q": "My friend studied economics at _____ Rajshahi University.",
+    "options": [
+      "the",
+      "an",
+      "a",
+      "no article"
+    ],
+    "ans": 3,
+    "exp": "University Name Rule: 'the University of Rajshahi' ('of' থাকলে 'the' বসে); কিন্তু স্থানের নাম আগে বসে 'Rajshahi University / Dhaka University / Oxford University' হলে কোনো Article বসে না!"
+  },
+  {
+    "id": "en04_065",
+    "q": "The exhibition highlights fashion from _____ 1980s.",
+    "options": [
+      "the",
+      "a",
+      "no article",
+      "an"
+    ],
+    "ans": 0,
+    "exp": "Decades & Centuries ('the'): যেকোনো দশক ও শতাব্দীর নামের আগে সর্বদা Definite Article 'the' বসে ('from the 1980s, in the 1960s, in the nineteenth century')।"
+  },
+  {
+    "id": "en04_066",
+    "q": "Queen Elizabeth _____ was crowned in 1953.",
+    "options": [
+      "II, read as 'second'",
+      "II, read as 'the second'",
+      "the II",
+      "second without 'the'"
+    ],
+    "ans": 1,
+    "exp": "Regnal Numbers ('Elizabeth II'): রাজা-রানির নামের পর রোমান সংখ্যা লিখলে ('Queen Elizabeth II, Henry VIII') লেখার সময় 'the' লেখা হয় না, কিন্তু উচ্চারণের সময় অবশ্যই 'Queen Elizabeth the Second' পড়া হয়।"
+  },
+  {
+    "id": "en04_067",
+    "q": "How does standard British versus American usage handle the article in \"The injured cyclist was rushed to ___ hospital\"?",
+    "options": [
+      "Zero article in US only",
+      "'a' in both UK and US",
+      "Zero article in UK; 'the' in US",
+      "'the' exclusively in UK only"
+    ],
+    "ans": 2,
+    "exp": "Modern UK vs US Rule: ব্রিটিশ ইংরেজিতে রোগী হিসেবে হাসপাতালে যাওয়ার মূল উদ্দেশ্য বোঝালে 'go to hospital' (Zero article)। আমেরিকান ইংরেজিতে সবসময় 'go to the hospital' বলা হয়।"
+  },
+  {
+    "id": "en04_068",
+    "q": "In British exam English, which sentence means she went inside the building simply to visit her sick cousin?",
+    "options": [
+      "She went to hospital.",
+      "She went to a hospital bed.",
+      "She went at hospital.",
+      "She went to the hospital."
+    ],
+    "ans": 3,
+    "exp": "Rule (UK/Exam Classic): Primary purpose (পড়া/চিকিৎসা/নামাজ/সাজা) হলে 'school, hospital, mosque, prison, bed'-এর আগে Article বসে না; কিন্তু Secondary purpose (দেখা করতে যাওয়া/কাজের উদ্দেশ্যে/নির্দিষ্ট ভবন) হলে 'the' বসে ('go to the hospital', 'go to the school')।"
+  },
+  {
+    "id": "en04_069",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Don't put your wet towel on the bed.",
+      "Children must go to the bed by nine.",
+      "He stayed in the bed all morning feeling ill.",
+      "Don't put your wet towel on bed."
+    ],
+    "ans": 0,
+    "exp": "Primary vs Physical Object ('bed'): ঘুমানোর সাধারণ উদ্দেশ্য বোঝালে Zero Article ('go to bed, stay in bed'); কিন্তু নির্দিষ্ট আসবাবপত্রটি বোঝালে 'the' বসে ('Don't put your wet towel on the bed')।"
+  },
+  {
+    "id": "en04_070",
+    "q": "I rarely listen to _____ radio, though I often watch _____ television.",
+    "options": [
+      "the, the",
+      "the, no article",
+      "no article, no article",
+      "no article, the"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'listen to the radio' এবং 'go to the cinema' ('the' বসে); কিন্তু মাধ্যম হিসেবে টেলিভিশন দেখার ক্ষেত্রে 'watch TV / watch television' (Zero article) বসে। ('turn off the TV' = যন্ত্র হিসেবে 'the' বসে!)"
+  },
+  {
+    "id": "en04_071",
+    "q": "He spent _____ whole morning proofreading the thesis.",
+    "options": [
+      "a",
+      "no article",
+      "the",
+      "an"
+    ],
+    "ans": 2,
+    "exp": "Word Order ('all the' vs 'the whole'): 'all'-এর পরে 'the' বসে ('all the morning' বা 'all morning'); কিন্তু 'whole'-এর আগে 'the' বসে ('the whole morning', 'the whole day') — 'whole the' ভুল!"
+  },
+  {
+    "id": "en04_072",
+    "q": "_____ tiger is an endangered apex predator.",
+    "options": [
+      "No article",
+      "A",
+      "An",
+      "The"
+    ],
+    "ans": 3,
+    "exp": "Generic Reference: একবচন Noun-এর আগে 'the' বসে পুরো প্রজাতিকে ('The tiger', 'The whale') বোঝাতে পারে। (আধুনিক ইংরেজিতে 'Tigers are endangered' — plural without article — আরও বেশি স্বাভাবিক।)"
+  },
+  {
+    "id": "en04_073",
+    "q": "The charity specifically supports _____ visually impaired.",
+    "options": [
+      "the",
+      "no article",
+      "an",
+      "a"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'the + adjective' দিয়ে একটি সম্পূর্ণ গোষ্ঠী বোঝায় ('the blind, the elderly, the visually impaired, the unemployed') এবং এটি Plural অর্থ দেয়।"
+  },
+  {
+    "id": "en04_074",
+    "q": "_____ lion is often called the king of beasts, but _____ man is the greatest threat.",
+    "options": [
+      "A, a",
+      "The, no article",
+      "No article, no article",
+      "The, the"
+    ],
+    "ans": 1,
+    "exp": "Generic Animal vs 'Man': কোনো প্রাণী প্রজাতি বোঝাতে 'The + Singular' ('The lion') বসে; কিন্তু সমগ্র মানবজাতি অর্থে 'man' বা 'woman'-এর আগে কখনোই 'the/a' বসে না ('Man is mortal')।"
+  },
+  {
+    "id": "en04_075",
+    "q": "Choose the right sentence using 'the' with a proper noun for comparison.",
+    "options": [
+      "He visited the Mount Everest.",
+      "She speaks the French fluently.",
+      "Dinajpur is called the grain store of the north.",
+      "Bangladesh is the Asia."
+    ],
+    "ans": 2,
+    "exp": "Metaphorical Title ('the'): নির্দিষ্ট তুলনামূলক উপাধি বোঝাতে 'the + Noun + of' ('the grain store of the north') সঠিক। বাকিগুলোতে মহাদেশ ('Asia'), একক শৃঙ্গ ('Mount Everest') ও ভাষার ('French') আগে 'the' বসায় ভুল।"
+  },
+  {
+    "id": "en04_076",
+    "q": "We walked along _____ Champs-Élysées while visiting _____ Paris.",
+    "options": [
+      "no article, no article",
+      "the, the",
+      "no article, the",
+      "the, no article"
+    ],
+    "ans": 3,
+    "exp": "City vs Famous Street: শহরের নামের আগে কখনো 'the' বসে না ('Paris', ব্যতিক্রম 'The Hague'); তবে প্যারিসের বিখ্যাত বুলেভার্ডের নামে ঐতিহ্যগতভাবে 'the Champs-Élysées' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en04_077",
+    "q": "My father reads _____ Quran every dawn.",
+    "options": [
+      "the",
+      "no article",
+      "an",
+      "a"
+    ],
+    "ans": 0,
+    "exp": "Sacred Texts ('the'): প্রধান ধর্মগ্রন্থ ও মহাকাব্যের নামের আগে সর্বদা Definite Article 'the' বসে ('the Quran, the Bible, the Bhagavad Gita, the Vedas, the Iliad')।"
+  },
+  {
+    "id": "en04_078",
+    "q": "The voyage of _____ Titanic ended in tragedy in 1912.",
+    "options": [
+      "a",
+      "the",
+      "no article",
+      "an"
+    ],
+    "ans": 1,
+    "exp": "Named Ships & Trains ('the'): বিখ্যাত জাহাজ, এক্সপ্রেস ট্রেন ও মহাকাশযানের নামের আগে সর্বদা 'the' বসে ('the Titanic, the Suborna Express, the Orient Express')।"
+  },
+  {
+    "id": "en04_079",
+    "q": "She was born in _____ Republic of Korea.",
+    "options": [
+      "no article",
+      "a",
+      "the",
+      "an"
+    ],
+    "ans": 2,
+    "exp": "দেশের নামে 'Republic / Kingdom / States / Emirates / Union' শব্দগুলো থাকলে তার আগে অবশ্যই 'the' বসে ('the Republic of Korea, the United Kingdom, the UAE')।"
+  },
+  {
+    "id": "en04_080",
+    "q": "It is _____ same mistake you made last week.",
+    "options": [
+      "a",
+      "an",
+      "no article",
+      "the"
+    ],
+    "ans": 3,
+    "exp": "Mandatory 'The' Before 'Same': ইংরেজিতে 'same' শব্দের আগে সর্বদা Definite Article 'the' বসে ('the same mistake, the same route') — 'a same' বা Article ছাড়া 'same' কখনোই প্রমিত নয়।"
+  },
+  {
+    "id": "en04_081",
+    "q": "He finally told _____ truth to the investigators.",
+    "options": [
+      "the",
+      "no article",
+      "a",
+      "an"
+    ],
+    "ans": 0,
+    "exp": "Fixed Idiomatic Contrast: সত্য বলা বোঝাতে সর্বদা 'tell / speak the truth' ('the' বাধ্যতামূলক), কিন্তু মিথ্যা বলা বোঝাতে সর্বদা 'tell a lie' ('a' বাধ্যতামূলক) বসে!"
+  },
+  {
+    "id": "en04_082",
+    "q": "Wait! I am waiting for _____ next bus.",
+    "options": [
+      "an",
+      "the",
+      "a",
+      "no article"
+    ],
+    "ans": 1,
+    "exp": "Ordinal/Sequence শব্দ 'next, last, first, second' কোনো Noun-কে নির্দিষ্ট করলে 'the' বসে ('the next bus, the last chapter')। (তবে বর্তমান সময়ের সাপেক্ষে 'next week, last night'-এ 'the' বসে না।)"
+  },
+  {
+    "id": "en04_083",
+    "q": "_____ Taj Mahal looks magnificent under moonlight.",
+    "options": [
+      "An",
+      "A",
+      "The",
+      "No article"
+    ],
+    "ans": 2,
+    "exp": "Famous Monuments ('the'): বিশ্বখ্যাত ঐতিহাসিক স্থাপনা, প্রাসাদ ও স্মৃতিসৌধের নামের আগে সর্বদা 'the' বসে ('the Taj Mahal, the Eiffel Tower, the Shaheed Minar, the Louvre')।"
+  },
+  {
+    "id": "en04_084",
+    "q": "Which city in Europe officially includes 'The' as a permanent part of its name?",
+    "options": [
+      "The Rome",
+      "The Madrid",
+      "The Paris",
+      "The Hague"
+    ],
+    "ans": 3,
+    "exp": "ব্যতিক্রমী ভৌগোলিক নাম: প্রায় সব শহরের নামের আগে 'the' বসে না, তবে নেদারল্যান্ডসের 'The Hague' ও 'The Gambia' (দেশ) নামের অবিচ্ছেদ্য অংশ হিসেবে 'The' গ্রহণ করে।"
+  },
+  {
+    "id": "en04_085",
+    "q": "We usually have _____ breakfast at seven in the morning.",
+    "options": [
+      "no article",
+      "a",
+      "an",
+      "the"
+    ],
+    "ans": 0,
+    "exp": "Rule: খাবারের বেলা ('breakfast, lunch, dinner, supper')-এর আগে সাধারণ অর্থে কোনো Article বসে না। (তবে বিশেষণ বা নির্দিষ্টতা থাকলে 'a heavy breakfast', 'the dinner we had' বসে।)"
+  },
+  {
+    "id": "en04_086",
+    "q": "They invited us to _____ sumptuous dinner after the concert.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ],
+    "ans": 1,
+    "exp": "Modified Meal Name ('a sumptuous dinner'): সাধারণভাবে খাবারের বেলার আগে Article বসে না ('have dinner'); কিন্তু আগে কোনো গুণবাচক Adjective ('sumptuous, light, delicious') বসলে 'a/an' বসে।"
+  },
+  {
+    "id": "en04_087",
+    "q": "She speaks _____ Bangla, _____ English, and a little Arabic.",
+    "options": [
+      "a, an",
+      "the, the",
+      "no article, no article",
+      "the, no article"
+    ],
+    "ans": 2,
+    "exp": "Languages (Zero Article): ভাষার নামের আগে কখনো 'the' বসে না ('speaks Bangla and English')। ('the English' বললে ইংরেজ জাতি বোঝাবে! তবে 'the English language' বললে 'the' বসবে।)"
+  },
+  {
+    "id": "en04_088",
+    "q": "He is majoring in _____ Economics and _____ Computer Science.",
+    "options": [
+      "the, the",
+      "an, a",
+      "the, no article",
+      "no article, no article"
+    ],
+    "ans": 3,
+    "exp": "Academic Subjects (Zero Article): একাডেমিক পাঠ্যবিষয়ের নামের আগে সাধারণত কোনো Article বসে না ('majoring in Economics and Computer Science', 'studying Physics and History')।"
+  },
+  {
+    "id": "en04_089",
+    "q": "The teenagers play _____ football every Friday afternoon.",
+    "options": [
+      "no article",
+      "an",
+      "a",
+      "the"
+    ],
+    "ans": 0,
+    "exp": "Sports & Games (Zero Article): যেকোনো খেলাধুলার নামের আগে সর্বদা Zero Article বসে ('play football, play cricket, play chess, play badminton') — 'play the football' ভুল!"
+  },
+  {
+    "id": "en04_090",
+    "q": "The patient was diagnosed with _____ malaria.",
+    "options": [
+      "a",
+      "no article",
+      "an",
+      "the"
+    ],
+    "ans": 1,
+    "exp": "Diseases (Zero Article): অধিকাংশ রোগের নামের আগে কোনো Article বসে না ('malaria, dengue, cancer, cholera, diabetes, typhoid, pneumonia')। তাই Zero Article এখানে একমাত্র সঠিক।"
+  },
+  {
+    "id": "en04_091",
+    "q": "Which informal disease name traditionally takes 'the' in British and American English?",
+    "options": [
+      "the asthma",
+      "the cancer",
+      "the flu",
+      "the diabetes"
+    ],
+    "ans": 2,
+    "exp": "Disease Exception ('the flu'): অধিকাংশ রোগের আগে Article না বসলেও প্রথাগত ইংরেজিতে কয়েকটি নির্দিষ্ট রোগে 'the' বসে — 'the flu, the measles, the mumps, the plague'।"
+  },
+  {
+    "id": "en04_092",
+    "q": "He traveled to Sylhet by _____ train, while his friends went on _____ foot.",
+    "options": [
+      "the, the",
+      "a, the",
+      "the, no article",
+      "no article, no article"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'by + transport' ('by bus, by train, by air, by boat') এবং 'on foot'-এ কোনো Article বসে না। (কিন্তু 'in a car', 'on the train'-এ Article বসে।)"
+  },
+  {
+    "id": "en04_093",
+    "q": "Astronauts endure weightlessness in _____ outer space.",
+    "options": [
+      "no article",
+      "the",
+      "an",
+      "a"
+    ],
+    "ans": 0,
+    "exp": "Zero Article ('space' = মহাকাশ): মহাকাশ বা অন্তরীক্ষ অর্থে 'space / outer space'-এর আগে 'the' বসে না ('in outer space')। কিন্তু নির্দিষ্ট ফাঁকা জায়গা বোঝাতে 'the space' বসে ('the space between two desks')।"
+  },
+  {
+    "id": "en04_094",
+    "q": "She was appointed _____ Chairperson of the advisory board.",
+    "options": [
+      "an",
+      "no article",
+      "the",
+      "a"
+    ],
+    "ans": 1,
+    "exp": "Rule: এক সময়ে কেবল একজনই যে পদবিতে থাকতে পারেন ('elect/appoint/make/become + unique post'), তার আগে Article বসে না ('became President', 'appointed Chairperson')।"
+  },
+  {
+    "id": "en04_095",
+    "q": "What kind of _____ tree grows fastest in coastal soil?",
+    "options": [
+      "the",
+      "an",
+      "no article",
+      "a"
+    ],
+    "ans": 2,
+    "exp": "Formal Error Trap: 'kind of / sort of / type of / variety of'-এর পর প্রমিত ইংরেজিতে 'a/an' বসে না ('what kind of tree', 'what sort of book'; 'kind of a tree' কেবল কথ্য/অনানুষ্ঠানিক)।"
+  },
+  {
+    "id": "en04_096",
+    "q": "We plan to visit Rangamati _____ next week.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ],
+    "ans": 3,
+    "exp": "Zero Article with 'Next / Last / This': বর্তমান সময়ের সাপেক্ষে 'next week, last month, this year, tomorrow morning'-এর আগে কখনোই Article ('the') বা Preposition ('on/in') বসে না।"
+  },
+  {
+    "id": "en04_097",
+    "q": "All students gathered in the courtyard at _____ dawn.",
+    "options": [
+      "no article",
+      "the",
+      "an",
+      "a"
+    ],
+    "ans": 0,
+    "exp": "সময়ের নির্দিষ্ট বিন্দু বোঝানো 'at dawn, at noon, at night, at dusk, at midnight'-এ Zero Article বসে। (তবে 'in the morning, in the afternoon, in the evening'-এ 'the' বসে।)"
+  },
+  {
+    "id": "en04_098",
+    "q": "The soldiers marched side by _____ side across the parade ground.",
+    "options": [
+      "a",
+      "no article",
+      "the",
+      "an"
+    ],
+    "ans": 1,
+    "exp": "Parallel Prepositional Idioms (Zero Article): জোড়া-শব্দের বাগধারা 'side by side, hand in hand, face to face, door to door, day by day, arm in arm'-এ কখনোই কোনো Article বসে না।"
+  },
+  {
+    "id": "en04_099",
+    "q": "They met at _____ Lake Baikal during their autumn trip.",
+    "options": [
+      "the",
+      "a",
+      "no article",
+      "an"
+    ],
+    "ans": 2,
+    "exp": "Single Lakes (Zero Article): একক হ্রদের নামের আগে কোনো Article বসে না ('Lake Baikal, Lake Victoria, Kaptai Lake')। তবে বহুবচন হ্রদগুচ্ছ হলে 'the' বসে ('the Great Lakes')।"
+  },
+  {
+    "id": "en04_100",
+    "q": "She celebrated _____ Eid-ul-Fitr with her family in Rajshahi.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+    ],
+    "ans": 3,
+    "exp": "Festivals, Days & Months (Zero Article): বার ('Monday'), মাস ('April') এবং ধর্মীয় বা জাতীয় উৎসবের নামের আগে ('Eid-ul-Fitr, Durga Puja, Christmas, Pohela Boishakh') কোনো Article বসে না।"
+  },
+  {
+    "id": "en04_101",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Nature heals faster when society protects forests.",
+      "The nature heals faster when the society protects forests.",
+      "Nature heals faster when a society protects the forests.",
+      "A nature heals faster when a society protects forests."
+    ],
+    "ans": 0,
+    "exp": "Generic 'Nature' & 'Society' (Zero Article): সমগ্র প্রকৃতি ('Nature') এবং সাধারণভাবে সমাজ ('society') বোঝালে এদের আগে কোনো Article বসে না ('Nature heals faster when society protects forests')।"
+  },
+  {
+    "id": "en04_102",
+    "q": "My brother is leaving for _____ work right after lunch.",
+    "options": [
+      "a",
+      "no article",
+      "the",
+      "an"
+    ],
+    "ans": 1,
+    "exp": "Zero Article ('work' = কর্মস্থল): কর্মস্থল বা দৈনন্দিন চাকরি বোঝাতে 'go to work, leave for work, at work, finish work'-এ কখনোই 'the' বা 'a' বসে না।"
+  },
+  {
+    "id": "en04_103",
+    "q": "She lives on _____ Green Road near Farmgate.",
+    "options": [
+      "an",
+      "a",
+      "no article",
+      "the"
+    ],
+    "ans": 2,
+    "exp": "Streets, Parks & Squares (Zero Article): সাধারণ সড়ক, চত্বর ও উদ্যানের নামের আগে কোনো Article বসে না ('on Green Road, Oxford Street, Times Square, Ramna Park')।"
+  },
+  {
+    "id": "en04_104",
+    "q": "Tourists crossed _____ London Bridge at dusk.",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "no article"
+    ],
+    "ans": 3,
+    "exp": "Modern Distinction: ঐতিহাসিক ও একক অনেক ব্রিটিশ সেতুর আগে 'the' বসে না ('London Bridge, Tower Bridge, Waterloo Bridge'), তবে কিছু নির্দিষ্ট বিখ্যাত ও আধুনিক সেতুতে 'the' ব্যবহৃত হয় ('the Golden Gate Bridge, the Padma Bridge')।"
+  },
+  {
+    "id": "en04_105",
+    "q": "_____ honesty of the clerk impressed the auditor.",
+    "options": [
+      "The",
+      "No article",
+      "A",
+      "An"
+    ],
+    "ans": 0,
+    "exp": "Rule: সাধারণভাবে Abstract Noun ('Honesty is the best policy')-এর আগে Article বসে না; কিন্তু 'of + noun' দিয়ে নির্দিষ্ট করা হলে 'the' বসে ('The honesty of the clerk')।"
+  },
+  {
+    "id": "en04_106",
+    "q": "_____ gold found in this mine is unusually pure.",
+    "options": [
+      "No article",
+      "The",
+      "An",
+      "A"
+    ],
+    "ans": 1,
+    "exp": "Specified Material Noun ('The gold'): সাধারণভাবে Material Noun ('Gold is precious') Zero Article নেয়; কিন্তু 'found in this mine' দিয়ে নির্দিষ্ট করে দেওয়ায় 'The gold' বসেছে।"
+  },
+  {
+    "id": "en04_107",
+    "q": "Please open _____ page forty-two of your textbook.",
+    "options": [
+      "the",
+      "a",
+      "no article",
+      "an"
+    ],
+    "ans": 2,
+    "exp": "Noun + Cardinal Number (Zero Article): Noun-এর পরে সংখ্যা (Cardinal Number) বসলে ('page 42, Chapter 5, Room 302, Platform 4, Question 8') তার আগে কখনোই 'the' বসে না!"
+  },
+  {
+    "id": "en04_108",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Proceed immediately to Gates 7.",
+      "Proceed immediately to a Gate 7.",
+      "Proceed immediately to the Gate 7.",
+      "Proceed immediately to Gate 7."
+    ],
+    "ans": 3,
+    "exp": "Noun + Cardinal Number ('Gate 7'): 'Gate 7' কাঠামোতে সংখ্যা পরে বসায় Zero Article ('to Gate 7') সঠিক। কিন্তু Ordinal সংখ্যা আগে বসলে অবশ্যই 'the' লাগত ('to the seventh gate')।"
+  },
+  {
+    "id": "en04_109",
+    "q": "_____ Parliament passed the amended statute yesterday.",
+    "options": [
+      "No article",
+      "An",
+      "The",
+      "A"
+    ],
+    "ans": 0,
+    "exp": "ব্রিটিশ ইংরেজি ও প্রমিত ব্যবহারে 'Parliament' (নিজ দেশের সংসদ)-এর আগে সাধারণত Article বসে না ('Parliament passed...')। (তবে 'the US Congress' বা নির্দিষ্ট করে বলতে 'the British Parliament'-এ 'the' বসে।)"
+  },
+  {
+    "id": "en04_110",
+    "q": "He sent me _____ SMS confirming the interview slot.",
+    "options": [
+      "the",
+      "an",
+      "a",
+      "no article"
+    ],
+    "ans": 1,
+    "exp": "Modern Tech Abbreviation ('an SMS'): 'SMS'-এর প্রথম অক্ষর 'S'-এর উচ্চারণ /es/ ('এস' — শুরুতে স্বরধ্বনি /e/)। তাই আধুনিক যোগাযোগের ইংরেজিতে 'an SMS' সঠিক ('a SMS' ভুল)।"
+  },
+  {
+    "id": "en04_111",
+    "q": "What does \"go to sea\" mean compared with \"go to the sea\"?",
+    "options": [
+      "Both mean the exact same thing",
+      "Go fishing vs become a sailor",
+      "Become a sailor vs visit the beach/seaside",
+      "Swim vs drown"
+    ],
+    "ans": 2,
+    "exp": "Zero Article vs 'The' ('sea'): 'go to sea' = নাবিক পেশা গ্রহণ করা এবং 'at sea' = সমুদ্রযাত্রায় (বা বিভ্রান্ত); কিন্তু 'go to the sea / the seaside' = সমুদ্রসৈকতে বেড়াতে যাওয়া।"
+  },
+  {
+    "id": "en04_112",
+    "q": "In _____ fact, the report was submitted ahead of schedule.",
+    "options": [
+      "the",
+      "an",
+      "a",
+      "no article"
+    ],
+    "ans": 3,
+    "exp": "Fixed Zero-Article Phrases: 'in fact' (= প্রকৃতপক্ষে), 'in time', 'on time', 'by chance', 'in detail', 'at first', 'in danger', 'on fire' — এই স্থায়ী ফ্রেজগুলোতে কোনো Article বসে না।"
+  },
+  {
+    "id": "en04_113",
+    "q": "She is translating the novel into _____ English language.",
+    "options": [
+      "the",
+      "an",
+      "no article",
+      "a"
+    ],
+    "ans": 0,
+    "exp": "Rule: শুধু ভাষার নাম ('English') হলে Zero Article বসে; কিন্তু সাথে 'language' শব্দটি থাকলে অবশ্যই 'the' বসে ('the English language', 'the Bangla language')।"
+  },
+  {
+    "id": "en04_114",
+    "q": "She climbed _____ Mount Fuji on her second trip to Japan.",
+    "options": [
+      "the",
+      "no article",
+      "an",
+      "a"
+    ],
+    "ans": 1,
+    "exp": "Single Mountain Peak (Zero Article): পর্বতমালা হলে 'the' বসে ('the Himalayas, the Alps'); কিন্তু একক পর্বতশৃঙ্গের নামের আগে ('Mount Fuji, Mount Everest, Kilimanjaro') কখনো 'the' বসে না।"
+  },
+  {
+    "id": "en04_115",
+    "q": "He arrived on Monday and left _____ next day.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ],
+    "ans": 2,
+    "exp": "Old vs Modern / Narrative Time Rule: বর্তমানের সাপেক্ষে 'next week/day' = Zero article; কিন্তু অতীতের কোনো ঘটনার ধারাবাহিকতায় ('arrived on Monday and left the next day') 'the next day' বসে।"
+  }
+]

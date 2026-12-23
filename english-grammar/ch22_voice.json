@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en22_001",
+    "q": "The village weavers dye fine silk threads with natural indigo.",
+    "options": [
+      "Fine silk threads are dyed with natural indigo by the village weavers.",
+      "Fine silk threads were dyed with natural indigo by the village weavers.",
+      "Fine silk threads are being dyed with natural indigo by the village weavers.",
+      "Fine silk threads have been dyed with natural indigo by the village weavers."
+    ],
+    "ans": 0,
+    "exp": "Rule (Present Simple Passive): Active 'S + V1 + O' → Passive 'O + am/is/are + V3 + by + S'। এখানে 'Fine silk threads' Plural হওয়ায় 'are dyed' বসবে এবং Tense পরিবর্তিত হবে না ('were/are being' ভুল)।"
+  },
+  {
+    "id": "en22_002",
+    "q": "Engineers are reinforcing the coastal embankment before June.",
+    "options": [
+      "The coastal embankment is reinforced by engineers before June.",
+      "The coastal embankment is being reinforced by engineers before June.",
+      "The coastal embankment has been reinforced by engineers before June.",
+      "The coastal embankment was being reinforced by engineers before June."
+    ],
+    "ans": 1,
+    "exp": "Rule (Present Continuous Passive): Active 'am/is/are + V-ing' → Passive 'am/is/are + being + V3'। 'The coastal embankment' Singular হওয়ায় 'is being reinforced' সঠিক ('being' বাদ দিলে Simple হয়ে যাবে)।"
+  },
+  {
+    "id": "en22_003",
+    "q": "The archivist has digitized all forty Mughal land deeds.",
+    "options": [
+      "All forty Mughal land deeds were digitized by the archivist.",
+      "All forty Mughal land deeds has been digitized by the archivist.",
+      "All forty Mughal land deeds have been digitized by the archivist.",
+      "All forty Mughal land deeds are being digitized by the archivist."
+    ],
+    "ans": 2,
+    "exp": "Rule (Present Perfect Passive): Active 'have/has + V3' → Passive 'have/has + been + V3'। নতুন Subject 'All forty Mughal land deeds' Plural হওয়ায় 'have been digitized' বসবে ('has been' Subject-Verb অমিল)।"
+  },
+  {
+    "id": "en22_004",
+    "q": "A sudden squall capsized three wooden fishing trawlers.",
+    "options": [
+      "Three wooden fishing trawlers was capsized by a sudden squall.",
+      "Three wooden fishing trawlers had been capsized by a sudden squall.",
+      "Three wooden fishing trawlers are capsized by a sudden squall.",
+      "Three wooden fishing trawlers were capsized by a sudden squall."
+    ],
+    "ans": 3,
+    "exp": "Rule (Past Simple Passive): Active 'S + V2 + O' → Passive 'O + was/were + V3 + by + S'। এখানে 'Three wooden fishing trawlers' Plural হওয়ায় 'were capsized' একমাত্র সঠিক রূপ।"
+  },
+  {
+    "id": "en22_005",
+    "q": "The botanists were cataloging rare mangrove orchids at dawn.",
+    "options": [
+      "Rare mangrove orchids were being cataloged by the botanists at dawn.",
+      "Rare mangrove orchids were cataloged by the botanists at dawn.",
+      "Rare mangrove orchids are being cataloged by the botanists at dawn.",
+      "Rare mangrove orchids had been cataloged by the botanists at dawn."
+    ],
+    "ans": 0,
+    "exp": "Rule (Past Continuous Passive): Active 'was/were + V-ing' → Passive 'was/were + being + V3'। নতুন Subject 'Rare mangrove orchids' Plural হওয়ায় 'were being cataloged' সঠিক।"
+  },
+  {
+    "id": "en22_006",
+    "q": "The rescue crew had evacuated the marooned villagers before midnight.",
+    "options": [
+      "The marooned villagers had evacuated by the rescue crew before midnight.",
+      "The marooned villagers had been evacuated by the rescue crew before midnight.",
+      "The marooned villagers have been evacuated by the rescue crew before midnight.",
+      "The marooned villagers were evacuated by the rescue crew before midnight."
+    ],
+    "ans": 1,
+    "exp": "Rule (Past Perfect Passive): Active 'had + V3' → Passive 'had + been + V3'। শেষ অপশনে 'been' না থাকায় তা Active রয়ে গেছে; প্রথম অপশনই একমাত্র প্রমিত Passive।"
+  },
+  {
+    "id": "en22_007",
+    "q": "The municipality will install solar lamps along the riverfront.",
+    "options": [
+      "Solar lamps will installed along the riverfront by the municipality.",
+      "Solar lamps are going to installed along the riverfront by the municipality.",
+      "Solar lamps will be installed along the riverfront by the municipality.",
+      "Solar lamps would be installed along the riverfront by the municipality."
+    ],
+    "ans": 2,
+    "exp": "Rule (Future Simple Passive): Active 'will/shall + V1' → Passive 'will/shall + be + V3'। 'will' পরিবর্তিত হয়ে 'would' হয় না (তা কেবল Narration-এ হয়), আর 'be' বাদ দেওয়া ভুল।"
+  },
+  {
+    "id": "en22_008",
+    "q": "By next winter, the shipyard will have launched four electric ferries.",
+    "options": [
+      "By next winter, four electric ferries will have launched by the shipyard.",
+      "By next winter, four electric ferries will be launched by the shipyard.",
+      "By next winter, four electric ferries would have been launched by the shipyard.",
+      "By next winter, four electric ferries will have been launched by the shipyard."
+    ],
+    "ans": 3,
+    "exp": "Rule (Future Perfect Passive): Active 'will have + V3' → Passive 'will have + been + V3'। তাই 'will have been launched' একমাত্র সঠিক; 'been' বাদ দিলে বা 'would' বসালে ভুল হবে।"
+  },
+  {
+    "id": "en22_009",
+    "q": "Every passenger must fasten the seatbelt during turbulence.",
+    "options": [
+      "The seatbelt must be fastened by every passenger during turbulence.",
+      "The seatbelt must fastened by every passenger during turbulence.",
+      "The seatbelt must have been fastened by every passenger during turbulence.",
+      "The seatbelt is must be fastened by every passenger during turbulence."
+    ],
+    "ans": 0,
+    "exp": "Rule (Modal Passive): Active 'Modal (can/could/may/might/must/should/ought to) + V1' → Passive 'Modal + be + V3' ('must be fastened')। 'be' বাদ দেওয়া বা 'is must' বসানো ব্যাকরণগতভাবে অশুদ্ধ।"
+  },
+  {
+    "id": "en22_010",
+    "q": "The contractor should have inspected the scaffolding yesterday.",
+    "options": [
+      "The scaffolding had been inspected by the contractor yesterday.",
+      "The scaffolding should have been inspected by the contractor yesterday.",
+      "The scaffolding should have inspected by the contractor yesterday.",
+      "The scaffolding should be inspected by the contractor yesterday."
+    ],
+    "ans": 1,
+    "exp": "Rule (Perfect Modal Passive): Active 'Modal + have + V3' ('should have inspected') → Passive 'Modal + have + been + V3' ('should have been inspected')।"
+  },
+  {
+    "id": "en22_011",
+    "q": "The board is going to revise the scholarship charter this month.",
+    "options": [
+      "The scholarship charter is going to revise by the board this month.",
+      "The scholarship charter is being revised by the board this month.",
+      "The scholarship charter is going to be revised by the board this month.",
+      "The scholarship charter will be going to revised by the board this month."
+    ],
+    "ans": 2,
+    "exp": "Rule ('Be going to' Passive): Active 'am/is/are going to + V1' → Passive 'am/is/are going to + be + V3' ('is going to be revised')। চতুর্থ অপশনে Tense-এর গঠন বদলে গেছে।"
+  },
+  {
+    "id": "en22_012",
+    "q": "Applicants have to submit original transcripts at the counter.",
+    "options": [
+      "Original transcripts have to submitted at the counter by applicants.",
+      "Original transcripts have been submitted at the counter by applicants.",
+      "Original transcripts are to be submitted at the counter by applicants.",
+      "Original transcripts have to be submitted at the counter by applicants."
+    ],
+    "ans": 3,
+    "exp": "Rule ('Have to / Has to / Had to' Passive): Active 'have/has/had to + V1' → Passive 'have/has/had to + be + V3' ('have to be submitted')। 'be' বাদ দিলে বা 'are to' দিলে অর্থ/কাঠামো বদলে যায়।"
+  },
+  {
+    "id": "en22_013",
+    "q": "My grandfather used to repair antique pendulum clocks.",
+    "options": [
+      "Antique pendulum clocks used to be repaired by my grandfather.",
+      "Antique pendulum clocks were used to repair by my grandfather.",
+      "Antique pendulum clocks are used to be repaired by my grandfather.",
+      "Antique pendulum clocks used to repaired by my grandfather."
+    ],
+    "ans": 0,
+    "exp": "Rule ('Used to' Passive): Active 'used to + V1' → Passive 'used to + be + V3' ('used to be repaired')। 'were used to repair' লিখলে অর্থ ও গঠন দুটিই ভুল হয়ে যায়।"
+  },
+  {
+    "id": "en22_014",
+    "q": "Someone stole the curator's brass telescope from the observatory.",
+    "options": [
+      "The curator's brass telescope had been stolen from the observatory.",
+      "The curator's brass telescope was stolen from the observatory.",
+      "The curator's brass telescope is stolen from the observatory.",
+      "The curator's brass telescope was stolen from the observatory by someone obligatorily."
+    ],
+    "ans": 1,
+    "exp": "Modern Rule (Omission of Vague Agent): Active-এর Subject যখন অনির্দিষ্ট বা স্বতঃসিদ্ধ ('someone, somebody, people, they, the police') হয়, তখন Passive-এ 'by someone / by people' উহ্য রাখাই প্রমিত ও স্বাভাবিক!"
+  },
+  {
+    "id": "en22_015",
+    "q": "Nobody can solve this encrypted riddle without the cipher key.",
+    "options": [
+      "This encrypted riddle could not be solved without the cipher key.",
+      "This encrypted riddle cannot solved without the cipher key.",
+      "This encrypted riddle cannot be solved without the cipher key.",
+      "This encrypted riddle can be solved without the cipher key by nobody."
+    ],
+    "ans": 2,
+    "exp": "Rule (Negative Subject 'Nobody / No one'): Active Subject 'Nobody' হলে Passive-এ Verb-কে Negative করে ('cannot be solved') 'by nobody' বাদ দেওয়া সবচেয়ে প্রমিত ও নিখুঁত!"
+  },
+  {
+    "id": "en22_016",
+    "q": "We ought to preserve the endangered wetland sanctuaries.",
+    "options": [
+      "The endangered wetland sanctuaries ought be preserved.",
+      "The endangered wetland sanctuaries ought to preserved.",
+      "The endangered wetland sanctuaries should ought to be preserved.",
+      "The endangered wetland sanctuaries ought to be preserved."
+    ],
+    "ans": 3,
+    "exp": "Rule ('Ought to' Passive): 'ought to + V1' → Passive 'ought to + be + V3' ('ought to be preserved')। 'to' বা 'be' বাদ দিলে বাক্য অশুদ্ধ হয় এবং 'should ought' Double Modal ভুল।"
+  },
+  {
+    "id": "en22_017",
+    "q": "Which verb tense is generally NOT converted into passive voice in standard modern English due to awkward double-'be' forms?",
+    "options": [
+      "Future Continuous and all Perfect Continuous tenses",
+      "Simple Future and Modal Perfect tenses",
+      "Present Continuous and Past Continuous tenses",
+      "Present Perfect and Past Perfect tenses"
+    ],
+    "ans": 0,
+    "exp": "Core Grammar Fact: আধুনিক প্রমিত ইংরেজিতে মোট ১২টি Tense-এর মধ্যে ৮টির স্বাভাবিক Passive হয়; বাকি ৪টি — Future Continuous ('will be being done') ও ৩টি Perfect Continuous ('has/had/will have been being done') — শ্রুতিকটু বলে সাধারণত Passive করা হয় না।"
+  },
+  {
+    "id": "en22_018",
+    "q": "The committee is to announce the fellowship shortlist tomorrow.",
+    "options": [
+      "The fellowship shortlist will to be announced tomorrow.",
+      "The fellowship shortlist is to be announced by the committee tomorrow.",
+      "The fellowship shortlist is to announced by the committee tomorrow.",
+      "The fellowship shortlist is being announced tomorrow."
+    ],
+    "ans": 1,
+    "exp": "Rule ('Be to + V1' Passive): Active 'am/is/are/was/were + to + V1' → Passive 'am/is/are/was/were + to + be + V3' ('is to be announced')। 'be' বাদ দেওয়া বা 'will to' বসানো অশুদ্ধ।"
+  },
+  {
+    "id": "en22_019",
+    "q": "You need not print the entire appendix.",
+    "options": [
+      "The entire appendix need not to be printed.",
+      "The entire appendix needs not be printed.",
+      "The entire appendix need not be printed.",
+      "The entire appendix is not needed to printed."
+    ],
+    "ans": 2,
+    "exp": "Rule (Modal 'Need not' Passive): Semi-modal 'need not + V1' → Passive 'need not + be + V3' ('need not be printed') — ৩য় পুরুষ একবচন Subject হলেও Modal 'need'-এ '-s' বা 'to' বসে না!"
+  },
+  {
+    "id": "en22_020",
+    "q": "The storm might have damaged the radio antenna.",
+    "options": [
+      "The radio antenna might be damaged by the storm.",
+      "The radio antenna may have been damaged by the storm.",
+      "The radio antenna might have damaged by the storm.",
+      "The radio antenna might have been damaged by the storm."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'might have + V3' → Passive 'might have + been + V3' ('might have been damaged')। Modal পরিবর্তন করে 'may' করা বা 'been' বাদ দেওয়া ব্যাকরণগত ভুল।"
+  },
+  {
+    "id": "en22_021",
+    "q": "They are building a new suspension bridge across the river.",
+    "options": [
+      "A new suspension bridge is being built across the river.",
+      "A new suspension bridge is built across the river.",
+      "A new suspension bridge was being built across the river.",
+      "A new suspension bridge has been being built across the river."
+    ],
+    "ans": 0,
+    "exp": "Rule: Present Continuous ('are building') + Singular Object ('A new suspension bridge') → 'is being built'। অনির্দিষ্ট এজেন্ট 'by them' উহ্য রাখাই প্রমিত ইংরেজিতে স্বাভাবিক।"
+  },
+  {
+    "id": "en22_022",
+    "q": "No one has ever climbed that sheer northern cliff.",
+    "options": [
+      "That sheer northern cliff has not never been climbed.",
+      "That sheer northern cliff has never been climbed.",
+      "That sheer northern cliff has ever been climbed by no one.",
+      "That sheer northern cliff was never climbed."
+    ],
+    "ans": 1,
+    "exp": "Rule ('No one ... ever'): Active-এ 'No one has ever + V3' থাকলে Passive-এ 'has never been + V3' ('has never been climbed') হয় — 'not never' Double Negative ভুল।"
+  },
+  {
+    "id": "en22_023",
+    "q": "Who composed the immortal song 'Amar Bhaiyer Rokte Rangano'?",
+    "options": [
+      "By whom the immortal song 'Amar Bhaiyer Rokte Rangano' was composed?",
+      "Who was the immortal song 'Amar Bhaiyer Rokte Rangano' composed?",
+      "By whom was the immortal song 'Amar Bhaiyer Rokte Rangano' composed?",
+      "By who was the immortal song 'Amar Bhaiyer Rokte Rangano' composed?"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Who' -> Passive): Active-এ 'Who' Subject হলে প্রমিত Passive হলো 'By whom + Auxiliary + Subject + V3?' ('By whom was ... composed?') অথবা আধুনিক 'Who was ... composed by?'। লক্ষণীয়: Auxiliary ('was') অবশ্যই Subject-এর আগে বসবে!"
+  },
+  {
+    "id": "en22_024",
+    "q": "Who broke the laboratory barometer?",
+    "options": [
+      "Who was broken the laboratory barometer by?",
+      "By who was the laboratory barometer broken?",
+      "Whom was the laboratory barometer broken by?",
+      "Who was the laboratory barometer broken by?"
+    ],
+    "ans": 3,
+    "exp": "Modern Usage Rule: প্রথাগত পরীক্ষায় 'By whom was the barometer broken?' সেরা, তবে আধুনিক Oxford ও Cambridge ব্যাকরণে 'Who + Auxiliary + Subject + V3 + by?' ('Who was the laboratory barometer broken by?') সম্পূর্ণ প্রমিত ও স্বাভাবিক!"
+  },
+  {
+    "id": "en22_025",
+    "q": "Whom did the selection board nominate for the peace prize?",
+    "options": [
+      "Who was nominated for the peace prize by the selection board?",
+      "Who did the selection board nominate for the peace prize?",
+      "By whom was the selection board nominated for the peace prize?",
+      "Whom was nominated for the peace prize by the selection board?"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Whom' -> Passive): Active-এ 'Whom' হলো Object; তাই Passive করার সময় এটি Subject হয়ে 'Who' হয় এবং Singular Verb নেয় ('Who was nominated by the selection board?')! ('By whom' লিখলে অর্থ উল্টে যাবে!)"
+  },
+  {
+    "id": "en22_026",
+    "q": "What caused the sudden blackout across the district?",
+    "options": [
+      "By what the sudden blackout across the district was caused?",
+      "By what was the sudden blackout across the district caused?",
+      "What did cause the sudden blackout across the district?",
+      "What was the sudden blackout across the district caused?"
+    ],
+    "ans": 1,
+    "exp": "Rule ('What' as Subject -> Passive): Active-এ 'What' Subject হলে ('What caused...?') Passive-এ 'By what + Auxiliary + Subject + V3?' (অথবা 'What was ... caused by?') হয়। দ্বিতীয় অপশনে 'by' বাদ পড়েছে।"
+  },
+  {
+    "id": "en22_027",
+    "q": "What did the divers recover from the sunken wreck?",
+    "options": [
+      "What were the divers recovered from the sunken wreck?",
+      "By what was recovered from the sunken wreck by the divers?",
+      "What was recovered from the sunken wreck by the divers?",
+      "What had been recovered from the sunken wreck by the divers?"
+    ],
+    "ans": 2,
+    "exp": "Rule ('What' as Object -> Passive): এখানে 'What' হলো Object ('the divers recovered what?'); তাই Passive-এ এটি Subject হয়ে 'What was recovered by the divers?' হয় ('By what' নয়!)।"
+  },
+  {
+    "id": "en22_028",
+    "q": "Which architect designed the Parliament Complex in Dhaka?",
+    "options": [
+      "Which architect was the Parliament Complex in Dhaka designed?",
+      "Which Parliament Complex in Dhaka was designed by architect?",
+      "By which architect the Parliament Complex in Dhaka was designed?",
+      "By which architect was the Parliament Complex in Dhaka designed?"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Which + Noun' as Subject -> Passive): 'Which architect' Subject হওয়ায় Passive-এ 'By which architect + was + Subject + V3?' (বা 'Which architect was ... designed by?') হয়।"
+  },
+  {
+    "id": "en22_029",
+    "q": "Which manuscript did the curator display in hall two?",
+    "options": [
+      "Which manuscript was displayed in hall two by the curator?",
+      "By which manuscript was the curator displayed in hall two?",
+      "Which manuscript did display in hall two by the curator?",
+      "Which manuscript has been displayed in hall two by the curator?"
+    ],
+    "ans": 0,
+    "exp": "Rule: এখানে 'Which manuscript' হলো Object ('the curator displayed which manuscript?'); তাই Passive-এ এটিই Subject হয়ে 'Which manuscript was displayed... by the curator?' হবে।"
+  },
+  {
+    "id": "en22_030",
+    "q": "Did the customs officer inspect every sealed crate?",
+    "options": [
+      "Had every sealed crate been inspected by the customs officer?",
+      "Was every sealed crate inspected by the customs officer?",
+      "Were every sealed crate inspected by the customs officer?",
+      "Did every sealed crate inspected by the customs officer?"
+    ],
+    "ans": 1,
+    "exp": "Rule (Past Simple Yes/No -> Passive): 'Did + S + V1 + O?' → Passive: 'Was/Were + O + V3 + by + S?'। 'every sealed crate' Singular হওয়ায় 'Was every sealed crate inspected...?' সঠিক।"
+  },
+  {
+    "id": "en22_031",
+    "q": "Does this rural cooperative export handwoven Jamdani sarees?",
+    "options": [
+      "Do handwoven Jamdani sarees exported by this rural cooperative?",
+      "Were handwoven Jamdani sarees exported by this rural cooperative?",
+      "Are handwoven Jamdani sarees exported by this rural cooperative?",
+      "Is handwoven Jamdani sarees exported by this rural cooperative?"
+    ],
+    "ans": 2,
+    "exp": "Rule (Present Simple Yes/No -> Passive): 'Do/Does + S + V1 + O?' → Passive: 'Am/Is/Are + O + V3 + by + S?'। নতুন Subject 'handwoven Jamdani sarees' Plural হওয়ায় 'Are ... exported' সঠিক।"
+  },
+  {
+    "id": "en22_032",
+    "q": "Are the volunteers distributing dry rations in the shelter right now?",
+    "options": [
+      "Were dry rations being distributed in the shelter right now?",
+      "Is dry rations being distributed in the shelter by the volunteers right now?",
+      "Are dry rations distributed in the shelter by the volunteers right now?",
+      "Are dry rations being distributed in the shelter by the volunteers right now?"
+    ],
+    "ans": 3,
+    "exp": "Rule (Present Continuous Interrogative): 'Are + S + V-ing + O?' → 'Am/Is/Are + O + being + V3 + by + S?'। 'dry rations' Plural হওয়ায় 'Are dry rations being distributed...?' সঠিক।"
+  },
+  {
+    "id": "en22_033",
+    "q": "Have the engineers repaired the damaged sluice gate yet?",
+    "options": [
+      "Has the damaged sluice gate been repaired by the engineers yet?",
+      "Have the damaged sluice gate been repaired by the engineers yet?",
+      "Has the damaged sluice gate repaired by the engineers yet?",
+      "Was the damaged sluice gate repaired by the engineers yet?"
+    ],
+    "ans": 0,
+    "exp": "Rule (Present Perfect Interrogative): নতুন Subject 'the damaged sluice gate' Singular হওয়ায় 'Have' বদলে 'Has' হবে এবং 'been + V3' বসবে ('Has the damaged sluice gate been repaired...?')।"
+  },
+  {
+    "id": "en22_034",
+    "q": "Why did the committee postpone the coastal symposium?",
+    "options": [
+      "Why had the coastal symposium been postponed by the committee?",
+      "Why was the coastal symposium postponed by the committee?",
+      "Why the coastal symposium was postponed by the committee?",
+      "Why did the coastal symposium postponed by the committee?"
+    ],
+    "ans": 1,
+    "exp": "Rule (Wh-Adverb Interrogative): 'When/Where/Why/How + did + S + V1 + O?' → 'Wh-word + was/were + O + V3 + by + S?'। প্রশ্নবোধক ক্রম ('Why was the symposium...') বজায় রাখতে হবে।"
+  },
+  {
+    "id": "en22_035",
+    "q": "How can coastal towns curb river erosion effectively?",
+    "options": [
+      "How river erosion can be curbed effectively by coastal towns?",
+      "How could river erosion be curbed effectively by coastal towns?",
+      "How can river erosion be curbed effectively by coastal towns?",
+      "How can river erosion curbed effectively by coastal towns?"
+    ],
+    "ans": 2,
+    "exp": "Rule (Modal Wh-Interrogative): 'How + Modal + S + V1 + O?' → 'How + Modal ('can') + O + be + V3 + by + S?'। Modal 'can'-কে 'could' করা যাবে না।"
+  },
+  {
+    "id": "en22_036",
+    "q": "Where will the museum exhibit the newly discovered terracotta plaques?",
+    "options": [
+      "Where will be exhibited the newly discovered terracotta plaques by the museum?",
+      "Where are the newly discovered terracotta plaques exhibited by the museum?",
+      "Where would the newly discovered terracotta plaques be exhibited?",
+      "Where will the newly discovered terracotta plaques be exhibited by the museum?"
+    ],
+    "ans": 3,
+    "exp": "Rule (Future Interrogative): 'Where + will + S + V1 + O?' → 'Where + will + O + be + V3 + by + S?' ('will ... be exhibited' — 'will' ও 'be'-এর মাঝখানে নতুন Subject বসে)।"
+  },
+  {
+    "id": "en22_037",
+    "q": "Who is operating the emergency radio transmitter?",
+    "options": [
+      "By whom is the emergency radio transmitter being operated?",
+      "By whom the emergency radio transmitter is being operated?",
+      "Who is being operated the emergency radio transmitter?",
+      "By whom is the emergency radio transmitter operated?"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Who' + Present Continuous): 'Who is + V-ing + O?' → 'By whom + is/are + O + being + V3?' ('By whom is the emergency radio transmitter being operated?')।"
+  },
+  {
+    "id": "en22_038",
+    "q": "Who has unlocked the confidential archive vault?",
+    "options": [
+      "By whom the confidential archive vault has been unlocked?",
+      "By whom has the confidential archive vault been unlocked?",
+      "Who has been unlocked the confidential archive vault?",
+      "By whom have the confidential archive vault been unlocked?"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Who' + Present Perfect): 'Who has + V3 + O?' → 'By whom + has/have + O + been + V3?'। Subject 'the confidential archive vault' Singular হওয়ায় 'has ... been unlocked' সঠিক।"
+  },
+  {
+    "id": "en22_039",
+    "q": "Can anybody predict the exact path of a tropical cyclone?",
+    "options": [
+      "Can be predicted the exact path of a tropical cyclone?",
+      "Could the exact path of a tropical cyclone be predicted?",
+      "Can the exact path of a tropical cyclone be predicted?",
+      "Can the exact path of a tropical cyclone be predicted by nobody?"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Can + anybody + V1 + O?' → 'Can + O + be + V3?' ('by anybody' অনির্দিষ্ট হওয়ায় উহ্য রাখাই প্রমিত, এবং 'by nobody' অর্থ উল্টে দেয়)।"
+  },
+  {
+    "id": "en22_040",
+    "q": "When did they launch the Dhaka Metro Rail commercial service?",
+    "options": [
+      "When had the Dhaka Metro Rail commercial service been launched?",
+      "When was launched the Dhaka Metro Rail commercial service?",
+      "When were the Dhaka Metro Rail commercial service launched?",
+      "When was the Dhaka Metro Rail commercial service launched?"
+    ],
+    "ans": 3,
+    "exp": "Rule (Past Simple Wh-Interrogative): 'When + did + S + V1 + O?' → 'When + was + Singular O + V3?'। অনির্দিষ্ট এজেন্ট 'by them' বাদ দেওয়া এবং Auxiliary-কে Subject-এর আগে রাখা বাধ্যতামূলক।"
+  },
+  {
+    "id": "en22_041",
+    "q": "Lock all laboratory cabinets before leaving.",
+    "options": [
+      "Let all laboratory cabinets be locked before leaving.",
+      "All laboratory cabinets should locked before leaving.",
+      "Let be locked all laboratory cabinets before leaving.",
+      "Let all laboratory cabinets locked before leaving."
+    ],
+    "ans": 0,
+    "exp": "Rule (Transitive Imperative -> Passive): 'V1 + Object' যুক্ত আদেশমূলক বাক্যের Passive হলো 'Let + Object + be + V3' ('Let all laboratory cabinets be locked before leaving')।"
+  },
+  {
+    "id": "en22_042",
+    "q": "Do not neglect the warning signs on the riverbank.",
+    "options": [
+      "Do not let the warning signs on the riverbank be neglected.",
+      "Let not the warning signs on the riverbank be neglected.",
+      "Let the warning signs on the riverbank not neglected.",
+      "The warning signs on the riverbank are not neglected."
+    ],
+    "ans": 1,
+    "exp": "Rule (Negative Imperative -> Passive): 'Do not + V1 + O' → Passive: 'Let not + O + be + V3' (বা 'Let + O + not be + V3')। (তৃতীয় অপশন 'Do not let...' ভিন্ন অর্থ 'অবহেলা হতে দিও না' তৈরি করে।)"
+  },
+  {
+    "id": "en22_043",
+    "q": "Never betray a loyal friend's trust.",
+    "options": [
+      "A loyal friend's trust is never betrayed.",
+      "Let never be betrayed a loyal friend's trust.",
+      "Let a loyal friend's trust never be betrayed.",
+      "Never let be betrayed a loyal friend's trust."
+    ],
+    "ans": 2,
+    "exp": "Rule ('Never' Imperative -> Passive): 'Never + V1 + O' → Passive: 'Let + O + never be + V3' (অথবা 'Let never + O + be + V3' — তবে Pronoun বা Noun-এর পরে 'never be + V3' সবচেয়ে স্বাভাবিক ও প্রমিত)।"
+  },
+  {
+    "id": "en22_044",
+    "q": "Let him verify the shipping manifest first.",
+    "options": [
+      "Let him be verified the shipping manifest first.",
+      "The shipping manifest should be verified by him first.",
+      "Let the shipping manifest verified by him first.",
+      "Let the shipping manifest be verified by him first."
+    ],
+    "ans": 3,
+    "exp": "Rule ('Let + Person + V1 + Object' -> Passive): Active-এ ইতিমধ্যেই 'Let' থাকলে Passive হয় 'Let + Object ('the shipping manifest') + be + V3 ('verified') + by + Person ('him')'!"
+  },
+  {
+    "id": "en22_045",
+    "q": "Please hand over the spare keys to the night watchman.",
+    "options": [
+      "You are requested to hand over the spare keys to the night watchman.",
+      "Please let the spare keys handed over to the night watchman.",
+      "You are ordered to hand over the spare keys to the night watchman.",
+      "Let the spare keys be please handed over to the night watchman."
+    ],
+    "ans": 0,
+    "exp": "Rule ('Please / Kindly' Imperative -> Passive): 'Please / Kindly' যুক্ত অনুরোধমূলক Imperative-কে Passive করলে 'Please' বাদ গিয়ে 'You are requested to + V1...' বসে।"
+  },
+  {
+    "id": "en22_046",
+    "q": "Stand up immediately when the chief justice enters.",
+    "options": [
+      "Let you be stood up immediately when the chief justice enters.",
+      "You are ordered to stand up immediately when the chief justice enters.",
+      "Let stand up immediately when the chief justice enters.",
+      "It is stood up by you when the chief justice enters."
+    ],
+    "ans": 1,
+    "exp": "Rule (Intransitive Imperative -> Passive): 'Stand up / Go away / Work hard / Sit down'-এর মতো Intransitive Imperative-এ কোনো Object নেই; তাই 'Let' দিয়ে নয়, বরং ভাব অনুযায়ী 'You are ordered / advised / told to + V1' দিয়ে Passive করতে হয়!"
+  },
+  {
+    "id": "en22_047",
+    "q": "Always speak the truth even under pressure.",
+    "options": [
+      "Let always the truth spoken even under pressure.",
+      "You are ordered that the truth be spoken always.",
+      "Let the truth always be spoken even under pressure.",
+      "The truth is always spoken even under pressure."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Always + V1 + O' → Passive: 'Let + O + always be + V3' (বা নৈতিক উপদেশ অর্থে 'The truth should always be spoken')। এখানে প্রথম অপশনটি নিখুঁত।"
+  },
+  {
+    "id": "en22_048",
+    "q": "Respect your elderly neighbors.",
+    "options": [
+      "Your elderly neighbors must being respected.",
+      "Let your elderly neighbors respected.",
+      "You are commanded to respect your elderly neighbors.",
+      "Your elderly neighbors should be respected."
+    ],
+    "ans": 3,
+    "exp": "Rule (Moral Advice Imperative): নৈতিক উপদেশ বা কর্তব্য ('Love your country', 'Help the poor', 'Respect your elders') বোঝাতে 'Let'-এর চেয়ে 'Object + should be + V3' ('Your elderly neighbors should be respected') অধিক প্রমিত ও শ্রুতিমধুর!"
+  },
+  {
+    "id": "en22_049",
+    "q": "Do not leave the gas burner unattended.",
+    "options": [
+      "Let not the gas burner be left unattended.",
+      "Let the gas burner not left unattended.",
+      "Let not be left the gas burner unattended.",
+      "The gas burner is not left unattended."
+    ],
+    "ans": 0,
+    "exp": "Rule: Negative Imperative 'Do not + V1 + O' → 'Let not + O + be + V3' ('Let not the gas burner be left unattended') অথবা 'You are warned/advised not to leave...'।"
+  },
+  {
+    "id": "en22_050",
+    "q": "Buy me a fountain pen from the stationery stall.",
+    "options": [
+      "Let me be bought a fountain pen from the stationery stall.",
+      "Let a fountain pen be bought for me from the stationery stall.",
+      "Let a fountain pen be bought to me from the stationery stall.",
+      "A fountain pen is bought for me from the stationery stall."
+    ],
+    "ans": 1,
+    "exp": "Exam Classic Trap! 'Buy / Pluck / Bring / Make + Indirect Object (person) + Direct Object (thing)' যুক্ত Imperative-কে Passive করলে Direct Object আগে আসে এবং ব্যক্তির আগে 'for' বসে ('Let a fountain pen be bought for me')! 'Let me be bought...' বললে 'আমাকে কিনে নাও' হাস্যকর অর্থ দাঁড়ায়!"
+  },
+  {
+    "id": "en22_051",
+    "q": "Pluck me a ripe guava from the lower branch.",
+    "options": [
+      "Let me be plucked a ripe guava from the lower branch.",
+      "Let a ripe guava be plucked to me from the lower branch.",
+      "Let a ripe guava be plucked for me from the lower branch.",
+      "Let a ripe guava be plucked by me from the lower branch."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Pluck me a guava' (= আমার জন্য একটি পেয়ারা পাড়ো) → Passive: 'Let a ripe guava be plucked for me' ('by me' মানে আমার দ্বারা এবং 'Let me be plucked' অর্থহীন)।"
+  },
+  {
+    "id": "en22_052",
+    "q": "Let us arrange a charity concert for the flood victims.",
+    "options": [
+      "A charity concert is arranged for the flood victims by us.",
+      "Let us be arranged a charity concert for the flood victims.",
+      "Let a charity concert arranged for the flood victims by us.",
+      "Let a charity concert be arranged for the flood victims by us."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Let us + V1 + Object' → Passive: 'Let + Object ('a charity concert') + be + V3 ('arranged') + ... + by us' (অথবা 'It is suggested that we should arrange...')।"
+  },
+  {
+    "id": "en22_053",
+    "q": "Kindly verify your passport number before boarding.",
+    "options": [
+      "You are requested to verify your passport number before boarding.",
+      "Let your passport number kindly verified before boarding.",
+      "Your passport number is kindly requested to verify.",
+      "You are ordered to verify your passport number before boarding."
+    ],
+    "ans": 0,
+    "exp": "Rule (Polite Imperative): 'Kindly / Please' ভদ্র অনুরোধ বোঝায়; তাই Passive-এ 'Kindly' বাদ দিয়ে 'You are requested to + V1...' বসে। 'You are ordered to' বাক্যের ভদ্র ভাব নষ্ট করে।"
+  },
+  {
+    "id": "en22_054",
+    "q": "Take good care of the fragile clay figurines.",
+    "options": [
+      "Good care is taken of the fragile clay figurines.",
+      "Let good care be taken of the fragile clay figurines.",
+      "Let the fragile clay figurines be taken good care.",
+      "Let good care taken of the fragile clay figurines."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'take care of' একটি Group Verb Phrase; Passive করলে Preposition 'of' কখনোই বাদ দেওয়া যাবে না ('Let good care be taken of the fragile clay figurines' অথবা 'Let the fragile clay figurines be taken good care of')। দ্বিতীয় অপশনে 'of' বাদ পড়ায় তা ভুল!"
+  },
+  {
+    "id": "en22_055",
+    "q": "The academy awarded Professor Sen a lifetime medal.",
+    "options": [
+      "Professor Sen was awarding a lifetime medal by the academy.",
+      "A lifetime medal was awarded Professor Sen by the academy without 'to'.",
+      "Professor Sen was awarded a lifetime medal by the academy.",
+      "A lifetime medal had been awarded to Professor Sen by the academy."
+    ],
+    "ans": 2,
+    "exp": "Rule (Double Objects — Retained Object): 'award, give, offer, tell, show, teach' দুটি Object নেয় (ব্যক্তি 'Professor Sen' ও বস্তু 'a lifetime medal')। যেকোনো একটিকে Subject করা যায় এবং অন্যটি Retained Object হিসেবে থাকে — তবে বস্তুকে Subject করলে ব্যক্তির আগে 'to/for' ('A lifetime medal was awarded to Professor Sen') রাখা প্রমিত।"
+  },
+  {
+    "id": "en22_056",
+    "q": "The guild members elected Farhana chairperson.",
+    "options": [
+      "Chairperson was elected to Farhana by the guild members.",
+      "Farhana was elected to be chairperson by the guild members.",
+      "Chairperson was elected Farhana by the guild members.",
+      "Farhana was elected chairperson by the guild members."
+    ],
+    "ans": 3,
+    "exp": "Golden Exam Trap (Factitive Verbs)! 'elect, select, make, appoint, nominate, call, name'-এর পর দুটি Noun থাকলে দ্বিতীয়টি ('chairperson') Object নয় বরং Object Complement! তাই কখনোই Complement ('chairperson')-কে Passive-এর Subject করা যায় না — সর্বদা প্রকৃত Object ('Farhana')-কেই Subject করতে হয়!"
+  },
+  {
+    "id": "en22_057",
+    "q": "The villagers named the newly built wooden bridge Shanti Setu.",
+    "options": [
+      "The newly built wooden bridge was named Shanti Setu by the villagers.",
+      "Shanti Setu was named the newly built wooden bridge by the villagers.",
+      "The newly built wooden bridge was naming Shanti Setu by the villagers.",
+      "Shanti Setu was named to the newly built wooden bridge by the villagers."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Shanti Setu' হলো Object Complement (Factitive Complement); তাই কেবল Direct Object 'The newly built wooden bridge'-ই Passive-এর Subject হবে ('was named Shanti Setu')।"
+  },
+  {
+    "id": "en22_058",
+    "q": "The careless carpenter injured himself while planing the teak board.",
+    "options": [
+      "The careless carpenter had injured by himself while planing the board.",
+      "The careless carpenter was injured by himself while planing the teak board.",
+      "The careless carpenter got injured himself while planing the teak board.",
+      "Himself was injured by the careless carpenter while planing the teak board."
+    ],
+    "ans": 1,
+    "exp": "Rule (Reflexive Object -> Passive): Reflexive Pronoun ('himself, herself, themselves') কখনোই বাক্যের Subject হতে পারে না! তাই Active Subject ('The careless carpenter') অপরিবর্তিত থাকে এবং Passive গঠন হয় 'S + be + V3 + by + Reflexive' ('was injured by himself')।"
+  },
+  {
+    "id": "en22_059",
+    "q": "The two rival captains greeted each other warmly after the draw.",
+    "options": [
+      "Each other was greeted warmly by the two rival captains after the draw.",
+      "The two rival captains greeted warmly by each other after the draw.",
+      "The two rival captains were greeted warmly by each other after the draw.",
+      "Each other were greeted warmly by the two rival captains after the draw."
+    ],
+    "ans": 2,
+    "exp": "Rule (Reciprocal Pronoun -> Passive): 'each other / one another' কখনো Subject হয় না; তাই মূল Subject ('The two rival captains') শুরুতেই থাকে এবং 'were greeted by each other' হয়।"
+  },
+  {
+    "id": "en22_060",
+    "q": "The young sprinter ran an unforgettable race in the rain.",
+    "options": [
+      "An unforgettable race had been run by the young sprinter in the rain.",
+      "The young sprinter was run an unforgettable race in the rain.",
+      "An unforgettable race was ran by the young sprinter in the rain.",
+      "An unforgettable race was run by the young sprinter in the rain."
+    ],
+    "ans": 3,
+    "exp": "Rule (Cognate Object): Intransitive Verb যখন সমজাতীয় Noun-কে Object হিসেবে নেয় ('ran a race', 'dreamed a dream', 'fought a good fight', 'slept a sound sleep'), তখন তার Passive হয় ('An unforgettable race was run...')। লক্ষণীয়: 'run'-এর V3 হলো 'run', 'ran' নয়!"
+  },
+  {
+    "id": "en22_061",
+    "q": "Sylhet tea tastes remarkably brisk.",
+    "options": [
+      "Sylhet tea is remarkably brisk when it is tasted.",
+      "Sylhet tea is being tasted remarkably brisk.",
+      "Sylhet tea is tasted remarkably brisk.",
+      "Remarkably brisk is tasted by Sylhet tea."
+    ],
+    "ans": 0,
+    "exp": "Exam Classic Rule (Quasi-Passive with Complement): 'Honey tastes sweet / The rose smells sweet / Cotton feels soft / Sylhet tea tastes brisk' — এগুলো গঠনে Active কিন্তু অর্থে Passive। এদের প্রমিত Passive রূপ: 'Subject + is/are + Adjective + when (it is / they are) + V3' ('Sylhet tea is remarkably brisk when it is tasted')!"
+  },
+  {
+    "id": "en22_062",
+    "q": "Freshly baked clay pots feel surprisingly cool.",
+    "options": [
+      "Surprisingly cool is felt by freshly baked clay pots.",
+      "Freshly baked clay pots are surprisingly cool when they are felt.",
+      "Freshly baked clay pots are felt surprisingly cool.",
+      "Freshly baked clay pots are surprisingly cool when it is felt."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'clay pots' Plural হওয়ায় 'are surprisingly cool when they are felt' (Pronoun 'they' ও 'are' বচন অনুযায়ী Plural হবে, 'when it is felt' নয়!)।"
+  },
+  {
+    "id": "en22_063",
+    "q": "Change into standard passive voice: \"The old stone bridge is building.\"",
+    "options": [
+      "The old stone bridge was built.",
+      "The old stone bridge has been built.",
+      "The old stone bridge is being built.",
+      "The old stone bridge is built by itself."
+    ],
+    "ans": 2,
+    "exp": "Rule (Quasi-Passive without Complement): প্রথাগত সাহিত্যিক ও পরীক্ষামূলক 'The house is building / The bridge is building / The drums are beating' (যার অর্থ Passive) আধুনিক প্রমিত Passive-এ হয় 'Subject + is/are + being + V3' ('The old stone bridge is being built')।"
+  },
+  {
+    "id": "en22_064",
+    "q": "Every coastal navigator knows this treacherous sandbar.",
+    "options": [
+      "This treacherous sandbar is known by every coastal navigator.",
+      "This treacherous sandbar was known to every coastal navigator.",
+      "This treacherous sandbar is known with every coastal navigator.",
+      "This treacherous sandbar is known to every coastal navigator."
+    ],
+    "ans": 3,
+    "exp": "Golden Exam Trap! 'know' Verb-এর Passive-এ কখনোই 'by' বসে না — সর্বদা 'known to' বসে ('is known to every coastal navigator')! (তবে 'known by' কেবল 'চেনার উপায়' বোঝাতে বসে: 'A tree is known by its fruit'!)"
+  },
+  {
+    "id": "en22_065",
+    "q": "The abrupt resignation of the treasurer startled the entire council.",
+    "options": [
+      "The entire council was startled at the abrupt resignation of the treasurer.",
+      "The entire council was startling at the abrupt resignation of the treasurer.",
+      "The entire council is startled at the abrupt resignation of the treasurer.",
+      "The entire council was startled by to the abrupt resignation of the treasurer."
+    ],
+    "ans": 0,
+    "exp": "Rule (Non-'by' Prepositions): 'surprise, astonish, amaze, shock, marvel, alarm, startle' — বিস্ময় বা আতঙ্ক সূচক Verb-এর Passive-এ ঘটনা/বস্তুর আগে 'at' বসে ('was startled at', 'was surprised at', 'was shocked at')।"
+  },
+  {
+    "id": "en22_066",
+    "q": "Her meticulous field notes deeply impressed the visiting botanist.",
+    "options": [
+      "The visiting botanist is deeply impressed with her meticulous field notes.",
+      "The visiting botanist was deeply impressed with her meticulous field notes.",
+      "The visiting botanist was deeply impressed in her meticulous field notes.",
+      "The visiting botanist was deeply impressed to her meticulous field notes."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'satisfy, please, impress, disgust, fill, cover, crowd, line, adorn, decorate'-এর Passive-এ সাধারণত 'with' বসে ('was impressed with / by', 'was satisfied with', 'was pleased with')। এখানে 'with' একমাত্র শুদ্ধ অপশন।"
+  },
+  {
+    "id": "en22_067",
+    "q": "This copper cylinder contains purified rainwater.",
+    "options": [
+      "Purified rainwater was contained in this copper cylinder.",
+      "Purified rainwater is contained with this copper cylinder.",
+      "Purified rainwater is contained in this copper cylinder.",
+      "Purified rainwater is contained by this copper cylinder."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'contain' এবং 'embody'-এর Passive-এ কখনোই 'by' বসে না — সর্বদা 'in' বসে ('is contained in this copper cylinder', 'is embodied in the charter')!"
+  },
+  {
+    "id": "en22_068",
+    "q": "His persistent tardiness annoyed the senior curator.",
+    "options": [
+      "The senior curator was annoyed of his persistent tardiness.",
+      "The senior curator was annoyed to his persistent tardiness.",
+      "The senior curator was annoyed in his persistent tardiness.",
+      "The senior curator was annoyed at his persistent tardiness."
+    ],
+    "ans": 3,
+    "exp": "Rule ('Annoyed with' vs 'Annoyed at'): কোনো ব্যক্তির ওপর বিরক্ত হলে 'annoyed with / vexed with (a person)'; কিন্তু কোনো আচরণ বা ঘটনার ('his persistent tardiness') ওপর বিরক্ত হলে 'annoyed at / by'! এখানে 'at' একমাত্র শুদ্ধ।"
+  },
+  {
+    "id": "en22_069",
+    "q": "Sudden panic seized the passengers when the engine sputtered.",
+    "options": [
+      "The passengers were seized with sudden panic when the engine sputtered.",
+      "The passengers were seized by sudden panic when the engine sputtered.",
+      "The passengers were seized at sudden panic when the engine sputtered.",
+      "The passengers were seized in sudden panic when the engine sputtered."
+    ],
+    "ans": 0,
+    "exp": "Exam Classic Rule! ভয়, আতঙ্ক বা রোগ হঠাৎ পেয়ে বসা অর্থে 'seize'-এর Passive-এ 'by' নয়, সর্বদা 'seized with' বসে ('were seized with panic / with fear / with fever')!"
+  },
+  {
+    "id": "en22_070",
+    "q": "Thick winter mist covered the entire haor basin.",
+    "options": [
+      "The entire haor basin was covered at thick winter mist.",
+      "The entire haor basin was covered with thick winter mist.",
+      "The entire haor basin is covered with thick winter mist.",
+      "The entire haor basin was covered by of thick winter mist."
+    ],
+    "ans": 1,
+    "exp": "Rule: প্রাকৃতিক উপাদান বা আবরণ ('mist, snow, dust, water, leaves') দিয়ে ঢাকা বোঝাতে Passive-এ 'covered with' (বা 'covered in') বসে ('was covered with thick winter mist')।"
+  },
+  {
+    "id": "en22_071",
+    "q": "Traditional boatbuilding crafts interest many cultural anthropologists.",
+    "options": [
+      "Many cultural anthropologists were interested in traditional boatbuilding crafts.",
+      "Many cultural anthropologists are interested by traditional boatbuilding crafts.",
+      "Many cultural anthropologists are interested in traditional boatbuilding crafts.",
+      "Many cultural anthropologists are interested with traditional boatbuilding crafts."
+    ],
+    "ans": 2,
+    "exp": "Rule (Non-'by' Preposition): 'interest' Verb-এর Passive-এ কখনোই 'by' বা 'with' বসে না — সর্বদা 'interested in' বসে ('are interested in traditional boatbuilding crafts')।"
+  },
+  {
+    "id": "en22_072",
+    "q": "Tariq married a marine architect from Chattogram last winter.",
+    "options": [
+      "A marine architect from Chattogram was married by Tariq last winter.",
+      "A marine architect from Chattogram is married to Tariq last winter.",
+      "A marine architect from Chattogram was married with Tariq last winter.",
+      "A marine architect from Chattogram was married to Tariq last winter."
+    ],
+    "ans": 3,
+    "exp": "Exam Classic Trap! Active-এ 'marry' কোনো Preposition নেয় না; কিন্তু Passive-এ স্বামী/স্ত্রীর আগে সর্বদা 'married to' বসে — 'married with' ভুল এবং 'married by' মানে কেবল যিনি বিয়ে পড়িয়েছেন ('married by the registrar')!"
+  },
+  {
+    "id": "en22_073",
+    "q": "Torrential monsoon runoff filled the village pond to the brim.",
+    "options": [
+      "The village pond was filled with torrential monsoon runoff to the brim.",
+      "The village pond was filled by torrential monsoon runoff to the brim.",
+      "The village pond is filled with torrential monsoon runoff to the brim.",
+      "The village pond was filled of torrential monsoon runoff to the brim."
+    ],
+    "ans": 0,
+    "exp": "Rule (Non-'by' Preposition): 'fill' Verb-এর Passive-এ কখনোই 'by' বা 'of' বসে না — সর্বদা 'filled with' বসে ('was filled with torrential monsoon runoff')। (উল্লেখ্য: 'full of', কিন্তু 'filled with'!)"
+  },
+  {
+    "id": "en22_074",
+    "q": "A speeding lorry ran over a stray goat near the toll plaza.",
+    "options": [
+      "A stray goat was run by a speeding lorry over near the toll plaza.",
+      "A stray goat was run over by a speeding lorry near the toll plaza.",
+      "A stray goat was run by a speeding lorry near the toll plaza.",
+      "A stray goat was ran over by a speeding lorry near the toll plaza."
+    ],
+    "ans": 1,
+    "exp": "Rule (Group Verb Passive): Phrasal/Prepositional Verb ('run over, laugh at, look after, deal with, dispense with')-এর Passive-এ Particle/Preposition ('over') সর্বদা V3-এর ঠিক পরেই থাকে ('was run over by...'), কখনো বাদ যায় না! (আর 'run'-এর V3 'run', 'ran' নয়।)"
+  },
+  {
+    "id": "en22_075",
+    "q": "Nobody should look down upon manual artisans.",
+    "options": [
+      "Manual artisans should not looked down upon.",
+      "Manual artisans should be looked down upon by nobody.",
+      "Manual artisans should not be looked down upon.",
+      "Manual artisans should not be looked down."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'look down upon' একটি ৩-শব্দের Group Verb — Passive-এ 'down upon' অটুট থাকবে এবং 'Nobody' থাকার কারণে Verb নেতিবাচক হয়ে 'should not be looked down upon' হবে।"
+  },
+  {
+    "id": "en22_076",
+    "q": "The strict grandmother looked after the three orphaned siblings.",
+    "options": [
+      "The three orphaned siblings was looked after by the strict grandmother.",
+      "The three orphaned siblings were looked by the strict grandmother.",
+      "The three orphaned siblings were looked by the strict grandmother after.",
+      "The three orphaned siblings were looked after by the strict grandmother."
+    ],
+    "ans": 3,
+    "exp": "Rule (Group Verb Passive): Group Verb 'look after'-এর Preposition 'after' কখনোই বিচ্ছিন্ন বা বাদ দেওয়া যাবে না এবং Plural Subject 'siblings'-এর সাথে 'were looked after by...' বসবে।"
+  },
+  {
+    "id": "en22_077",
+    "q": "Her lucid explanation fully satisfied the external examiners.",
+    "options": [
+      "The external examiners were fully satisfied with her lucid explanation.",
+      "The external examiners were fully satisfied by her lucid explanation.",
+      "The external examiners were fully satisfied to her lucid explanation.",
+      "The external examiners were fully satisfied at her lucid explanation."
+    ],
+    "ans": 0,
+    "exp": "Rule (Non-'by' Preposition): 'satisfy'-এর Passive-এ সাধারণত 'by' নয় বরং 'satisfied with' বসে ('were fully satisfied with her lucid explanation')। 'satisfied at/to' অশুদ্ধ।"
+  },
+  {
+    "id": "en22_078",
+    "q": "Early morning shoppers crowded the narrow spice bazaar.",
+    "options": [
+      "The narrow spice bazaar is crowded with early morning shoppers.",
+      "The narrow spice bazaar was crowded with early morning shoppers.",
+      "The narrow spice bazaar was crowded in early morning shoppers.",
+      "The narrow spice bazaar was crowded by early morning shoppers."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'crowd, throng, cram, pack, line'-এর Passive-এ বস্তু বা মানুষের সমাগম বোঝাতে 'with' বসে ('was crowded with shoppers', 'was lined with trees')।"
+  },
+  {
+    "id": "en22_079",
+    "q": "Circumstances obliged the captain to drop anchor early.",
+    "options": [
+      "The captain is obliged to drop anchor early by circumstances.",
+      "The captain was obliged drop anchor early by circumstances.",
+      "The captain was obliged to drop anchor early by circumstances.",
+      "The captain was obliging to drop anchor early."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'oblige someone to + V1' → Passive: 'someone + was obliged to + V1' ('The captain was obliged to drop anchor...'). আর কৃতজ্ঞতা বোঝাতেও 'obliged to (a person)' বসে।"
+  },
+  {
+    "id": "en22_080",
+    "q": "Your punctual submission pleased the senior editor immensely.",
+    "options": [
+      "The senior editor was immensely pleased of your punctual submission.",
+      "The senior editor is immensely pleased with your punctual submission.",
+      "The senior editor was immensely pleased to your punctual submission.",
+      "The senior editor was immensely pleased with your punctual submission."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'please'-এর Passive-এ সাধারণত 'pleased with' (বা 'pleased at/by') বসে; প্রদত্ত অপশনগুলোতে Past Tense 'was immensely pleased with' একমাত্র শুদ্ধ উত্তর।"
+  },
+  {
+    "id": "en22_081",
+    "q": "The museum curator showed the visitors a rare sixteenth-century astrolabe.",
+    "options": [
+      "A rare sixteenth-century astrolabe was shown to the visitors by the museum curator.",
+      "A rare sixteenth-century astrolabe was shown for the visitors by the museum curator.",
+      "The visitors was shown a rare sixteenth-century astrolabe by the curator.",
+      "A rare sixteenth-century astrolabe was showed to the visitors by the museum curator."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'show' Verb-এর Direct Object ('astrolabe')-কে Subject করলে ব্যক্তির আগে 'to' ('shown to the visitors') বসে এবং 'show'-এর V3 হলো 'shown' ('showed' নয়)।"
+  },
+  {
+    "id": "en22_082",
+    "q": "The municipality laughed at the novice engineer's solar drainage plan.",
+    "options": [
+      "The novice engineer's solar drainage plan was laughing at by the municipality.",
+      "The novice engineer's solar drainage plan was laughed at by the municipality.",
+      "The novice engineer's solar drainage plan was laughed by the municipality.",
+      "The novice engineer's solar drainage plan had been laughed at by the municipality."
+    ],
+    "ans": 1,
+    "exp": "Rule (Prepositional Verb Passive): 'laugh at' (= উপহাস করা) একটি অবিচ্ছেদ্য Prepositional Verb; Passive করলে 'at' অবশ্যই V3-এর সাথে থাকবে ('was laughed at by the municipality')।"
+  },
+  {
+    "id": "en22_083",
+    "q": "The headmaster made the careless clerk rewrite the ledger.",
+    "options": [
+      "The careless clerk was made rewriting the ledger by the headmaster.",
+      "The ledger was made to rewrite by the careless clerk.",
+      "The careless clerk was made to rewrite the ledger by the headmaster.",
+      "The careless clerk was made rewrite the ledger by the headmaster."
+    ],
+    "ans": 2,
+    "exp": "Golden Exam Rule! Active-এ 'make, see, hear, watch, bid, help'-এর পর Bare Infinitive ('rewrite') বসলেও Passive Voice-এ অবশ্যই Full Infinitive ('to rewrite') বসে! (ব্যতিক্রম শুধু 'let', যা Passive-এও 'to' নেয় না।)"
+  },
+  {
+    "id": "en22_084",
+    "q": "Several commuters saw the thief snatch the gold chain.",
+    "options": [
+      "The thief was saw to snatch the gold chain by several commuters.",
+      "The gold chain was seen snatching by the thief.",
+      "The thief was seen snatch the gold chain by several commuters.",
+      "The thief was seen to snatch the gold chain by several commuters."
+    ],
+    "ans": 3,
+    "exp": "Rule: Active-এ 'saw + object + V1 ('snatch')' → Passive-এ 'was seen + to + V1 ('was seen to snatch')'! (আর Active-এ 'snatching' থাকলে Passive-এও 'was seen snatching' থাকত।)"
+  },
+  {
+    "id": "en22_085",
+    "q": "The warden let the stranded hikers enter the rest house.",
+    "options": [
+      "The stranded hikers were let enter the rest house by the warden.",
+      "The stranded hikers were let to enter the rest house by the warden.",
+      "The stranded hikers were letting enter the rest house.",
+      "The rest house was let entered by the stranded hikers."
+    ],
+    "ans": 0,
+    "exp": "Special Exception! 'make/see/hear' Passive-এ 'to' নেয়, কিন্তু 'let' Passive-এও Bare Infinitive নেয় ('were let enter' — 'were let to enter' ভুল!)। তবে আধুনিক ইংরেজিতে 'were allowed to enter' আরও বেশি স্বাভাবিক।"
+  },
+  {
+    "id": "en22_086",
+    "q": "It is time to audit the quarterly fuel receipts.",
+    "options": [
+      "It is time that the quarterly fuel receipts should audit.",
+      "It is time for the quarterly fuel receipts to be audited.",
+      "It is time the quarterly fuel receipts to be audited.",
+      "The quarterly fuel receipts is time to be audited."
+    ],
+    "ans": 1,
+    "exp": "Rule ('It is time + to + V1 + O' -> Passive): এই বিশেষ কাঠামোর প্রমিত Passive রূপ হলো 'It is time + for + Object + to be + V3' ('It is time for the quarterly fuel receipts to be audited')।"
+  },
+  {
+    "id": "en22_087",
+    "q": "There is no time to lose before the storm hits.",
+    "options": [
+      "There is no time to losing before the storm hits.",
+      "There is no time to have lost before the storm hits.",
+      "There is no time to be lost before the storm hits.",
+      "No time is there to be lost before the storm hits."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'There is + Noun + to + V1' → Passive: 'There is + Noun + to be + V3' ('There is no time to be lost', 'There is a lot of work to be done')।"
+  },
+  {
+    "id": "en22_088",
+    "q": "The committee recommended building a second ferry jetty.",
+    "options": [
+      "A second ferry jetty was recommended building by the committee.",
+      "The committee was recommended to build a second ferry jetty.",
+      "Building a second ferry jetty recommended by the committee.",
+      "The committee recommended that a second ferry jetty should be built."
+    ],
+    "ans": 3,
+    "exp": "Rule ('advise / recommend / suggest / propose + V-ing + Object'): এ ধরনের বাক্যকে Passive করার প্রমিত কাঠামো হলো 'S + Verb + that + Object + should be + V3' ('recommended that a second ferry jetty should be built')।"
+  },
+  {
+    "id": "en22_089",
+    "q": "She hates people interrupting her during violin practice.",
+    "options": [
+      "She hates being interrupted during violin practice.",
+      "She is hated being interrupted during violin practice.",
+      "People are hated to interrupt her during violin practice.",
+      "Her violin practice is hated to be interrupted."
+    ],
+    "ans": 0,
+    "exp": "Rule (Passive Gerund): Active Subject ('She') এবং ভেতরের Object ('her') একই ব্যক্তি হলে 'S + Verb (like/hate/remember/avoid) + being + V3' ('She hates being interrupted') হয়!"
+  },
+  {
+    "id": "en22_090",
+    "q": "People believe that the sunken cargo ship holds ancient porcelain.",
+    "options": [
+      "That the sunken cargo ship holds ancient porcelain believed by people.",
+      "It is believed that the sunken cargo ship holds ancient porcelain.",
+      "The sunken cargo ship is believed holding ancient porcelain.",
+      "It was believed that the sunken cargo ship holds ancient porcelain."
+    ],
+    "ans": 1,
+    "exp": "Rule (Reporting Verb Passive — Impersonal): 'People believe / say / think / know / rumor that + Clause' → Passive দুটি রূপে হয়: (১) 'It is believed that + Clause', অথবা (২) Personal Passive: 'The sunken cargo ship is believed to hold ancient porcelain'।"
+  },
+  {
+    "id": "en22_091",
+    "q": "Historians say that the monk translated forty Sanskrit texts",
+    "options": [
+      "It is said the monk to have translated forty Sanskrit texts.",
+      "The monk was said to translate forty Sanskrit texts.",
+      "The monk is said to have translated forty Sanskrit texts.",
+      "The monk is said to translate forty Sanskrit texts."
+    ],
+    "ans": 2,
+    "exp": "High-Level Personal Passive Rule! Reporting Verb Present ('say') কিন্তু ভেতরের কাজটি অতীত ('translated') হলে Personal Passive-এ Perfect Infinitive ('to have + V3') বসে: 'The monk is said to have translated...'! ('to translate' বর্তমান বোঝাত।)"
+  },
+  {
+    "id": "en22_092",
+    "q": "I know that he drafted the entire charter.",
+    "options": [
+      "He is known by me to draft the entire charter.",
+      "It is known by me that the entire charter was drafted by him.",
+      "That the entire charter drafted by him is known to me.",
+      "It is known to me that the entire charter was drafted by him."
+    ],
+    "ans": 3,
+    "exp": "Rule: Complex Sentence-এ উভয় Clause-ই Transitive হলে দুটি Clause-ই Passive করা যায় — 'know' এর সাথে 'to me' ('by me' নয়!) এবং 'drafted' -> 'was drafted by him'।"
+  },
+  {
+    "id": "en22_093",
+    "q": "One should discharge one's civic duties faithfully.",
+    "options": [
+      "Civic duties should be discharged faithfully.",
+      "One's civic duties should be discharged faithfully by one.",
+      "Civic duties are discharged faithfully by one.",
+      "Civic duties should have been discharged faithfully."
+    ],
+    "ans": 0,
+    "exp": "Exam Classic Rule! 'One should discharge one's civic duties' বা 'One should keep one's promises'-এর Passive-এ 'one's' এবং 'by one' উভয়ই বাদ পড়ে — প্রমিত সংক্ষিপ্ত Passive হলো 'Civic duties should be discharged faithfully'!"
+  },
+  {
+    "id": "en22_094",
+    "q": "The editor asked a cartographer to redraw the regional map.",
+    "options": [
+      "The editor was asked to redraw the regional map.",
+      "The editor asked for the regional map to be redrawn by a cartographer.",
+      "A cartographer was asked the regional map to redraw.",
+      "The regional map was asked to redraw by a cartographer."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'ask + person + to + V1 + Object' → Object-কে কেন্দ্র করে Passive Infinitive ('to be + V3') গঠন: 'The editor asked for the regional map to be redrawn...' (অথবা 'A cartographer was asked to redraw the regional map by the editor')।"
+  },
+  {
+    "id": "en22_095",
+    "q": "The ancient copperplate charter was discovered by a farmer in Cumilla.",
+    "options": [
+      "A farmer in Cumilla had discovered the ancient copperplate charter.",
+      "A farmer in Cumilla was discovering the ancient copperplate charter.",
+      "A farmer in Cumilla discovered the ancient copperplate charter.",
+      "A farmer in Cumilla has discovered the ancient copperplate charter."
+    ],
+    "ans": 2,
+    "exp": "Rule (Passive -> Active): Passive Verb 'was discovered' হলো Past Simple Passive; তাই Active-এও Past Simple ('discovered') বসবে ('has discovered / had discovered' Tense বদলে দেয়)।"
+  },
+  {
+    "id": "en22_096",
+    "q": "Why wasn't the safety audit report signed by the treasurer?",
+    "options": [
+      "Why hadn't the treasurer signed the safety audit report?",
+      "Why didn't the treasurer signed the safety audit report?",
+      "Why doesn't the treasurer sign the safety audit report?",
+      "Why didn't the treasurer sign the safety audit report?"
+    ],
+    "ans": 3,
+    "exp": "Rule (Negative Interrogative Passive -> Active): 'wasn't + V3' (Past Simple Passive) → Active: 'Why didn't + Subject ('the treasurer') + V1 ('sign') + Object?'। ('didn't ... signed' অশুদ্ধ।)"
+  },
+  {
+    "id": "en22_097",
+    "q": "English is spoken across every continent.",
+    "options": [
+      "People speak English across every continent.",
+      "Someone spoke English across every continent.",
+      "People are speaking English across every continent.",
+      "Everyone has spoken English across every continent."
+    ],
+    "ans": 0,
+    "exp": "Rule (Agentless Passive -> Active): Passive-এ 'by + agent' উহ্য থাকলে Active করার সময় অর্থ অনুযায়ী উপযুক্ত Subject ('People / We / Someone / The police') বসাতে হয় এবং Present Simple ('is spoken') -> 'speak' রাখতে হয়।"
+  },
+  {
+    "id": "en22_098",
+    "q": "My leather satchel has been stolen on the commuter train.",
+    "options": [
+      "The commuter train has stolen my leather satchel.",
+      "Someone has stolen my leather satchel on the commuter train.",
+      "Someone had stolen my leather satchel on the commuter train.",
+      "Someone stole my leather satchel on the commuter train."
+    ],
+    "ans": 1,
+    "exp": "Rule: Present Perfect Passive ('has been stolen') + অজানা চোর → Active-এ 'Someone has stolen...' (Present Perfect) বসবে ('stole' Past Simple হওয়ায় Tense বদলে যায়)।"
+  },
+  {
+    "id": "en22_099",
+    "q": "The coastal lighthouse is being restored at great expense.",
+    "options": [
+      "Workers restore the coastal lighthouse at great expense.",
+      "Workers were restoring the coastal lighthouse at great expense.",
+      "Workers are restoring the coastal lighthouse at great expense.",
+      "Workers have restored the coastal lighthouse at great expense."
+    ],
+    "ans": 2,
+    "exp": "Rule (Continuous Passive -> Active): Present Continuous Passive ('is being restored')-কে Active করলে অজানা এজেন্ট ('Workers / They') এনে Present Continuous ('are restoring') বসাতে হয়।"
+  },
+  {
+    "id": "en22_100",
+    "q": "The suspect was arrested at dawn near the ferry ghat.",
+    "options": [
+      "The ferry ghat arrested the suspect at dawn.",
+      "The police had arrested the suspect at dawn near the ferry ghat.",
+      "Someone arrests the suspect at dawn near the ferry ghat.",
+      "The police arrested the suspect at dawn near the ferry ghat."
+    ],
+    "ans": 3,
+    "exp": "Rule (Implied Agent): 'arrest' করার স্বতঃসিদ্ধ ও স্বাভাবিক কর্তা হলো 'The police' এবং 'was arrested' Past Simple Passive হওয়ায় Active হবে 'The police arrested...'।"
+  },
+  {
+    "id": "en22_101",
+    "q": "Which sentence CANNOT be converted into a grammatical passive voice?",
+    "options": [
+      "The antique porcelain bowl resembles a Ming dynasty vessel.",
+      "The curator placed the antique porcelain bowl in a glass case.",
+      "The antique porcelain bowl fascinated every visiting curator.",
+      "The artisan glazed the antique porcelain bowl by hand."
+    ],
+    "ans": 0,
+    "exp": "Rule (Unpassivizable Stative Verbs): 'resemble, have (মালিকানা), lack, fit, suit, cost, weigh, hold (ধারণক্ষমতা)'-এর মতো Stative Transitive Verb-এর Object থাকলেও এদের Passive Voice হয় না! ('A Ming vessel is resembled by the bowl' সম্পূর্ণ অশুদ্ধ!)"
+  },
+  {
+    "id": "en22_102",
+    "q": "Which sentence cannot be changed into the passive voice?",
+    "options": [
+      "Geologists studied the sharp tremor carefully.",
+      "A sharp tremor occurred along the northern fault line at midnight.",
+      "Seismographs recorded a sharp tremor along the northern fault line.",
+      "The sharp tremor rattled fragile ceramic jars in the kitchen."
+    ],
+    "ans": 1,
+    "exp": "Rule (Intransitive Verbs): 'occur, happen, exist, appear, disappear, die, sleep, arrive, fall' হলো Intransitive Verb — এদের কোনো Direct Object নেই, তাই এদের কখনোই Passive ('was occurred / was happened') হয় না!"
+  },
+  {
+    "id": "en22_103",
+    "q": "The committee appointed Dr. Rahman to chair the inquiry.",
+    "options": [
+      "The inquiry was appointed by Dr. Rahman to chair.",
+      "Dr. Rahman was appointing to chair the inquiry by the committee.",
+      "Dr. Rahman was appointed by the committee to chair the inquiry.",
+      "To chair the inquiry was appointed Dr. Rahman by the committee."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'appoint + Object ('Dr. Rahman') + to-infinitive' কাঠামোতে Object 'Dr. Rahman' Subject হবে এবং Infinitive অংশ অপরিবর্তিত থাকবে ('Dr. Rahman was appointed by the committee to chair the inquiry')।"
+  },
+  {
+    "id": "en22_104",
+    "q": "We must look into the sudden drop in river water levels.",
+    "options": [
+      "Into the sudden drop in river water levels must be looked.",
+      "The sudden drop in river water levels must be looked.",
+      "The sudden drop in river water levels must have been looked into.",
+      "The sudden drop in river water levels must be looked into."
+    ],
+    "ans": 3,
+    "exp": "Rule: Modal + Group Verb ('must look into') → Passive: 'Object + must be + looked into' ('into' অটুট থাকবে এবং 'by us' উহ্য রাখা স্বাভাবিক)।"
+  },
+  {
+    "id": "en22_105",
+    "q": "Choose the correct passive sentence.",
+    "options": [
+      "Three parked rickshaws got damaged during the sudden hailstorm.",
+      "Three parked rickshaws were got damaged during the sudden hailstorm.",
+      "Three parked rickshaws got damaging during the sudden hailstorm.",
+      "Three parked rickshaws get damaged yesterday during the hailstorm."
+    ],
+    "ans": 0,
+    "exp": "Modern Grammar Rule (Get-Passive): আকস্মিক বা অনাকাঙ্ক্ষিত দুর্ঘটনা বোঝাতে আধুনিক ইংরেজিতে 'be + V3'-এর পাশাপাশি 'get + V3' ('got damaged, got stolen, got injured, got caught') সম্পূর্ণ প্রমিত! ('were got damaged' ভুল।)"
+  },
+  {
+    "id": "en22_106",
+    "q": "It is rumored that the historic theater will be reopened in December.",
+    "options": [
+      "Someone is rumoring that December will reopen the theater.",
+      "People rumor that they will reopen the historic theater in December.",
+      "The historic theater rumors to reopen in December.",
+      "People rumored that the historic theater was reopened in December."
+    ],
+    "ans": 1,
+    "exp": "Rule: Impersonal Passive ('It is rumored that...') + Future Passive ('will be reopened') → দুটিই Active করলে 'People rumor that they will reopen the historic theater in December' হয়।"
+  },
+  {
+    "id": "en22_107",
+    "q": "These antique brass compasses need polishing before the exhibition.",
+    "options": [
+      "Polishing is needed by these antique brass compasses.",
+      "These antique brass compasses need to polish before the exhibition.",
+      "These antique brass compasses need to be polished before the exhibition.",
+      "These antique brass compasses are needed polishing before the exhibition."
+    ],
+    "ans": 2,
+    "exp": "Rule ('Need / Want / Require + V-ing'): 'need polishing / require repairing'-এর ভেতরেই Passive অর্থ নিহিত থাকে; এর সরাসরি Passive Infinitive সমতুল্য রূপ হলো 'need to be polished' ('need to polish' Active হয়ে ভুল অর্থ দেয়)।"
+  },
+  {
+    "id": "en22_108",
+    "q": "Tall mahogany trees lined both sides of the old Dinajpur road.",
+    "options": [
+      "Both sides of the old Dinajpur road was lined with tall mahogany trees.",
+      "Both sides of the old Dinajpur road were lined by tall mahogany trees.",
+      "Both sides of the old Dinajpur road are lined with tall mahogany trees.",
+      "Both sides of the old Dinajpur road were lined with tall mahogany trees."
+    ],
+    "ans": 3,
+    "exp": "Rule (Non-'by' Preposition): 'line, border, decorate, adorn, cover'-এর Passive-এ কোনো প্রাকৃতিক উপাদান বা সজ্জার আগে 'with' বসে ('were lined with tall mahogany trees') এবং 'Both sides' Plural হওয়ায় 'were' বসবে।"
+  },
+  {
+    "id": "en22_109",
+    "q": "She wants someone to translate her Bengali novella into French.",
+    "options": [
+      "She wants her Bengali novella to be translated into French.",
+      "Her Bengali novella is wanted to translate into French.",
+      "She wants her Bengali novella to translating into French.",
+      "She is wanted her Bengali novella translated into French."
+    ],
+    "ans": 0,
+    "exp": "Rule ('want / would like + someone + to + V1 + Object'): অনির্দিষ্ট 'someone' বাদ দিয়ে Object-কেন্দ্রিক Passive করতে 'Subject + wants + Object + to be + V3' ('wants her Bengali novella to be translated') বসে।"
+  },
+  {
+    "id": "en22_110",
+    "q": "The endangered river dolphins must be protected by strict fishing laws.",
+    "options": [
+      "Strict fishing laws should protect the endangered river dolphins.",
+      "Strict fishing laws must protect the endangered river dolphins.",
+      "The endangered river dolphins must protect strict fishing laws.",
+      "Strict fishing laws must protected the endangered river dolphins."
+    ],
+    "ans": 1,
+    "exp": "Rule (Modal Passive -> Active): 'must be protected by + Agent' → Active-এ 'Agent ('Strict fishing laws') + must + V1 ('protect') + Object ('the endangered river dolphins')' বসে। Modal 'must' বদলে 'should' করা যাবে না।"
+  },
+  {
+    "id": "en22_111",
+    "q": "The abrupt collapse of the wooden jetty shocked the entire fishing community.",
+    "options": [
+      "The entire fishing community is shocked at the abrupt collapse of the wooden jetty.",
+      "The entire fishing community had shocked at the abrupt collapse of the wooden jetty.",
+      "The entire fishing community was shocked at the abrupt collapse of the wooden jetty.",
+      "The entire fishing community was shocked with to the abrupt collapse of the wooden jetty."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'shock, stun, alarm, amaze, astonish, surprise'-এর Passive-এ ঘটনার আগে সাধারণত 'at' (বা 'by') বসে ('was shocked at the abrupt collapse'); Past Simple বজায় থাকায় 'was shocked' সঠিক।"
+  },
+  {
+    "id": "en22_112",
+    "q": "Who can decipher this faded medieval copperplate?",
+    "options": [
+      "Who can be deciphered this faded medieval copperplate?",
+      "By whom could this faded medieval copperplate be deciphered?",
+      "By whom this faded medieval copperplate can be deciphered?",
+      "By whom can this faded medieval copperplate be deciphered?"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Who + Modal + V1 + O?' -> Passive): 'By whom + Modal ('can') + Object + be + V3?' ('By whom can this faded medieval copperplate be deciphered?')। Modal 'can' বদলে 'could' হবে না এবং 'can' অবশ্যই Subject-এর আগে বসবে।"
+  }
+]

@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "en18_001",
+    "q": "What is the fundamental grammatical difference between a phrase and a clause?",
+    "options": [
+      "A clause contains a subject and a finite verb, whereas a phrase does not",
+      "A phrase must be longer than five words, whereas a clause is shorter",
+      "A phrase always contains a finite verb, whereas a clause never does",
+      "A clause cannot function as a noun, whereas a phrase can"
+    ],
+    "ans": 0,
+    "exp": "Core Concept: Phrase হলো একাধিক শব্দের সমষ্টি যাতে কোনো Subject + Finite Verb-এর জোড়া থাকে না (যেমন: 'in the garden', 'to win the race')। বিপরীতে Clause-এ অবশ্যই একটি Subject ও একটি Finite Verb থাকে (যেমন: 'when the bell rang')।"
+  },
+  {
+    "id": "en18_002",
+    "q": "In \"Qualifying for the national scholarship required immense discipline,\" the group of words 'Qualifying for the national scholarship' is a —",
+    "options": [
+      "Prepositional phrase",
+      "Noun phrase",
+      "Adverbial phrase",
+      "Adjective phrase"
+    ],
+    "ans": 1,
+    "exp": "Rule (Noun Phrase Test): পুরো শব্দগুচ্ছটি Verb 'required'-এর Subject হিসেবে বসেছে এবং একে 'It' দিয়ে প্রতিস্থাপন করা যায় ('It required immense discipline')। গঠনগতভাবে এটি একটি Gerund Phrase, কিন্তু ক্রিয়াগতভাবে (Functionally) Noun Phrase।"
+  },
+  {
+    "id": "en18_003",
+    "q": "In \"She enjoys reading classic Bengali short stories,\" what kind of phrase is 'reading classic Bengali short stories'?",
+    "options": [
+      "Adjective phrase",
+      "Adverbial phrase",
+      "Noun phrase",
+      "Conjunctional phrase"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'What does she enjoy?' — এই প্রশ্নের উত্তরে পুরো শব্দগুচ্ছটি Transitive Verb 'enjoys'-এর Object হিসেবে কাজ করছে ('She enjoys it')। যে Phrase বাক্যে Subject বা Object হয়, তা সর্বদা Noun Phrase।"
+  },
+  {
+    "id": "en18_004",
+    "q": "In \"A woman of extraordinary patience led the rural vaccination drive,\" the words 'of extraordinary patience' form an —",
+    "options": [
+      "Absolute phrase",
+      "Noun phrase",
+      "Adverbial phrase",
+      "Adjective phrase"
+    ],
+    "ans": 3,
+    "exp": "Rule (Adjective Phrase): Preposition 'of' দিয়ে শুরু হলেও পুরো Phrase-টি পূর্ববর্তী Noun 'A woman'-কে modify করছে ('কেমন নারী?' — অসাধারণ ধৈর্যশীল নারী)। Noun-কে বিশেষায়িত করায় ক্রিয়াগতভাবে এটি Adjective Phrase।"
+  },
+  {
+    "id": "en18_005",
+    "q": "In \"The bridge built across the wide estuary opened last spring,\" what kind of phrase is 'built across the wide estuary'?",
+    "options": [
+      "Adjective phrase",
+      "Adverbial phrase",
+      "Noun phrase",
+      "Verbal phrase"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'built across the wide estuary' একটি Past Participial Phrase যা Noun 'The bridge'-কে post-modify করছে ('কোন সেতুটি?')। Noun-এর গুণ বা পরিচয় নির্দেশ করায় এটি Adjective Phrase হিসেবে কাজ করছে।"
+  },
+  {
+    "id": "en18_006",
+    "q": "In \"The rescue launch moved with remarkable speed despite the fog,\" what kind of phrase is 'with remarkable speed'?",
+    "options": [
+      "Noun phrase",
+      "Adverbial phrase",
+      "Appositive phrase",
+      "Adjective phrase"
+    ],
+    "ans": 1,
+    "exp": "Rule (Adverbial Phrase): 'How did the rescue launch move?' — Verb 'moved'-এর ধরন (manner) বোঝাচ্ছে ('remarkably swiftly')। Verb-কে modify করায় Preposition দিয়ে শুরু হওয়া সত্ত্বেও এটি Adverbial Phrase of Manner।"
+  },
+  {
+    "id": "en18_007",
+    "q": "In \"He left the coastal village in search of better medical facilities,\" the phrase 'in search of' is a —",
+    "options": [
+      "Adjective phrase",
+      "Interjectional phrase",
+      "Prepositional phrase",
+      "Noun phrase"
+    ],
+    "ans": 2,
+    "exp": "Rule (Prepositional Phrase / Complex Preposition): যে Phrase-এর শুরুতে ও শেষে Preposition থাকে এবং পুরো গুচ্ছটি একটি একক Preposition-এর মতো কাজ করে ('in search of, in front of, by dint of, on behalf of, in spite of'), তাকে প্রথাগত পরীক্ষায় Prepositional Phrase বলে।"
+  },
+  {
+    "id": "en18_008",
+    "q": "In \"We stayed indoors on account of the sudden hailstorm,\" what type of phrase is 'on account of'?",
+    "options": [
+      "Verb phrase",
+      "Conjunctional phrase",
+      "Adverbial phrase",
+      "Prepositional phrase"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'on account of' (= কারণে / because of) শুরুতে 'on' এবং শেষে 'of' নিয়ে একটি একক Preposition-এর কাজ করছে এবং এর পর Noun Phrase ('the sudden hailstorm') বসেছে। তাই এটি Prepositional Phrase।"
+  },
+  {
+    "id": "en18_009",
+    "q": "In \"She succeeded by dint of relentless perseverance,\" what type of phrase is 'by dint of'?",
+    "options": [
+      "Prepositional phrase",
+      "Gerund phrase",
+      "Adjective phrase",
+      "Noun phrase"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'by dint of' (= বলে/মাধ্যমে), 'by means of', 'by virtue of', 'in lieu of', 'with a view to' — শুরু ও শেষে Preposition যুক্ত হয়ে একটি Preposition-এর কাজ করায় এগুলো Prepositional Phrase (বা Complex Preposition)।"
+  },
+  {
+    "id": "en18_010",
+    "q": "In \"The veteran diplomat spoke as well as his interpreter could translate,\" what type of phrase is 'as well as'?",
+    "options": [
+      "Adjective phrase",
+      "Conjunctional phrase",
+      "Interjectional phrase",
+      "Prepositional phrase"
+    ],
+    "ans": 1,
+    "exp": "Rule (Conjunctional Phrase): একাধিক শব্দ মিলে একটি Conjunction-এর কাজ করলে ('as well as, as soon as, in order that, so that, even though, as long as') তাকে Conjunctional Phrase বলে।"
+  },
+  {
+    "id": "en18_011",
+    "q": "In \"Good heavens! You nearly dropped the antique compass,\" the words 'Good heavens!' constitute an —",
+    "options": [
+      "Noun phrase",
+      "Absolute phrase",
+      "Interjectional phrase",
+      "Adverbial phrase"
+    ],
+    "ans": 2,
+    "exp": "Rule (Interjectional Phrase): একাধিক শব্দ মিলে হঠাৎ বিস্ময়, শোক, আনন্দ বা আবেগ প্রকাশ করলে ('Good heavens!, By Jove!, What a pity!, For goodness' sake!, Oh dear me!') তাকে Interjectional Phrase বলে।"
+  },
+  {
+    "id": "en18_012",
+    "q": "In \"The ferry should have been inspected before noon,\" what kind of phrase is 'should have been inspected'?",
+    "options": [
+      "Prepositional phrase",
+      "Adverbial phrase",
+      "Participle phrase",
+      "Verb phrase"
+    ],
+    "ans": 3,
+    "exp": "Rule (Verb Phrase): এক বা একাধিক Auxiliary/Modal Verb ('should have been') এবং মূল Verb ('inspected') মিলে বাক্যের ক্রিয়া অংশ গঠন করলে তাকে Verb Phrase (Verbal Phrase) বলে।"
+  },
+  {
+    "id": "en18_013",
+    "q": "In \"Dr. Sen, a renowned cardiologist from Chattogram, chaired the symposium,\" the words 'a renowned cardiologist from Chattogram' form an —",
+    "options": [
+      "Appositive phrase",
+      "Adverbial phrase",
+      "Absolute phrase",
+      "Prepositional phrase"
+    ],
+    "ans": 0,
+    "exp": "Rule (Appositive Phrase): কোনো Noun ('Dr. Sen')-এর ঠিক পরে বসে সেই একই ব্যক্তি বা বস্তুর অতিরিক্ত পরিচয় দানকারী Noun Phrase-কে Appositive Phrase বলে। এটি সাধারণত দুপাশে কমা দিয়ে আলাদা থাকে।"
+  },
+  {
+    "id": "en18_014",
+    "q": "In \"Weather permitting, the river survey will begin at six tomorrow,\" what kind of phrase is 'Weather permitting'?",
+    "options": [
+      "Noun clause",
+      "Absolute phrase",
+      "Appositive phrase",
+      "Adverbial clause"
+    ],
+    "ans": 1,
+    "exp": "Rule (Nominative Absolute Phrase): Noun/Pronoun ('Weather') + Participle ('permitting') মিলে গঠিত যে Phrase-এর নিজস্ব Subject আছে কিন্তু কোনো Finite Verb নেই এবং যা পুরো বাক্যকে modify করে, তাকে Absolute Phrase বলে ('His work done, he left'; 'God willing, we shall succeed')।"
+  },
+  {
+    "id": "en18_015",
+    "q": "Identify the absolute phrase in \"Her notebook tucked safely under her arm, Maya hurried to the archive.\"",
+    "options": [
+      "hurried to the archive",
+      "Maya hurried",
+      "Her notebook tucked safely under her arm",
+      "safely under her arm"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Her notebook' (Noun) + 'tucked safely under her arm' (Past Participle Phrase) মিলে সম্পূর্ণ একটি স্বাধীন কাঠামো গঠন করেছে যা মূল Clause ('Maya hurried...')-এর পটভূমি বর্ণনা করছে; তাই এটিই Absolute Phrase।"
+  },
+  {
+    "id": "en18_016",
+    "q": "In \"He is a man of few words,\" why is 'of few words' an ADJECTIVE phrase rather than an adverbial phrase?",
+    "options": [
+      "Because it stands at the very end of the sentence",
+      "Because it starts with the preposition 'of'",
+      "Because 'few' is an adverb",
+      "Because it modifies the noun 'man' rather than a verb"
+    ],
+    "ans": 3,
+    "exp": "Rule: অবস্থান বা শুরুর শব্দ নয়, বরং কাকে modify করছে সেটিই মূল কথা! এখানে 'of few words' (= স্বল্পভাষী) Noun 'man'-এর গুণ প্রকাশ করছে; তাই এটি Adjective Phrase।"
+  },
+  {
+    "id": "en18_017",
+    "q": "In \"I stood right beside the ancient banyan tree,\" what kind of phrase is 'right beside the ancient banyan tree'?",
+    "options": [
+      "Adverbial phrase of place",
+      "Adjective phrase",
+      "Noun phrase",
+      "Appositive phrase"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Where did I stand?' — এই প্রশ্নের উত্তরে পুরো শব্দগুচ্ছটি Intransitive Verb 'stood'-এর স্থান (place) নির্দেশ করছে। Verb-কে modify করায় এটি Adverbial Phrase of Place (Adjective Phrase নয়)।"
+  },
+  {
+    "id": "en18_018",
+    "q": "In \"To err is human, to forgive divine,\" what grammatical function does the phrase 'To err' serve?",
+    "options": [
+      "Adjective phrase modifying 'human'",
+      "Noun phrase acting as subject",
+      "Prepositional phrase",
+      "Adverbial phrase of purpose"
+    ],
+    "ans": 1,
+    "exp": "Rule: গঠনগতভাবে Infinitive Phrase ('To err') এখানে Linking Verb 'is'-এর Subject হিসেবে বসেছে এবং 'It' দিয়ে প্রতিস্থাপনযোগ্য ('It is human')। তাই ক্রিয়াগতভাবে এটি Noun Phrase।"
+  },
+  {
+    "id": "en18_019",
+    "q": "In \"They climbed the watchtower to spot the incoming cyclone,\" what function does 'to spot the incoming cyclone' perform?",
+    "options": [
+      "Noun phrase as direct object",
+      "Appositive phrase",
+      "Adverbial phrase of purpose",
+      "Adjective phrase modifying 'watchtower'"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Why did they climb the watchtower?' — Verb 'climbed'-এর উদ্দেশ্য (purpose) বোঝাচ্ছে। তাই গঠনগতভাবে Infinitive Phrase হলেও ক্রিয়াগতভাবে এটি Adverbial Phrase of Purpose।"
+  },
+  {
+    "id": "en18_020",
+    "q": "In \"She had no time to waste on trivial quarrels,\" how does 'to waste on trivial quarrels' function?",
+    "options": [
+      "Adverbial phrase of reason",
+      "Noun phrase as object",
+      "Conjunctional phrase",
+      "Adjective phrase modifying 'time'"
+    ],
+    "ans": 3,
+    "exp": "Rule: এখানে Infinitive Phrase 'to waste on trivial quarrels' সরাসরি পূর্ববর্তী Noun 'time'-কে modify করছে ('কোন ধরনের সময়? — নষ্ট করার মতো সময়'); তাই এটি Adjective Phrase।"
+  },
+  {
+    "id": "en18_021",
+    "q": "In \"His dream of becoming a maritime architect finally came true,\" what is 'of becoming a maritime architect'?",
+    "options": [
+      "Adjective phrase modifying 'dream'",
+      "Adverbial phrase modifying 'came'",
+      "Interjectional phrase",
+      "Verb phrase"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'of becoming a maritime architect' পূর্ববর্তী Noun 'dream'-কে বিশেষায়িত করছে ('কীসের স্বপ্ন?')। Noun-কে modify করায় Prepositional/Gerund গুচ্ছটি এখানে Adjective Phrase।"
+  },
+  {
+    "id": "en18_022",
+    "q": "In \"The committee met once every two months,\" what kind of phrase is 'once every two months'?",
+    "options": [
+      "Prepositional phrase",
+      "Adverbial phrase of frequency",
+      "Adjective phrase",
+      "Noun phrase as object"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'How often did the committee meet?' — Verb 'met'-এর পুনরাবৃত্তি বা পৌনঃপুনিকতা (frequency) নির্দেশ করায় এটি Adverbial Phrase of Frequency।"
+  },
+  {
+    "id": "en18_023",
+    "q": "In \"The parcel was heavier than I expected, far beyond the weight limit,\" what kind of phrase is 'far beyond the weight limit'?",
+    "options": [
+      "Conjunctional phrase",
+      "Verb phrase",
+      "Adjective phrase acting as a complement",
+      "Noun phrase"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'far beyond the weight limit' (= অতিরিক্ত ওজনবিশিষ্ট) সরাসরি Subject 'The parcel'-এর অবস্থা/মাত্রা প্রকাশ করছে; তাই এটি Adjective Phrase (Predicate Complement)।"
+  },
+  {
+    "id": "en18_024",
+    "q": "In \"We have no doubt about the honesty of our treasurer,\" what function does 'the honesty of our treasurer' play?",
+    "options": [
+      "Adjective phrase modifying 'doubt'",
+      "Absolute phrase",
+      "Adverbial phrase of manner",
+      "Noun phrase as object of the preposition 'about'"
+    ],
+    "ans": 3,
+    "exp": "Rule: Preposition 'about'-এর পর বসে তার Object হিসেবে কাজ করায় 'the honesty of our treasurer' একটি Noun Phrase। (আর পুরো 'about the honesty of our treasurer' মিলে Noun 'doubt'-কে modify করায় Adjective Phrase।)"
+  },
+  {
+    "id": "en18_025",
+    "q": "In \"The man in the blue linen kurta is our visiting botanist,\" what type of phrase is 'in the blue linen kurta'?",
+    "options": [
+      "Adjective phrase",
+      "Noun phrase",
+      "Prepositional verb",
+      "Adverbial phrase"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Which man?' — Preposition 'in' দিয়ে শুরু হলেও পুরো Phrase-টি Noun 'The man'-কে চিহ্নিত/modify করছে; তাই ক্রিয়াগতভাবে এটি Adjective Phrase।"
+  },
+  {
+    "id": "en18_026",
+    "q": "In \"She answered every question without a moment's hesitation,\" what kind of phrase is 'without a moment's hesitation'?",
+    "options": [
+      "Appositive phrase",
+      "Adverbial phrase of manner",
+      "Noun phrase as object",
+      "Adjective phrase modifying 'question'"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'How did she answer?' — এই প্রশ্নের উত্তরে পুরো Phrase-টি Verb 'answered'-এর ভঙ্গি/ধরন (manner: 'unhesitatingly') প্রকাশ করছে; তাই এটি Adverbial Phrase of Manner।"
+  },
+  {
+    "id": "en18_027",
+    "q": "In \"Walking barefoot on wet moss can be hazardous,\" what kind of phrase is 'Walking barefoot on wet moss'?",
+    "options": [
+      "Adverbial phrase",
+      "Absolute phrase",
+      "Noun phrase",
+      "Adjective phrase"
+    ],
+    "ans": 2,
+    "exp": "Rule: গঠনগতভাবে এটি Gerund Phrase, কিন্তু পুরো শব্দগুচ্ছটি Modal Verb 'can be'-এর Subject হিসেবে বসেছে ('It can be hazardous')। তাই ক্রিয়াগতভাবে এটি Noun Phrase।"
+  },
+  {
+    "id": "en18_028",
+    "q": "In \"Having completed the soil survey, the agronomists returned to Dinajpur,\" what kind of phrase is 'Having completed the soil survey'?",
+    "options": [
+      "Prepositional phrase",
+      "Noun phrase functioning as subject",
+      "Appositive phrase",
+      "Participial phrase functioning adverbially"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Having + V3' দিয়ে গঠিত Perfect Participial Phrase-টি মূল কাজের ('returned') সময়/পূর্বশর্ত বোঝাচ্ছে এবং Subject 'the agronomists'-কে যুক্ত করছে; তাই এটি Participial/Adverbial Phrase।"
+  },
+  {
+    "id": "en18_029",
+    "q": "In \"All the mangoes in that bamboo basket are ripe,\" what is the Head Word of the noun phrase 'All the mangoes in that bamboo basket'?",
+    "options": [
+      "mangoes",
+      "All",
+      "basket",
+      "bamboo"
+    ],
+    "ans": 0,
+    "exp": "Rule (Head Word of a Noun Phrase): একটি Noun Phrase-এর মূল বা কেন্দ্রবিন্দু শব্দটি হলো সেই Noun যার সাথে Verb ('are')-এর বচন মেলে। এখানে 'All the' Pre-modifier এবং 'in that bamboo basket' Post-modifier; মূল Head Word হলো 'mangoes'।"
+  },
+  {
+    "id": "en18_030",
+    "q": "In \"He looked up the archaic idiom in a worn leather lexicon,\" what kind of phrase is 'looked up'?",
+    "options": [
+      "Prepositional phrase",
+      "Verb phrase",
+      "Noun phrase",
+      "Adverbial phrase"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'looked up' একটি Phrasal Verb (Group Verb) যা একটি একক ক্রিয়া ('consulted/searched') হিসেবে বাক্যের Predicate-এ কাজ করছে — তাই এটি Verb/Verbal Phrase।"
+  },
+  {
+    "id": "en18_031",
+    "q": "In \"The library remained open all through the rainy afternoon,\" what type of phrase is 'all through the rainy afternoon'?",
+    "options": [
+      "Conjunctional phrase",
+      "Adjective phrase modifying 'library'",
+      "Adverbial phrase of time",
+      "Noun phrase as complement"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'For how long did the library remain open?' — Verb 'remained open'-এর সময়কাল বা স্থায়িত্ব নির্দেশ করায় এটি Adverbial Phrase of Time (Adjective Phrase নয়)।"
+  },
+  {
+    "id": "en18_032",
+    "q": "In \"The desire to learn never fades in a curious mind,\" what kind of phrase is 'to learn'?",
+    "options": [
+      "Adverbial phrase modifying 'fades'",
+      "Noun phrase as subject",
+      "Verb phrase",
+      "Adjective phrase modifying 'desire'"
+    ],
+    "ans": 3,
+    "exp": "Rule: এখানে Infinitive 'to learn' সরাসরি পূর্ববর্তী Noun 'desire'-কে বিশেষায়িত করছে ('কোন ধরনের আকাঙ্ক্ষা? — শেখার আকাঙ্ক্ষা')। Noun-কে modify করায় এটি Adjective Phrase।"
+  },
+  {
+    "id": "en18_033",
+    "q": "In \"He won the medal fair and square,\" the binomial 'fair and square' acts as an —",
+    "options": [
+      "Adverbial phrase of manner",
+      "Adjective phrase modifying 'medal'",
+      "Conjunctional phrase",
+      "Noun phrase as object"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'fair and square' (= সৎ ও ন্যায্য উপায়ে / honestly) এখানে Verb 'won'-কে modify করছে ('How did he win?'); তাই এটি Adverbial Phrase of Manner।"
+  },
+  {
+    "id": "en18_034",
+    "q": "In \"They donated medical supplies in lieu of cash,\" the expression 'in lieu of' is a —",
+    "options": [
+      "Noun phrase",
+      "Prepositional phrase",
+      "Conjunctional phrase",
+      "Adverbial phrase"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'in lieu of' (= পরিবর্তে / instead of) একটি Complex/Phrasal Preposition যার শুরুতে 'in' ও শেষে 'of' রয়েছে এবং এটি Noun ('cash')-এর আগে বসেছে।"
+  },
+  {
+    "id": "en18_035",
+    "q": "In \"The coastal village, its embankments breached by the tide, awaited rescue,\" what type of phrase is 'its embankments breached by the tide'?",
+    "options": [
+      "Relative clause",
+      "Noun clause",
+      "Absolute phrase",
+      "Appositive phrase"
+    ],
+    "ans": 2,
+    "exp": "Rule: নিজস্ব Noun Subject ('its embankments') + Past Participle ('breached by the tide') রয়েছে, কোনো Finite Verb নেই — তাই এটি একটি ধ্রুপদী Nominative Absolute Phrase।"
+  },
+  {
+    "id": "en18_036",
+    "q": "In \"She spoke loud and clear so the back bench could hear,\" what kind of phrase is 'loud and clear'?",
+    "options": [
+      "Prepositional phrase",
+      "Appositive phrase",
+      "Noun phrase",
+      "Adverbial phrase"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'loud and clear' (= স্পষ্ট ও উচ্চৈঃস্বরে) একটি দ্বৈত Idiomatic Phrase যা সরাসরি Verb 'spoke'-এর ভঙ্গি বা ধরন (manner) বোঝাচ্ছে; তাই এটি Adverbial Phrase।"
+  },
+  {
+    "id": "en18_037",
+    "q": "In \"What the committee proposed yesterday surprised the entire council,\" what kind of clause is 'What the committee proposed yesterday'?",
+    "options": [
+      "Noun clause as subject of the verb",
+      "Adverbial clause of time",
+      "Coordinate clause",
+      "Adjective clause modifying 'council'"
+    ],
+    "ans": 0,
+    "exp": "Rule (Noun Clause — Subject): পুরো Clause-টি Verb 'surprised'-এর Subject ('It surprised the entire council')। 'What' দিয়ে শুরু হয়ে 'It' দিয়ে প্রতিস্থাপনযোগ্য হলেই তা Noun Clause।"
+  },
+  {
+    "id": "en18_038",
+    "q": "In \"Nobody could explain why the ferry engine stalled mid-river,\" the clause 'why the ferry engine stalled mid-river' is a —",
+    "options": [
+      "Adverbial clause of reason",
+      "Noun clause as object of the verb",
+      "Principal clause",
+      "Adjective clause modifying 'nobody'"
+    ],
+    "ans": 1,
+    "exp": "Rule (Noun Clause — Object): Transitive Verb 'explain'-এর Object ('explain it' — কী ব্যাখ্যা করতে পারল না?)। 'why' থাকলেই Adverbial নয়; যেহেতু এটি Verb-এর Object, তাই এটি Noun Clause!"
+  },
+  {
+    "id": "en18_039",
+    "q": "In \"Pay close attention to whatever the safety instructor demonstrates,\" what kind of clause is 'whatever the safety instructor demonstrates'?",
+    "options": [
+      "Principal clause",
+      "Adverbial clause of condition",
+      "Noun clause as object of a preposition",
+      "Adjective clause modifying 'attention'"
+    ],
+    "ans": 2,
+    "exp": "Rule (Noun Clause — Object of Preposition): Preposition 'to'-এর ঠিক পরে বসে তার Object ('attention to it') হিসেবে কাজ করছে; Preposition-এর Object সর্বদা Noun বা Noun Clause হয়।"
+  },
+  {
+    "id": "en18_040",
+    "q": "In \"The plain truth is that we lacked adequate drainage pumps,\" the clause 'that we lacked adequate drainage pumps' is a —",
+    "options": [
+      "Relative clause",
+      "Adjective clause modifying 'truth'",
+      "Adverbial clause of result",
+      "Noun clause as subject complement"
+    ],
+    "ans": 3,
+    "exp": "Rule (Noun Clause — Complement): Linking Verb 'is'-এর পরে বসে Subject 'The plain truth'-এর পূর্ণ পরিচয় দিচ্ছে ('The truth is it')। Linking Verb-এর পরের 'that'-Clause সর্বদা Noun Clause!"
+  },
+  {
+    "id": "en18_041",
+    "q": "In \"The rumor that the historic ferry terminal would close sparked protests,\" what kind of clause is 'that the historic ferry terminal would close'?",
+    "options": [
+      "Noun clause in apposition to 'rumor'",
+      "Adverbial clause of cause",
+      "Adjective clause modifying 'rumor'",
+      "Coordinate clause"
+    ],
+    "ans": 0,
+    "exp": "Exam Classic High-Level Trap! 'The rumor that the terminal would close' — এখানে 'that' হলো Conjunction (কোনো Pronoun নয়), আর Clause-টি গুজবটির বিষয়বস্তু নিজেই (= 'The rumor = the terminal would close')। তাই এটি Adjective Clause নয়, বরং Noun Clause in Apposition!"
+  },
+  {
+    "id": "en18_042",
+    "q": "\"The rumor that the clerk spread yesterday proved completely false.\" What is 'that the clerk spread yesterday'?",
+    "options": [
+      "Principal clause",
+      "Adjective clause modifying 'rumor'",
+      "Noun clause in apposition",
+      "Adverbial clause of time"
+    ],
+    "ans": 1,
+    "exp": "Crucial Distinction! এখানে 'that' হলো Relative Pronoun (= 'which') এবং Verb 'spread'-এর Object হিসেবে কাজ করছে ('the clerk spread [the rumor]')। গুজবটির বিষয়বস্তু নয় বরং 'কোন গুজবটি' তা চিহ্নিত করায় এটি Adjective/Relative Clause!"
+  },
+  {
+    "id": "en18_043",
+    "q": "In \"It is widely acknowledged that mangrove forests buffer coastal cyclones,\" what kind of clause is 'that mangrove forests buffer coastal cyclones'?",
+    "options": [
+      "Adverbial clause of result",
+      "Adjective clause modifying 'It'",
+      "Noun clause in apposition to dummy 'It'",
+      "Coordinate clause"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'It is + Adj/Participle + that-clause' কাঠামোতে 'It' হলো Dummy Subject এবং পরের 'that'-Clause হলো আসল Subject (Extraposed Noun Clause in apposition to 'It')।"
+  },
+  {
+    "id": "en18_044",
+    "q": "In \"The village where my grandfather taught for forty years now has a college,\" what kind of clause is 'where my grandfather taught for forty years'?",
+    "options": [
+      "Noun clause",
+      "Adverbial clause of place",
+      "Coordinate clause",
+      "Adjective clause"
+    ],
+    "ans": 3,
+    "exp": "Golden Exam Trap! 'where'-এর ঠিক আগে স্থানবাচক Antecedent Noun ('The village') থাকলে এবং Clause-টি সেই Noun-টিকে বিশেষায়িত করলে ('কোন গ্রামটি?') তা Adverbial নয়, বরং Adjective/Relative Clause!"
+  },
+  {
+    "id": "en18_045",
+    "q": "\"Wild orchids thrive where the mountain mist lingers longest.\" What is 'where the mountain mist lingers longest'?",
+    "options": [
+      "Adverbial clause of place",
+      "Adjective clause modifying 'orchids'",
+      "Noun clause as object",
+      "Principal clause"
+    ],
+    "ans": 0,
+    "exp": "Rule: এখানে 'where'-এর আগে কোনো স্থানবাচক Antecedent Noun নেই; বরং Clause-টি সরাসরি Verb 'thrive'-কে modify করছে ('কোথায় জন্মায়?')। তাই এটি Adverbial Clause of Place!"
+  },
+  {
+    "id": "en18_046",
+    "q": "\"No one knows where the missing copperplate was hidden.\" What is 'where the missing copperplate was hidden'?",
+    "options": [
+      "Principal clause",
+      "Noun clause",
+      "Adjective clause",
+      "Adverbial clause of place"
+    ],
+    "ans": 1,
+    "exp": "Rule: এখানে 'where...'-Clause-টি Transitive Verb 'knows'-এর Object ('No one knows it') হিসেবে বসেছে। 'কী জানে না?' প্রশ্নের উত্তর দেওয়ায় এটি Noun Clause!"
+  },
+  {
+    "id": "en18_047",
+    "q": "In \"I still remember the afternoon when the first metro train arrived,\" what kind of clause is 'when the first metro train arrived'?",
+    "options": [
+      "Coordinate clause",
+      "Noun clause",
+      "Adjective clause",
+      "Adverbial clause of time"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'when'-এর ঠিক আগে সময়বাচক Antecedent Noun ('the afternoon') আছে এবং Clause-টি সেই বিকেলটিকে নির্দিষ্ট করছে ('কোন বিকেলটি?')। তাই এটি Adjective/Relative Clause!"
+  },
+  {
+    "id": "en18_048",
+    "q": "In \"The street lamps flicker on automatically when dusk falls,\" what kind of clause is 'when dusk falls'?",
+    "options": [
+      "Noun clause",
+      "Principal clause",
+      "Adjective clause",
+      "Adverbial clause of time"
+    ],
+    "ans": 3,
+    "exp": "Rule: এখানে 'when'-এর আগে কোনো সময়বাচক Noun নেই; Clause-টি সরাসরি Verb 'flicker on'-এর সময় নির্দেশ করছে ('কখন জ্বলে ওঠে?')। তাই এটি Adverbial Clause of Time।"
+  },
+  {
+    "id": "en18_049",
+    "q": "In \"Ask the stationmaster when the express departs,\" what kind of clause is 'when the express departs'?",
+    "options": [
+      "Noun clause",
+      "Adverbial clause of time",
+      "Coordinate clause",
+      "Adjective clause"
+    ],
+    "ans": 0,
+    "exp": "Rule: এখানে 'when' সময়বাচক শব্দ হলেও পুরো Clause-টি Verb 'Ask'-এর Direct Object হিসেবে বসেছে ('Ask the stationmaster it')। Verb-এর Object হওয়ায় এটি Adverbial নয়, Noun Clause।"
+  },
+  {
+    "id": "en18_050",
+    "q": "In \"She spoke so calmly that every anxious passenger relaxed,\" what kind of clause is 'that every anxious passenger relaxed'?",
+    "options": [
+      "Adjective clause",
+      "Adverbial clause of result",
+      "Noun clause",
+      "Adverbial clause of purpose"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'so + Adj/Adv + that' এবং 'such + Noun + that' কাঠামোতে 'that'-যুক্ত Clause-টি কাজের ফলাফল বা পরিণতি বোঝায়; তাই এটি Adverbial Clause of Result/Consequence।"
+  },
+  {
+    "id": "en18_051",
+    "q": "In \"We reinforced the river dike so that the paddy fields would stay dry,\" what kind of clause is 'so that the paddy fields would stay dry'?",
+    "options": [
+      "Adverbial clause of result",
+      "Adjective clause",
+      "Adverbial clause of purpose",
+      "Noun clause"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'so that / in order that / lest' দিয়ে কাজের উদ্দেশ্য (purpose) বোঝানো হয়; তাই এটি Adverbial Clause of Purpose। ('so ... that' মাঝখানে শব্দ থাকলে Result, আর একসাথে 'so that' থাকলে Purpose!)"
+  },
+  {
+    "id": "en18_052",
+    "q": "In \"Although the route was steep, the cyclists reached the summit before sunset,\" what kind of clause is 'Although the route was steep'?",
+    "options": [
+      "Adverbial clause of condition",
+      "Coordinate clause",
+      "Adverbial clause of reason",
+      "Adverbial clause of concession"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Although, though, even though, even if' দিয়ে বিপরীত পরিস্থিতি বা ছাড় (concession/contrast) বোঝালে তা Adverbial Clause of Concession হয়।"
+  },
+  {
+    "id": "en18_053",
+    "q": "In \"Unless the backup generator starts soon, the vaccine freezer will warm up,\" what kind of clause is 'Unless the backup generator starts soon'?",
+    "options": [
+      "Adverbial clause of condition",
+      "Noun clause",
+      "Adverbial clause of concession",
+      "Adverbial clause of time"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'if, unless, provided that, on condition that, as long as, in case' দ্বারা গঠিত শর্তাধীন Clause ('যদি না জেনারেটর চালু হয়') সর্বদা Adverbial Clause of Condition হয়।"
+  },
+  {
+    "id": "en18_054",
+    "q": "In \"He acts as if he had never committed an error,\" what kind of clause is 'as if he had never committed an error'?",
+    "options": [
+      "Adverbial clause of condition",
+      "Adverbial clause of manner",
+      "Noun clause",
+      "Adjective clause"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'as, as if, as though' দিয়ে মূল Verb ('acts')-এর ক্রিয়া করার ভঙ্গি বা ধরন ('কীভাবে আচরণ করে?') বোঝালে তা Adverbial Clause of Manner হিসেবে শ্রেণিবদ্ধ হয়।"
+  },
+  {
+    "id": "en18_055",
+    "q": "In \"This coastal ferry is far faster than the old paddle steamer was,\" what kind of clause is 'than the old paddle steamer was'?",
+    "options": [
+      "Coordinate clause",
+      "Adjective clause",
+      "Adverbial clause of comparison",
+      "Noun clause"
+    ],
+    "ans": 2,
+    "exp": "Rule: Comparative Adjective ('faster')-এর সাথে 'than' (বা Positive-এ 'as ... as') দিয়ে তুলনামূলক মাত্রা নির্দেশকারী Subordinate Clause-কে Adverbial Clause of Comparison (বা Degree) বলে।"
+  },
+  {
+    "id": "en18_056",
+    "q": "In \"Since the bridge is under inspection, heavy trucks must use the ferry,\" what kind of clause is 'Since the bridge is under inspection'?",
+    "options": [
+      "Adverbial clause of time",
+      "Adverbial clause of condition",
+      "Noun clause",
+      "Adverbial clause of reason"
+    ],
+    "ans": 3,
+    "exp": "Rule: এখানে 'Since' সময় ('থেকে') নয় বরং 'যেহেতু' (because) অর্থ প্রকাশ করছে; তাই এটি Adverbial Clause of Reason/Cause। ('Since he moved to Dhaka' হলে Adverbial Clause of Time হতো।)"
+  },
+  {
+    "id": "en18_057",
+    "q": "In \"There is no parent but wishes for a child's happiness,\" what kind of clause is 'but wishes for a child's happiness'?",
+    "options": [
+      "Adjective clause",
+      "Adverbial clause of contrast",
+      "Coordinate clause",
+      "Noun clause"
+    ],
+    "ans": 0,
+    "exp": "Classic High-Level Exam Trap! এখানে 'but' = 'who does not' (Negative Relative Pronoun)! এটি পূর্ববর্তী Noun 'parent'-কে modify করছে ('এমন কোনো মা-বাবা নেই যিনি চান না...'), তাই এটি Adjective/Relative Clause!"
+  },
+  {
+    "id": "en18_058",
+    "q": "In \"Such books as inspire critical thinking belong in every school library,\" what kind of clause is 'as inspire critical thinking'?",
+    "options": [
+      "Noun clause",
+      "Adjective clause",
+      "Adverbial clause of comparison",
+      "Adverbial clause of manner"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'such ... as' এবং 'the same ... as' কাঠামোতে 'as' Relative Pronoun হিসেবে কাজ করে এবং পূর্ববর্তী Noun ('books')-কে modify করে; তাই 'as inspire critical thinking' একটি Adjective/Relative Clause!"
+  },
+  {
+    "id": "en18_059",
+    "q": "In \"The architect, whose sketches won first prize, comes from Dinajpur,\" what type of relative clause is 'whose sketches won first prize'?",
+    "options": [
+      "Defining adjective clause",
+      "Adverbial clause of reason",
+      "Non-defining adjective clause",
+      "Noun clause in apposition"
+    ],
+    "ans": 2,
+    "exp": "Rule (Defining vs Non-Defining): দুই পাশে কমা দিয়ে আলাদা করা Relative Clause মূল পরিচয় অপরিহার্যভাবে সীমাবদ্ধ না করে কেবল অতিরিক্ত তথ্য (extra info) দেয়; একে Non-defining / Non-restrictive Relative Clause বলে।"
+  },
+  {
+    "id": "en18_060",
+    "q": "In \"The bridge collapsed overnight, which severed trade between two districts,\" what is 'which severed trade between two districts' called?",
+    "options": [
+      "Noun clause as object",
+      "Defining adjective clause",
+      "Adverbial clause of purpose",
+      "Sentential relative clause"
+    ],
+    "ans": 3,
+    "exp": "Modern Grammar Concept (Sentential Relative Clause): যখন ', which' কোনো একটিমাত্র Noun-কে নয় বরং আগের পুরো Clause-টিকে ('The bridge collapsed overnight') নির্দেশ করে, তখন তাকে Sentential Relative Clause বলে। এখানে কখনোই 'that' বসানো যায় না!"
+  },
+  {
+    "id": "en18_061",
+    "q": "In \"The textbook you recommended helped me grasp calculus,\" why is 'you recommended' still a valid adjective clause?",
+    "options": [
+      "Because it is a contact clause where the object relative pronoun 'that/which' is omitted",
+      "Because it is a participial phrase",
+      "Because it has no finite verb",
+      "Because 'recommended' is a noun"
+    ],
+    "ans": 0,
+    "exp": "Rule (Contact / Zero-Relative Clause): Defining Relative Clause-এ Relative Pronoun ('that/which/whom') যখন Object হিসেবে বসে, তখন তা উহ্য রাখা যায় ('The textbook [that] you recommended') — এতে Clause-টির Subject ('you') ও Finite Verb ('recommended') অটুট থাকে।"
+  },
+  {
+    "id": "en18_062",
+    "q": "In \"Ask whoever arrives at the reception desk first,\" what kind of clause is 'whoever arrives at the reception desk first'?",
+    "options": [
+      "Adverbial clause of condition",
+      "Noun clause",
+      "Adjective clause",
+      "Principal clause"
+    ],
+    "ans": 1,
+    "exp": "Rule (Free/Nominal Relative Clause): 'whoever, whatever, whichever' যখন কোনো Antecedent Noun ছাড়াই Verb ('Ask')-এর Object হিসেবে বসে ('Ask anyone who arrives first'), তখন তা Noun Clause!"
+  },
+  {
+    "id": "en18_063",
+    "q": "\"Whoever wins the municipal election, flood drainage must remain top priority.\" What is 'Whoever wins the municipal election'?",
+    "options": [
+      "Noun clause as subject",
+      "Coordinate clause",
+      "Adverbial clause of concession",
+      "Adjective clause"
+    ],
+    "ans": 2,
+    "exp": "Crucial Distinction! এখানে 'Whoever wins...' (= No matter who wins = যেই জিতুক না কেন) মূল Clause-এর Subject বা Object নয়, বরং ছাড়/বৈপরীত্য (concession) প্রকাশ করছে; তাই এটি Adverbial Clause of Concession!"
+  },
+  {
+    "id": "en18_064",
+    "q": "In \"I am not sure whether the ferry runs during dense fog,\" what kind of clause is 'whether the ferry runs during dense fog'?",
+    "options": [
+      "Adjective clause modifying 'sure'",
+      "Adverbial clause of condition",
+      "Coordinate clause",
+      "Noun clause as complement of an adjective"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'sure, certain, glad, afraid, aware, sorry'-এর মতো Adjective-এর পরে বসা 'that / whether / wh-' Clause-কে Adjective-এর Complement রূপে Noun Clause ধরা হয় ('I am sure that...', 'I am not sure whether...')।"
+  },
+  {
+    "id": "en18_065",
+    "q": "In \"He asked me if I had visited Paharpur before,\" what kind of clause is 'if I had visited Paharpur before'?",
+    "options": [
+      "Noun clause",
+      "Adverbial clause of condition",
+      "Coordinate clause",
+      "Adjective clause"
+    ],
+    "ans": 0,
+    "exp": "Exam Favorite Trap! 'if' দেখলেই Adverbial Clause of Condition ভাবা ভুল! এখানে 'if' (= whether) Verb 'asked'-এর Direct Object ('He asked me it') তৈরি করেছে; তাই এটি Noun Clause!"
+  },
+  {
+    "id": "en18_066",
+    "q": "In \"We will visit Paharpur tomorrow if the weather clears,\" what kind of clause is 'if the weather clears'?",
+    "options": [
+      "Principal clause",
+      "Adverbial clause of condition",
+      "Noun clause",
+      "Adjective clause"
+    ],
+    "ans": 1,
+    "exp": "Rule: এখানে 'if the weather clears' কোনো Verb-এর Object নয়, বরং মূল ক্রিয়া 'will visit'-এর শর্ত নির্দেশ করছে ('কোন শর্তে যাব?')। তাই এটি Adverbial Clause of Condition।"
+  },
+  {
+    "id": "en18_067",
+    "q": "In \"The reason why he resigned remains confidential,\" what kind of clause is 'why he resigned'?",
+    "options": [
+      "Coordinate clause",
+      "Noun clause as subject",
+      "Adjective clause modifying 'reason'",
+      "Adverbial clause of reason"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'why'-এর ঠিক আগে Antecedent Noun 'The reason' রয়েছে এবং 'why he resigned' সেই Noun-টিকে বিশেষায়িত করছে ('কোন কারণটি?')। তাই এটি Adjective/Relative Clause। (যদি শুধু 'Why he resigned remains confidential' হতো, তবে Noun Clause হতো!)"
+  },
+  {
+    "id": "en18_068",
+    "q": "In \"Why he resigned so abruptly remains a mystery,\" what kind of clause is 'Why he resigned so abruptly'?",
+    "options": [
+      "Principal clause",
+      "Adjective clause",
+      "Adverbial clause of reason",
+      "Noun clause as subject"
+    ],
+    "ans": 3,
+    "exp": "Rule: এখানে 'Why'-এর আগে কোনো Antecedent Noun নেই; পুরো 'Why...'-Clause-টিই মূল Verb 'remains'-এর Subject হিসেবে বসেছে ('It remains a mystery')। তাই এটি Noun Clause!"
+  },
+  {
+    "id": "en18_069",
+    "q": "In \"She worked hard, and she eventually earned the gold medal,\" what kind of clause is 'and she eventually earned the gold medal'?",
+    "options": [
+      "Coordinate clause",
+      "Subordinate adverbial clause",
+      "Adjective clause",
+      "Subordinate noun clause"
+    ],
+    "ans": 0,
+    "exp": "Rule (Coordinate Clause): Coordinating Conjunction ('and, but, or, yet, so, for, nor') দিয়ে যুক্ত দুটি সমমর্যাদার স্বাধীন Clause-কে Coordinate Clauses বলে।"
+  },
+  {
+    "id": "en18_070",
+    "q": "In \"Look before you leap,\" what kind of clause is 'before you leap'?",
+    "options": [
+      "Noun clause",
+      "Adverbial clause of time",
+      "Adjective clause",
+      "Coordinate clause"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Look' হলো Principal Imperative Clause (উহ্য Subject 'you'); আর 'before you leap' ক্রিয়ার সময় ('কখন তাকাবে?') নির্দেশ করায় Adverbial Clause of Time।"
+  },
+  {
+    "id": "en18_071",
+    "q": "In \"Strike while the iron is hot,\" what kind of clause is 'while the iron is hot'?",
+    "options": [
+      "Noun clause",
+      "Adverbial clause of condition",
+      "Adverbial clause of time",
+      "Adjective clause"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'while the iron is hot' (= যখন লোহা গরম থাকে) প্রবাদটিতে Imperative ক্রিয়া 'Strike'-এর উপযুক্ত সময় নির্দেশ করছে ('কখন আঘাত করবে?'); তাই এটি Adverbial Clause of Time।"
+  },
+  {
+    "id": "en18_072",
+    "q": "In \"Tell me how you solved the differential equation,\" what kind of clause is 'how you solved the differential equation'?",
+    "options": [
+      "Coordinate clause",
+      "Adverbial clause of manner",
+      "Adjective clause",
+      "Noun clause"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'how' থাকা সত্ত্বেও পুরো Clause-টি Verb 'Tell'-এর Direct Object ('Tell me it')। 'কী বলবে?' প্রশ্নের উত্তর দেওয়ায় এটি Noun Clause, Adverbial নয়।"
+  },
+  {
+    "id": "en18_073",
+    "q": "Which sentence correctly reduces the relative clause in \"Students who wish to attend the lecture must register online\"?",
+    "options": [
+      "Students wishing to attend the lecture must register online.",
+      "Students to wishing attend the lecture must register online.",
+      "Students wish to attend the lecture must register online.",
+      "Students wished to attend the lecture must register online."
+    ],
+    "ans": 0,
+    "exp": "Rule (Active Relative Clause Reduction): Active Relative Clause ('who wish / who are standing') সংক্ষিপ্ত করতে Relative Pronoun ও Auxiliary বাদ দিয়ে মূল Verb-এর Present Participle ('V-ing' = 'wishing') বসে।"
+  },
+  {
+    "id": "en18_074",
+    "q": "Which sentence correctly reduces the relative clause in \"The manuscripts which were discovered in Comilla date back to the eighth century\"?",
+    "options": [
+      "The manuscripts were discovered in Comilla date back to the eighth century.",
+      "The manuscripts discovered in Comilla date back to the eighth century.",
+      "The manuscripts which discovered in Comilla date back to the eighth century.",
+      "The manuscripts discovering in Comilla date back to the eighth century."
+    ],
+    "ans": 1,
+    "exp": "Rule (Passive Relative Clause Reduction): Passive Relative Clause ('which were discovered') সংক্ষিপ্ত করলে Relative Pronoun ('which') এবং 'be' Verb ('were') বাদ গিয়ে শুধু Past Participle ('discovered') থাকে।"
+  },
+  {
+    "id": "en18_075",
+    "q": "Why CANNOT the relative clause in \"The letter that arrived this morning had no stamp\" be reduced to \"The letter arrived this morning had no stamp\"?",
+    "options": [
+      "Because passive verbs cannot be reduced",
+      "Because 'morning' is an adverb of time",
+      "Because 'arrive' is an active intransitive verb, so bare 'arrived' creates a false finite verb / double-verb error",
+      "Because 'that' can never be deleted in any sentence"
+    ],
+    "ans": 2,
+    "exp": "High-Level Reduction Trap! 'arrive' Intransitive ও Active; তাই 'that' বাদ দিলে 'The letter arrived ... had' বাক্যে দুটি Finite Verb পাশাপাশি বসে মারাত্মক ভুল হয়। Active ক্রিয়া সংক্ষিপ্ত করতে হলে V-ing ('arriving') লাগে, V2 নয়।"
+  },
+  {
+    "id": "en18_076",
+    "q": "Which sentence correctly reduces the adverbial clause in \"Although she was exhausted from the shift, she checked every chart\"?",
+    "options": [
+      "Although exhausting from the shift, she checked every chart.",
+      "Although she exhausted from the shift, she checked every chart.",
+      "Although was exhausted from the shift, she checked every chart.",
+      "Although exhausted from the shift, she checked every chart."
+    ],
+    "ans": 3,
+    "exp": "Rule (Verbless Adverbial Clause Reduction): উভয় Clause-এর Subject একই ('she') এবং Subordinate Clause-এ 'be' Verb ('was') থাকলে Subject + 'be' বাদ দিয়ে 'Although exhausted from the shift, ...' লেখা সম্পূর্ণ প্রমিত।"
+  },
+  {
+    "id": "en18_077",
+    "q": "Which of the following sentences is grammatically incorrect?",
+    "options": [
+      "While crossing the busy avenue, a speeding bus splashed water on my shoes.",
+      "While crossing the busy avenue, I got splashed by a speeding bus.",
+      "While I was crossing the busy avenue, a speeding bus splashed my shoes.",
+      "Crossing the busy avenue, the pedestrians paused at the curb."
+    ],
+    "ans": 0,
+    "exp": "Golden Reduction Rule! Adverbial Clause সংক্ষিপ্ত করে 'While crossing...' লিখতে হলে Main Clause-এর Subject-কেই ওই কাজটি ('crossing') করতে হবে! প্রথম বাক্যে Main Subject 'a speeding bus' — অর্থ দাঁড়ায় বাসটি নিজেই রাস্তা পার হচ্ছিল, যা Dangling Modifier ভুল!"
+  },
+  {
+    "id": "en18_078",
+    "q": "In \"Because she had never visited the Sundarbans, Nadia eagerly joined the tour,\" which reduced participle phrase is accurate?",
+    "options": [
+      "Never visited the Sundarbans, Nadia eagerly joined the tour.",
+      "Never having visited the Sundarbans, Nadia eagerly joined the tour.",
+      "Being never visiting the Sundarbans, Nadia eagerly joined the tour.",
+      "Having never been visited the Sundarbans, Nadia eagerly joined the tour."
+    ],
+    "ans": 1,
+    "exp": "Rule (Perfect Participle Reduction): Main Clause-এর আগে ঘটে যাওয়া Active কাজ বোঝাতে 'Having + V3' (নেতিবাচক হলে 'Not having / Never having + V3' = 'Never having visited') বসে।"
+  },
+  {
+    "id": "en18_079",
+    "q": "Which sentence uses a NON-DEFINING relative clause with the right pronoun and punctuation?",
+    "options": [
+      "The Jamuna Bridge, which opened in 1998 transformed northern transport.",
+      "The Jamuna Bridge, that opened in 1998, transformed northern transport.",
+      "The Jamuna Bridge, which opened in 1998, transformed northern transport.",
+      "The Jamuna Bridge which opened in 1998, transformed northern transport."
+    ],
+    "ans": 2,
+    "exp": "Rule: Non-defining Relative Clause-এ (১) কখনোই 'that' বসে না — কেবল 'which/who/whose' বসে; এবং (২) এর শুরু ও শেষ দুই জায়গাতেই কমা বসাতে হয়।"
+  },
+  {
+    "id": "en18_080",
+    "q": "What is the difference between \"My sister who lives in Rajshahi is a doctor\" and \"My sister, who lives in Rajshahi, is a doctor\"?",
+    "options": [
+      "Both sentences mean I have exactly one sister",
+      "The commas make no difference in meaning",
+      "First implies I have only one sister; second implies I have several",
+      "First implies I have more than one sister; second implies I have only one sister"
+    ],
+    "ans": 3,
+    "exp": "Classic Defining vs Non-Defining Nuance! কমা ছাড়া Defining Clause ('My sister who lives in Rajshahi') একাধিক বোনের মধ্য থেকে নির্দিষ্ট একজনকে আলাদা করে; আর কমাসহ Non-defining Clause ('My sister, who lives in Rajshahi,') বোঝায় আমার একটাই বোন আছে এবং রাজশাহীতে থাকাটা কেবল বাড়তি তথ্য।"
+  },
+  {
+    "id": "en18_081",
+    "q": "In \"The house in which Rabindranath stayed is now a museum,\" which modern informal alternative is equally grammatical?",
+    "options": [
+      "The house Rabindranath stayed in is now a museum.",
+      "The house in that Rabindranath stayed is now a museum.",
+      "The house which Rabindranath stayed is now a museum.",
+      "The house where Rabindranath stayed in is now a museum."
+    ],
+    "ans": 0,
+    "exp": "Rule: আনুষ্ঠানিক 'in which' ভেঙে আধুনিক ইংরেজিতে 'which/that' উহ্য রেখে শেষে 'in' রাখা ('The house Rabindranath stayed in') অথবা 'where' ('The house where Rabindranath stayed' — 'in' ছাড়া!) সম্পূর্ণ শুদ্ধ। কখনোই 'in that' বা 'where ... in' হয় না!"
+  },
+  {
+    "id": "en18_082",
+    "q": "Spot the error in \"This is the historic courthouse where the landmark verdict was delivered in.\"",
+    "options": [
+      "'historic' cannot precede 'courthouse'",
+      "Redundant 'in' at the end, since 'where' already means 'in which'",
+      "'was delivered' should be active",
+      "'where' should be replaced by 'who'"
+    ],
+    "ans": 1,
+    "exp": "Exam Favorite Trap! Relative Adverb 'where' = 'in which / at which'। তাই 'where' ব্যবহার করলে বাক্যের শেষে আবার 'in' বা 'at' বসালে Double Preposition ভুল হয়! সঠিক: '...where the verdict was delivered' অথবা '...which the verdict was delivered in'।"
+  },
+  {
+    "id": "en18_083",
+    "q": "In \"I gave the map to the guide standing near the pier,\" what kind of structure is 'standing near the pier'?",
+    "options": [
+      "Independent coordinate clause",
+      "Noun clause as indirect object",
+      "Reduced adjective clause functioning as a participial phrase",
+      "Finite adverbial clause"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'standing near the pier' = '[who was] standing near the pier' — এটি একটি সংক্ষিপ্ত Adjective Clause (Participial Phrase) যা Noun 'the guide'-কে post-modify করছে।"
+  },
+  {
+    "id": "en18_084",
+    "q": "In \"Whatever happens tomorrow, we will honor the agreement,\" what kind of clause is 'Whatever happens tomorrow'?",
+    "options": [
+      "Adjective clause modifying 'agreement'",
+      "Noun clause as subject",
+      "Noun phrase",
+      "Adverbial clause of concession"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Whatever happens' (= No matter what happens = যা-ই ঘটুক না কেন) মূল Clause-এর Subject বা Object নয়, বরং ছাড়/প্রতিবন্ধকতা সত্ত্বেও প্রতিশ্রুতি রক্ষার কথা বলছে; তাই এটি Adverbial Clause of Concession।"
+  },
+  {
+    "id": "en18_085",
+    "q": "In \"Whatever she paints sells out within hours,\" what kind of clause is 'Whatever she paints'?",
+    "options": [
+      "Noun clause as subject",
+      "Adverbial clause of concession",
+      "Prepositional phrase",
+      "Adjective clause"
+    ],
+    "ans": 0,
+    "exp": "Rule: এখানে 'Whatever she paints' (= Anything that she paints) সরাসরি Verb 'sells out'-এর Subject ('It sells out') হিসেবে কাজ করছে; তাই এটি Noun Clause!"
+  },
+  {
+    "id": "en18_086",
+    "q": "In \"He reads more quickly than his brother does,\" what kind of clause is 'than his brother does'?",
+    "options": [
+      "Adjective clause modifying 'brother'",
+      "Adverbial clause of comparison",
+      "Coordinate clause",
+      "Noun clause as object"
+    ],
+    "ans": 1,
+    "exp": "Rule: Comparative Adverb 'more quickly'-এর সাথে 'than' যুক্ত হয়ে দুটি কাজের গতির তুলনা নির্দেশ করছে; তাই 'than his brother does' একটি Adverbial Clause of Comparison।"
+  },
+  {
+    "id": "en18_087",
+    "q": "In \"The day after the cyclone struck, volunteers cleared every main road,\" what is 'after the cyclone struck'?",
+    "options": [
+      "Noun clause as subject",
+      "Interjectional phrase",
+      "Adjective clause modifying 'The day'",
+      "Verb phrase"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'after the cyclone struck' সরাসরি পূর্ববর্তী Noun 'The day'-কে নির্দিষ্ট করছে ('কোন দিনটি? — ঘূর্ণিঝড় আঘাত হানার পরের দিনটি')। তাই 'The day after the cyclone struck' পুরো Noun Phrase-টির ভেতরে এটি Adjective/Relative Clause হিসেবে কাজ করছে।"
+  },
+  {
+    "id": "en18_088",
+    "q": "In \"Unless properly refrigerated, the vaccine loses potency rapidly,\" what kind of grammatical unit is 'Unless properly refrigerated'?",
+    "options": [
+      "Defining relative clause",
+      "Appositive phrase",
+      "Noun phrase",
+      "Reduced adverbial clause of condition"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Unless [it is] properly refrigerated' — Subject ও 'be' Verb উহ্য রেখে গঠিত এটি একটি Verbless / Reduced Adverbial Clause of Condition।"
+  },
+  {
+    "id": "en18_089",
+    "q": "In \"That she solved the puzzle in ninety seconds amazed the panel,\" what part of speech does the entire clause 'That she solved the puzzle in ninety seconds' function as?",
+    "options": [
+      "Noun clause functioning as subject",
+      "Prepositional phrase",
+      "Adjective clause",
+      "Adverbial clause of result"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'That'-Clause যখন বাক্যের শুরুতে বসে মূল Verb ('amazed')-এর Subject হয় ('It amazed the panel'), তখন সেটি সর্বদা Noun Clause। লক্ষণীয়: শুরুতে বসলে এই 'That' কখনো উহ্য করা যায় না!"
+  },
+  {
+    "id": "en18_090",
+    "q": "Which sentence shows a noun clause where the conjunction 'that' CANNOT be omitted?",
+    "options": [
+      "She noticed that the tide was rising fast.",
+      "That the bridge reopened early relieved commuters across five districts.",
+      "We are confident that the project will succeed.",
+      "I believe that the bridge reopened early."
+    ],
+    "ans": 1,
+    "exp": "Crucial Rule! Object বা Complement অবস্থানে থাকা Noun Clause-এ 'that' প্রায়ই উহ্য রাখা যায় ('I believe [that] the bridge reopened'); কিন্তু Subject হিসেবে বাক্যের শুরুতে বসলে 'That' কখনোই বাদ দেওয়া যায় না! ('The bridge reopened early relieved commuters' ভুল!)"
+  },
+  {
+    "id": "en18_091",
+    "q": "In \"She bought the very last copy available on the shelf,\" what kind of phrase is 'available on the shelf'?",
+    "options": [
+      "Absolute phrase",
+      "Noun clause",
+      "Adjective phrase post-modifying 'copy'",
+      "Adverbial phrase of place"
+    ],
+    "ans": 2,
+    "exp": "Rule: Adjective 'available' নিজের Prepositional Complement ('on the shelf') নিয়ে দীর্ঘ হওয়ায় Noun 'copy'-এর পরে বসেছে ('available on the shelf' = '[that was] available on the shelf') — এটি একটি Postpositive Adjective Phrase।"
+  },
+  {
+    "id": "en18_092",
+    "q": "In \"He spoke with the calm authority of a veteran judge,\" what is 'with the calm authority of a veteran judge'?",
+    "options": [
+      "Adjective phrase modifying 'He'",
+      "Noun phrase as object",
+      "Conjunctional phrase",
+      "Adverbial phrase of manner"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'How did he speak?' — এই প্রশ্নের উত্তরে পুরো Prepositional গুচ্ছটি Verb 'spoke'-এর ভঙ্গি বা ধরন (manner) বর্ণনা করছে; তাই এটি Adverbial Phrase of Manner।"
+  },
+  {
+    "id": "en18_093",
+    "q": "In \"The committee agreed that the archive should remain open on Fridays,\" how is 'that the archive should remain open on Fridays' functioning?",
+    "options": [
+      "Noun clause as object of 'agreed'",
+      "Adjective clause modifying 'committee'",
+      "Adverbial clause of purpose",
+      "Appositive clause"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'What did the committee agree?' — এখানে পুরো 'that...'-Clause-টি Verb 'agreed'-এর Object/Complement ('agreed to this') হিসেবে কাজ করায় এটি Noun Clause।"
+  },
+  {
+    "id": "en18_094",
+    "q": "In \"He left the hall early so as not to miss the last train,\" what kind of phrase is 'so as not to miss the last train'?",
+    "options": [
+      "Adverbial clause of purpose",
+      "Adverbial phrase of purpose",
+      "Noun phrase",
+      "Adjective phrase"
+    ],
+    "ans": 1,
+    "exp": "Phrase vs Clause Precision! এখানে কোনো Subject + Finite Verb নেই, আছে Infinitive 'not to miss'; তাই এটি Clause নয়, বরং Adverbial Phrase of Purpose! ('so that he would not miss...' হলে Clause হতো।)"
+  },
+  {
+    "id": "en18_095",
+    "q": "In \"Despite having little funding, the school built a science lab,\" what is 'Despite having little funding'?",
+    "options": [
+      "Noun clause",
+      "Coordinate clause",
+      "Adverbial phrase of concession",
+      "Adverbial clause of concession"
+    ],
+    "ans": 2,
+    "exp": "Phrase vs Clause Precision! 'having' হলো Gerund (Non-finite Verb), কোনো Finite Verb নেই; তাই 'Despite having little funding' একটি Phrase (Adverbial Phrase of Concession), Clause নয়।"
+  },
+  {
+    "id": "en18_096",
+    "q": "In \"I prefer reading outdoors when the winter sun is warm,\" how many clauses are in this sentence?",
+    "options": [
+      "One clause only",
+      "Two coordinate clauses",
+      "Three clauses: two principal and one noun",
+      "Two clauses: one principal and one subordinate adverbial"
+    ],
+    "ans": 3,
+    "exp": "Clause Count Test: Finite Verb গুনুন — (১) 'prefer' (Principal Clause: 'I prefer reading outdoors'), (২) 'is' (Subordinate Adverbial Clause of Time: 'when the winter sun is warm')। 'reading' Non-finite হওয়ায় নতুন Clause তৈরি করে না; তাই মোট ২টি Clause।"
+  },
+  {
+    "id": "en18_097",
+    "q": "In \"The rumor spread rapidly, yet nobody believed what the anonymous leaflet claimed,\" how many clauses are present?",
+    "options": [
+      "Three clauses: two coordinate and one subordinate noun clause",
+      "One principal clause and two phrases",
+      "Three subordinate clauses",
+      "Two clauses only"
+    ],
+    "ans": 0,
+    "exp": "Clause Count Test: ৩টি Finite Verb = ৩টি Clause: (১) 'The rumor spread rapidly' (Principal), (২) 'yet nobody believed...' (Coordinate), এবং (৩) 'what the anonymous leaflet claimed' (Subordinate Noun Clause — 'believed'-এর Object)।"
+  },
+  {
+    "id": "en18_098",
+    "q": "In \"She wondered which of the three coastal ferries was the fastest,\" what kind of clause is 'which of the three coastal ferries was the fastest'?",
+    "options": [
+      "Adverbial clause of comparison",
+      "Noun clause",
+      "Coordinate clause",
+      "Adjective clause"
+    ],
+    "ans": 1,
+    "exp": "Rule: এখানে Transitive Verb 'wondered'-এর Direct Object হিসেবে পুরো Wh-Clause-টি বসেছে ('She wondered it')। Verb-এর Object হওয়ায় এটি নিশ্চিতভাবে Noun Clause।"
+  },
+  {
+    "id": "en18_099",
+    "q": "In \"The scientist whose discovery cured the blight refused any patent,\" what kind of clause is 'whose discovery cured the blight'?",
+    "options": [
+      "Non-defining adjective clause",
+      "Adverbial clause of reason",
+      "Defining adjective clause",
+      "Noun clause as subject"
+    ],
+    "ans": 2,
+    "exp": "Rule: এখানে কোনো কমা নেই এবং Clause-টি নির্দিষ্ট কোন বিজ্ঞানী ('The scientist') তা অপরিহার্যভাবে শনাক্ত করছে; তাই এটি Defining (Restrictive) Adjective Clause।"
+  },
+  {
+    "id": "en18_100",
+    "q": "In \"I will stand by you wherever your research takes you,\" what kind of clause is 'wherever your research takes you'?",
+    "options": [
+      "Coordinate clause",
+      "Adjective clause modifying 'you'",
+      "Noun clause as object",
+      "Adverbial clause of place"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'wherever' (= যেকোনো স্থানেই) কোনো Antecedent Noun ছাড়া সরাসরি Verb 'will stand by'-এর স্থান নির্দেশ করছে; তাই এটি Adverbial Clause of Place।"
+  },
+  {
+    "id": "en18_101",
+    "q": "In \"As soon as the monsoon subsided, repair crews rebuilt the wooden jetty,\" what kind of clause is 'As soon as the monsoon subsided'?",
+    "options": [
+      "Adverbial clause of time",
+      "Adverbial clause of reason",
+      "Adjective clause",
+      "Noun clause"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'As soon as' (= যেইমাত্র) সময়বাচক Subordinating Conjunction; পুরো Clause-টি মূল Verb 'rebuilt'-এর ঠিক কখন ঘটেছিল সেই সময় নির্দেশ করায় এটি Adverbial Clause of Time।"
+  },
+  {
+    "id": "en18_102",
+    "q": "In \"The problem is how we can store rainwater safely during the dry months,\" what kind of clause is 'how we can store rainwater safely during the dry months'?",
+    "options": [
+      "Principal clause",
+      "Noun clause as subject complement",
+      "Adjective clause modifying 'problem'",
+      "Adverbial clause of manner"
+    ],
+    "ans": 1,
+    "exp": "Rule: Linking Verb 'is'-এর পরে বসে Subject 'The problem'-এর সংজ্ঞা/পরিচয় দিচ্ছে ('The problem is this')। তাই 'how' থাকা সত্ত্বেও এটি Adverbial নয়, বরং Noun Clause!"
+  },
+  {
+    "id": "en18_103",
+    "q": "In \"He behaved like a seasoned diplomat throughout the tense summit,\" what kind of phrase is 'like a seasoned diplomat'?",
+    "options": [
+      "Noun phrase as object",
+      "Conjunctional phrase",
+      "Adverbial phrase of manner",
+      "Adjective phrase modifying 'summit'"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'How did he behave?' — Verb 'behaved'-এর ধরন (manner) বোঝাচ্ছে; তাই Preposition 'like' দিয়ে গঠিত এই Phrase-টি Adverbial Phrase of Manner।"
+  },
+  {
+    "id": "en18_104",
+    "q": "In \"The fact that coral reefs are bleaching alarms marine biologists,\" what is 'that coral reefs are bleaching'?",
+    "options": [
+      "Principal clause",
+      "Adverbial clause of cause",
+      "Adjective clause modifying 'The fact'",
+      "Noun clause in apposition to 'The fact'"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'The fact / The belief / The news / The idea / The hope + that + পূর্ণ Clause' (যেখানে 'that' Conjunction, Relative Pronoun নয়) সর্বদা Noun Clause in Apposition হয়।"
+  },
+  {
+    "id": "en18_105",
+    "q": "In \"Students not wearing lab goggles will not be admitted,\" what kind of phrase is 'not wearing lab goggles'?",
+    "options": [
+      "Adjective phrase",
+      "Noun phrase",
+      "Adverbial phrase",
+      "Verb phrase"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'not wearing lab goggles' (= '[who are] not wearing lab goggles') একটি নেতিবাচক Participial Phrase যা Noun 'Students'-কে বিশেষায়িত করছে; তাই ক্রিয়াগতভাবে এটি Adjective Phrase।"
+  },
+  {
+    "id": "en18_106",
+    "q": "In \"No matter how fierce the gale became, the lighthouse beam kept turning,\" what kind of clause is 'No matter how fierce the gale became'?",
+    "options": [
+      "Adverbial clause of manner",
+      "Adverbial clause of concession",
+      "Noun clause as subject",
+      "Adjective clause"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'No matter how / what / where / who + S + V' (= যতই ... না কেন) বিপরীত বা প্রতিকূল অবস্থা সত্ত্বেও মূল কাজটি ঘটার কথা বলে; তাই এটি সর্বদা Adverbial Clause of Concession।"
+  },
+  {
+    "id": "en18_107",
+    "q": "In \"You may sit on whichever bench looks cleanest,\" what kind of clause is 'whichever bench looks cleanest'?",
+    "options": [
+      "Adverbial clause of place",
+      "Adjective clause modifying 'bench'",
+      "Noun clause as object of the preposition 'on'",
+      "Principal clause"
+    ],
+    "ans": 2,
+    "exp": "Rule: Preposition 'on'-এর ঠিক পরে বসে তার Object হিসেবে কাজ করছে ('sit on it')। ব্যাকরণের নিয়মে Preposition-এর Object রূপে বসা যেকোনো Clause সর্বদা Noun Clause হয়।"
+  },
+  {
+    "id": "en18_108",
+    "q": "Which statement accurately distinguishes a PHRASE from a CLAUSE in \"Running along the pier, she waved at the boat\"?",
+    "options": [
+      "Neither half contains a finite verb",
+      "Both halves are finite independent clauses",
+      "'Running along the pier' is a noun clause, and 'she waved' is a phrase",
+      "'Running along the pier' is a participial phrase, and 'she waved at the boat' is a principal clause"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Running' হলো Non-finite Participle (কোনো Subject/Tense নেই), তাই 'Running along the pier' একটি Phrase। আর 'she' (Subject) + 'waved' (Finite Past Verb) থাকায় 'she waved at the boat' একটি Principal Clause।"
+  }
+]

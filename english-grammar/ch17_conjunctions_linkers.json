@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en17_001",
+    "q": "Which acronym lists the seven coordinating conjunctions in English?",
+    "options": [
+      "FANBOYS: for, and, nor, but, or, yet, so",
+      "FANBOYS: for, and, neither, but, once, yet, since",
+      "FANBOYS: for, although, nor, because, or, yet, so",
+      "FANBOYS: from, as, not, because, of, yet, since"
+    ],
+    "ans": 0,
+    "exp": "Rule (Coordinating Conjunctions): ইংরেজিতে Coordinating Conjunction ৭টি — For, And, Nor, But, Or, Yet, So (সংক্ষেপে FANBOYS)। এরা দুটি সমমানের Word, Phrase বা Independent Clause-কে যুক্ত করে।"
+  },
+  {
+    "id": "en17_002",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Although the river current was fierce, but the boatman reached the far shore safely.",
+      "Although the river current was fierce, the boatman reached the far shore safely.",
+      "Because the fog thickened, so the ferry dropped anchor.",
+      "Though the river current was fierce, yet but the boatman reached safely."
+    ],
+    "ans": 1,
+    "exp": "Golden Exam Error! ইংরেজিতে একই বাক্যে দুটি Conjunction একসাথে বসে না: 'Although ... but' এবং 'Because ... so' মারাত্মক ভুল! (বাংলা 'যদিও...কিন্তু' বা 'যেহেতু...তাই' সরাসরি অনুবাদ করতে গিয়ে এই ভুলটি হয়। প্রমিত পরীক্ষায় কেবল কমা বসিয়ে 'Although ..., ...' সবচেয়ে নিরাপদ।)"
+  },
+  {
+    "id": "en17_003",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The ferry whistle blew twice; so, the late commuters sprinted toward the gangplank.",
+      "The ferry whistle blew twice so the late commuters sprinted toward, the gangplank.",
+      "The ferry whistle blew twice, so the late commuters sprinted toward the gangplank.",
+      "The ferry whistle blew twice, so, the late commuters sprinted toward the gangplank."
+    ],
+    "ans": 2,
+    "exp": "Punctuation Rule: দুটি পূর্ণ Independent Clause-কে FANBOYS ('for, and, nor, but, or, yet, so') দিয়ে যুক্ত করলে Conjunction-টির ঠিক আগে একটি কমা বসে ('..., so ...'), পরে নয় এবং সেমিকোলনও নয়।"
+  },
+  {
+    "id": "en17_004",
+    "q": "The climbers pitched camp early, _____ a bitter snow squall was sweeping down the ridge.",
+    "options": [
+      "nor",
+      "yet",
+      "or",
+      "for"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'for' যখন দুটি Independent Clause যুক্ত করে এবং আগে কমা নেয়, তখন এটি Coordinating Conjunction হয়ে 'কারণ' (because) অর্থ প্রকাশ করে। (তবে 'for' কখনো বাক্যের শুরুতে বসে না, যেখানে 'because' বসতে পারে।)"
+  },
+  {
+    "id": "en17_005",
+    "q": "The antique pocket watch is over a century old, _____ it still keeps flawless time.",
+    "options": [
+      "yet",
+      "for",
+      "so",
+      "nor"
+    ],
+    "ans": 0,
+    "exp": "Rule: প্রত্যাশার বিপরীত চমকপ্রদ বৈপরীত্য বোঝাতে 'yet' (= তবুও / nevertheless) 'but'-এর চেয়েও জোরালোভাবে বসে ('over a century old, yet it still keeps flawless time')।"
+  },
+  {
+    "id": "en17_006",
+    "q": "The witness did not recognize the driver, _____ could he recall the license plate.",
+    "options": [
+      "so",
+      "nor",
+      "or",
+      "for"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Nor' + Inversion): প্রথম Independent Clause নেতিবাচক হলে দ্বিতীয় নেতিবাচক Clause-কে যুক্ত করতে ', nor + Auxiliary/Modal + Subject + Verb' বসে ('nor could he recall') — লক্ষণীয় যে 'nor'-এর পর Inversion বাধ্যতামূলক!"
+  },
+  {
+    "id": "en17_007",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The archivist cataloged the copperplates; and locked the vault.",
+      "The archivist, cataloged the copperplates and locked the vault.",
+      "The archivist cataloged the copperplates and locked the vault.",
+      "The archivist cataloged the copperplates, and locked the vault."
+    ],
+    "ans": 2,
+    "exp": "Modern Punctuation Rule: 'and / but' যখন দুটি আলাদা Independent Clause (দুটি Subject + Verb) যুক্ত করে তখন আগে কমা বসে; কিন্তু একই Subject-এর দুটি Verb (Compound Predicate: 'cataloged ... and locked ...') যুক্ত করলে মাঝে কমা বসে না।"
+  },
+  {
+    "id": "en17_008",
+    "q": "Take a printed boarding pass with you, _____ you may face delays at the regional counter.",
+    "options": [
+      "for",
+      "and",
+      "nor",
+      "or"
+    ],
+    "ans": 3,
+    "exp": "Rule: সতর্কবার্তা বা বিকল্প নেতিবাচক পরিণতি ('নতুবা / অন্যথায়') বোঝাতে Imperative বাক্যের পর ', or' (অথবা '; otherwise, / , or else') বসে। এখানে 'and' বা 'for' অর্থ বদলে দেবে।"
+  },
+  {
+    "id": "en17_009",
+    "q": "In modern standard English (Oxford, Chicago, AP), what is the rule about starting a sentence with 'And', 'But', or 'So'?",
+    "options": [
+      "It is grammatically acceptable in modern writing when used purposefully for emphasis or flow",
+      "Only 'So' may start a sentence, never 'But'",
+      "It is permitted only in poetry written before 1900",
+      "It is strictly illegal in every English dictionary and style guide"
+    ],
+    "ans": 0,
+    "exp": "Updated Modern Rule: স্কুলের পুরোনো নিয়মে নিষেধ করা হলেও আধুনিক Oxford, Cambridge, Chicago Manual of Style ও Fowler's-এ জোর বা স্বাভাবিক প্রবাহের জন্য 'But', 'And' বা 'Yet' দিয়ে বাক্য শুরু করা সম্পূর্ণ বৈধ ও স্বীকৃত।"
+  },
+  {
+    "id": "en17_010",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "As the northern highway was submerged, so that relief trucks took the ferry.",
+      "Because the northern highway was submerged, relief trucks took the river ferry.",
+      "Because the northern highway was submerged, so relief trucks took the river ferry.",
+      "Since the northern highway was submerged, therefore relief trucks took the river ferry."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Because / Since / As' (Subordinating Conjunction) এবং 'so / therefore' (Result connector) কখনোই একই বাক্যে একসাথে বসে না! যেকোনো একটি রাখতে হবে; তাই প্রথম বাক্যটিই একমাত্র শুদ্ধ।"
+  },
+  {
+    "id": "en17_011",
+    "q": "The laboratory lacked high-speed centrifuges, _____ the team outsourced the blood samples.",
+    "options": [
+      "although",
+      "unless",
+      "so",
+      "because"
+    ],
+    "ans": 2,
+    "exp": "Rule: প্রথম Clause কারণ এবং দ্বিতীয় Clause ফলাফল ('outsourced the samples') হওয়ায় Coordinating Conjunction 'so' (= তাই) বসবে। 'because' উল্টো সম্পর্ক (ফলাফল আগে, কারণ পরে) বোঝায়।"
+  },
+  {
+    "id": "en17_012",
+    "q": "He neither confirmed the rumor _____ denied it during the briefing.",
+    "options": [
+      "yet",
+      "and",
+      "or",
+      "nor"
+    ],
+    "ans": 3,
+    "exp": "Rule (Correlative Pair): 'neither'-এর সাথে সর্বদা 'nor' জোড়া বাঁধে ('neither confirmed ... nor denied'), কখনোই 'or' বা 'and' নয়। এখানে দুটি Verb সমান্তরালভাবে যুক্ত হয়েছে।"
+  },
+  {
+    "id": "en17_013",
+    "q": "She speaks softly _____ commands the complete attention of the auditorium.",
+    "options": [
+      "yet",
+      "nor",
+      "for",
+      "so"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'speaks softly' (মৃদু কণ্ঠে বলে) এবং 'commands complete attention' (পূর্ণ মনোযোগ আকর্ষণ করে) — দুটি বৈপরীত্যমূলক ক্রিয়া যুক্ত করতে 'yet' (= তবুও / অথচ) সঠিক।"
+  },
+  {
+    "id": "en17_014",
+    "q": "Do not touch the exposed cables, _____ they are carrying high voltage.",
+    "options": [
+      "nor",
+      "for",
+      "yet",
+      "so"
+    ],
+    "ans": 1,
+    "exp": "Rule: দ্বিতীয় Clause-টি নিষেধের কারণ ('they are carrying high voltage') ব্যাখ্যা করছে; তাই ', for' (= কারণ) একমাত্র সঠিক Coordinating Conjunction। 'yet/so/nor' এখানে অর্থহীন।"
+  },
+  {
+    "id": "en17_015",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The ferry stopped briefly at Chandpur because, dozens of passengers disembarked.",
+      "The ferry stopped briefly at Chandpur, dozens of passengers disembarked.",
+      "The ferry stopped briefly at Chandpur, and dozens of passengers disembarked.",
+      "The ferry stopped briefly at Chandpur; and, dozens of passengers disembarked."
+    ],
+    "ans": 2,
+    "exp": "Rule (Comma Splice): দুটি Independent Clause-কে কেবল কমা দিয়ে যুক্ত করা (Comma Splice) ভুল। এদের মাঝে 'কমা + FANBOYS' (', and'), সেমিকোলন (;), অথবা ফুলস্টপ দিতে হয়।"
+  },
+  {
+    "id": "en17_016",
+    "q": "The manuscript was damaged by dampness, _____ every single poem remained legible.",
+    "options": [
+      "so",
+      "for",
+      "nor",
+      "but"
+    ],
+    "ans": 3,
+    "exp": "Rule: ক্ষতিগ্রস্ত হওয়া সত্ত্বেও প্রতিটি কবিতা পড়া যাচ্ছিল — এই সরাসরি বৈপরীত্য বোঝাতে ', but' সঠিক। 'so' ফলাফল, 'for' কারণ এবং 'nor' নেতিবাচক সংযোজন বোঝায়।"
+  },
+  {
+    "id": "en17_017",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The disease is known as Hansen's disease, or leprosy.",
+      "The disease is known as Hansen's disease, nor leprosy.",
+      "The disease is known as Hansen's disease, yet leprosy.",
+      "The disease is known as Hansen's disease, for leprosy."
+    ],
+    "ans": 0,
+    "exp": "Rule: কোনো পারিভাষিক বা কম পরিচিত নামের সহজ বিকল্প নাম বা প্রতিশব্দ দিতে ', or' ব্যবহৃত হয় ('Hansen's disease, or leprosy'; 'sodium chloride, or common salt')।"
+  },
+  {
+    "id": "en17_018",
+    "q": "They had neither a compass _____ a working satellite phone in the dense fog.",
+    "options": [
+      "or",
+      "nor",
+      "neither",
+      "but"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'neither ... nor' একটি বাধ্যতামূলক Correlative জোড়া — দ্বিতীয় অংশে কখনোই 'or' বা 'neither' বসে না ('neither a compass nor a working satellite phone')।"
+  },
+  {
+    "id": "en17_019",
+    "q": "Either the backup battery failed _____ the sensor cable came loose.",
+    "options": [
+      "and",
+      "yet",
+      "or",
+      "nor"
+    ],
+    "ans": 2,
+    "exp": "Rule (Correlative Pair): 'either'-এর সাথে সর্বদা 'or' জোড়া বাঁধে ('either ... or' = হয় এটি, নয়তো ওটি)। 'either ... nor' বা 'either ... and' ব্যাকরণগতভাবে সম্পূর্ণ অশুদ্ধ।"
+  },
+  {
+    "id": "en17_020",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The tide rose steadily, nor did the fishermen secure their ropes.",
+      "The tide rose steadily, yet so the fishermen secured their ropes.",
+      "The tide rose steadily, or the fishermen secured their mooring ropes.",
+      "The tide rose steadily, and the fishermen secured their mooring ropes."
+    ],
+    "ans": 3,
+    "exp": "Rule: ধারাবাহিক সম্পর্কিত দুটি ইতিবাচক ঘটনা যুক্ত করতে ', and' সঠিক। 'yet so' দুটি Conjunction একসাথে বসায় অশুদ্ধ এবং 'nor' কেবল নেতিবাচক Clause-এর পরে বসে।"
+  },
+  {
+    "id": "en17_021",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The new bridge not only cuts travel time in half but also boosts regional trade.",
+      "Not only the new bridge cuts travel time in half but also boosts regional trade.",
+      "The new bridge cuts not only travel time in half but also boosts regional trade.",
+      "The new bridge not only cuts travel time in half but also boosting regional trade."
+    ],
+    "ans": 0,
+    "exp": "Golden Parallelism Rule! 'not only' ও 'but also'-এর ঠিক পরের অংশ দুটি ব্যাকরণগতভাবে হুবহু সমজাতীয় হতে হবে। প্রথম বাক্যে দুটিই Finite Verb Phrase ('cuts ...' এবং 'boosts ...')। শেষের বাক্যে 'not only'-র পর Noun কিন্তু 'but also'-র পর Verb বসায় Parallelism ভঙ্গ হয়েছে!"
+  },
+  {
+    "id": "en17_022",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The fellowship covers both tuition fees as well as research travel.",
+      "The fellowship covers both tuition fees and research travel.",
+      "The fellowship both covers tuition fees and research travel.",
+      "The fellowship covers both tuition fees and also research travel."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'both'-এর সাথে কেবল 'and' বসে — কখনোই 'both ... as well as' বা 'both ... and also' লেখা যাবে না! এবং দুটির পর সমজাতীয় Noun Phrase ('tuition fees' এবং 'research travel') বসতে হবে।"
+  },
+  {
+    "id": "en17_023",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Applicants may submit either the portfolio online or by registered post.",
+      "Applicants may either submit the portfolio online or by registered post.",
+      "Applicants may submit the portfolio either online or by registered post.",
+      "Applicants may submit the portfolio either online nor by registered post."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'either'-এর পর Adverbial ('online') এবং 'or'-এর পর Adverbial Prepositional Phrase ('by registered post') — এই ভারসাম্যই নিখুঁত Parallelism; দ্বিতীয় ও তৃতীয় বাক্যে অবস্থান অসামঞ্জস্যপূর্ণ।"
+  },
+  {
+    "id": "en17_024",
+    "q": "We must proceed with the vaccination camp _____ it drizzles _____ stays dry.",
+    "options": [
+      "either, nor",
+      "if, or",
+      "whether, nor",
+      "whether, or"
+    ],
+    "ans": 3,
+    "exp": "Rule: দুটি বিকল্প শর্ত ('বৃষ্টি হোক বা না হোক') বোঝাতে 'whether ... or' বসে ('whether it drizzles or stays dry')। 'whether ... nor' বা 'if ... or' (শর্তের বিকল্পে) অপ্রমিত।"
+  },
+  {
+    "id": "en17_025",
+    "q": "She is not only an accomplished cellist _____ a published astrophysicist.",
+    "options": [
+      "but also",
+      "yet also",
+      "as well as",
+      "and also"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'not only'-এর প্রমিত Correlative সঙ্গী হলো 'but also' (বা 'but ... as well')। 'not only ... as well as' বা 'not only ... and also' পরীক্ষায় অশুদ্ধ ধরা হয়।"
+  },
+  {
+    "id": "en17_026",
+    "q": "It was _____ an intricate legal loophole _____ even veteran judges paused.",
+    "options": [
+      "such, as",
+      "such, that",
+      "so, that",
+      "so, as"
+    ],
+    "ans": 1,
+    "exp": "Rule ('So ... that' vs 'Such ... that'): মাঝখানে কেবল Adjective/Adverb থাকলে 'so + Adj/Adv + that' ('so intricate that...'); কিন্তু Noun Phrase ('an intricate legal loophole') থাকলে 'such + (a/an) + Adj + Noun + that' বসে!"
+  },
+  {
+    "id": "en17_027",
+    "q": "The tidal surge rose _____ swiftly _____ villagers barely had time to untie their boats.",
+    "options": [
+      "such, that",
+      "very, that",
+      "so, that",
+      "too, that"
+    ],
+    "ans": 2,
+    "exp": "Rule: মাঝখানে কেবল Adverb ('swiftly') থাকায় 'so + swiftly + that' বসবে। ('such swiftly' বা 'too swiftly that' অশুদ্ধ — 'too'-এর সাথে 'to' বসে, 'that' নয়!)"
+  },
+  {
+    "id": "en17_028",
+    "q": "There were _____ spectators at the river race _____ the embankment overflowed.",
+    "options": [
+      "such many, that",
+      "too many, that",
+      "so much, that",
+      "so many, that"
+    ],
+    "ans": 3,
+    "exp": "Important Exception! সাধারণত Noun থাকলে 'such' বসে, কিন্তু 'many, much, few, little' থাকলে Noun থাকা সত্ত্বেও কখনোই 'such many / such much' হয় না — সর্বদা 'so many / so much / so few / so little + Noun + that' বসে!"
+  },
+  {
+    "id": "en17_029",
+    "q": "The treaty was _____ about shared waterways _____ about cross-border power grids.",
+    "options": [
+      "as much, as",
+      "such much, as",
+      "so much, than",
+      "as more, as"
+    ],
+    "ans": 0,
+    "exp": "Rule: দুটি বিষয়ের সমান গুরুত্ব বা সমপরিমাণ সংশ্লিষ্টতা বোঝাতে 'as much ... as' ('as much about X as about Y') ব্যবহৃত হয়। 'so much ... than' বা 'as more ... as' অশুদ্ধ।"
+  },
+  {
+    "id": "en17_030",
+    "q": "No sooner had the monsoon begun _____ the dry paddy fields turned emerald green.",
+    "options": [
+      "before",
+      "than",
+      "when",
+      "then"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'No sooner ... than' (কখনোই 'when' বা বানান ভুল 'then' নয়!)। বিপরীতে 'Hardly / Scarcely / Barely ... when / before' বসে। পরীক্ষার সবচেয়ে গুরুত্বপূর্ণ Correlative জোড়াগুলোর একটি।"
+  },
+  {
+    "id": "en17_031",
+    "q": "Scarcely had the courier handed over the envelope _____ the director tore it open.",
+    "options": [
+      "than",
+      "then",
+      "when",
+      "that"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Scarcely' ও 'Hardly'-এর সাথে Correlative Conjunction হিসেবে সর্বদা 'when' (কখনো 'before') বসে — 'than' কেবল 'No sooner'-এর সাথে বসে।"
+  },
+  {
+    "id": "en17_032",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "He chose resigning rather than to compromise his independence.",
+      "He chose to resign rather to compromise his editorial independence.",
+      "He chose to resign rather than compromising his editorial independence.",
+      "He chose to resign rather than compromise his editorial independence."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'rather than'-এর আগে ও পরে সমজাতীয় ব্যাকরণগত রূপ বসে; 'chose to resign rather than [to] compromise' কাঠামোতে 'rather than'-এর পর Bare Infinitive ('compromise') সবচেয়ে প্রমিত ও সমান্তরাল।"
+  },
+  {
+    "id": "en17_033",
+    "q": "She is _____ a skilled mediator _____ an astute financial analyst.",
+    "options": [
+      "as much, as",
+      "both, as well as",
+      "neither, or",
+      "not only, nor"
+    ],
+    "ans": 0,
+    "exp": "Rule: বাকি তিনটি অপশনেই ভুল Correlative জোড়া ('not only...nor', 'both...as well as', 'neither...or') দেওয়া আছে; একমাত্র প্রমিত ও ব্যাকরণগতভাবে শুদ্ধ জোড়া হলো 'as much ... as'।"
+  },
+  {
+    "id": "en17_034",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Voters must choose between short-term subsidies or long-term infrastructure.",
+      "Voters must choose between short-term subsidies and long-term infrastructure.",
+      "Voters must choose from short-term subsidies and long-term infrastructure.",
+      "Voters must choose between short-term subsidies to long-term infrastructure."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'between'-এর Correlative সঙ্গী সর্বদা 'and' ('between A and B') — কখনো 'or' বা 'to' নয়। ('choose between A or B' একটি বহুল প্রচলিত ভুল।)"
+  },
+  {
+    "id": "en17_035",
+    "q": "The policy was designed _____ to penalize small farmers _____ to reward sustainable irrigation.",
+    "options": [
+      "not only, or",
+      "neither, but",
+      "not, but",
+      "either, yet"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'not A, but B' (= A নয়, বরং B) একটি শক্তিশালী Parallel Correlative জোড়া ('not to penalize..., but to reward...')। বাকি অপশনগুলোতে জোড়াগুলো অশুদ্ধ।"
+  },
+  {
+    "id": "en17_036",
+    "q": "_____ did the solar lamps lower kerosene costs, _____ they also cut indoor smoke.",
+    "options": [
+      "Neither, but",
+      "Hardly, but also",
+      "No sooner, but",
+      "Not only, but"
+    ],
+    "ans": 3,
+    "exp": "Rule: বাক্যের শুরুতে 'Not only' (Inversion সহ: 'Not only did...') এবং পরের Clause-এ 'but ... also' বসে ('but they also cut...')। 'Hardly'-র সাথে 'when' এবং 'No sooner'-এর সাথে 'than' বসে।"
+  },
+  {
+    "id": "en17_037",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The more transparently a council operates, the more trust it earns from citizens.",
+      "The more transparently a council operates, the most trust it earns.",
+      "More transparently a council operates, more trust it earns from citizens.",
+      "The most transparently a council operates, the more trust it earns."
+    ],
+    "ans": 0,
+    "exp": "Rule: Double Comparative Correlative = 'The + Comparative ..., the + Comparative ...' — উভয় অংশের শুরুতে 'The' থাকা বাধ্যতামূলক এবং Superlative ('most') এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en17_038",
+    "q": "Such was her eloquence _____ even her sharpest critics applauded.",
+    "options": [
+      "as",
+      "that",
+      "who",
+      "which"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Such ... that' (ফলাফল বোঝাতে: 'Such was her eloquence that...')। ('Such ... as' কেবল উদাহরণ বা ধরন বোঝাতে বসে: 'such friends as help you'।)"
+  },
+  {
+    "id": "en17_039",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "He seldom nor never misses the Friday morning archery practice.",
+      "He seldom if never misses the Friday morning archery practice.",
+      "He seldom or never misses the Friday morning archery practice.",
+      "He seldom or ever misses the Friday morning archery practice."
+    ],
+    "ans": 2,
+    "exp": "Classic Exam Idiom! সঠিক জোড়া দুটি হলো 'seldom or never' অথবা 'seldom, if ever' — কিন্তু 'seldom or ever' এবং 'seldom if never' ব্যাকরণগতভাবে অশুদ্ধ!"
+  },
+  {
+    "id": "en17_040",
+    "q": "These rare river dolphins are seldom, _____, spotted near busy shipyards.",
+    "options": [
+      "or ever",
+      "nor ever",
+      "if never",
+      "if ever"
+    ],
+    "ans": 3,
+    "exp": "Rule: প্রমিত ইংরেজিতে দুটি স্বীকৃত জোড়া মনে রাখুন: (১) 'seldom or never', (২) 'seldom, if ever'। 'seldom or ever' এবং 'seldom if never' উভয়ই অপ্রমিত।"
+  },
+  {
+    "id": "en17_041",
+    "q": "You must decide _____ to accept the Bogura posting _____ to wait for the Dhaka vacancy.",
+    "options": [
+      "whether, or",
+      "either, nor",
+      "both, or",
+      "if, or"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'to + Infinitive'-এর আগে কখনোই 'if' বসে না — অবশ্যই 'whether' বসে ('whether to accept ... or to wait')! 'either...nor' এবং 'both...or' অশুদ্ধ জোড়া।"
+  },
+  {
+    "id": "en17_042",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Just as roots anchor a tree, than shared trust anchors a community.",
+      "Just as roots anchor a tree, so shared trust anchors a community.",
+      "Just like roots anchor a tree, therefore shared trust anchors a community.",
+      "Just as roots anchor a tree, such shared trust anchors a community."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Just as ..., so ...' একটি আনুষ্ঠানিক Correlative সাদৃশ্য কাঠামো যা দুটি সমান্তরাল Clause-এর মধ্যে তুলনা স্থাপন করে ('Just as X, so Y')।"
+  },
+  {
+    "id": "en17_043",
+    "q": "Carry a spare battery pack _____ the electricity fails during the coastal storm.",
+    "options": [
+      "unless",
+      "lest not",
+      "in case",
+      "whereas"
+    ],
+    "ans": 2,
+    "exp": "Rule ('In case' vs 'If'): ভবিষ্যতের সম্ভাব্য বিপদের আগেই পূর্বসতর্কতা (precaution) নেওয়া বোঝাতে 'in case' বসে ('Carry a spare battery pack in case the electricity fails' = যদি বিদ্যুৎ চলে যায় সেই আশঙ্কায় আগেই নিয়ে নাও)। বিপরীতে 'if' মানে শর্ত ঘটলে তবেই কাজটি করো।"
+  },
+  {
+    "id": "en17_044",
+    "q": "The ferry will depart on schedule _____ the wind speed stays below thirty knots.",
+    "options": [
+      "unless",
+      "although",
+      "despite",
+      "provided that"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'provided (that) / providing (that) / on condition that / as long as' = 'এই শর্তে যে' (only if)। বিপরীতে 'unless' নেতিবাচক শর্ত ('if ... not') এবং 'despite' Preposition।"
+  },
+  {
+    "id": "en17_045",
+    "q": "The gate will remain locked _____ the night watchman returns, and it will not open _____ you show your pass.",
+    "options": [
+      "until, unless",
+      "unless, until",
+      "unless, unless",
+      "until, if not"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Until' vs 'Unless'): 'until' সময়সীমা নির্দেশ করে ('যতক্ষণ না ফিরে আসে'); আর 'unless' শর্ত নির্দেশ করে ('যদি না পাস দেখাও' = if ... not)। তাই 'until, unless' সঠিক।"
+  },
+  {
+    "id": "en17_046",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Unless the municipality will not repair the pump, the market will flood.",
+      "Unless the municipality repairs the pump, the market will flood again.",
+      "Unless the municipality does not repair the pump, the market will flood again.",
+      "Unless repairing not the pump, the market will flood again."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'unless' নিজেই নেতিবাচক ('if ... not'), তাই এর পরের Clause-এ 'not' বসানো (Double Negative) এবং Future Tense-এর 'will' বসানো—দুটিই মারাত্মক ভুল।"
+  },
+  {
+    "id": "en17_047",
+    "q": "The final verdict depends on _____ the eyewitness statement can be verified.",
+    "options": [
+      "unless",
+      "that",
+      "whether",
+      "if"
+    ],
+    "ans": 2,
+    "exp": "Golden Exam Rule! Preposition ('on, about, of, in')-এর ঠিক পরে কখনোই 'if' বসে না — সর্বদা 'whether' বসে ('depends on whether...')। একইভাবে Subject হিসেবে এবং 'or not' পাশে থাকলে কেবল 'whether' বসে!"
+  },
+  {
+    "id": "en17_048",
+    "q": "_____ the train arrives on time, we must attend the afternoon briefing.",
+    "options": [
+      "Despite or not",
+      "If or not",
+      "Unless or not",
+      "Whether or not"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'or not' সরাসরি Conjunction-এর সাথে যুক্ত হলে এবং বাক্যের শুরুতে Adverbial Clause হিসেবে বসলে কেবল 'Whether or not' বসে — কখনোই 'If or not' বা 'Unless or not' নয়!"
+  },
+  {
+    "id": "en17_049",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Whether the new tariff will curb inflation remains to be seen.",
+      "Whereas the new tariff curbs inflation remains to be seen.",
+      "Unless the new tariff will curb inflation remains to be seen.",
+      "If the new tariff will curb inflation remains to be seen."
+    ],
+    "ans": 0,
+    "exp": "Rule: কোনো Noun Clause যখন বাক্যের Subject হিসেবে শুরুতে বসে, তখন অনিশ্চয়তা প্রকাশে 'If' নয় বরং অবশ্যই 'Whether' বসে ('Whether ... remains to be seen')!"
+  },
+  {
+    "id": "en17_050",
+    "q": "Sylhet receives abundant monsoon rainfall, _____ Barind tracts in Rajshahi remain relatively dry.",
+    "options": [
+      "because",
+      "whereas",
+      "unless",
+      "so that"
+    ],
+    "ans": 1,
+    "exp": "Rule: দুটি সম্পূর্ণ বিপরীত তথ্য বা বৈশিষ্ট্যের সরাসরি তুলনা করতে 'whereas' (বা 'while') বসে ('Sylhet is wet, whereas Rajshahi is dry')। 'because' কারণ এবং 'so that' উদ্দেশ্য বোঝায়।"
+  },
+  {
+    "id": "en17_051",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The rural clinic made steady progress, albeit it was slow.",
+      "The rural clinic made steady progress albeit that it was slow.",
+      "The rural clinic made steady, albeit slow, progress toward solar electrification.",
+      "Albeit the clinic lacked funds, it remained open."
+    ],
+    "ans": 2,
+    "exp": "High-Level Modern Rule! 'albeit' (= যদিও / although) দেখতে Conjunction হলেও এটি কখনোই Subject + Verb যুক্ত পূর্ণ Finite Clause নেয় না! 'albeit'-এর পর কেবল Adjective, Adverb বা Prepositional Phrase বসে ('steady, albeit slow, progress'; 'accepted, albeit reluctantly')।"
+  },
+  {
+    "id": "en17_052",
+    "q": "This electric ferry is revolutionary _____ it produces zero river pollution.",
+    "options": [
+      "on that",
+      "with that",
+      "by that",
+      "in that"
+    ],
+    "ans": 3,
+    "exp": "Advanced Formal Conjunction: 'in that' (= এই অর্থে যে / যেহেতু) একটি প্রমিত Subordinating Conjunction যা কোনো দাবির সুনির্দিষ্ট কারণ বা দিক ব্যাখ্যা করে। (মনে রাখবেন: এটি কখনো 'in which'-এর সমার্থক নয়।)"
+  },
+  {
+    "id": "en17_053",
+    "q": "_____ the elevated bypass is open, airport commutes take half as long.",
+    "options": [
+      "Now that",
+      "Albeit",
+      "Lest",
+      "Unless"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Now that' (= যেহেতু এখন নতুন একটি অবস্থা তৈরি হয়েছে) বর্তমান পরিবর্তিত পরিস্থিতির কারণ নির্দেশ করে এবং এর পর Present Simple বা Present Perfect বসে।"
+  },
+  {
+    "id": "en17_054",
+    "q": "_____ I admire her bold poetry, I disagree with her political essays.",
+    "options": [
+      "Despite",
+      "Much as",
+      "However of",
+      "As much"
+    ],
+    "ans": 1,
+    "exp": "Advanced Concessive Conjunction: 'Much as + Subject + Verb' (= যতই ... না কেন / although very much) একটি প্রমিত সাহিত্যিক ও একাডেমিক Conjunction ('Much as I respect him, I must decline')।"
+  },
+  {
+    "id": "en17_055",
+    "q": "Tired _____ the rescue divers were, they refused to abandon the search.",
+    "options": [
+      "even",
+      "although",
+      "as",
+      "despite"
+    ],
+    "ans": 2,
+    "exp": "Rule (Adjective + as/though + S + V): 'Adjective/Adverb + as/though + Subject + Verb' (= 'Although the rescue divers were tired') একটি উচ্চতর Concessive গঠন ('Brave though he was...', 'Hard as she tried...') — এখানে 'although' বসানো যায় না!"
+  },
+  {
+    "id": "en17_056",
+    "q": "Hard _____ the farmers tried, they could not save the low-lying crops from the flash flood.",
+    "options": [
+      "although",
+      "whereas",
+      "unless",
+      "as"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Hard as / though + Subject + Verb' (= 'Although the farmers tried hard')। 'although' বা 'whereas' কখনো Adjective বা Adverb-এর পরে এভাবে Inversion-এ বসে না।"
+  },
+  {
+    "id": "en17_057",
+    "q": "We will hold the outdoor blood drive tomorrow _____ it rains.",
+    "options": [
+      "even if",
+      "even though",
+      "despite",
+      "because"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Even though' vs 'Even if'): বাস্তব সত্য ঘটনা (fact) বোঝাতে 'even though' ('Even though it is raining right now, we are walking'); আর কাল্পনিক বা ভবিষ্যতের অনিশ্চিত শর্ত বোঝাতে 'even if' ('even if it rains tomorrow') বসে!"
+  },
+  {
+    "id": "en17_058",
+    "q": "_____ he had a mild fever this morning, he still sat for the final oral exam.",
+    "options": [
+      "As long as",
+      "Even though",
+      "Even if",
+      "Unless"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'he had a mild fever this morning' একটি ঘটে যাওয়া বাস্তব ঘটনা (actual fact); তাই এখানে 'Even though' (বা 'Although') সঠিক, কাল্পনিক শর্তের 'Even if' নয়।"
+  },
+  {
+    "id": "en17_059",
+    "q": "Keep the laboratory door shut _____ dust should contaminate the optical lenses.",
+    "options": [
+      "so that",
+      "inasmuch as",
+      "lest",
+      "unless"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'lest' (= পাছে / যাতে না) একটি নেতিবাচক Purpose Conjunction, যার পর 'should + V1' (বা আমেরিকান Subjunctive Base Verb) বসে এবং কখনো কোনো 'not' বসে না।"
+  },
+  {
+    "id": "en17_060",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The reason is due to that a barge blocked the channel.",
+      "The reason the ferry was delayed is because a barge blocked the channel.",
+      "The reason why the ferry was delayed is because of a barge blocked.",
+      "The reason the ferry was delayed is that a barge blocked the channel."
+    ],
+    "ans": 3,
+    "exp": "Golden Exam Rule! 'The reason is because...' একটি বহুল প্রচলিত Redundancy ভুল ('reason' ও 'because' দুটোই কারণ বোঝায়)। প্রমিত ও পরীক্ষার ইংরেজিতে সর্বদা 'The reason ... is that ...' লিখতে হয়!"
+  },
+  {
+    "id": "en17_061",
+    "q": "He speaks _____ he had spent his entire childhood along the banks of the Padma.",
+    "options": [
+      "as though",
+      "like that",
+      "so that",
+      "in case"
+    ],
+    "ans": 0,
+    "exp": "Rule: অবাস্তব তুলনা বা ভঙ্গি বোঝাতে 'as if / as though' Conjunction বসে ('speaks as though he had spent...')। (আধুনিক আমেরিকান কথ্য ভাষায় 'like' শোনা গেলেও প্রমিত পরীক্ষায় 'as if / as though' একমাত্র মানক।)"
+  },
+  {
+    "id": "en17_062",
+    "q": "You may borrow the archival map _____ you return it uncreased before Friday.",
+    "options": [
+      "whereas",
+      "as long as",
+      "in case of",
+      "even though"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'as long as / so long as' (= যতক্ষণ / এই শর্তে যে) শর্তাধীন Conjunction হিসেবে পূর্ণ Clause গ্রহণ করে। ('in case of' হলো Preposition, যা কেবল Noun Phrase নেয়।)"
+  },
+  {
+    "id": "en17_063",
+    "q": "_____ you have finished calibrating the microscope, please log the reading.",
+    "options": [
+      "Until",
+      "Unless",
+      "Once",
+      "Lest"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Once' (= একবার কোনো কাজ হয়ে গেলে / as soon as) একটি প্রমিত Subordinating Conjunction of Time ('Once you have finished...') যা ভবিষ্যৎ সময় বোঝালেও Present Perfect/Simple নেয়।"
+  },
+  {
+    "id": "en17_064",
+    "q": "_____ the contract specifies arbitration, neither party may sue directly.",
+    "options": [
+      "Albeit",
+      "Notwithstanding",
+      "Despite",
+      "Inasmuch as"
+    ],
+    "ans": 3,
+    "exp": "Formal/Legal Conjunction: 'Inasmuch as' (= যেহেতু / এই সীমা পর্যন্ত যে) একটি আনুষ্ঠানিক Subordinating Conjunction যা পূর্ণ Clause নেয়। ('Despite/Notwithstanding' Preposition এবং 'Albeit' পূর্ণ Clause নেয় না।)"
+  },
+  {
+    "id": "en17_065",
+    "q": "The municipality widened the culvert _____ monsoon rainwater could drain rapidly.",
+    "options": [
+      "so that",
+      "as that",
+      "for that",
+      "such that"
+    ],
+    "ans": 0,
+    "exp": "Rule: উদ্দেশ্য (purpose) বোঝাতে 'so that / in order that + Subject + can/could/may/might + V1' বসে ('so that rainwater could drain rapidly')। এখানে 'for that' বা 'as that' অশুদ্ধ।"
+  },
+  {
+    "id": "en17_066",
+    "q": "_____ the committee has not yet seen the forensic report, it cannot issue a verdict.",
+    "options": [
+      "Owing to",
+      "Seeing that",
+      "Due to",
+      "In spite of"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Seeing that' (= যেহেতু / since) একটি Subordinating Conjunction যা পূর্ণ Clause ('the committee has not yet seen...') নেয়। বাকি তিনটি Prepositional Phrase, যা কেবল Noun Phrase নেয়।"
+  },
+  {
+    "id": "en17_067",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Do like that the safety manual instructs.",
+      "Do as like the safety manual instructs.",
+      "Do as the safety manual instructs, not as impatient commuters do.",
+      "Do like the safety manual instructs, not like impatient commuters do."
+    ],
+    "ans": 2,
+    "exp": "Old vs Modern Exam Rule: কথ্য আমেরিকান ইংরেজিতে Clause-এর আগে 'like' ('Do like I say') শোনা গেলেও প্রমিত ব্রিটিশ ও আন্তর্জাতিক পরীক্ষায় (GMAT/GRE/IBA) Subject + Verb-এর আগে কেবল Conjunction 'as' ('Do as the manual instructs') শুদ্ধ; 'like' শুধু Noun/Pronoun-এর আগে বসে!"
+  },
+  {
+    "id": "en17_068",
+    "q": "We hurried home _____ the dark storm clouds were gathering rapidly over the haor.",
+    "options": [
+      "whereas",
+      "despite",
+      "unless",
+      "since"
+    ],
+    "ans": 3,
+    "exp": "Rule: কারণ বোঝাতে Subordinating Conjunction 'since / because / as' বসে ('since the storm clouds were gathering')। 'despite' Preposition হওয়ায় এবং 'unless/whereas' অর্থগতভাবে এখানে অসঙ্গত।"
+  },
+  {
+    "id": "en17_069",
+    "q": "Do not open the pressure cooker _____ the steam valve has dropped completely.",
+    "options": [
+      "until",
+      "in case",
+      "although",
+      "unless"
+    ],
+    "ans": 0,
+    "exp": "Rule: একটি নির্দিষ্ট ঘটনা ঘটার আগ পর্যন্ত ('যতক্ষণ না বাষ্পের ভালভ নেমে আসে') অপেক্ষা করা বোঝাতে সময়বাচক Conjunction 'until' (বা 'till') সঠিক। 'unless' শর্ত বোঝায়।"
+  },
+  {
+    "id": "en17_070",
+    "q": "_____ she stepped onto the podium, the auditorium erupted into warm applause.",
+    "options": [
+      "Until",
+      "The moment",
+      "During",
+      "Despite"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'The moment (that) / The instant / As soon as' (= যেই মুহূর্তে) সময়বাচক Conjunction হিসেবে সরাসরি Subject + Verb ('she stepped') গ্রহণ করে। ('During' ও 'Despite' Preposition, Clause নেয় না।)"
+  },
+  {
+    "id": "en17_071",
+    "q": "She wrote down the flight reference number _____ she might forget it at the gate.",
+    "options": [
+      "because of",
+      "in spite of",
+      "for fear that",
+      "owing to"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'for fear that' (= এই ভয়ে যে / পাছে: 'lest'-এর সমার্থক) একটি Conjunction Phrase যার পর পূর্ণ Clause ('she might forget') বসে। (যদি 'for fear of' থাকত, তবে Noun/V-ing বসত: 'for fear of forgetting'।)"
+  },
+  {
+    "id": "en17_072",
+    "q": "_____ you happen to meet Professor Karim in Rajshahi, please convey my regards.",
+    "options": [
+      "Unless",
+      "Though",
+      "Whereas",
+      "If"
+    ],
+    "ans": 3,
+    "exp": "Rule: সম্ভাব্য শর্ত ('যদি হঠাৎ দেখা হয়ে যায়') বোঝাতে 'If + Subject + happen to + V1' ('If you happen to meet...') ব্যবহৃত হয়। 'Unless' নেতিবাচক শর্ত দেয় বলে এখানে অসঙ্গত।"
+  },
+  {
+    "id": "en17_073",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "While the botanist sketched the mangrove roots, her assistant recorded tidal salinity.",
+      "During the botanist sketched the mangrove roots, her assistant recorded salinity.",
+      "While the botanist sketched the mangrove roots, therefore her assistant recorded salinity.",
+      "Because the botanist sketched the roots, while her assistant recorded salinity."
+    ],
+    "ans": 0,
+    "exp": "Rule: দুটি কাজ একই সময়ে চললে 'While + Clause, Clause' বসে। 'During' কেবল Noun-এর আগে বসে ('during the expedition'), Clause-এর আগে নয়! আর 'While ... therefore' Double Conjunction ভুল।"
+  },
+  {
+    "id": "en17_074",
+    "q": "_____ all the villagers cooperated, the earthen embankment was repaired before nightfall.",
+    "options": [
+      "Because of",
+      "Because",
+      "Due to",
+      "Owing to"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'all the villagers cooperated' একটি পূর্ণ Clause (Subject + Verb); তাই Prepositional Phrase ('Because of / Due to / Owing to') নয়, বরং Subordinating Conjunction 'Because' বসবে।"
+  },
+  {
+    "id": "en17_075",
+    "q": "He stayed calm _____ everybody around him began to panic.",
+    "options": [
+      "despite",
+      "during",
+      "even when",
+      "in spite of"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'everybody around him began to panic' একটি পূর্ণ Clause; তাই Conjunction 'even when' (বা 'even though') সঠিক। বাকি তিনটি Preposition হওয়ায় পূর্ণ Clause নেয় না।"
+  },
+  {
+    "id": "en17_076",
+    "q": "_____ the heavy subsidy, rural farmers still struggle with cold-storage shortages.",
+    "options": [
+      "Whereas",
+      "Even though",
+      "Although",
+      "Notwithstanding"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'the heavy subsidy' একটি Noun Phrase (কোনো Verb নেই); তাই Subordinating Conjunction ('Although / Even though / Whereas') বসবে না — প্রমিত Preposition 'Notwithstanding' (= সত্ত্বেও / despite) সঠিক!"
+  },
+  {
+    "id": "en17_077",
+    "q": "You can apply for the stipend _____ you maintain a minimum GPA of 3.5.",
+    "options": [
+      "on condition that",
+      "in case of",
+      "despite",
+      "lest"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'on condition that' (= এই শর্তে যে) পূর্ণ Clause ('you maintain...') গ্রহণ করে এবং সুনির্দিষ্ট যোগ্যতার শর্ত বোঝায়। ('in case of' এবং 'despite' কেবল Noun Phrase নেয়।)"
+  },
+  {
+    "id": "en17_078",
+    "q": "_____ I had left an hour earlier, I still would have hit the highway bottleneck.",
+    "options": [
+      "Because",
+      "Even if",
+      "Unless",
+      "Since"
+    ],
+    "ans": 1,
+    "exp": "Rule: অতীতের কাল্পনিক শর্ত ('had left an hour earlier') পূরণ হলেও ফলাফল অপরিবর্তিত থাকত ('still would have hit') বোঝাতে 'Even if' (= যদি ... তবুও) একমাত্র সঠিক Conjunction।"
+  },
+  {
+    "id": "en17_079",
+    "q": "The initial prototype failed the water-pressure test; _____, the engineers refined the seal design.",
+    "options": [
+      "otherwise",
+      "conversely",
+      "consequently",
+      "nonetheless"
+    ],
+    "ans": 2,
+    "exp": "Rule (Result Linker): প্রথম অংশ কারণ ('failed the test') এবং দ্বিতীয় অংশ তার সরাসরি ফলাফল ('refined the seal') হওয়ায় Conjunctive Adverb 'consequently / therefore / accordingly / as a result' বসবে।"
+  },
+  {
+    "id": "en17_080",
+    "q": "The coastal ferry ran into rough seas; _____, it docked safely ahead of dusk.",
+    "options": [
+      "therefore",
+      "moreover",
+      "similarly",
+      "nevertheless"
+    ],
+    "ans": 3,
+    "exp": "Rule (Concessive Linker): প্রতিকূল পরিস্থিতি ('rough seas') সত্ত্বেও ইতিবাচক ফলাফল ঘটেছে — তাই 'nevertheless / nonetheless / however' (= তবুও/তা সত্ত্বেও) সঠিক।"
+  },
+  {
+    "id": "en17_081",
+    "q": "He is not indifferent to local craft; _____, he funds three rural weaving cooperatives.",
+    "options": [
+      "on the contrary",
+      "on the other hand",
+      "meanwhile",
+      "likewise"
+    ],
+    "ans": 0,
+    "exp": "Crucial Discourse Distinction! প্রথম বাক্যটি নেতিবাচক ('not indifferent') এবং দ্বিতীয় বাক্যটি সেই ধারণাকে পুরোপুরি খণ্ডন করে ঠিক বিপরীত সত্যটি জোর দিয়ে বলছে — এখানে সর্বদা 'on the contrary' (= বরং উল্টোটা) বসে! আর একই বিষয়ের দুটি ভিন্ন দিক (ভালো বনাম মন্দ) তুলনা করতে 'on the other hand' বসে।"
+  },
+  {
+    "id": "en17_082",
+    "q": "Living in central Dhaka offers unmatched career networks; _____, the daily traffic congestion can be exhausting.",
+    "options": [
+      "furthermore",
+      "on the other hand",
+      "on the contrary",
+      "therefore"
+    ],
+    "ans": 1,
+    "exp": "Rule: এখানে প্রথম বাক্যটিকে মিথ্যা প্রমাণ করা হচ্ছে না, বরং একটি বিষয়ের সুবিধা ও অসুবিধা (দুটি ভিন্ন দিক) পাশাপাশি তুলে ধরা হচ্ছে — তাই 'on the other hand' সঠিক।"
+  },
+  {
+    "id": "en17_083",
+    "q": "The solar microgrid reduces household kerosene bills; _____, it lowers indoor respiratory illness.",
+    "options": [
+      "conversely",
+      "however",
+      "furthermore",
+      "otherwise"
+    ],
+    "ans": 2,
+    "exp": "Rule (Additive Linker): একই দিকে আরও একটি জোরালো ইতিবাচক যুক্তি যোগ করতে 'furthermore / moreover / in addition / besides' (= তদুপরি / অধিকন্তু) বসে।"
+  },
+  {
+    "id": "en17_084",
+    "q": "Back up your thesis chapters tonight; _____, a sudden drive crash could erase months of work.",
+    "options": [
+      "nevertheless",
+      "similarly",
+      "moreover",
+      "otherwise"
+    ],
+    "ans": 3,
+    "exp": "Rule: প্রথম নির্দেশটি ('Back up your thesis') না মানলে যে খারাপ পরিণতি ঘটবে তা বোঝাতে 'otherwise' (= অন্যথায় / নতুবা) বসে। 'moreover' সংযোজন এবং 'nevertheless' বৈপরীত্য বোঝায়।"
+  },
+  {
+    "id": "en17_085",
+    "q": "Northern districts saw record winter fog; _____, southern coastal towns enjoyed clear blue skies.",
+    "options": [
+      "conversely",
+      "moreover",
+      "therefore",
+      "likewise"
+    ],
+    "ans": 0,
+    "exp": "Rule: দুটি সম্পূর্ণ বিপরীত পরিস্থিতির ('record fog' বনাম 'clear blue skies') সরাসরি বৈপরীত্য বোঝাতে 'conversely / in contrast / by contrast' (= বিপরীতক্রমে) সঠিক।"
+  },
+  {
+    "id": "en17_086",
+    "q": "The Padma nourishes central Bengal's alluvial plains; _____, the Meghna sustains the eastern wetlands.",
+    "options": [
+      "however",
+      "likewise",
+      "conversely",
+      "otherwise"
+    ],
+    "ans": 1,
+    "exp": "Rule: দুটি সমান্তরাল বা সদৃশ তথ্য ('Padma nourishes...' এবং 'Meghna sustains...') যুক্ত করতে 'likewise / similarly' (= একইভাবে) বসে। বাকি তিনটি বৈপরীত্য বা সতর্কতা বোঝায়।"
+  },
+  {
+    "id": "en17_087",
+    "q": "The museum displays three ancient Bengali scripts—_____, Brahmi, Siddhamatrika, and Gaudi.",
+    "options": [
+      "otherwise",
+      "consequently",
+      "namely",
+      "however"
+    ],
+    "ans": 2,
+    "exp": "Rule (Specification Linker): আগে উল্লিখিত সংখ্যার বা দলের সুনির্দিষ্ট পূর্ণ তালিকা দিতে 'namely' (= যথা / অর্থাৎ) বসে — 'for example' কেবল আংশিক উদাহরণ দেয়, কিন্তু ৩টির ৩টিই উল্লেখ থাকায় 'namely' সবচেয়ে নিখুঁত।"
+  },
+  {
+    "id": "en17_088",
+    "q": "She specializes in pelagic species—_____, fish that inhabit the open ocean away from coasts.",
+    "options": [
+      "nevertheless",
+      "otherwise",
+      "moreover",
+      "that is"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'that is' (ল্যাটিন সংক্ষেপে 'i.e.' = id est) কোনো কঠিন পরিভাষার সরাসরি সংজ্ঞা বা সহজ ব্যাখ্যা ('অর্থাৎ') দেয়। উদাহরণ দিতে 'for example / for instance' (e.g.) বসে।"
+  },
+  {
+    "id": "en17_089",
+    "q": "The manuscript was damaged in 1971; _____, historians reconstructed its missing pages from microfilm copies.",
+    "options": [
+      "subsequently",
+      "likewise",
+      "conversely",
+      "namely"
+    ],
+    "ans": 0,
+    "exp": "Rule (Sequence/Time Linker): কোনো ঘটনার পরবর্তী সময়ে ('পরবর্তীতে / এরপর') ঘটা কাজ বোঝাতে 'subsequently / afterward / thereafter' বসে। 'conversely' বৈপরীত্য এবং 'namely' তালিকা বোঝায়।"
+  },
+  {
+    "id": "en17_090",
+    "q": "The firefighters battled the warehouse blaze; _____, volunteers evacuated the adjacent clinic.",
+    "options": [
+      "therefore",
+      "meanwhile",
+      "however",
+      "namely"
+    ],
+    "ans": 1,
+    "exp": "Rule: দুটি কাজ একই সময়ে পাশাপাশি চলতে থাকলে দ্বিতীয় বাক্যের শুরুতে 'meanwhile' (= ইতিমধ্যে / সেই একই সময়ে) বসে। 'therefore' ফলাফল এবং 'however' বৈপরীত্য বোঝায়।"
+  },
+  {
+    "id": "en17_091",
+    "q": "Why blame the novice clerk for the delay? _____, he was never given the updated tariff chart.",
+    "options": [
+      "Similarly",
+      "Otherwise",
+      "After all",
+      "Conversely"
+    ],
+    "ans": 2,
+    "exp": "Rule (Discourse Marker 'After all'): এমন একটি গুরুত্বপূর্ণ যুক্তি বা কারণ মনে করিয়ে দিতে যা আগের কথাটি বা প্রশ্নটিকে ব্যাখ্যা করে ('সর্বোপরি / তাছাড়া'), 'After all' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en17_092",
+    "q": "The ferry crossing was brisk; _____, it was the smoothest voyage we had all season.",
+    "options": [
+      "conversely",
+      "nevertheless",
+      "otherwise",
+      "indeed"
+    ],
+    "ans": 3,
+    "exp": "Rule: আগের বিবৃতিটিকে আরও শক্তিশালী, গভীর বা নিশ্চিত করতে Emphatic Discourse Linker 'indeed / in fact' (= বস্তুত / প্রকৃতপক্ষে) বসে। বাকি তিনটি বিপরীত বা ভিন্ন অর্থ দেয়।"
+  },
+  {
+    "id": "en17_093",
+    "q": "The soil test revealed severe salinity; _____, the agronomists recommended salt-tolerant rice seedlings.",
+    "options": [
+      "accordingly",
+      "nonetheless",
+      "instead",
+      "conversely"
+    ],
+    "ans": 0,
+    "exp": "Rule: উদ্ভূত পরিস্থিতি অনুযায়ী উপযুক্ত ও যৌক্তিক পদক্ষেপ নেওয়া বোঝাতে 'accordingly' (= তদনুযায়ী / সেই অনুযায়ী) বসে। বাকি তিনটি বৈপরীত্য বা বিকল্প নির্দেশ করে।"
+  },
+  {
+    "id": "en17_094",
+    "q": "They did not demolish the century-old post office; _____, they converted it into a heritage library.",
+    "options": [
+      "moreover",
+      "instead",
+      "therefore",
+      "likewise"
+    ],
+    "ans": 1,
+    "exp": "Rule: প্রথম কাজটি না করে তার বদলে অন্য একটি কাজ করা বোঝাতে 'instead' (= পরিবর্তে) বসে। (মনে রাখুন: Noun-এর আগে 'instead of', কিন্তু Clause-এর আগে একাই 'instead,' বসে!)"
+  },
+  {
+    "id": "en17_095",
+    "q": "The policy cut paperwork, reduced wait times, and digitized records; _____, it modernized public transit.",
+    "options": [
+      "otherwise",
+      "meanwhile",
+      "in short",
+      "conversely"
+    ],
+    "ans": 2,
+    "exp": "Rule (Summary Linker): একাধিক পয়েন্টকে এক কথায় সারসংক্ষেপ করতে 'in short / in brief / to sum up / in summary' (= সংক্ষেপে) বসে। বাকি অপশনগুলো সারসংক্ষেপ বোঝায় না।"
+  },
+  {
+    "id": "en17_096",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The bridge sensors detected micro-cracks, therefore, heavy trucks were rerouted.",
+      "The bridge sensors detected micro-cracks; therefore heavy trucks were rerouted.",
+      "The bridge sensors detected micro-cracks therefore heavy trucks were rerouted.",
+      "The bridge sensors detected micro-cracks; therefore, heavy trucks were rerouted."
+    ],
+    "ans": 3,
+    "exp": "Punctuation Rule: 'therefore' একটি Conjunctive Adverb, Conjunction নয়। দুটি Independent Clause যুক্ত করতে হলে এর আগে সেমিকোলন (;) এবং পরে কমা (,) বসানো বাধ্যতামূলক (শুধু কমা দিলে Comma Splice ভুল হয়)।"
+  },
+  {
+    "id": "en17_097",
+    "q": "The coastal embankments held firm; _____, several low-lying roads still experienced ankle-deep waterlogging.",
+    "options": [
+      "even so",
+      "similarly",
+      "as a result",
+      "furthermore"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'even so / all the same / still' (= তা সত্ত্বেও) আগের সত্যটি মেনে নিয়েও বিপরীত বা অপ্রত্যাশিত তথ্য যোগ করে। 'as a result' ফলাফল এবং 'furthermore' সংযোজন বোঝায়।"
+  },
+  {
+    "id": "en17_098",
+    "q": "The treaty is non-binding; _____, signatory states face no legal penalty for withdrawing.",
+    "options": [
+      "otherwise",
+      "in other words",
+      "meanwhile",
+      "on the contrary"
+    ],
+    "ans": 1,
+    "exp": "Rule: একটি জটিল বা পারিভাষিক বক্তব্যকে ('non-binding') সহজ ভাষায় পুনর্ব্যক্ত করতে 'in other words / that is to say' (= অন্য কথায়) বসে। বাকি তিনটি ভিন্ন সম্পর্ক প্রকাশ করে।"
+  },
+  {
+    "id": "en17_099",
+    "q": "I rarely drink strong espresso at night; _____, I made an exception while proofreading my thesis.",
+    "options": [
+      "moreover",
+      "therefore",
+      "however",
+      "similarly"
+    ],
+    "ans": 2,
+    "exp": "Rule: সাধারণ অভ্যাসের ('rarely drink') বিপরীতে ব্যতিক্রম বোঝাতে Contrastive Conjunctive Adverb 'however' (= তবে / যাই হোক) বসে। 'therefore' ও 'moreover' এখানে অর্থগতভাবে অসঙ্গত।"
+  },
+  {
+    "id": "en17_100",
+    "q": "She won the national debate trophy; _____, she topped her department's honors list.",
+    "options": [
+      "nevertheless",
+      "otherwise",
+      "conversely",
+      "moreover"
+    ],
+    "ans": 3,
+    "exp": "Rule: প্রথম সাফল্যের সাথে আরও একটি বড় সাফল্য যুক্ত করতে Additive Discourse Linker 'moreover / furthermore / besides' (= অধিকন্তু / তদুপরি) বসে। বাকিগুলো বৈপরীত্য বা সতর্কতা বোঝায়।"
+  },
+  {
+    "id": "en17_101",
+    "q": "The budget does not allocate funds for new vehicles; _____, existing ambulances will be overhauled.",
+    "options": [
+      "rather",
+      "likewise",
+      "therefore",
+      "moreover"
+    ],
+    "ans": 0,
+    "exp": "Rule: নেতিবাচক বিবৃতির পর বিকল্প বা সংশোধিত প্রকৃত পদক্ষেপ বোঝাতে 'rather' (= বরং) বসে ('not X; rather, Y')। এখানে নতুন গাড়ি না কিনে পুরোনো অ্যাম্বুলেন্স মেরামতের কথা বলা হচ্ছে।"
+  },
+  {
+    "id": "en17_102",
+    "q": "The express train was delayed by an hour; _____, we missed the connecting launch to Barishal.",
+    "options": [
+      "conversely",
+      "as a result",
+      "meanwhile",
+      "nonetheless"
+    ],
+    "ans": 1,
+    "exp": "Rule: প্রথম ঘটনার সরাসরি ও স্পষ্ট ফলাফল ('missed the connecting launch') বোঝাতে 'as a result / consequently / therefore' (= ফলস্বরূপ) একমাত্র সঠিক Linker।"
+  },
+  {
+    "id": "en17_103",
+    "q": "He has little formal training in acoustics; _____, his bamboo flutes are prized by classical maestros.",
+    "options": [
+      "namely",
+      "consequently",
+      "all the same",
+      "furthermore"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'all the same' (= তা সত্ত্বেও / nevertheless) একটি প্রমিত Concessive Discourse Linker যা অপ্রত্যাশিত বৈপরীত্য প্রকাশ করে। 'consequently' ফলাফল এবং 'namely' তালিকা বোঝায়।"
+  },
+  {
+    "id": "en17_104",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Despite of the steep terrain, the solar crew finished on time.",
+      "Despite the terrain was steep, the solar crew finished installing the panels.",
+      "In spite of the terrain was steep, the solar crew finished on time.",
+      "Despite the steep terrain, the solar crew finished installing the panels on time."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'despite' ও 'in spite of' হলো Preposition — এদের পর কেবল Noun Phrase ('the steep terrain') বা Gerund বসে, কখনোই পূর্ণ Clause ('the terrain was steep') বসে না! আর 'despite of' সর্বদা ভুল।"
+  },
+  {
+    "id": "en17_105",
+    "q": "Many coastal birds migrate south in winter—_____, the black-tailed godwit travels thousands of kilometers.",
+    "options": [
+      "for instance",
+      "otherwise",
+      "namely",
+      "conversely"
+    ],
+    "ans": 0,
+    "exp": "Rule: বহু পরিযায়ী পাখির মধ্য থেকে কেবল একটি উদাহরণ তুলে ধরতে 'for instance / for example' বসে। ('namely' তখনই বসে যখন সম্পূর্ণ তালিকা দেওয়া হয়।)"
+  },
+  {
+    "id": "en17_106",
+    "q": "The proposal is technically feasible; _____, its environmental footprint remains unacceptably high.",
+    "options": [
+      "furthermore",
+      "nonetheless",
+      "thus",
+      "likewise"
+    ],
+    "ans": 1,
+    "exp": "Rule: কারিগরিভাবে সম্ভব হলেও পরিবেশগত ঝুঁকি অত্যন্ত বেশি — এই স্পষ্ট বৈপরীত্য বোঝাতে 'nonetheless / nevertheless / however' (= তা সত্ত্বেও) সঠিক। বাকিগুলো সাদৃশ্য, ফলাফল বা সংযোজন বোঝায়।"
+  },
+  {
+    "id": "en17_107",
+    "q": "The river level fell by two meters overnight; _____, shallow-draft ferries resumed crossing at dawn.",
+    "options": [
+      "instead",
+      "however",
+      "thus",
+      "otherwise"
+    ],
+    "ans": 2,
+    "exp": "Rule: সরাসরি ফলস্বরূপ ('অতএব / ফলে') বোঝাতে সংক্ষিপ্ত ও আনুষ্ঠানিক Result Linker 'thus' (বা 'hence / therefore') বসে। বাকি অপশনগুলো বৈপরীত্য বা সতর্কতা বোঝায়।"
+  },
+  {
+    "id": "en17_108",
+    "q": "She had never spoken in public before; _____, she delivered her convocation speech with remarkable poise.",
+    "options": [
+      "therefore",
+      "moreover",
+      "namely",
+      "still"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'still' (= তবুও / nevertheless) দুটি Independent Clause-এর মাঝে সেমিকোলন ও কমাসহ Concessive Discourse Linker হিসেবে বসে ('...; still, she delivered...')।"
+  },
+  {
+    "id": "en17_109",
+    "q": "We must verify every original source; _____, we risk publishing misleading historical claims.",
+    "options": [
+      "or else",
+      "in short",
+      "similarly",
+      "moreover"
+    ],
+    "ans": 0,
+    "exp": "Rule: সতর্কতামূলক বিপরীত বা নেতিবাচক পরিণতি ('নতুবা / নচেৎ') বোঝাতে 'or else' (বা 'otherwise') ব্যবহৃত হয়। 'moreover' সংযোজন এবং 'in short' সারসংক্ষেপ বোঝায়।"
+  },
+  {
+    "id": "en17_110",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The ferry lacked radar equipment, hence night crossings were prohibited.",
+      "The ferry lacked radar equipment; hence, night crossings were prohibited.",
+      "The ferry lacked radar equipment; hence because night crossings were prohibited.",
+      "Hence the ferry lacked radar, so night crossings were prohibited."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'hence' (= অতএব/ফলে) একটি Conjunctive Adverb; দুটি Independent Clause যুক্ত করলে আগে সেমিকোলন ও পরে কমা বসে ('; hence, ...'), এবং এর সাথে 'because' বা 'so' যোগ করা Redundant ভুল।"
+  },
+  {
+    "id": "en17_111",
+    "q": "The manuscript contains minor spelling slips; _____, its archival value is extraordinary.",
+    "options": [
+      "for instance",
+      "likewise",
+      "be that as it may",
+      "as a result"
+    ],
+    "ans": 2,
+    "exp": "Formal Discourse Linker: 'be that as it may' (= তা যা-ই হোক না কেন) আগের সীমাবদ্ধতা বা ত্রুটি মেনে নিয়েও মূল বক্তব্যের গুরুত্ব তুলে ধরতে ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en17_112",
+    "q": "He refused to compromise on vaccine cold-chain standards; _____, the entire rural batch remained potent.",
+    "options": [
+      "instead",
+      "on the contrary",
+      "otherwise",
+      "as a consequence"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'as a consequence' (= ফলস্বরূপ / consequently) স্পষ্ট কারণ-ফলাফল সম্পর্ক প্রকাশ করে; বাকি তিনটি ('on the contrary, instead, otherwise') বৈপরীত্য বা বিকল্প নির্দেশ করে।"
+  }
+]

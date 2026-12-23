@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "en05_001",
+    "q": "In \"Each of the candidates was interviewed separately,\" the word 'each' is a —",
+    "options": [
+      "Distributive pronoun",
+      "Reciprocal pronoun",
+      "Reflexive pronoun",
+      "Relative pronoun"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Each, either, neither' যখন কোনো Noun-এর আগে না বসে একাই ব্যক্তি বা বস্তুকে পৃথকভাবে নির্দেশ করে, তখন তা Distributive Pronoun (এবং সর্বদা Singular Verb নেয়)।"
+  },
+  {
+    "id": "en05_002",
+    "q": "In \"Somebody left an umbrella near the reception desk,\" the word 'somebody' is an —",
+    "options": [
+      "Personal pronoun",
+      "Indefinite pronoun",
+      "Interrogative pronoun",
+      "Demonstrative pronoun"
+    ],
+    "ans": 1,
+    "exp": "নির্দিষ্ট কোনো ব্যক্তি বা বস্তুকে না বুঝিয়ে অনির্দিষ্টভাবে বোঝালে ('somebody, anyone, everyone, nobody, something, nothing') তা Indefinite Pronoun।"
+  },
+  {
+    "id": "en05_003",
+    "q": "In \"They congratulated one another after winning the debate,\" the phrase 'one another' is a —",
+    "options": [
+      "Indefinite pronoun",
+      "Distributive pronoun",
+      "Reciprocal pronoun",
+      "Reflexive pronoun"
+    ],
+    "ans": 2,
+    "exp": "Reciprocal Pronoun: দুই বা ততোধিক ব্যক্তি/দলের মধ্যে পারস্পরিক ক্রিয়া বা সম্পর্ক বোঝাতে ব্যবহৃত 'each other' এবং 'one another'-কে Reciprocal Pronoun বলে ('congratulated one another')।"
+  },
+  {
+    "id": "en05_004",
+    "q": "In \"That is the exact blueprint we submitted last month,\" the word 'that' is a —",
+    "options": [
+      "Relative pronoun",
+      "Possessive pronoun",
+      "Reciprocal pronoun",
+      "Demonstrative pronoun"
+    ],
+    "ans": 3,
+    "exp": "Demonstrative Pronoun vs Determiner: এখানে 'That' কোনো Noun-এর আগে না বসে একাই বাক্যের Subject হিসেবে দূরবর্তী কোনো বস্তুকে নির্দেশ করছে। তাই এটি Demonstrative Pronoun (Noun-এর আগে বসলে Determiner হতো)।"
+  },
+  {
+    "id": "en05_005",
+    "q": "In \"The principal herself handed out the certificates,\" the word 'herself' functions as an —",
+    "options": [
+      "Emphatic pronoun",
+      "Reciprocal pronoun",
+      "Indefinite pronoun",
+      "Reflexive pronoun"
+    ],
+    "ans": 0,
+    "exp": "Rule: '-self/-selves' যুক্ত Pronoun যখন Subject বা Object-এর ওপর জোর দেয় এবং সেটি বাদ দিলেও বাক্যের মূল অর্থ অটুট থাকে, তখন তাকে Emphatic (বা Intensive) Pronoun বলে।"
+  },
+  {
+    "id": "en05_006",
+    "q": "In \"The toddler accidentally locked himself inside the pantry,\" the word 'himself' is a —",
+    "options": [
+      "Emphatic pronoun",
+      "Reflexive pronoun",
+      "Distributive pronoun",
+      "Demonstrative pronoun"
+    ],
+    "ans": 1,
+    "exp": "Reflexive vs Emphatic Pronoun: এখানে Subject ('The toddler') ও Object ('himself') একই ব্যক্তি এবং 'himself' বাদ দিলে বাক্যটির অর্থ ও ব্যাকরণ অসম্পূর্ণ হয়ে যায়। তাই এটি Reflexive Pronoun।"
+  },
+  {
+    "id": "en05_007",
+    "q": "In \"Whom did the committee nominate for the fellowship?\" the word 'whom' is an —",
+    "options": [
+      "Personal pronoun",
+      "Relative pronoun",
+      "Interrogative pronoun",
+      "Indefinite pronoun"
+    ],
+    "ans": 2,
+    "exp": "Interrogative Pronoun ('whom'): প্রশ্ন করার জন্য ব্যবহৃত 'who, whom, whose, which, what' যখন কোনো Noun-এর আগে না বসে একাই Subject বা Object হয়, তখন তা Interrogative Pronoun।"
+  },
+  {
+    "id": "en05_008",
+    "q": "In \"This jacket is mine, whereas the blue coat is hers,\" both 'mine' and 'hers' are —",
+    "options": [
+      "Object pronouns",
+      "Possessive determiners",
+      "Reflexive pronouns",
+      "Possessive pronouns"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'mine, ours, yours, his, hers, theirs' কোনো Noun ছাড়াই একা মালিকানা প্রকাশ করে; আধুনিক ব্যাকরণে এগুলোই প্রকৃত Possessive Pronoun (আর 'my, her, their' হলো Possessive Determiner)।"
+  },
+  {
+    "id": "en05_009",
+    "q": "Which set contains ONLY indefinite pronouns?",
+    "options": [
+      "Anybody, several, none, everything",
+      "Who, whom, which, whose",
+      "This, that, these, those",
+      "Myself, yourself, ourselves, itself"
+    ],
+    "ans": 0,
+    "exp": "Indefinite Pronouns: 'anybody, several, none, everything' নির্দিষ্ট কোনো ব্যক্তি বা বস্তুকে চিহ্নিত না করে অনির্দিষ্টভাবে বোঝায় — তাই এরা Indefinite Pronoun। (অন্য অপশনগুলো Relative/Demonstrative/Reflexive।)"
+  },
+  {
+    "id": "en05_010",
+    "q": "In \"Who called so late at night?\" vs \"The caller who phoned late apologized,\" the two uses of 'who' are respectively —",
+    "options": [
+      "Indefinite pronoun and distributive pronoun",
+      "Interrogative pronoun and relative pronoun",
+      "Personal pronoun and indefinite pronoun",
+      "Relative pronoun and demonstrative pronoun"
+    ],
+    "ans": 1,
+    "exp": "প্রথম বাক্যে 'Who' প্রশ্ন করছে (Interrogative Pronoun); দ্বিতীয় বাক্যে 'who' পূর্ববর্তী Noun 'The caller'-কে পরের Clause-এর সাথে যুক্ত করছে (Relative Pronoun)।"
+  },
+  {
+    "id": "en05_011",
+    "q": "Which possessive form NEVER takes an apostrophe?",
+    "options": [
+      "one's",
+      "each other's",
+      "theirs",
+      "someone else's"
+    ],
+    "ans": 2,
+    "exp": "Rule: Personal Possessive Pronoun ('its, hers, ours, yours, theirs')-এ কখনোই apostrophe (') বসে না। 'their's' বা 'her's' মারাত্মক বানান ভুল! (কিন্তু Indefinite/Reciprocal Pronoun যেমন 'one's, someone else's, each other's'-এ apostrophe বসে।)"
+  },
+  {
+    "id": "en05_012",
+    "q": "What is the grammatical name for the noun or noun phrase to which a pronoun refers back?",
+    "options": [
+      "Complement",
+      "Appositive",
+      "Predicate",
+      "Antecedent"
+    ],
+    "ans": 3,
+    "exp": "Pronoun যে পূর্ববর্তী Noun বা Noun Phrase-এর পরিবর্তে বসে, তাকে তার 'Antecedent' বলে। Pronoun-কে অবশ্যই তার Antecedent-এর Number ও Person অনুযায়ী মিলতে হয়।"
+  },
+  {
+    "id": "en05_013",
+    "q": "_____ have been selected for the national seminar.",
+    "options": [
+      "You, he, and I",
+      "I, he, and you",
+      "He, you, and I",
+      "I, you, and he"
+    ],
+    "ans": 0,
+    "exp": "Pronoun Order Rule (2-3-1): সাধারণ, ভদ্র বা ইতিবাচক বিবৃতিতে Singular Personal Pronoun-এর প্রমিত ক্রম হলো 2nd Person ('You') → 3rd Person ('he') → 1st Person ('I') = 'You, he, and I'।"
+  },
+  {
+    "id": "en05_014",
+    "q": "_____ must apologize for breaking the projector.",
+    "options": [
+      "He, I, and you",
+      "I, you, and he",
+      "You, I, and he",
+      "You, he, and I"
+    ],
+    "ans": 1,
+    "exp": "Pronoun Order Rule (1-2-3 for Fault): দোষ স্বীকার, ভুলের দায় বা ক্ষমা প্রার্থনার ক্ষেত্রে বিনয়বশত বক্তা নিজেকে সবার আগে রাখে — 1st → 2nd → 3rd Person = 'I, you, and he'।"
+  },
+  {
+    "id": "en05_015",
+    "q": "_____ should coordinate the relief camp together.",
+    "options": [
+      "You, they, and we",
+      "You, we, and they",
+      "We, you, and they",
+      "They, you, and we"
+    ],
+    "ans": 2,
+    "exp": "Pronoun Order Rule (Plural = 1-2-3): তিনটি Personal Pronoun-ই যখন Plural ('We, you, they') হয়, তখন সাধারণ বা ভালো কাজেও ক্রম হয় 1st → 2nd → 3rd Person = 'We, you, and they'।"
+  },
+  {
+    "id": "en05_016",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Nabila and myself designed the exhibition poster.",
+      "Me and Nabila designed the exhibition poster.",
+      "I and Nabila designed the exhibition poster.",
+      "Nabila and I designed the exhibition poster."
+    ],
+    "ans": 3,
+    "exp": "Rule: ভালো বা সাধারণ কাজে 3rd Person ('Nabila') আগে এবং 1st Person ('I') পরে বসে; এবং Subject স্থানে অবশ্যই Subjective form 'I' হবে ('me' বা 'myself' নয়)।"
+  },
+  {
+    "id": "en05_017",
+    "q": "Which sentence correctly applies the 2-3-1 order in the object position?",
+    "options": [
+      "The director invited you, her, and me to dinner.",
+      "The director invited me, her, and you to dinner.",
+      "The director invited I, you, and her to dinner.",
+      "The director invited you, she, and I to dinner."
+    ],
+    "ans": 0,
+    "exp": "Object-Position Pronoun Order (2-3-1): Object স্থানেও ইতিবাচক বা ভদ্র বিবৃতিতে 2-3-1 ক্রম বজায় থাকে এবং Verb 'invited'-এর Object হওয়ায় তিনটিই Objective Case ('you, her, and me') হয়।"
+  },
+  {
+    "id": "en05_018",
+    "q": "_____ were careless during the lab audit.",
+    "options": [
+      "Tariq, you, and I",
+      "I, you, and Tariq",
+      "You, Tariq, and I",
+      "You, I, and Tariq"
+    ],
+    "ans": 1,
+    "exp": "Fault Admission Order (1-2-3): 'were careless' (অসতর্কতা/ভুলের দায় স্বীকার) বোঝানোয় বক্তা নিজেকে আগে রাখবে — 1st ('I') → 2nd ('you') → 3rd ('Tariq') = 'I, you, and Tariq'।"
+  },
+  {
+    "id": "en05_019",
+    "q": "When 'you, he, and I' form a compound subject, which possessive determiner agrees with the whole group?",
+    "options": [
+      "your",
+      "my",
+      "our",
+      "their"
+    ],
+    "ans": 2,
+    "exp": "Rule: Compound Subject-এ 1st Person ('I/we') যুক্ত থাকলে সমগ্র দলের জন্য 1st Person Plural ('we / our / ourselves') বসে ('You, he, and I have finished our work')।"
+  },
+  {
+    "id": "en05_020",
+    "q": "When 'you and she' form a compound subject without a first-person pronoun, which possessive determiner agrees with them?",
+    "options": [
+      "our",
+      "her",
+      "their",
+      "your"
+    ],
+    "ans": 3,
+    "exp": "Rule: Compound Subject-এ 1st Person না থেকে 2nd Person ('you') + 3rd Person ('she/he') থাকলে সমগ্র দলের জন্য 2nd Person ('your / yourselves') বসে ('You and she must submit your reports')।"
+  },
+  {
+    "id": "en05_021",
+    "q": "Just between you and _____, the merger is likely to be delayed.",
+    "options": [
+      "me",
+      "mine",
+      "myself",
+      "I"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Between' একটি Preposition; এর পর সর্বদা Objective Case বসে ('between you and me')। 'between you and I' হলো বহুল প্রচলিত Hypercorrection (ভুল)।"
+  },
+  {
+    "id": "en05_022",
+    "q": "Let _____ and _____ inspect the damaged bridge first.",
+    "options": [
+      "he, me",
+      "him, me",
+      "he, I",
+      "him, I"
+    ],
+    "ans": 1,
+    "exp": "Objective Case After 'Let': 'Let' একটি Transitive Verb; তাই এর পর সর্বদা Objective Case Pronoun বসে ('Let him and me inspect...', 'Let us go') — কখনোই 'Let he and I' বসে না!"
+  },
+  {
+    "id": "en05_023",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "It was hers who spotted the accounting error.",
+      "It was her who spotted the accounting error.",
+      "It was she who spotted the accounting error.",
+      "It was herself who spotted the accounting error."
+    ],
+    "ans": 2,
+    "exp": "Old vs Modern Note: প্রথাগত ও পরীক্ষার ইংরেজিতে 'be' Verb-এর পর Subjective Complement হিসেবে Nominative/Subjective form ('It is I / It was she who...') সঠিক। (আধুনিক কথ্য ইংরেজিতে 'It's me' অত্যন্ত স্বাভাবিক হলেও Relative Clause 'who...' যুক্ত থাকলে বা লিখিত পরীক্ষায় 'she/I' প্রমিত।)"
+  },
+  {
+    "id": "en05_024",
+    "q": "In modern spoken English, which response to \"Who is at the door?\" is overwhelmingly natural, though traditional grammar preferred 'It is I'?",
+    "options": [
+      "It is myself.",
+      "It is mine.",
+      "It am I.",
+      "It's me."
+    ],
+    "ans": 3,
+    "exp": "Modern Spoken Grammar: আধুনিক Oxford/Cambridge ব্যাকরণ অনুযায়ী দৈনন্দিন কথোপকথনে 'It's me / That's him' পুরোপুরি মানক ও স্বাভাবিক; 'It is I' বর্তমানে অতি-আনুষ্ঠানিক বা কৃত্রিম শোনায়।"
+  },
+  {
+    "id": "en05_025",
+    "q": "Everyone passed the qualifying round except _____ and _____.",
+    "options": [
+      "him, me",
+      "him, I",
+      "he, I",
+      "his, my"
+    ],
+    "ans": 0,
+    "exp": "Objective Case After Prepositions: 'except', 'but' (= ব্যতীত), 'like', 'unlike', 'besides' হলো Preposition; তাই এদের পর সর্বদা Objective Pronoun ('him and me') বসে ('he and I' ভুল)।"
+  },
+  {
+    "id": "en05_026",
+    "q": "Nobody but _____ knows the combination to the vault.",
+    "options": [
+      "his",
+      "him",
+      "himself",
+      "he"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'but' যখন 'except / ব্যতীত' অর্থে Preposition হয়, তখন প্রমিত নিয়মে Objective Case ('him') বসে। (Note: আধুনিক কিছু লেখক Subject-এর পাশে 'but he' ব্যবহার করলেও প্রমিত পরীক্ষায় Preposition 'but'-এর পর 'him' বেশি গৃহীত।)"
+  },
+  {
+    "id": "en05_027",
+    "q": "_____ seniors must mentor the newly admitted freshmen.",
+    "options": [
+      "Ours",
+      "Us",
+      "We",
+      "Ourselves"
+    ],
+    "ans": 2,
+    "exp": "Appositive Pronoun Test (Subject): Noun ('seniors')-কে মনে মনে বাদ দিয়ে বাক্যটি পড়ুন — 'We must mentor...' সঠিক ('Us must mentor' অশুদ্ধ)। তাই Subject স্থানে 'We seniors' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en05_028",
+    "q": "The dean congratulated _____ volunteers for organizing the blood drive.",
+    "options": [
+      "ourselves",
+      "we",
+      "ours",
+      "us"
+    ],
+    "ans": 3,
+    "exp": "Appositive Pronoun Test (Object): 'volunteers' বাদ দিয়ে যাচাই করুন — 'The dean congratulated us' সঠিক ('congratulated we' ভুল)। তাই Object স্থানে 'us volunteers' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en05_029",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "My sister can type faster than I.",
+      "My sister can type faster than mine.",
+      "My sister can type faster than myself.",
+      "My sister can type faster than my."
+    ],
+    "ans": 0,
+    "exp": "Old vs Modern Note: 'than'-কে Conjunction ধরলে উহ্য Verb 'can' থেকে 'than I [can]' হয় (formal/exam standard)। আধুনিক কথ্য ইংরেজিতে 'than me' (Preposition হিসেবে) ব্যাপকভাবে প্রচলিত হলেও দ্ব্যর্থতা এড়াতে 'than I do' সবচেয়ে স্পষ্ট।"
+  },
+  {
+    "id": "en05_030",
+    "q": "What is the exact difference in meaning between \"Rana respects Karim more than I\" and \"Rana respects Karim more than me\"?",
+    "options": [
+      "First is ungrammatical; second is formal",
+      "First means 'more than I respect Karim'; second means 'more than he respects me'",
+      "Second means 'more than I respect Karim'",
+      "Both sentences have identical meaning"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'than'-এর পর Case বদলালে অর্থ বদলে যায়! 'more than I [do]' = আমি করিমকে যতটা সম্মান করি, রানা তার চেয়ে বেশি করে। আর 'more than [he respects] me' = রানা আমাকে যতটা সম্মান করে, করিমকে তার চেয়ে বেশি করে।"
+  },
+  {
+    "id": "en05_031",
+    "q": "No one in the office is as punctual as _____ is.",
+    "options": [
+      "her",
+      "herself",
+      "she",
+      "hers"
+    ],
+    "ans": 2,
+    "exp": "Subjective Case After 'As': এখানে 'as'-এর পর Finite Verb 'is' স্পষ্টভাবে উপস্থিত থাকায় কোনো সংশয় ছাড়াই Subjective Pronoun 'she' ('as punctual as she is') বসবে ('her is' সম্পূর্ণ ভুল)।"
+  },
+  {
+    "id": "en05_032",
+    "q": "The coach objected to _____ skipping morning drills.",
+    "options": [
+      "he",
+      "him's",
+      "himself",
+      "his"
+    ],
+    "ans": 3,
+    "exp": "Old vs Modern Note: Gerund ('skipping')-এর আগে প্রথাগত ও পরীক্ষার ইংরেজিতে Possessive Determiner ('his skipping') সঠিক। (আধুনিক কথ্য ইংরেজিতে 'him skipping'-ও ব্যবহৃত হয়, তবে প্রমিত লিখিত পরীক্ষায় Possessive বেছে নিতে হবে।)"
+  },
+  {
+    "id": "en05_033",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Do you mind my opening the window for fresh air?",
+      "Do you mind I opening the window?",
+      "Do you mind mine opening the window?",
+      "Do you mind me to open the window?"
+    ],
+    "ans": 0,
+    "exp": "Possessive Before Gerund: 'mind'-এর পর Gerund ('opening') বসে এবং প্রমিত লিখিত ও পরীক্ষার ইংরেজিতে Gerund-এর কর্তা বোঝাতে আগে Possessive Determiner ('my opening') বসানো হয়।"
+  },
+  {
+    "id": "en05_034",
+    "q": "Farhana is a childhood friend of _____.",
+    "options": [
+      "myself",
+      "mine",
+      "my",
+      "me"
+    ],
+    "ans": 1,
+    "exp": "Rule (Double Genitive): 'a / this / that / some + noun + of + possessive pronoun' কাঠামোতে সর্বদা Possessive Pronoun ('mine, yours, hers, theirs') বসে ('a friend of mine', 'that habit of his')।"
+  },
+  {
+    "id": "en05_035",
+    "q": "I borrowed this dictionary from a colleague of _____.",
+    "options": [
+      "my fathers",
+      "father me",
+      "my father's",
+      "my father"
+    ],
+    "ans": 2,
+    "exp": "Double Genitive with Person's Name: 'a + Noun + of + Person's' কাঠামোতে ব্যক্তির নামের সাথে Apostrophe-s বসে ('a colleague of my father's' = আমার বাবার সহকর্মীদের একজন)।"
+  },
+  {
+    "id": "en05_036",
+    "q": "The committee praised both _____ and _____ for the transparent audit.",
+    "options": [
+      "she, me",
+      "she, I",
+      "her, I",
+      "her, me"
+    ],
+    "ans": 3,
+    "exp": "Compound Object Case: Transitive Verb 'praised'-এর পর 'both ... and' দিয়ে যুক্ত দুটি Pronoun-ই Object হওয়ায় উভয়টিই Objective Case ('both her and me') হবে ('she and I' ভুল)।"
+  },
+  {
+    "id": "en05_037",
+    "q": "If I were _____, I would negotiate a better contract.",
+    "options": [
+      "he",
+      "him's",
+      "himself",
+      "his"
+    ],
+    "ans": 0,
+    "exp": "Subjunctive 'If I were...' কাঠামোতে প্রমিত পরীক্ষার নিয়মে Linking verb 'were'-এর পর Subjective form 'he' ('If I were he') বসে। (কথ্য ইংরেজিতে 'If I were him' বেশি শোনা যায়।)"
+  },
+  {
+    "id": "en05_038",
+    "q": "It is not _____ who are to blame for the delay, but the courier.",
+    "options": [
+      "ourselves",
+      "we",
+      "ours",
+      "us"
+    ],
+    "ans": 1,
+    "exp": "Subject Complement + Relative 'Who': 'It is not we who are...' — এখানে Relative Pronoun 'who'-এর পর Plural Verb 'are' থাকায় এবং Linking Verb-এর Complement হওয়ায় Subjective Pronoun 'we' সঠিক।"
+  },
+  {
+    "id": "en05_039",
+    "q": "The invitation was addressed to Dr. Hasan and _____.",
+    "options": [
+      "myself",
+      "my",
+      "me",
+      "I"
+    ],
+    "ans": 2,
+    "exp": "Objective Case After Preposition 'to': Preposition 'to'-এর Compound Object ('to Dr. Hasan and me') হিসেবে Objective Case 'me' বসবে। ('to Dr. Hasan and I' বা 'and myself' দুটিই মারাত্মক ভুল!)"
+  },
+  {
+    "id": "en05_040",
+    "q": "The kitten licked _____ paws because _____ raining outside.",
+    "options": [
+      "it's, its",
+      "its, its",
+      "it's, it's",
+      "its, it's"
+    ],
+    "ans": 3,
+    "exp": "Distinction ('its' vs 'it's'): 'its' (কোনো Apostrophe ছাড়া) হলো Possessive Determiner (= এটির: 'its paws'); আর 'it's' হলো 'it is' বা 'it has'-এর সংক্ষিপ্ত রূপ ('it's raining')।"
+  },
+  {
+    "id": "en05_041",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Whose backpack is this, and who's taking it upstairs?",
+      "Whose backpack is this, and whose taking it upstairs?",
+      "Who's backpack is this, and who's taking it upstairs?",
+      "Who's backpack is this, and whose taking it upstairs?"
+    ],
+    "ans": 0,
+    "exp": "Distinction ('whose' vs 'who's'): 'whose' (Apostrophe ছাড়া) = কার (Possessive: 'Whose backpack'); আর 'who's' = 'who is / who has'-এর সংক্ষিপ্ত রূপ ('who's taking it')।"
+  },
+  {
+    "id": "en05_042",
+    "q": "A rumor spread about _____ having resigned abruptly.",
+    "options": [
+      "hers",
+      "her",
+      "herself",
+      "she"
+    ],
+    "ans": 1,
+    "exp": "Possessive Before Perfect Gerund: Preposition 'about'-এর পর Gerund Phrase ('having resigned')-এর কর্তা বোঝাতে প্রমিত ইংরেজিতে Possessive Determiner 'her' ('about her having resigned') সঠিক।"
+  },
+  {
+    "id": "en05_043",
+    "q": "Unlike _____, her twin brother enjoys public speaking.",
+    "options": [
+      "herself",
+      "she",
+      "her",
+      "hers"
+    ],
+    "ans": 2,
+    "exp": "Objective Case After 'Unlike': 'unlike' (= মতো নয়) একটি Preposition; তাই এর পর সর্বদা Objective Case Pronoun ('Unlike her, ...') বসে ('Unlike she' বা 'Unlike herself' ভুল)।"
+  },
+  {
+    "id": "en05_044",
+    "q": "The teacher asked _____ students to stay back for five minutes.",
+    "options": [
+      "we",
+      "ours",
+      "ourselves",
+      "us"
+    ],
+    "ans": 3,
+    "exp": "Appositive Pronoun Test (Object): 'students' শব্দটি বাদ দিয়ে পড়লে হয় 'The teacher asked us to stay back' — তাই Object স্থানে 'us students' সঠিক ('we students' কেবল Subject স্থানে বসে)।"
+  },
+  {
+    "id": "en05_045",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The manager, as well as his assistants, submitted his final report.",
+      "The manager, as well as his assistants, submitted him final report.",
+      "The manager, as well as his assistants, submitted their final report.",
+      "The manager, as well as his assistants, submitted its final report."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'as well as, along with, together with' দিয়ে দুটি Noun যুক্ত হলে Verb ও Pronoun উভয়ই প্রথম Subject ('The manager' — Singular) অনুযায়ী হয়।"
+  },
+  {
+    "id": "en05_046",
+    "q": "They wanted to know whether it was _____ who rang the bell.",
+    "options": [
+      "my",
+      "I",
+      "myself",
+      "mine"
+    ],
+    "ans": 1,
+    "exp": "Formal Complement After 'Be': Linking Verb 'was'-এর পর Subject Complement এবং 'who'-এর Antecedent হিসেবে প্রমিত লিখিত ও পরীক্ষার ইংরেজিতে Subjective Pronoun 'I' ('it was I who rang') সঠিক।"
+  },
+  {
+    "id": "en05_047",
+    "q": "Our neighbors have a larger terrace than _____.",
+    "options": [
+      "our",
+      "ourselves",
+      "ours",
+      "us"
+    ],
+    "ans": 2,
+    "exp": "Rule (Parallel Comparison): 'Our neighbors' terrace'-এর সাথে তুলনা হচ্ছে আমাদের টেরেসের ('our terrace' = 'ours')। 'us' দিলে মানুষের সাথে টেরেসের অসঙ্গত তুলনা হয়ে যায়!"
+  },
+  {
+    "id": "en05_048",
+    "q": "Her handwriting is far neater than _____.",
+    "options": [
+      "my",
+      "I",
+      "me",
+      "mine"
+    ],
+    "ans": 3,
+    "exp": "Parallel Comparison ('than mine'): এখানে তুলনা হচ্ছে 'Her handwriting' (তার হাতের লেখা)-এর সাথে 'my handwriting' ('mine')-এর। 'me' বা 'I' বসালে হাতের লেখার সাথে মানুষের অযৌক্তিক তুলনা হয়ে যায়!"
+  },
+  {
+    "id": "en05_049",
+    "q": "The surgeon _____ performed the operation won an international award.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+    ],
+    "ans": 0,
+    "exp": "Relative Pronoun ('who' as Subject): Antecedent ব্যক্তি ('The surgeon') এবং পরের Verb 'performed'-এর Subject প্রয়োজন; তাই Subjective Relative Pronoun 'who' সঠিক ('whom' কেবল Object স্থানে বসে)।"
+  },
+  {
+    "id": "en05_050",
+    "q": "The diplomat _____ the minister praised at the summit has retired.",
+    "options": [
+      "whose",
+      "whom",
+      "which",
+      "who"
+    ],
+    "ans": 1,
+    "exp": "Rule: পরের Clause-এ Subject ('the minister') ও Verb ('praised') ইতিমধ্যেই আছে; এখানে 'praised'-এর Object প্রয়োজন। তাই প্রমিত লিখিত রূপে 'whom' সঠিক। (আধুনিক কথ্য ইংরেজিতে 'who' বা zero relative pronoun বহুল ব্যবহৃত।)"
+  },
+  {
+    "id": "en05_051",
+    "q": "She is the novelist _____ I believe deserves the Nobel Prize.",
+    "options": [
+      "whom",
+      "which",
+      "who",
+      "whose"
+    ],
+    "ans": 2,
+    "exp": "Exam Favorite Trap! এখানে 'I believe' একটি Parenthetical (অন্তর্বর্তী) অংশ; এটি মনে মনে বাদ দিয়ে পড়ুন: 'the novelist ___ deserves the Nobel Prize'। 'deserves' Verb-এর Subject প্রয়োজন, তাই 'who' সঠিক ('whom' নয়!)।"
+  },
+  {
+    "id": "en05_052",
+    "q": "He is the witness _____ the police suspect lied under oath.",
+    "options": [
+      "which",
+      "whom",
+      "what",
+      "who"
+    ],
+    "ans": 3,
+    "exp": "Parenthetical Clause Test: মধ্যবর্তী 'the police suspect' অংশটুকু বাদ দিয়ে পড়ুন — 'the witness ___ lied under oath'। এখানে 'lied' Verb-এর Subject প্রয়োজন; তাই 'whom' নয়, 'who' সঠিক!"
+  },
+  {
+    "id": "en05_053",
+    "q": "He is the candidate _____ I think the voters will trust.",
+    "options": [
+      "whom",
+      "whose",
+      "who",
+      "which"
+    ],
+    "ans": 0,
+    "exp": "'I think' বাদ দিয়ে পড়ুন: 'the candidate ___ the voters will trust'। এখানে 'the voters' হলো Subject, আর 'will trust'-এর Object প্রয়োজন। তাই formal ইংরেজিতে 'whom' সঠিক।"
+  },
+  {
+    "id": "en05_054",
+    "q": "To _____ should I address this formal complaint?",
+    "options": [
+      "which",
+      "whom",
+      "who",
+      "whose"
+    ],
+    "ans": 1,
+    "exp": "Rule: Preposition ('to, with, by, for, about') সরাসরি আগে বসলে আধুনিক ইংরেজিতেও অবশ্যই 'whom' বসে ('To whom', 'With whom') — কখনোই 'To who' বলা বা লেখা যাবে না!"
+  },
+  {
+    "id": "en05_055",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Whom did you travel with?",
+      "With who did you travel?",
+      "Who did you travel with?",
+      "Whose did you travel with?"
+    ],
+    "ans": 2,
+    "exp": "Modern Usage Rule: Preposition বাক্যের শেষে রাখলে (Preposition Stranding) আধুনিক ইংরেজিতে 'Who did you travel with?' সম্পূর্ণ শুদ্ধ ও স্বাভাবিক। তবে Preposition সামনে আনলে অবশ্যই 'With whom...?' লিখতে হয়।"
+  },
+  {
+    "id": "en05_056",
+    "q": "Please hand this sealed envelope to _____ answers the door.",
+    "options": [
+      "whatever",
+      "whichever",
+      "whomever",
+      "whoever"
+    ],
+    "ans": 3,
+    "exp": "Classic IBA/GMAT Trap! অনেকে 'to' দেখে 'whomever' বসান, কিন্তু ভুল! পুরো Clause 'whoever answers the door' হলো 'to'-এর Object; আর 'whoever' হলো 'answers' Verb-এর Subject! তাই 'whoever' সঠিক।"
+  },
+  {
+    "id": "en05_057",
+    "q": "The charity will assist _____ the social worker recommends.",
+    "options": [
+      "whomever",
+      "whosever",
+      "whoever",
+      "whichever"
+    ],
+    "ans": 0,
+    "exp": "Relative Pronoun ('whomever' as Object): ভেতরের Clause-এ 'the social worker' ইতিমধ্যেই Subject এবং 'recommends' Verb-এর Object প্রয়োজন। তাই প্রমিত লিখিত ইংরেজিতে Objective 'whomever' সঠিক।"
+  },
+  {
+    "id": "en05_058",
+    "q": "Give the trophy to _____ you consider the most dedicated player.",
+    "options": [
+      "what",
+      "whomever",
+      "whoever",
+      "which"
+    ],
+    "ans": 1,
+    "exp": "Relative Pronoun ('whomever' as Object): 'you' হলো Subject এবং 'consider' হলো Verb — এখানে 'consider'-এর Object প্রয়োজন ('you consider him/her the most dedicated')। তাই প্রমিত রূপে 'whomever' সঠিক।"
+  },
+  {
+    "id": "en05_059",
+    "q": "This is the finest documentary _____ I have ever watched.",
+    "options": [
+      "who",
+      "which",
+      "that",
+      "what"
+    ],
+    "ans": 2,
+    "exp": "Relative 'That' After Superlative: Antecedent Noun-এর আগে Superlative Degree ('the finest, the best, the most...') থাকলে প্রমিত পরীক্ষার নিয়মে 'which'-এর পরিবর্তে 'that' বসে।"
+  },
+  {
+    "id": "en05_060",
+    "q": "All _____ glitters is not gold.",
+    "options": [
+      "what",
+      "which",
+      "who",
+      "that"
+    ],
+    "ans": 3,
+    "exp": "Relative 'That' After 'All': 'All, only, any, none, nothing, everything, the same, the few, the little'-এর পর Relative Pronoun হিসেবে 'which' বা 'what' নয়, সর্বদা 'that' বসে ('All that glitters')।"
+  },
+  {
+    "id": "en05_061",
+    "q": "The farmer and his buffalo _____ crossed the wooden bridge slipped in the mud.",
+    "options": [
+      "that",
+      "which",
+      "who",
+      "whom"
+    ],
+    "ans": 0,
+    "exp": "Mixed Antecedent Rule ('that'): Antecedent হিসেবে একই সাথে মানুষ ('the farmer') ও প্রাণী/বস্তু ('his buffalo') যুক্ত থাকলে 'who' বা 'which' কোনোটিই বসে না — সর্বদা 'that' বসে!"
+  },
+  {
+    "id": "en05_062",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "My laptop, what I bought in 2024, still runs smoothly.",
+      "My laptop, which I bought in 2024, still runs smoothly.",
+      "My laptop, that I bought in 2024, still runs smoothly.",
+      "My laptop, who I bought in 2024, still runs smoothly."
+    ],
+    "ans": 1,
+    "exp": "Rule (Non-defining Clause): কমার (,) পর Non-restrictive Relative Clause-এ কখনোই 'that' বসে না! বস্তুর ক্ষেত্রে অবশ্যই 'which' এবং ব্যক্তির ক্ষেত্রে 'who/whom' বসে।"
+  },
+  {
+    "id": "en05_063",
+    "q": "She passed the bar exam on her first attempt, _____ delighted her parents.",
+    "options": [
+      "that",
+      "what",
+      "which",
+      "who"
+    ],
+    "ans": 2,
+    "exp": "Rule: কোনো নির্দিষ্ট শব্দ নয় বরং পুরো আগের Clause-টিকে ('She passed the bar exam...') নির্দেশ করতে কমার পর কেবল 'which' বসে — 'that' বা 'what' কখনোই নয়।"
+  },
+  {
+    "id": "en05_064",
+    "q": "Which sentence correctly uses 'whose' for a non-living object in modern standard English?",
+    "options": [
+      "We rented a cottage who roof had recently been repaired.",
+      "We rented a cottage which roof had recently been repaired.",
+      "We rented a cottage whom roof had recently been repaired.",
+      "We rented a cottage whose roof had recently been repaired."
+    ],
+    "ans": 3,
+    "exp": "Modern Rule: পুরোনো অনেক গাইডে বলা হতো 'whose' শুধু মানুষের জন্য বসে, কিন্তু আধুনিক Oxford ও Cambridge ব্যাকরণে জড়বস্তু ও প্রাণীর জন্যও 'whose' ('a cottage whose roof', 'a company whose profits') সম্পূর্ণ শুদ্ধ ও স্বাভাবিক।"
+  },
+  {
+    "id": "en05_065",
+    "q": "Tell me clearly _____ happened during the power outage.",
+    "options": [
+      "what",
+      "who",
+      "that",
+      "which"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'What' একটি Compound/Fused Relative Pronoun (= 'the thing that'); এর আগে কোনো Antecedent থাকে না। 'Tell me that happened' ভুল, 'Tell me what happened' সঠিক।"
+  },
+  {
+    "id": "en05_066",
+    "q": "Identify the grammatical error in: \"Everything what she predicted came true.\"",
+    "options": [
+      "'came' should be 'come'",
+      "'what' should be replaced by 'that'",
+      "'she' should be 'her'",
+      "'Everything' should be plural"
+    ],
+    "ans": 1,
+    "exp": "Fused Relative 'What' Error: 'what' (= 'the thing that')-এর আগে কখনো কোনো Antecedent বসে না! এখানে 'Everything' Antecedent হিসেবে থাকায় 'Everything what' ভুল; সঠিক: 'Everything that she predicted'।"
+  },
+  {
+    "id": "en05_067",
+    "q": "Avoid such friends _____ flatter you only for personal gain.",
+    "options": [
+      "who",
+      "whom",
+      "as",
+      "which"
+    ],
+    "ans": 2,
+    "exp": "Correlative Relative ('such ... as'): 'such' Determiner-এর পর নির্দিষ্ট ধরন বোঝাতে Relative Pronoun হিসেবে 'who/which' নয় বরং 'as' বসে ('Avoid such friends as flatter you')।"
+  },
+  {
+    "id": "en05_068",
+    "q": "This is the exact same watch _____ I lost at the airport.",
+    "options": [
+      "who",
+      "what",
+      "whom",
+      "that"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'the same ... that' (হুবহু সেই একই বস্তু, এবং পরের Clause-এ Verb আছে) অথবা 'the same ... as' (একই রকম/ধরনের)। 'that' এখানে নির্দিষ্টভাবে সেই হারানো ঘড়িটিকেই বোঝাচ্ছে।"
+  },
+  {
+    "id": "en05_069",
+    "q": "There is no student in this class _____ admires Professor Rahman.",
+    "options": [
+      "but",
+      "whom",
+      "what",
+      "which"
+    ],
+    "ans": 0,
+    "exp": "Negative Relative Pronoun ('but'): 'There is no ...' বা নেতিবাচক Clause-এর পর 'but' (= 'who does not' / 'that does not') একটি প্রমিত Relative Pronoun হিসেবে ব্যবহৃত হয় ('no student ... but admires')।"
+  },
+  {
+    "id": "en05_070",
+    "q": "The treaty _____ they reached an agreement took months to draft.",
+    "options": [
+      "on what",
+      "on which",
+      "on that",
+      "on whom"
+    ],
+    "ans": 1,
+    "exp": "Rule: Preposition সরাসরি Relative Pronoun-এর আগে বসলে বস্তুর জন্য 'which' বসে ('on which', 'in which'); কখনোই 'on that' বা 'in that' (relative অর্থে) হয় না।"
+  },
+  {
+    "id": "en05_071",
+    "q": "In \"The city in which I grew up has changed,\" which single relative adverb can replace 'in which'?",
+    "options": [
+      "how",
+      "when",
+      "where",
+      "why"
+    ],
+    "ans": 2,
+    "exp": "Relative Adverb ('where' = 'in which'): স্থানবাচক Noun-এর পর 'in which / at which' সংক্ষিপ্ত করে একক Relative Adverb 'where' বসে ('The city where I grew up' — মনে রাখুন শেষে আবার 'in' বসবে না)।"
+  },
+  {
+    "id": "en05_072",
+    "q": "He has three bicycles, two of _____ need new tires.",
+    "options": [
+      "them",
+      "that",
+      "what",
+      "which"
+    ],
+    "ans": 3,
+    "exp": "Rule: কমার পর দুটি Clause যুক্ত করতে হলে Relative Pronoun ('two of which') বসবে; 'two of them' বসালে Comma Splice ভুল হবে (তখন সেমিকোলন বা 'and' লাগবে)।"
+  },
+  {
+    "id": "en05_073",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "I interviewed five applicants, none of whom had prior experience.",
+      "I interviewed five applicants, none of which had prior experience.",
+      "I interviewed five applicants, none of who had prior experience.",
+      "I interviewed five applicants, none of them had prior experience."
+    ],
+    "ans": 0,
+    "exp": "Quantifier + Relative Pronoun ('none of whom'): কমা দিয়ে দুটি Clause যুক্ত করতে হলে 'none of them' (Comma Splice ভুল!) নয়, বরং Preposition 'of'-এর পর ব্যক্তিবাচক Objective Relative Pronoun 'none of whom' বসবে।"
+  },
+  {
+    "id": "en05_074",
+    "q": "_____ of these two laptops offers longer battery life?",
+    "options": [
+      "What",
+      "Which",
+      "Who",
+      "Whom"
+    ],
+    "ans": 1,
+    "exp": "Rule: সীমিত বা নির্দিষ্ট সংখ্যক বিকল্পের ('of these two') মধ্য থেকে বাছাই করতে ব্যক্তি বা বস্তু উভয়ের ক্ষেত্রেই 'Which' বসে ('Which of the girls...', 'Which of these two laptops...')।"
+  },
+  {
+    "id": "en05_075",
+    "q": "You must avail _____ of this rare scholarship opportunity.",
+    "options": [
+      "you",
+      "your",
+      "yourself",
+      "yours"
+    ],
+    "ans": 2,
+    "exp": "Mandatory Reflexive Verb ('avail'): 'avail' (= সুযোগের সদ্ব্যবহার করা) সর্বদা Reflexive Pronoun + 'of' গ্রহণ করে ('avail oneself of something')। এখানে 'You' Subject হওয়ায় 'yourself' বাধ্যতামূলক।"
+  },
+  {
+    "id": "en05_076",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "He absented his from the mandatory briefing.",
+      "He absented from the mandatory briefing.",
+      "He absented him from the mandatory briefing.",
+      "He absented himself from the mandatory briefing."
+    ],
+    "ans": 3,
+    "exp": "Mandatory Reflexive Verb ('absent'): 'absent' যখন Adjective নয় বরং Verb হিসেবে ব্যবহৃত হয়, তখন এর পর অবশ্যই Reflexive Pronoun বসে ('He absented himself from the briefing')।"
+  },
+  {
+    "id": "en05_077",
+    "q": "She prides _____ on never missing a publication deadline.",
+    "options": [
+      "herself",
+      "hers",
+      "her",
+      "she"
+    ],
+    "ans": 0,
+    "exp": "Mandatory Reflexive Verb ('pride'): 'pride' যখন Verb হিসেবে ব্যবহৃত হয়, তখন এর পর সর্বদা Reflexive Pronoun + 'on' বসে ('She prides herself on ...' = কোনো বিষয়ে গর্ববোধ করা)।"
+  },
+  {
+    "id": "en05_078",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "We really enjoyed at the folk festival.",
+      "We really enjoyed ourselves at the folk festival.",
+      "We really enjoyed our at the folk festival.",
+      "We really enjoyed us at the folk festival."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'enjoy' একটি Transitive Verb; এর পর সরাসরি কোনো বস্তু/অনুষ্ঠান ('enjoyed the concert') না থাকলে অবশ্যই Reflexive Pronoun ('enjoyed ourselves') বসাতে হয়।"
+  },
+  {
+    "id": "en05_079",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "She worked hard to qualify hers for the finals.",
+      "She worked hard to qualify herself for the finals.",
+      "She worked hard to qualify for the finals.",
+      "She worked hard to qualify her for the finals."
+    ],
+    "ans": 2,
+    "exp": "Non-Reflexive Verbs ('qualify'): 'qualify, concentrate, relax, rest, feel, keep, hide, bathe, dress, shave' — এই Verb-গুলোর পর সাধারণ অর্থে Reflexive Pronoun ('herself') বসালে ভুল হয়।"
+  },
+  {
+    "id": "en05_080",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Please keep quiet; I cannot concentrate mine on my notes.",
+      "Please keep quiet; I cannot concentrate me on my notes.",
+      "Please keep quiet; I cannot concentrate myself on my notes.",
+      "Please keep quiet; I cannot concentrate on my notes."
+    ],
+    "ans": 3,
+    "exp": "Non-Reflexive Verb ('concentrate'): 'concentrate' একটি Intransitive Verb যার সাথে কখনোই 'myself' বা 'me' বসে না ('concentrate on my notes' সঠিক; 'concentrate myself' মারাত্মক ভুল)।"
+  },
+  {
+    "id": "en05_081",
+    "q": "Which sentence avoids the common corporate error of misusing 'myself'?",
+    "options": [
+      "Please send the revised budget to Tariq and me.",
+      "Myself and Tariq will review the revised budget.",
+      "Please contact myself if you have questions.",
+      "Please send the revised budget to Tariq and myself."
+    ],
+    "ans": 0,
+    "exp": "Modern Workplace Rule: 'myself' কখনোই 'I' বা 'me'-এর ভদ্র বিকল্প নয়! যে বাক্যে আগে 'I' Subject হিসেবে আসেনি, সেখানে 'myself' বসানো ভুল। সঠিক: 'to Tariq and me'।"
+  },
+  {
+    "id": "en05_082",
+    "q": "One should never deceive _____ about one's weaknesses.",
+    "options": [
+      "itself",
+      "oneself",
+      "himself",
+      "yourself"
+    ],
+    "ans": 1,
+    "exp": "Reflexive of 'One' ('oneself'): বাক্যের Subject যখন Indefinite Pronoun 'One' হয়, তখন তার Possessive হয় 'one's' এবং Reflexive Pronoun সর্বদা 'oneself' হয় ('himself/yourself' ভুল)।"
+  },
+  {
+    "id": "en05_083",
+    "q": "What does \"She painted the entire studio by herself\" mean?",
+    "options": [
+      "She painted it accidentally",
+      "She painted a portrait of herself",
+      "She painted it alone without anyone's help",
+      "She painted it for someone else"
+    ],
+    "ans": 2,
+    "exp": "Idiom ('by + reflexive pronoun'): 'by herself / by myself / by themselves' একটি স্থায়ী Prepositional Idiom, যার অর্থ 'একা / কারো সাহায্য ছাড়াই' (alone / without anyone's help)।"
+  },
+  {
+    "id": "en05_084",
+    "q": "The soldier acquitted _____ with remarkable bravery during the rescue.",
+    "options": [
+      "he",
+      "him",
+      "his",
+      "himself"
+    ],
+    "ans": 3,
+    "exp": "Mandatory Reflexive Verb ('acquit'): 'acquit oneself well / bravely' (= দায়িত্ব বা পরীক্ষায় চমৎকার কৃতিত্ব দেখানো) একটি স্থায়ী Reflexive Verb; এখানে 'The soldier' অনুযায়ী 'himself' সঠিক।"
+  },
+  {
+    "id": "en05_085",
+    "q": "A person who talks to _____ is not necessarily eccentric.",
+    "options": [
+      "themselves",
+      "yourselves",
+      "itself",
+      "ourselves"
+    ],
+    "ans": 0,
+    "exp": "Modern Rule: Singular 'they'-এর Reflexive হিসেবে প্রমিত আধুনিক ইংরেজিতে 'themselves' সবচেয়ে প্রচলিত; তবে আধুনিক Merriam-Webster ও Oxford অভিধানে একক ব্যক্তির ওপর জোর দিতে 'themself'-ও ক্রমশ স্বীকৃতি পাচ্ছে।"
+  },
+  {
+    "id": "en05_086",
+    "q": "In \"The CEO apologized to the staff himself,\" why is 'himself' placed at the end?",
+    "options": [
+      "Because 'staff' is masculine",
+      "To emphasize that the CEO personally apologized",
+      "Because 'apologize' requires a reflexive pronoun",
+      "Because 'himself' is the direct object of 'apologized'"
+    ],
+    "ans": 1,
+    "exp": "Position of Emphatic Pronoun: জোর প্রকাশক Emphatic Pronoun ('himself') Subject-এর ঠিক পরে ('The CEO himself apologized') অথবা বাক্যের শেষে ('...apologized to the staff himself') বসে 'স্বয়ং নিজেই' অর্থ দেয়।"
+  },
+  {
+    "id": "en05_087",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "He resigned to the verdict of the tribunal.",
+      "He resigned him to the verdict of the tribunal.",
+      "He resigned himself to the verdict of the tribunal.",
+      "He resigned his to the verdict of the tribunal."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'resign from a job' (চাকরি ছাড়া — Reflexive নয়); কিন্তু 'resign oneself to fate/verdict' (অনিবার্য পরিণতি মেনে নেওয়া — Reflexive বাধ্যতামূলক)।"
+  },
+  {
+    "id": "en05_088",
+    "q": "\"Make _____ at home while I brew some coffee,\" she told her two guests.",
+    "options": [
+      "themselves",
+      "yourself",
+      "ourselves",
+      "yourselves"
+    ],
+    "ans": 3,
+    "exp": "Singular vs Plural 'You' Reflexive: শ্রোতা একজন হলে 'yourself', কিন্তু এখানে 'her two guests' (বহুবচন) থাকায় Plural Reflexive Pronoun 'yourselves' ('Make yourselves at home') একমাত্র সঠিক।"
+  },
+  {
+    "id": "en05_089",
+    "q": "The two rivals shook hands and wished _____ good luck.",
+    "options": [
+      "each other",
+      "either",
+      "one another",
+      "themselves"
+    ],
+    "ans": 0,
+    "exp": "Old vs Modern Note: প্রথাগত ও পরীক্ষার নিয়মে ঠিক দুজনের মধ্যে 'each other' এবং দুজনের অধিক হলে 'one another' বসে। (আধুনিক Cambridge/Oxford ব্যবহারে দুটি প্রায় পরস্পর পরিবর্তনযোগ্য হলেও পরীক্ষায় 2 = each other, 3+ = one another মানা নিরাপদ।)"
+  },
+  {
+    "id": "en05_090",
+    "q": "All twelve team members supported _____ through the crisis.",
+    "options": [
+      "each other",
+      "one another",
+      "each other's",
+      "themselves alone"
+    ],
+    "ans": 1,
+    "exp": "Reciprocal Pronoun ('one another'): প্রথাগত ও পরীক্ষার ইংরেজিতে দুইজনের মধ্যে 'each other' এবং দুইয়ের অধিক ('All twelve team members') হলে 'one another' ব্যবহার করা নিরাপদ ও প্রমিত।"
+  },
+  {
+    "id": "en05_091",
+    "q": "The two siblings often borrow _____ bicycles.",
+    "options": [
+      "each others",
+      "each's other",
+      "each other's",
+      "each others'"
+    ],
+    "ans": 2,
+    "exp": "Possessive of Reciprocal Pronouns: 'each other' এবং 'one another'-এর Possessive করতে হলে শেষের শব্দের সাথে 's যোগ হয় ('each other's bicycles', 'one another's notes') — 'each others'' ভুল!"
+  },
+  {
+    "id": "en05_092",
+    "q": "One must always look after _____ health as well as _____ career.",
+    "options": [
+      "their, his",
+      "your, one's",
+      "his, his",
+      "one's, one's"
+    ],
+    "ans": 3,
+    "exp": "Rule: বাক্যের Subject 'One' (সাধারণ মানুষ অর্থে) হলে ব্রিটিশ ও প্রমিত পরীক্ষার ইংরেজিতে পরবর্তী Possessive সর্বদা 'one's' থাকে ('his/your' বসালে Pronoun Shift ভুল হয়)।"
+  },
+  {
+    "id": "en05_093",
+    "q": "The humidity of Chattogram is higher than _____ of Bogura.",
+    "options": [
+      "that",
+      "this",
+      "those",
+      "it"
+    ],
+    "ans": 0,
+    "exp": "Rule: Singular Noun ('The humidity')-এর পুনরাবৃত্তি এড়াতে তুলনায় 'that of' বসে। ('higher than Bogura' লিখলে অসঙ্গত তুলনা বা Faulty Comparison হয়।)"
+  },
+  {
+    "id": "en05_094",
+    "q": "The coral reefs of St. Martin's are more fragile than _____ of many deeper seas.",
+    "options": [
+      "these",
+      "those",
+      "that",
+      "them"
+    ],
+    "ans": 1,
+    "exp": "Plural Comparison Pronoun ('those of'): তুলনার প্রথম অংশে 'The coral reefs' Plural Noun; তাই পুনরাবৃত্তি এড়াতে দ্বিতীয় অংশে Plural Demonstrative Pronoun 'those of' বসবে ('that of' কেবল Singular-এ বসে)।"
+  },
+  {
+    "id": "en05_095",
+    "q": "I don't care for this yellow mug; could you pass me the blue _____?",
+    "options": [
+      "ones",
+      "it",
+      "one",
+      "that"
+    ],
+    "ans": 2,
+    "exp": "Nominal Pro-form ('one'): Singular Countable Noun ('mug')-এর পুনরাবৃত্তি এড়াতে Adjective-এর পর Singular Pro-form 'one' ('the blue one') বসে। ('ones' Plural-এ এবং 'it' Adjective-এর পর বসে না।)"
+  },
+  {
+    "id": "en05_096",
+    "q": "These mangoes are still sour; pick the ripe _____ from the upper basket.",
+    "options": [
+      "one",
+      "them",
+      "those",
+      "ones"
+    ],
+    "ans": 3,
+    "exp": "Nominal Pro-form ('ones'): Plural Countable Noun ('mangoes')-এর পুনরাবৃত্তি এড়াতে Adjective-এর পর Plural Pro-form 'ones' ('the ripe ones') বসে ('the ripe one' Singular হয়ে ভুল হবে)।"
+  },
+  {
+    "id": "en05_097",
+    "q": "You accidentally picked up _____ umbrella at the cafe.",
+    "options": [
+      "someone else's",
+      "someone else",
+      "someone's else",
+      "someones' else"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'someone else, anybody else, no one else, who else'-এর Possessive করতে হলে 'else'-এর সাথে apostrophe-s যুক্ত হয় ('someone else's', 'nobody else's')।"
+  },
+  {
+    "id": "en05_098",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "This kinds of puzzle sharpen analytical thinking.",
+      "These kinds of puzzles sharpen analytical thinking.",
+      "Those kind of puzzle sharpens analytical thinking.",
+      "These kind of puzzles sharpen analytical thinking."
+    ],
+    "ans": 1,
+    "exp": "Rule: Demonstrative Determiner অবশ্যই তার পরের Noun-এর Number-এর সাথে মিলবে: 'this kind of' (Singular) বা 'these kinds of' (Plural)। 'These kind of' প্রমিত লিখিত ইংরেজিতে ভুল।"
+  },
+  {
+    "id": "en05_099",
+    "q": "Everyone in the laboratory must wear _____ protective goggles.",
+    "options": [
+      "its",
+      "our",
+      "his or her",
+      "myself"
+    ],
+    "ans": 2,
+    "exp": "Old vs Modern Note: Indefinite Pronoun 'Everyone' Singular; প্রথাগত পরীক্ষায় 'his or her' (বা পুরোনো গাইডে 'his') এবং আধুনিক অন্তর্ভুক্তিমূলক ইংরেজিতে 'their' ব্যবহৃত হয়। এখানে প্রদত্ত অপশনগুলোতে 'his or her' একমাত্র শুদ্ধ।"
+  },
+  {
+    "id": "en05_100",
+    "q": "Nobody brought _____ umbrella, because the morning sky looked completely clear.",
+    "options": [
+      "they",
+      "theirs",
+      "them",
+      "their"
+    ],
+    "ans": 3,
+    "exp": "Modern Standard Rule: অপশনে 'his or her' না থাকলে অথবা আধুনিক স্টাইল অনুযায়ী 'Nobody / Everybody / Someone'-এর পর Possessive হিসেবে Singular 'their' সম্পূর্ণ শুদ্ধ।"
+  },
+  {
+    "id": "en05_101",
+    "q": "_____ who breaks the safety protocol will face suspension.",
+    "options": [
+      "Anyone",
+      "Those",
+      "They",
+      "These"
+    ],
+    "ans": 0,
+    "exp": "Singular Indefinite + Relative Clause: Relative Clause-এর Verb 'breaks' Singular (3rd person '-s'); তাই এর Antecedent-ও Singular Indefinite Pronoun 'Anyone' ('Anyone who breaks...') হবে।"
+  },
+  {
+    "id": "en05_102",
+    "q": "_____ who wish to volunteer should register before Friday.",
+    "options": [
+      "Anyone",
+      "Those",
+      "Everyone",
+      "Somebody"
+    ],
+    "ans": 1,
+    "exp": "Plural Demonstrative + Relative Clause: Relative Clause-এর Verb 'wish' Plural (কোনো '-s' নেই); তাই Plural Demonstrative Pronoun 'Those' ('Those who wish...') একমাত্র ব্যাকরণগতভাবে সঠিক।"
+  },
+  {
+    "id": "en05_103",
+    "q": "In \"Work and play are both necessary: this gives us rest, and that gives us energy,\" what do 'this' and 'that' refer to?",
+    "options": [
+      "'This' refers to work; 'that' refers to play",
+      "Both refer to play",
+      "'This' refers to play; 'that' refers to work",
+      "Both refer to work"
+    ],
+    "ans": 2,
+    "exp": "Rule (Former vs Latter): দুটি বিষয়ের মধ্যে 'this' নিকটবর্তী বা পরেরটিকে ('play' — the latter) এবং 'that' দূরবর্তী বা আগেরটিকে ('work' — the former) নির্দেশ করে।"
+  },
+  {
+    "id": "en05_104",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Neither of the three watches keeps accurate time.",
+      "Neither watches keeps accurate time.",
+      "Neither of the two watches keep accurate time.",
+      "Neither of the two watches keeps accurate time."
+    ],
+    "ans": 3,
+    "exp": "Distributive Agreement ('Neither of'): 'Neither of' কেবল ঠিক দুইটির ক্ষেত্রে বসে এবং এর পর Plural Noun ('two watches') থাকলেও প্রমিত ও পরীক্ষার ইংরেজিতে Singular Verb ('keeps') গ্রহণ করে।"
+  },
+  {
+    "id": "en05_105",
+    "q": "Neither the captain nor the players forgot _____ jerseys.",
+    "options": [
+      "their",
+      "her",
+      "its",
+      "his"
+    ],
+    "ans": 0,
+    "exp": "Rule (Proximity Rule): 'Either...or' বা 'Neither...nor' দিয়ে দুটি Subject যুক্ত হলে Verb ও Pronoun উভয়ই নিকটবর্তী Subject ('the players' — Plural) অনুযায়ী হয়। তাই 'their' সঠিক।"
+  },
+  {
+    "id": "en05_106",
+    "q": "Neither the players nor the captain forgot _____ jersey.",
+    "options": [
+      "them",
+      "his",
+      "their",
+      "our"
+    ],
+    "ans": 1,
+    "exp": "Proximity Rule ('Neither ... nor'): 'Neither ... nor' দিয়ে দুটি Subject যুক্ত হলে Verb ও Pronoun নিকটবর্তী Subject-এর সাথে মেলে। এখানে নিকটবর্তী 'the captain' Singular হওয়ায় 'his' সঠিক।"
+  },
+  {
+    "id": "en05_107",
+    "q": "Each boy and each girl submitted _____ assignment on time.",
+    "options": [
+      "their",
+      "its",
+      "his or her",
+      "our"
+    ],
+    "ans": 2,
+    "exp": "Distributive Compound Subject ('Each ... and each ...'): 'Each' বা 'Every' দিয়ে দুটি Singular Noun 'and' দ্বারা যুক্ত হলেও Subject-টি Singular থাকে; তাই প্রমিত পরীক্ষায় Singular Possessive 'his or her' সঠিক।"
+  },
+  {
+    "id": "en05_108",
+    "q": "The orchestra tuned _____ instruments before the conductor walked in.",
+    "options": [
+      "it's",
+      "its",
+      "his",
+      "their"
+    ],
+    "ans": 3,
+    "exp": "Rule: Collective Noun ('orchestra')-এর সদস্যরা যখন আলাদা আলাদা কাজ করে (প্রত্যেকে নিজের নিজের বাদ্যযন্ত্র সুর করছে), তখন Plural Pronoun 'their' বসে। (কিন্তু একক দল হিসেবে: 'The orchestra gave its best performance' — 'its')।"
+  },
+  {
+    "id": "en05_109",
+    "q": "The board of directors announced _____ annual dividend policy today.",
+    "options": [
+      "its",
+      "his",
+      "it's",
+      "their"
+    ],
+    "ans": 0,
+    "exp": "Collective Noun Agreement ('its'): এখানে 'The board of directors' একটি ঐক্যবদ্ধ প্রতিষ্ঠান হিসেবে একটি একক নীতি ঘোষণা করেছে; তাই Singular Neuter Possessive 'its' সঠিক ('it's' = 'it is', যা ভুল)।"
+  },
+  {
+    "id": "en05_110",
+    "q": "Some of the milk has lost _____ freshness.",
+    "options": [
+      "his",
+      "its",
+      "it's",
+      "their"
+    ],
+    "ans": 1,
+    "exp": "Partitive + Uncountable ('Some of the milk'): 'Some of'-এর পর Uncountable Noun ('milk') থাকায় এটি Singular হিসেবে গণ্য হয়; তাই Singular Verb 'has' ও Singular Possessive 'its' সঠিক।"
+  },
+  {
+    "id": "en05_111",
+    "q": "Some of the mangoes have already lost _____ sweetness.",
+    "options": [
+      "his",
+      "its",
+      "their",
+      "it"
+    ],
+    "ans": 2,
+    "exp": "Partitive + Plural Countable ('Some of the mangoes'): 'Some of'-এর পর Plural Countable Noun ('mangoes') থাকায় এটি Plural; তাই Plural Verb 'have' ও Plural Possessive 'their' সঠিক।"
+  },
+  {
+    "id": "en05_112",
+    "q": "Which sentence is FREE from ambiguous pronoun reference?",
+    "options": [
+      "Tariq emailed Rafi after he returned from Khulna.",
+      "Tariq told Rafi that he had won the prize.",
+      "When Tariq met Rafi, he announced his promotion.",
+      "When Tariq met Rafi, Tariq announced his own promotion."
+    ],
+    "ans": 3,
+    "exp": "Rule (Ambiguous Reference): দুটি সমলিঙ্গের Noun থাকলে 'he/his' কাকে বোঝাচ্ছে তা অস্পষ্ট হয়ে যায়। নাম পুনরাবৃত্তি বা বাক্য পুনর্গঠন করে অস্পষ্টতা দূর করতে হয়।"
+  },
+  {
+    "id": "en05_113",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The manual states that batteries must be recycled.",
+      "In the manual, it states that batteries must be recycled.",
+      "Where the manual explains, it states batteries must be recycled.",
+      "According to the manual, it says batteries must be recycled."
+    ],
+    "ans": 0,
+    "exp": "Exam/GMAT Error Rule: 'In the book/article/manual, it says...' — এখানে 'it'-এর কোনো বৈধ Antecedent নেই (Vague Pronoun Reference)। সঠিক: 'The manual states that...'।"
+  },
+  {
+    "id": "en05_114",
+    "q": "Which sentence avoids vague 'they' reference in formal academic writing?",
+    "options": [
+      "They are widening the highway this winter.",
+      "City planners are widening the highway this winter.",
+      "They say in the ministry that taxes will rise.",
+      "In the newspaper, they said the highway will widen."
+    ],
+    "ans": 1,
+    "exp": "Formal Writing Rule: অনির্দিষ্ট কর্তৃপক্ষ বোঝাতে 'They say / They are widening' কথ্য ইংরেজিতে চললেও প্রমিত লিখিত ইংরেজিতে স্পষ্ট Subject ('City planners') ব্যবহার করতে হয়।"
+  },
+  {
+    "id": "en05_115",
+    "q": "Correct the pronoun shift error in: \"If a student practices daily, you will excel in calculus.\"",
+    "options": [
+      "If a student practices daily, yourself will excel in calculus.",
+      "If a student practices daily, you can excel in calculus.",
+      "If a student practices daily, he or she will excel in calculus.",
+      "If a student practices daily, we will excel in calculus."
+    ],
+    "ans": 2,
+    "exp": "Rule (Pronoun Shift): বাক্যের প্রথম অংশে 3rd Person ('a student') থেকে হঠাৎ 2nd Person ('you')-এ চলে যাওয়া (Person Shift) মারাত্মক ভুল। উভয় অংশে একই Person বজায় রাখতে হয়।"
+  },
+  {
+    "id": "en05_116",
+    "q": "Which sentence has a faulty pronoun reference?",
+    "options": [
+      "My uncle owns a vintage violin and lends it to students.",
+      "My uncle loves violin music and teaches it to beginners.",
+      "My uncle plays the violin passionately and teaches it to beginners.",
+      "My uncle is a passionate violinist, and he teaches it to beginners."
+    ],
+    "ans": 3,
+    "exp": "Rule (Hidden/Missing Antecedent): 'violinist' একজন ব্যক্তি, বাদ্যযন্ত্র ('violin') নয়! তাই প্রথম বাক্যে 'it'-এর কোনো বৈধ Antecedent নেই। ('violin' উল্লেখ থাকলে 'it' শুদ্ধ হয়।)"
+  },
+  {
+    "id": "en05_117",
+    "q": "_____ takes nearly four hours to drive from Dhaka to Bogura.",
+    "options": [
+      "It",
+      "That",
+      "There",
+      "This"
+    ],
+    "ans": 0,
+    "exp": "Rule (Dummy 'It'): সময়, দূরত্ব, আবহাওয়া ও তাপমাত্রা প্রকাশে Introductory/Dummy Subject হিসেবে 'It' বসে ('It takes four hours', 'It is raining', 'It is ten miles')।"
+  },
+  {
+    "id": "en05_118",
+    "q": "_____ appears to be a discrepancy in the final ledger.",
+    "options": [
+      "They",
+      "There",
+      "It",
+      "This"
+    ],
+    "ans": 1,
+    "exp": "Existential 'There': কোনো কিছুর অস্তিত্ব বা উপস্থিতি নির্দেশ করতে ('There is / There appears to be / There remain') Introductory Subject হিসেবে 'There' বসে ('It appears to be' কেবল শনাক্তকরণে বসে)।"
+  },
+  {
+    "id": "en05_119",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "That is essential to verify every source before publishing.",
+      "There is essential to verify every source before publishing.",
+      "It is essential to verify every source before publishing.",
+      "This is essential verify every source before publishing."
+    ],
+    "ans": 2,
+    "exp": "Anticipatory / Dummy 'It' (Extraposition): Infinitive Clause Subject ('To verify every source...')-কে বাক্যের শেষে পাঠিয়ে শুরুতে Dummy 'It' বসালে ('It is essential to verify...') বাক্যটি ভারসাম্যপূর্ণ ও প্রমিত হয়।"
+  },
+  {
+    "id": "en05_120",
+    "q": "Not only the dean but also the faculty members voiced _____ concerns.",
+    "options": [
+      "her",
+      "his",
+      "its",
+      "their"
+    ],
+    "ans": 3,
+    "exp": "Proximity Rule ('Not only ... but also'): 'Not only ... but also' কাঠামোতেও Pronoun নিকটবর্তী Subject অনুযায়ী বসে। এখানে নিকটবর্তী 'the faculty members' Plural হওয়ায় 'their' সঠিক।"
+  },
+  {
+    "id": "en05_121",
+    "q": "The committee reached a consensus and published _____ findings promptly.",
+    "options": [
+      "its",
+      "it's",
+      "their",
+      "them"
+    ],
+    "ans": 0,
+    "exp": "Collective Noun as Single Unit ('its'): 'reached a consensus' (= সর্বসম্মত হয়েছে) থেকে স্পষ্ট যে কমিটি একক সত্তা হিসেবে কাজ করেছে; তাই Singular Possessive 'its' সঠিক ('it's' Contraction হওয়ায় ভুল)।"
+  },
+  {
+    "id": "en05_122",
+    "q": "No employee may share _____ password with any outsider.",
+    "options": [
+      "ours",
+      "his or her",
+      "yourself",
+      "its"
+    ],
+    "ans": 1,
+    "exp": "Singular Indefinite Subject ('No employee'): 'No + Singular Countable Noun ('employee')' সর্বদা Singular; তাই প্রমিত ও পরীক্ষার ইংরেজিতে 'his or her' (বা আধুনিক স্টাইলে 'their') সঠিক।"
+  },
+  {
+    "id": "en05_123",
+    "q": "Every country has _____ own distinct culinary heritage.",
+    "options": [
+      "their",
+      "her",
+      "its",
+      "his"
+    ],
+    "ans": 2,
+    "exp": "Modern English Note: আধুনিক প্রমিত ইংরেজি ও আন্তর্জাতিক সংবাদমাধ্যমে দেশের জন্য 'her' নয় বরং Neuter Pronoun 'its' ব্যবহৃত হয় ('Every country has its own...')।"
+  },
+  {
+    "id": "en05_124",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "He is a generous mentor and is respected as its.",
+      "He is a generous mentor and is widely respected as such a.",
+      "He is a generous mentor and is respected as such one.",
+      "He is a generous mentor and is widely respected as such."
+    ],
+    "ans": 3,
+    "exp": "Pro-form Pronoun ('as such'): 'as such' (= সেই পরিচয়ে/সেই হিসেবে) একটি প্রমিত বাগধারা, যেখানে 'such' একটি Pronoun হিসেবে পূর্ববর্তী পরিচয় ('a generous mentor')-কে নির্দেশ করে ('as such a/one' ভুল)।"
+  },
+  {
+    "id": "en05_125",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The proposal that the engineer drafted won approval.",
+      "The books which I ordered them arrived today.",
+      "My neighbor he travels to Sylhet every weekend.",
+      "The proposal that the engineer drafted it won approval."
+    ],
+    "ans": 0,
+    "exp": "Rule (No Resumptive/Redundant Pronoun): Relative Clause-এ 'that/which' ইতিমধ্যেই Object-এর কাজ করে, তাই আবার 'it/them' বসানো (বা Subject-এর পর 'he' বসানো) ভুল।"
+  }
+]

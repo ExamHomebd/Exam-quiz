@@ -1,0 +1,217 @@
+{
+  "subject": "English Grammar, Vocabulary & Comprehension",
+  "total_chapters": 30,
+  "total_questions": 3441,
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "Parts of Speech & Same Word Identification",
+      "file": "ch01_parts_of_speech.json",
+      "count": 125,
+      "ready": true
+    },
+    {
+      "ch": 2,
+      "title": "Noun, Countable/Uncountable & Determiners",
+      "file": "ch02_noun_determiners.json",
+      "count": 125,
+      "ready": true
+    },
+    {
+      "ch": 3,
+      "title": "Number, Gender & Collective Nouns",
+      "file": "ch03_number_gender.json",
+      "count": 120,
+      "ready": true
+    },
+    {
+      "ch": 4,
+      "title": "Articles & Zero Article",
+      "file": "ch04_articles.json",
+      "count": 115,
+      "ready": true
+    },
+    {
+      "ch": 5,
+      "title": "Pronoun & Antecedent Agreement",
+      "file": "ch05_pronoun.json",
+      "count": 125,
+      "ready": true
+    },
+    {
+      "ch": 6,
+      "title": "Verb Classification & Usage",
+      "file": "ch06_verb_classification.json",
+      "count": 115,
+      "ready": true
+    },
+    {
+      "ch": 7,
+      "title": "Gerund, Participle, Infinitive & Verbal Noun",
+      "file": "ch07_nonfinite_verbs.json",
+      "count": 120,
+      "ready": true
+    },
+    {
+      "ch": 8,
+      "title": "Modals, Causative & Subjunctive Mood",
+      "file": "ch08_modals_causative_subjunctive.json",
+      "count": 116,
+      "ready": true
+    },
+    {
+      "ch": 9,
+      "title": "Tense & Sequence of Tenses",
+      "file": "ch09_tense_sequence.json",
+      "count": 120,
+      "ready": true
+    },
+    {
+      "ch": 10,
+      "title": "Right Form of Verbs",
+      "file": "ch10_right_form_verbs.json",
+      "count": 108,
+      "ready": true
+    },
+    {
+      "ch": 11,
+      "title": "Subject-Verb Agreement",
+      "file": "ch11_sv_agreement.json",
+      "count": 116,
+      "ready": true
+    },
+    {
+      "ch": 12,
+      "title": "Adjective, Order & Degree of Comparison",
+      "file": "ch12_adjective_degree.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 13,
+      "title": "Adverb, Position of Adverbs & Inversion",
+      "file": "ch13_adverb_inversion.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 14,
+      "title": "Prepositions: Core Rules & Distinctions",
+      "file": "ch14_preposition_usage.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 15,
+      "title": "Appropriate Prepositions",
+      "file": "ch15_appropriate_prepositions.json",
+      "count": 120,
+      "ready": true
+    },
+    {
+      "ch": 16,
+      "title": "Group Verbs / Phrasal Verbs",
+      "file": "ch16_group_verbs.json",
+      "count": 116,
+      "ready": true
+    },
+    {
+      "ch": 17,
+      "title": "Conjunctions, Connectors & Discourse Linkers",
+      "file": "ch17_conjunctions_linkers.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 18,
+      "title": "Phrases & Clauses",
+      "file": "ch18_phrases_clauses.json",
+      "count": 108,
+      "ready": true
+    },
+    {
+      "ch": 19,
+      "title": "Sentence Types, Completing & Special Structures",
+      "file": "ch19_sentence_completing.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 20,
+      "title": "Transformation of Sentences",
+      "file": "ch20_transformation.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 21,
+      "title": "Conditionals (Zero, 1st, 2nd, 3rd, Mixed & Inverted)",
+      "file": "ch21_conditionals.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 22,
+      "title": "Voice Change (Active & Passive)",
+      "file": "ch22_voice.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 23,
+      "title": "Narration (Direct & Indirect Speech)",
+      "file": "ch23_narration.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 24,
+      "title": "Tag Questions, Punctuation & Capitalization",
+      "file": "ch24_tag_punctuation.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 25,
+      "title": "Modifiers, Parallelism, Redundancy & Sentence Correction",
+      "file": "ch25_modifiers_correction.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 26,
+      "title": "Spelling, Confusing Words & Correct Usage",
+      "file": "ch26_spelling_usage.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 27,
+      "title": "Idioms, Phrases, Proverbs & One-Word Substitution",
+      "file": "ch27_idioms_substitution.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 28,
+      "title": "Synonyms, Antonyms & Contextual Vocabulary",
+      "file": "ch28_synonyms_antonyms.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 29,
+      "title": "Analogy, Word Formation & Foreign Expressions",
+      "file": "ch29_analogy_word_formation.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 30,
+      "title": "Translation, Literary Terms & Reading Comprehension",
+      "file": "ch30_translation_literature_rc.json",
+      "count": 112,
+      "ready": true
+    }
+  ]
+}

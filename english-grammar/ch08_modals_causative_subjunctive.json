@@ -1,0 +1,1394 @@
+[
+  {
+    "id": "en08_001",
+    "q": "The porch lights are off and the car is gone; they _____ be out.",
+    "options": [
+      "must",
+      "dare",
+      "need",
+      "should"
+    ],
+    "ans": 0,
+    "exp": "Logical Deduction ('must'): বর্তমানের দৃশ্যমান প্রমাণের ('lights are off and car is gone') ভিত্তিতে দৃঢ় যৌক্তিক অনুমান বোঝাতে 'must + V1' ('must be out') বসে ('should' পরামর্শ বোঝায়)।"
+  },
+  {
+    "id": "en08_002",
+    "q": "That _____ be Rafi at the gate; he flew to Tokyo last night.",
+    "options": [
+      "should not",
+      "cannot",
+      "may not",
+      "must not"
+    ],
+    "ans": 1,
+    "exp": "Exam Classic Trap! 'must'-এর অনুমানমূলক (deduction) নেতিবাচক রূপ 'must not' নয়, বরং 'cannot / can't' ('সে হতেই পারে না')! ('must not' মানে নিষেধাজ্ঞা)।"
+  },
+  {
+    "id": "en08_003",
+    "q": "Visitors _____ touch the fragile terracotta exhibits.",
+    "options": [
+      "do not have to",
+      "need not",
+      "must not",
+      "might not"
+    ],
+    "ans": 2,
+    "exp": "Prohibition ('must not'): কঠোর নিষেধাজ্ঞা বোঝাতে 'must not' ('Visitors must not touch') বসে। বিপরীতে 'do not have to / need not' অর্থ 'প্রয়োজন নেই' (lack of obligation), নিষেধ নয়।"
+  },
+  {
+    "id": "en08_004",
+    "q": "You _____ bring your own laptop; the lab provides workstations.",
+    "options": [
+      "must not",
+      "ought not",
+      "cannot",
+      "don't have to"
+    ],
+    "ans": 3,
+    "exp": "Lack of Obligation ('don't have to'): ল্যাব ওয়ার্কস্টেশন দিচ্ছে বলে নিজের ল্যাপটপ আনার 'প্রয়োজন নেই' — এই অর্থে 'don't have to' (বা 'needn't') বসে; 'must not' বসালে 'আনা নিষেধ' অর্থ হয়ে যেত!"
+  },
+  {
+    "id": "en08_005",
+    "q": "Compare \"I must renew my passport\" vs \"I have to wear a helmet on site.\" What is the traditional British distinction?",
+    "options": [
+      "'Must' expresses internal/personal necessity; 'have to' expresses an external rule",
+      "There is never any nuance between them",
+      "'Have to' expresses personal feelings; 'must' expresses law",
+      "'Must' is only past tense; 'have to' is future"
+    ],
+    "ans": 0,
+    "exp": "Rule (UK Distinction): বক্তার নিজের ভেতরের তাগিদ বোঝাতে 'must' এবং বাইরের নিয়ম/আইন/কর্তৃপক্ষের বাধ্যবাধকতা বোঝাতে 'have to' বেশি ব্যবহৃত হয়। (আমেরিকান ইংরেজিতে 'have to' উভয় ক্ষেত্রেই প্রচলিত।)"
+  },
+  {
+    "id": "en08_006",
+    "q": "What is the correct past-tense equivalent of obligation 'must' in \"Yesterday, I _____ submit the tax return early\"?",
+    "options": [
+      "was must",
+      "had to",
+      "musted",
+      "must have"
+    ],
+    "ans": 1,
+    "exp": "Past of 'Must' ('had to'): Modal Verb 'must'-এর কোনো Past Tense রূপ নেই! তাই অতীতের বাধ্যবাধকতা ('Yesterday') বোঝাতে সর্বদা 'had to' ('had to submit') বসে ('musted' বলে কোনো শব্দ নেই)।"
+  },
+  {
+    "id": "en08_007",
+    "q": "The streets are completely flooded; it _____ heavily overnight.",
+    "options": [
+      "had to rain",
+      "should rain",
+      "must have rained",
+      "must rain"
+    ],
+    "ans": 2,
+    "exp": "Past Logical Deduction ('must have + V3'): বর্তমান ফলাফল ('streets are flooded') দেখে অতীতে কোনো কাজ নিশ্চিতভাবে ঘটেছিল অনুমান করতে 'must have + V3' ('must have rained') বসে।"
+  },
+  {
+    "id": "en08_008",
+    "q": "She _____ the vase; she wasn't even in Dhaka that week.",
+    "options": [
+      "shouldn't break",
+      "mustn't have broken",
+      "needn't break",
+      "couldn't have broken"
+    ],
+    "ans": 3,
+    "exp": "Past Impossibility ('couldn't have + V3'): প্রমাণ অনুযায়ী ('wasn't even in Dhaka') অতীতে কোনো কাজ ঘটা অসম্ভব ছিল বোঝাতে 'couldn't have + V3' (বা 'can't have + V3') বসে ('mustn't have' ভুল)।"
+  },
+  {
+    "id": "en08_009",
+    "q": "You _____ backed up the database before running the update.",
+    "options": [
+      "should have",
+      "would rather",
+      "must have",
+      "may have"
+    ],
+    "ans": 0,
+    "exp": "Past Regret / Unfulfilled Duty ('should have + V3'): অতীতে কোনো কাজ করা উচিত ছিল কিন্তু করা হয়নি — এমন অনুশোচনা বা সমালোচনা প্রকাশে 'should have + V3' ('should have backed up') বসে।"
+  },
+  {
+    "id": "en08_010",
+    "q": "What is the subtle difference between \"You didn't need to buy milk\" and \"You needn't have bought milk\"?",
+    "options": [
+      "Second is grammatically obsolete",
+      "First: it wasn't necessary, so probably not bought; second: you bought it unnecessarily",
+      "First: you bought it; second: you did not buy it",
+      "Both mean buying milk was mandatory"
+    ],
+    "ans": 1,
+    "exp": "High-Level Exam Rule! 'didn't need to + V1' = প্রয়োজন ছিল না (কাজটা সম্ভবত করা হয়নি); 'needn't have + V3' = কাজটা করা হয়ে গেছে, কিন্তু পরে দেখা গেল প্রয়োজন ছিল না!"
+  },
+  {
+    "id": "en08_011",
+    "q": "We took umbrellas, though it stayed sunny all day; we _____ them.",
+    "options": [
+      "mustn't carry",
+      "didn't need to carrying",
+      "needn't have carried",
+      "shouldn't carry"
+    ],
+    "ans": 2,
+    "exp": "Unnecessary Past Action ('needn't have + V3'): ছাতাগুলো বহন করা হয়ে গেছে কিন্তু রোদ থাকায় পরে দেখা গেল তা অপ্রয়োজনীয় ছিল — তাই 'needn't have + V3' ('needn't have carried') একমাত্র সঠিক।"
+  },
+  {
+    "id": "en08_012",
+    "q": "Despite thick smoke, the firefighters _____ rescue every tenant.",
+    "options": [
+      "could",
+      "can",
+      "may",
+      "were able to"
+    ],
+    "ans": 3,
+    "exp": "Important Modern Rule! অতীতের সাধারণ সামর্থ্য বোঝাতে 'could' বসে ('She could swim at five'); কিন্তু কোনো একটি নির্দিষ্ট কঠিন ঘটনায় সফল হওয়া বোঝাতে Affirmative বাক্যে 'could' নয়, বরং 'was/were able to' বা 'managed to' বসে! (তবে Negative-এ 'couldn't rescue' শুদ্ধ।)"
+  },
+  {
+    "id": "en08_013",
+    "q": "In which past-ability context IS 'could' fully acceptable for a single specific event?",
+    "options": [
+      "With perception verbs like 'see', 'hear', and 'smell' or in negative sentences",
+      "With every action verb in formal essays",
+      "Only when followed by 'to'",
+      "Only in future conditional clauses"
+    ],
+    "ans": 0,
+    "exp": "Exception Rule: অতীতের নির্দিষ্ট ঘটনাতেও 'see, hear, smell, feel, remember, understand' এবং Negative ('couldn't') বাক্যে 'could' সম্পূর্ণ শুদ্ধ ('I could smell gas immediately')।"
+  },
+  {
+    "id": "en08_014",
+    "q": "_____ you mind checking the invoice total once more?",
+    "options": [
+      "May",
+      "Would",
+      "Must",
+      "Shall"
+    ],
+    "ans": 1,
+    "exp": "Polite Request ('Would you mind'): অত্যন্ত ভদ্র ও আনুষ্ঠানিক অনুরোধ করতে 'Would you mind + V-ing?' ('Would you mind checking...?') বসে; 'May/Must/Shall you mind' ব্যাকরণগতভাবে অশুদ্ধ।"
+  },
+  {
+    "id": "en08_015",
+    "q": "Which sentence uses 'may' and 'might' correctly to express weak present/future possibility?",
+    "options": [
+      "The ferry might to be delayed if the fog thickens.",
+      "The ferry mayed be delayed yesterday.",
+      "The ferry might be delayed if the fog thickens.",
+      "The ferry mights delay soon."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'may' ও 'might' উভয়ই বর্তমান/ভবিষ্যৎ সম্ভাবনা বোঝায় ('might' তুলনামূলকভাবে সামান্য কম নিশ্চয়তা বা বেশি ভদ্রতা প্রকাশ করে) এবং সরাসরি Bare Infinitive ('be') নেয়।"
+  },
+  {
+    "id": "en08_016",
+    "q": "_____ peace and prosperity prevail in every home!",
+    "options": [
+      "Shall",
+      "Must",
+      "Might",
+      "May"
+    ],
+    "ans": 3,
+    "exp": "Optative Blessing ('May'): প্রার্থনা, আশীর্বাদ বা শুভকামনামূলক Optative Sentence-এর শুরুতে সর্বদা Modal 'May' + Subject + Base Verb বসে ('May peace and prosperity prevail!')।"
+  },
+  {
+    "id": "en08_017",
+    "q": "In modern English, how is 'shall' primarily used in everyday British and American usage?",
+    "options": [
+      "Mainly with 'I' and 'we' for offers or suggestions, and in legal contracts for obligations",
+      "Never used in any form of modern English",
+      "With all subjects for ordinary future actions",
+      "Exclusively to express past habits"
+    ],
+    "ans": 0,
+    "exp": "Modern Rule: সাধারণ ভবিষ্যতে এখন 'I/we will' মানক; তবে প্রশ্নবোধক প্রস্তাব/অফারে 'Shall I open the window? / Shall we begin?' এবং আইনি দলিলে বাধ্যবাধকতা বোঝাতে ('The tenant shall pay...') 'shall' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en08_018",
+    "q": "The contractor _____ complete the bridge within eighteen months.",
+    "options": [
+      "would",
+      "shall",
+      "could",
+      "might"
+    ],
+    "ans": 1,
+    "exp": "Legal Obligation ('shall'): দৈনন্দিন ইংরেজিতে ৩য় পুরুষে 'will' বসলেও চুক্তিপত্র, সংবিধান ও আইনি দলিলে বাধ্যতামূলক শর্ত বোঝাতে ৩য় পুরুষের সাথেও 'shall' ('The contractor shall complete...') বসে।"
+  },
+  {
+    "id": "en08_019",
+    "q": "Walk cautiously on the wet tiles lest you _____.",
+    "options": [
+      "would not slip",
+      "may slip",
+      "should slip",
+      "will slip"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'lest' (= পাছে / যাতে না) নিজেই নেতিবাচক, তাই এর পর 'not' বসে না এবং 'should + V1' (ব্রিটিশ) অথবা Subjunctive Bare Infinitive 'slip' (আমেরিকান/formal) বসে!"
+  },
+  {
+    "id": "en08_020",
+    "q": "Every winter, my grandfather _____ tell us folk tales by the courtyard fire.",
+    "options": [
+      "must",
+      "might",
+      "shall",
+      "would"
+    ],
+    "ans": 3,
+    "exp": "Rule: অতীতের পুনরাবৃত্ত কাজ (action habit) বোঝাতে 'would + V1' বসে ('would tell'); কিন্তু অতীতের স্থায়ী অবস্থা (state: live, be, own) বোঝাতে কেবল 'used to' বসে, 'would' নয়!"
+  },
+  {
+    "id": "en08_021",
+    "q": "Which sentence misuses 'would' for a past STATE?",
+    "options": [
+      "My family would own a bookshop in Cumilla.",
+      "Every summer she would bake mango pies.",
+      "We would often visit the riverfront on Fridays.",
+      "My family used to own a bookshop in Cumilla."
+    ],
+    "ans": 0,
+    "exp": "Past State Trap ('would' vs 'used to'): 'own, live, know, be' Stative Verb হওয়ায় অতীতের স্থায়ী অবস্থায় 'would own' ভুল — অবশ্যই 'used to own' লিখতে হয় ('would' কেবল অতীতের পুনরাবৃত্ত কাজে বসে)।"
+  },
+  {
+    "id": "en08_022",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "He dare not to challenge the senior judge.",
+      "He dare not challenge the senior judge.",
+      "He doesn't dare challenging the senior judge.",
+      "He dares not challenge the senior judge."
+    ],
+    "ans": 1,
+    "exp": "Rule: Auxiliary/Semi-modal হিসেবে বসলে 'dare' ৩য় পুরুষে '-s' নেয় না এবং সরাসরি 'not + V1' নেয় ('He dare not challenge')। আর Main Verb হলে 'He doesn't dare (to) challenge'।"
+  },
+  {
+    "id": "en08_023",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "She need not to attend the preliminary session.",
+      "She does need not attend the preliminary session.",
+      "She need not attend the preliminary session.",
+      "She needs not attend the preliminary session."
+    ],
+    "ans": 2,
+    "exp": "Rule: Modal হিসেবে 'need' শুধু Negative/Interrogative-এ বসে, '-s' নেয় না এবং 'to' ছাড়া Bare Infinitive নেয় ('She need not attend' / 'Need he wait?')। Main verb হিসেবে: 'She doesn't need to attend'।"
+  },
+  {
+    "id": "en08_024",
+    "q": "In \"How dare you speak to an elder like that!\" what kind of verb is 'dare'?",
+    "options": [
+      "A linking verb",
+      "A transitive main verb taking a gerund",
+      "A causative verb",
+      "A semi-modal auxiliary expressing outrage"
+    ],
+    "ans": 3,
+    "exp": "Idiomatic Semi-Modal ('How dare you!'): 'How dare you + Base Verb!' একটি স্থায়ী Idiomatic Semi-modal কাঠামো, যা অন্যের স্পর্ধায় তীব্র ক্ষোভ বা বিস্ময় (outrage) প্রকাশ করে।"
+  },
+  {
+    "id": "en08_025",
+    "q": "You _____ to have informed the supervisor earlier.",
+    "options": [
+      "ought",
+      "had better",
+      "should",
+      "must"
+    ],
+    "ans": 0,
+    "exp": "Semi-Modal 'Ought to': শূন্যস্থানের পরে 'to have informed' থাকায় একমাত্র 'ought' বসবে ('ought to have informed')। কারণ 'should, must, had better'-এর পর কখনোই 'to' বসে না।"
+  },
+  {
+    "id": "en08_026",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "You mustn't ought to ignore warning signs.",
+      "You ought not to ignore warning signs.",
+      "You don't ought to ignore warning signs.",
+      "You ought to not ignoring warning signs."
+    ],
+    "ans": 1,
+    "exp": "Negative of 'Ought to': প্রমিত ব্রিটিশ ও পরীক্ষার ইংরেজিতে 'ought to'-এর নেতিবাচক রূপ হলো 'ought not to + V1' (সংক্ষেপে 'oughtn't to')। 'don't ought' বা 'mustn't ought' অপ্রমিত ও অশুদ্ধ।"
+  },
+  {
+    "id": "en08_027",
+    "q": "The delegation _____ arrive at ten, but fog grounded the plane.",
+    "options": [
+      "can",
+      "dare",
+      "was to",
+      "must"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'be + to + V1' ('was to arrive') = পূর্বনির্ধারিত সূচি/পরিকল্পনা অনুযায়ী হওয়ার কথা ছিল। (আর 'was to have arrived' = হওয়ার কথা ছিল কিন্তু হয়নি।)"
+  },
+  {
+    "id": "en08_028",
+    "q": "What does \"He may well have forgotten our appointment\" convey?",
+    "options": [
+      "A strict command",
+      "A formal permission to forget",
+      "Complete impossibility",
+      "A strong likelihood that he forgot"
+    ],
+    "ans": 3,
+    "exp": "Modal Idiom ('may well'): 'may well / might well + V1 / have V3' (= খুব সম্ভবত / যথেষ্ট সম্ভাবনা আছে) সাধারণ 'may'-এর চেয়ে অনেক শক্তিশালী সম্ভাবনা (strong likelihood) প্রকাশ করে।"
+  },
+  {
+    "id": "en08_029",
+    "q": "What does \"We might as well walk since the bus is stuck\" express?",
+    "options": [
+      "A practical suggestion because there is no better alternative",
+      "A strict legal duty",
+      "A past regret",
+      "An impossible wish"
+    ],
+    "ans": 0,
+    "exp": "Modal Idiom ('might as well'): অন্য কোনো ভালো বিকল্প না থাকলে ('since the bus is stuck') বাস্তবসম্মত প্রস্তাব দিতে 'might as well / may as well + V1' (= এর চেয়ে বরং এটাই করা ভালো) বসে।"
+  },
+  {
+    "id": "en08_030",
+    "q": "The negotiations _____ not fail if both sides compromise.",
+    "options": [
+      "must to",
+      "need",
+      "needs",
+      "ought"
+    ],
+    "ans": 1,
+    "exp": "Modal 'Need not': এখানে 'not fail' (Base Form, 'to' ছাড়া) থাকায় Auxiliary হিসেবে 'need' ('need not fail' = ব্যর্থ হওয়ার কোনো কারণ বা বাধ্যবাধকতা নেই) সঠিক ('needs' বা 'ought' ভুল)।"
+  },
+  {
+    "id": "en08_031",
+    "q": "Which sentence uses 'be supposed to' accurately?",
+    "options": [
+      "Passengers are suppose to fasten seatbelts during takeoff.",
+      "Passengers are supposing to fasten seatbelts.",
+      "Passengers are supposed to fasten seatbelts during takeoff.",
+      "Passengers supposed to fastening seatbelts."
+    ],
+    "ans": 2,
+    "exp": "Spelling & Grammar Trap ('be supposed to'): নিয়ম বা প্রত্যাশা বোঝাতে সর্বদা Past Participle 'supposed' যুক্ত 'be supposed to + V1' ('are supposed to fasten') বসে — 'suppose to' (-d ছাড়া) ভুল!"
+  },
+  {
+    "id": "en08_032",
+    "q": "In \"Can I borrow your charger?\" vs \"May I leave early?\", how does modern English treat 'can' for permission?",
+    "options": [
+      "'Can' is strictly past tense",
+      "'May' is used only for physical strength",
+      "'Can' is forbidden for permission in modern dictionaries",
+      "'Can' is completely standard for everyday permission; 'may' is more formal"
+    ],
+    "ans": 3,
+    "exp": "Modern Usage Note: প্রথাগত স্কুল-ব্যাকরণে অনুমতির জন্য শুধু 'may' বলা হলেও আধুনিক Cambridge ও Oxford অভিধানে সাধারণ অনুমতি চাওয়া/দেওয়ায় 'can' সম্পূর্ণ প্রমিত; আর 'may' ও 'could' অধিক ভদ্র বা আনুষ্ঠানিক।"
+  },
+  {
+    "id": "en08_033",
+    "q": "You _____ have told me you were allergic to peanuts! I nearly served peanut curry.",
+    "options": [
+      "could",
+      "shall",
+      "must",
+      "will"
+    ],
+    "ans": 0,
+    "exp": "Reproach ('could have + V3'): অতীতে কিছু করা উচিত ছিল বা করতে পারতে কিন্তু করোনি — এমন অনুযোগ বা বিরক্তি প্রকাশে 'could have + V3' ('You could have told me!') ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en08_034",
+    "q": "The stubborn mule _____ not budge an inch.",
+    "options": [
+      "shall",
+      "would",
+      "should",
+      "may"
+    ],
+    "ans": 1,
+    "exp": "Past Refusal ('would not'): অতীতে কোনো ব্যক্তি, প্রাণী বা যন্ত্রের একগুঁয়ে অস্বীকৃতি বা অবাধ্যতা বোঝাতে 'would not' বসে ('The stubborn mule would not budge', 'The engine wouldn't start')।"
+  },
+  {
+    "id": "en08_035",
+    "q": "The manager had the technician _____ the faulty router.",
+    "options": [
+      "replacing",
+      "replaced",
+      "replace",
+      "to replace"
+    ],
+    "ans": 2,
+    "exp": "Active Causative 'Have': 'have + ব্যক্তি (agent: the technician) + Bare Infinitive (V1: replace)' = কাউকে দায়িত্ব দিয়ে কাজটি করানো। ('get' হলে 'to replace' বসত, 'have'-এ 'to' বসে না।)"
+  },
+  {
+    "id": "en08_036",
+    "q": "The manager had the faulty router _____ yesterday.",
+    "options": [
+      "to replace",
+      "replacing",
+      "replace",
+      "replaced"
+    ],
+    "ans": 3,
+    "exp": "Passive Causative 'Have': এখানে 'the faulty router' হলো বস্তু (কর্মের শিকার); তাই 'have + বস্তু + V3 (Past Participle)' = 'had the faulty router replaced' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en08_037",
+    "q": "We finally got the landlord _____ the leaking ceiling.",
+    "options": [
+      "to repair",
+      "repairing",
+      "repair",
+      "repaired"
+    ],
+    "ans": 0,
+    "exp": "Rule (Causative 'Get' — Active): 'get + person (agent) + to + V1 (full infinitive)'! ('have'-এ Bare Infinitive, কিন্তু 'get'-এ অবশ্যই 'to + V1' বসে!)"
+  },
+  {
+    "id": "en08_038",
+    "q": "We finally got the leaking ceiling _____ before the monsoon.",
+    "options": [
+      "repairing",
+      "repaired",
+      "to repair",
+      "repair"
+    ],
+    "ans": 1,
+    "exp": "Passive Causative 'Get': এখানে 'the leaking ceiling' হলো বস্তু (কর্মের শিকার); তাই 'get + বস্তু + V3' = 'got the leaking ceiling repaired' সঠিক। (বস্তুর ক্ষেত্রে 'have' ও 'get' উভয়ই V3 নেয়।)"
+  },
+  {
+    "id": "en08_039",
+    "q": "The touching documentary made the entire audience _____.",
+    "options": [
+      "wept",
+      "weeping",
+      "weep",
+      "to weep"
+    ],
+    "ans": 2,
+    "exp": "Active Causative 'Make': Active Voice-এ 'make + ব্যক্তি/বস্তু + Bare Infinitive (V1)' বসে ('made the entire audience weep')। ('to weep' কেবল Passive 'was made to weep'-এ বসে।)"
+  },
+  {
+    "id": "en08_040",
+    "q": "The speaker struggled to make himself _____ over the crowd noise.",
+    "options": [
+      "to hear",
+      "hear",
+      "hearing",
+      "heard"
+    ],
+    "ans": 3,
+    "exp": "Special Causative Exception! 'make oneself heard / make oneself understood / make oneself known' কাঠামোতে নিজেকে অন্যের কাছে বোধগম্য/শ্রাব্য করা অর্থে 'make + reflexive + V3' বসে!"
+  },
+  {
+    "id": "en08_041",
+    "q": "She spoke slowly to make her instructions _____ by every trainee.",
+    "options": [
+      "understood",
+      "understand",
+      "understanding",
+      "to understand"
+    ],
+    "ans": 0,
+    "exp": "Passive Sense After 'Make': 'make + Object + understood/heard' কাঠামোতে নির্দেশনাগুলো অন্যের দ্বারা বোঝা হবে (Passive sense) বোঝাচ্ছে; তাই Past Participle 'understood' সঠিক।"
+  },
+  {
+    "id": "en08_042",
+    "q": "Please let the interns _____ the software independently.",
+    "options": [
+      "testing",
+      "test",
+      "to test",
+      "tested"
+    ],
+    "ans": 1,
+    "exp": "Causative 'Let': 'let' (= অনুমতি দেওয়া) সর্বদা 'let + Object + Bare Infinitive (V1)' গ্রহণ করে ('let the interns test') — 'let'-এর পর কখনোই 'to' বা '-ing' বসে না।"
+  },
+  {
+    "id": "en08_043",
+    "q": "Never let yourself _____ by false flattery.",
+    "options": [
+      "to be deceived",
+      "deceiving",
+      "be deceived",
+      "deceive"
+    ],
+    "ans": 2,
+    "exp": "Passive Sense After 'Let': নিজে প্রতারণা করা নয় বরং অন্যের দ্বারা প্রতারিত হওয়া (Passive) বোঝাতে 'let + Object + be + V3' ('Never let yourself be deceived') বসে ('to be deceived' ভুল)।"
+  },
+  {
+    "id": "en08_044",
+    "q": "The scholarship helped her _____ her doctoral research in Kyoto.",
+    "options": [
+      "completing",
+      "has completed",
+      "completed",
+      "complete"
+    ],
+    "ans": 3,
+    "exp": "Causative 'Help': আধুনিক ইংরেজিতে 'help + Object + Bare Infinitive (V1)' ('helped her complete') এবং 'to + V1' ('helped her to complete') উভয়ই শুদ্ধ; এখানে 'complete' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en08_045",
+    "q": "Choose the correct causative sentence meaning she paid a professional barber.",
+    "options": [
+      "She had her hair trimmed before the graduation.",
+      "She had trimmed her hair before the graduation.",
+      "She got her hair to trim before the graduation.",
+      "She made her hair trim before the graduation."
+    ],
+    "ans": 0,
+    "exp": "লক্ষ্য করুন: 'She had trimmed her hair' = Past Perfect (সে নিজেই কেটেছিল); আর 'She had her hair trimmed' = Causative (সে অন্যকে দিয়ে কাটিয়ে নিয়েছিল)!"
+  },
+  {
+    "id": "en08_046",
+    "q": "What does \"He had his wallet stolen on the crowded bus\" express?",
+    "options": [
+      "He deliberately gave his wallet away",
+      "An unfortunate experience that happened to him",
+      "He stole someone else's wallet",
+      "He paid someone to steal his own wallet"
+    ],
+    "ans": 1,
+    "exp": "Modern Grammar Rule (Adversative/Experiential 'Have'): 'have + object + V3' সবসময় ইচ্ছাকৃত কাজ নয়; অনাকাঙ্ক্ষিত দুর্ঘটনা বোঝাতেও বসে ('had his wallet stolen', 'had his leg broken')।"
+  },
+  {
+    "id": "en08_047",
+    "q": "I will have my assistant _____ the revised itinerary to you this afternoon.",
+    "options": [
+      "to email",
+      "emailing",
+      "email",
+      "emailed"
+    ],
+    "ans": 2,
+    "exp": "Active Causative 'Have': এখানে Agent ('my assistant') কাজটি করবে; তাই 'have + person + Base Verb (V1)' নিয়মে 'email' ('will have my assistant email') একমাত্র সঠিক।"
+  },
+  {
+    "id": "en08_048",
+    "q": "We should get a licensed electrician _____ the faulty wiring before summer.",
+    "options": [
+      "inspect",
+      "inspected",
+      "inspecting",
+      "to inspect"
+    ],
+    "ans": 3,
+    "exp": "Active Causative 'Get': এখানে Agent ('a licensed electrician') উপস্থিত; তাই 'get + person + To-Infinitive (to + V1)' নিয়মে 'to inspect' একমাত্র সঠিক ('have' হলে 'inspect' বসত)।"
+  },
+  {
+    "id": "en08_049",
+    "q": "The cold wind caused the wooden shutters _____ violently.",
+    "options": [
+      "to rattle",
+      "rattle",
+      "rattling",
+      "rattled"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'cause, force, persuade, compel, enable, allow' — এসব Causative-অর্থবোধক Verb সর্বদা 'object + to + V1' নেয় ('caused the shutters to rattle')।"
+  },
+  {
+    "id": "en08_050",
+    "q": "My brother persuaded me _____ the marathon with him.",
+    "options": [
+      "ran",
+      "to run",
+      "running",
+      "run"
+    ],
+    "ans": 1,
+    "exp": "Causative-Meaning Verb ('persuade'): 'persuade, cause, force, compel, convince, allow, enable' Verb-গুলোর পর সর্বদা 'Object + To-Infinitive (to + V1)' বসে ('persuaded me to run')।"
+  },
+  {
+    "id": "en08_051",
+    "q": "The heavy snowfall forced the airport authorities _____ twelve flights.",
+    "options": [
+      "canceling",
+      "cancel",
+      "to cancel",
+      "canceled"
+    ],
+    "ans": 2,
+    "exp": "Causative-Meaning Verb ('force'): 'force' Verb-টির পর সর্বদা 'Object + To-Infinitive (to + V1)' বসে ('forced the airport authorities to cancel') — 'cancel' বা 'canceling' এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en08_052",
+    "q": "Within minutes, the comedian had the whole auditorium _____.",
+    "options": [
+      "roared",
+      "to roar",
+      "roar to",
+      "roaring"
+    ],
+    "ans": 3,
+    "exp": "Modern/Advanced Causative Rule: 'have / get + object + V-ing' = কাউকে কোনো চলমান কাজে বা অবস্থায় নিয়ে আসা ('had everyone laughing', 'got the engine running')।"
+  },
+  {
+    "id": "en08_053",
+    "q": "After an hour of tinkering, the mechanic finally got the antique clock _____ again.",
+    "options": [
+      "ticking",
+      "to tick to",
+      "ticked",
+      "tick"
+    ],
+    "ans": 0,
+    "exp": "Continuous Causative ('get + Obj + V-ing'): কোনো বন্ধ যন্ত্র বা প্রক্রিয়াকে চালু করে চলমান অবস্থায় আনা বোঝাতে 'get + Object + V-ing' ('got the antique clock ticking', 'got the car running') বসে।"
+  },
+  {
+    "id": "en08_054",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Sorry to keep you wait in the lobby.",
+      "Sorry to keep you waiting in the lobby.",
+      "Sorry to keep you waited in the lobby.",
+      "Sorry to keep you to wait in the lobby."
+    ],
+    "ans": 1,
+    "exp": "Continuous Causative ('keep + Obj + V-ing'): কাউকে কোনো চলমান অবস্থায় আটকে রাখা বোঝাতে 'keep + Object + V-ing' ('Sorry to keep you waiting') বসে ('keep you wait / to wait' ভুল)।"
+  },
+  {
+    "id": "en08_055",
+    "q": "The sudden alarm got everyone _____ toward the emergency exits.",
+    "options": [
+      "to rushing",
+      "rushed",
+      "rushing",
+      "rush"
+    ],
+    "ans": 2,
+    "exp": "Immediate Action ('get + person + V-ing'): হঠাৎ কাউকে কোনো চলমান কাজে প্রবৃত্ত করা বোঝাতে 'get + Object + V-ing' ('got everyone rushing toward the exits') সম্পূর্ণ প্রমিত।"
+  },
+  {
+    "id": "en08_056",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The witnesses made to wait outside the courtroom.",
+      "The witnesses were made wait outside the courtroom.",
+      "The witnesses were made waiting outside the courtroom.",
+      "The witnesses were made to wait outside the courtroom."
+    ],
+    "ans": 3,
+    "exp": "Passive 'Be Made' + Full Infinitive: Active-এ 'make' Bare Infinitive নিলেও Passive Voice-এ ('were made') অবশ্যই 'to + V1' ('were made to wait') বসে ('were made wait' মারাত্মক ভুল)।"
+  },
+  {
+    "id": "en08_057",
+    "q": "Choose the right causative verb in English that means 'to cause someone to eat'.",
+    "options": [
+      "Feed",
+      "Swallow",
+      "Dine",
+      "Eat"
+    ],
+    "ans": 0,
+    "exp": "Lexical Causative Pairs (একক শব্দের Causative): eat → 'feed', see → 'show', learn → 'teach', know → 'inform', remember → 'remind', rise → 'raise', fall → 'fell', lie → 'lay', sit → 'set', suck → 'suckle', dive → 'dip', drink → 'drench'।"
+  },
+  {
+    "id": "en08_058",
+    "q": "Which verb is the single-word lexical causative counterpart of 'see'?",
+    "options": [
+      "Look",
+      "Show",
+      "Watch",
+      "Glance"
+    ],
+    "ans": 1,
+    "exp": "Lexical Causative ('see → show'): ইংরেজিতে কিছু Verb একক শব্দেই Causative অর্থ দেয় — 'see' (দেখা) → 'show' (দেখানো = cause to see); যেমন 'eat → feed', 'learn → teach', 'rise → raise'।"
+  },
+  {
+    "id": "en08_059",
+    "q": "Which verb is the lexical causative counterpart of 'learn'?",
+    "options": [
+      "Know",
+      "Read",
+      "Teach",
+      "Study"
+    ],
+    "ans": 2,
+    "exp": "Lexical Causative ('learn → teach'): 'learn' (= নিজে শেখা)-এর একক শব্দের Causative রূপ হলো 'teach' (= অন্যকে শেখানো / cause someone to learn)। একইভাবে 'know → inform', 'remember → remind'।"
+  },
+  {
+    "id": "en08_060",
+    "q": "The nurse _____ the injured hiker down gently on the stretcher.",
+    "options": [
+      "lied",
+      "lay",
+      "lain",
+      "laid"
+    ],
+    "ans": 3,
+    "exp": "Lexical Causative ('lie → lay'): 'lie' (= নিজে শোয়া)-এর Causative রূপ হলো 'lay' (= অন্যকে শোয়ানো/রাখা; Past: 'laid')। এখানে Object 'the injured hiker' থাকায় Past form 'laid' সঠিক।"
+  },
+  {
+    "id": "en08_061",
+    "q": "Before the interview, Tariq got his formal suit _____.",
+    "options": [
+      "dry-cleaned",
+      "dry-cleaning",
+      "dry-clean",
+      "to dry-clean"
+    ],
+    "ans": 0,
+    "exp": "Passive Causative 'Get': এখানে 'his formal suit' বস্তু যা লন্ড্রিতে পরিষ্কার করানো হয়েছে (কর্মের শিকার); তাই 'get + thing + V3' ('got his formal suit dry-cleaned') একমাত্র সঠিক।"
+  },
+  {
+    "id": "en08_062",
+    "q": "You should have your eyes _____ by an optometrist every year.",
+    "options": [
+      "test",
+      "tested",
+      "to test",
+      "testing"
+    ],
+    "ans": 1,
+    "exp": "Passive Causative 'Have': এখানে 'your eyes' পরীক্ষা করিয়ে নেওয়ার কথা বলা হচ্ছে (কর্মের শিকার); তাই 'have + thing + V3' ('have your eyes tested') একমাত্র সঠিক উত্তর।"
+  },
+  {
+    "id": "en08_063",
+    "q": "The strict dean won't have students _____ loudly in the archive wing.",
+    "options": [
+      "to talk",
+      "talk to",
+      "talking",
+      "talked"
+    ],
+    "ans": 2,
+    "exp": "Refusal Idiom ('won't have + Obj + V-ing'): 'I won't have + person + V-ing' (= আমি কোনোমতেই এই আচরণ বরদাশত করব না) একটি প্রমিত আধুনিক কাঠামো ('won't have students talking loudly')।"
+  },
+  {
+    "id": "en08_064",
+    "q": "Her mentor's feedback enabled her _____ the grant.",
+    "options": [
+      "winning",
+      "win",
+      "won",
+      "to win"
+    ],
+    "ans": 3,
+    "exp": "Causative-Meaning Verb ('enable'): 'enable' (= সক্ষম করা) Verb-টির পর সর্বদা 'Object + To-Infinitive (to + V1)' বসে ('enabled her to win the grant') — 'win' বা 'winning' ভুল।"
+  },
+  {
+    "id": "en08_065",
+    "q": "Nothing can make a truly honest judge _____ a bribe.",
+    "options": [
+      "accept",
+      "to accept",
+      "accepted",
+      "accepting"
+    ],
+    "ans": 0,
+    "exp": "Active Causative 'Make': Active Voice-এ 'make + person + Base Verb (V1)' বসে ('make a truly honest judge accept a bribe') — এখানে 'to accept' বা 'accepting' ব্যাকরণগতভাবে অশুদ্ধ।"
+  },
+  {
+    "id": "en08_066",
+    "q": "How did you get your brother _____ to the dentist voluntarily?",
+    "options": [
+      "go",
+      "to go",
+      "gone",
+      "going to"
+    ],
+    "ans": 1,
+    "exp": "Active Causative 'Get': 'get + person ('your brother') + To-Infinitive (to + V1)' ('get your brother to go') — ব্যক্তি-Agent থাকলে 'get'-এর পর অবশ্যই 'to' বসে ('have' হলে 'go' বসত)।"
+  },
+  {
+    "id": "en08_067",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "I had the plumber to fix the valve, and I got the painter repaint the gate.",
+      "I had the plumber fixing to fix the valve.",
+      "I had the plumber fix the valve, and I got the painter to repaint the gate.",
+      "I had the plumber fixed the valve, and I got the painter repainted the gate."
+    ],
+    "ans": 2,
+    "exp": "Contrast ('have' vs 'get' with Agents): দুটি নিয়ম পাশাপাশি যাচাই করুন — 'have + person + V1' ('had the plumber fix'), কিন্তু 'get + person + to + V1' ('got the painter to repaint')!"
+  },
+  {
+    "id": "en08_068",
+    "q": "The professor let the class _____ fifteen minutes early.",
+    "options": [
+      "dismissing",
+      "to dismiss",
+      "dismissed",
+      "dismiss"
+    ],
+    "ans": 3,
+    "exp": "Causative 'Let': 'let + Object ('the class') + Bare Infinitive (V1: dismiss)' — এখানে 'let'-এর পর কখনোই 'to dismiss', 'dismissing' বা 'dismissed' বসে না।"
+  },
+  {
+    "id": "en08_069",
+    "q": "They had the antique manuscript _____ into three languages.",
+    "options": [
+      "translated",
+      "translate",
+      "to translate",
+      "translating"
+    ],
+    "ans": 0,
+    "exp": "Passive Causative 'Have': 'the antique manuscript' বস্তু যা অনুবাদ করানো হয়েছে (কর্মের শিকার); তাই 'have + thing + Past Participle (V3)' ('had the antique manuscript translated') সঠিক।"
+  },
+  {
+    "id": "en08_070",
+    "q": "The cold medicine made him _____ drowsy during the drive.",
+    "options": [
+      "feeling",
+      "feel",
+      "felt",
+      "to feel"
+    ],
+    "ans": 1,
+    "exp": "Active Causative 'Make': এখানে 'The cold medicine' কারণ এবং 'him' Object; Active Voice-এ 'make + Object + Bare Infinitive (V1)' ('made him feel drowsy') একমাত্র সঠিক উত্তর।"
+  },
+  {
+    "id": "en08_071",
+    "q": "She had a local tailor _____ her wedding saree.",
+    "options": [
+      "embroidered",
+      "to embroider",
+      "embroider",
+      "embroidering"
+    ],
+    "ans": 2,
+    "exp": "Active Causative 'Have': এখানে Agent ব্যক্তি ('a local tailor') কাজটি করেছে; তাই 'have + person + Bare Infinitive (V1)' ('had a local tailor embroider') সঠিক ('to embroider' কেবল 'get'-এ বসে)।"
+  },
+  {
+    "id": "en08_072",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "His abrupt departure left everyone wondered what went wrong.",
+      "His abrupt departure left everyone wonder.",
+      "His abrupt departure left everyone to wonder what went wrong.",
+      "His abrupt departure left everyone wondering what went wrong."
+    ],
+    "ans": 3,
+    "exp": "Causative-Result Verb ('leave + Obj + V-ing'): কাউকে কোনো চলমান মানসিক অবস্থায় ফেলে যাওয়া বোঝাতে 'leave + Object + V-ing' ('left everyone wondering') বসে ('to wonder / wonder' ভুল)।"
+  },
+  {
+    "id": "en08_073",
+    "q": "The committee recommended that the clerk _____ transferred immediately.",
+    "options": [
+      "be",
+      "was",
+      "to be",
+      "is"
+    ],
+    "ans": 0,
+    "exp": "Rule (Mandative Subjunctive): 'suggest, recommend, insist, demand, require, request, propose, urge, advise, command, order, stipulate, ask + that + subject + Base Verb (V1)'! Passive হলে 'be + V3' ('that the clerk be transferred') বসে — 'is/was/am/are' নয়!"
+  },
+  {
+    "id": "en08_074",
+    "q": "The judge insisted that the defendant _____ present at every hearing.",
+    "options": [
+      "were",
+      "be",
+      "is",
+      "was"
+    ],
+    "ans": 1,
+    "exp": "Mandative Subjunctive ('insist that'): 'insist that + Subject + Base Form (V1)' — এখানে Subject ৩য় পুরুষ একবচন ('the defendant') এবং Main Verb Past ('insisted') হলেও Subjunctive সর্বদা 'be' থাকে!"
+  },
+  {
+    "id": "en08_075",
+    "q": "The doctor advised that the patient _____ any caffeine for two weeks.",
+    "options": [
+      "does not consume",
+      "did not consume",
+      "not consume",
+      "not to consume"
+    ],
+    "ans": 2,
+    "exp": "Negative Mandative Subjunctive ('not + V1'): Mandative Subjunctive-কে নেতিবাচক করতে কখনোই 'do / does / did' বসে না — সরাসরি 'not + Base Verb' ('that the patient not consume') বসে!"
+  },
+  {
+    "id": "en08_076",
+    "q": "It is imperative that every applicant _____ the form before Friday.",
+    "options": [
+      "to submit",
+      "submitted",
+      "submits",
+      "submit"
+    ],
+    "ans": 3,
+    "exp": "Rule (Subjunctive Adjectives): 'It is essential / vital / imperative / urgent / necessary / important / crucial / advisable / mandatory / obligatory + that + subject + V1 (base form)'। তাই 'every applicant submit' ('submits' নয়!)।"
+  },
+  {
+    "id": "en08_077",
+    "q": "The union made a demand that wages _____ raised by ten percent.",
+    "options": [
+      "be",
+      "are",
+      "have been",
+      "were"
+    ],
+    "ans": 0,
+    "exp": "Rule (Subjunctive Nouns): 'suggestion, recommendation, demand, requirement, proposal, insistence, request, preference + that + subject + V1 / be + V3'।"
+  },
+  {
+    "id": "en08_078",
+    "q": "The bylaws stipulate that the treasurer _____ an independent audit annually.",
+    "options": [
+      "conducting",
+      "conduct",
+      "conducted",
+      "conducts"
+    ],
+    "ans": 1,
+    "exp": "Mandative Subjunctive ('stipulate that'): 'stipulate, demand, require, mandate + that + Subject + Base Verb (V1)' — ৩য় পুরুষ একবচন 'the treasurer' হওয়া সত্ত্বেও '-s' ছাড়া 'conduct' বসবে।"
+  },
+  {
+    "id": "en08_079",
+    "q": "How do modern British English and American English differ regarding mandative subjunctive sentences like \"She suggested that he apply\"?",
+    "options": [
+      "UK never uses 'should'; US never uses bare verb",
+      "Both require 'to apply'",
+      "US favors bare subjunctive; UK commonly uses 'should + base verb' alongside bare subjunctive",
+      "Both require 'applies' in formal exams"
+    ],
+    "ans": 2,
+    "exp": "Modern UK vs US Rule: আমেরিকান ইংরেজি ও আন্তর্জাতিক পরীক্ষায় (GMAT/GRE/IBA) bare subjunctive ('suggested that he apply') মানক। ব্রিটিশ ইংরেজিতে 'suggested that he should apply' (Putative 'should') অত্যন্ত প্রচলিত, যদিও আধুনিক ব্রিটিশ ইংরেজিতেও bare subjunctive ক্রমশ জনপ্রিয় হচ্ছে।"
+  },
+  {
+    "id": "en08_080",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "It is vital that she will arrive early.",
+      "It is vital that she arriving early.",
+      "It is vital that she arrived early.",
+      "It is vital that she should arrive early."
+    ],
+    "ans": 3,
+    "exp": "British Putative 'Should': Mandative Subjunctive-এর বিকল্প হিসেবে ব্রিটিশ প্রমিত ইংরেজিতে 'It is vital/essential that + Subject + should + V1' ('should arrive') সম্পূর্ণ শুদ্ধ ও বহুল প্রচলিত।"
+  },
+  {
+    "id": "en08_081",
+    "q": "The coach urged that the injured striker _____ the next match.",
+    "options": [
+      "not play",
+      "won't play",
+      "didn't play",
+      "doesn't play"
+    ],
+    "ans": 0,
+    "exp": "Negative Mandative Subjunctive ('urge that'): 'urge that + Subject + not + Base Verb (V1)' ('not play')। এখানে 'doesn't / didn't / won't play' বসানো Subjunctive নিয়মের পরিপন্থী।"
+  },
+  {
+    "id": "en08_082",
+    "q": "It is crucial that the vaccine _____ stored below minus twenty degrees.",
+    "options": [
+      "is",
+      "be",
+      "was",
+      "has been"
+    ],
+    "ans": 1,
+    "exp": "Passive Mandative Subjunctive ('be + V3'): 'It is crucial / vital / essential that + Subject + be + V3' ('that the vaccine be stored') — 'is / was / has been' এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en08_083",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The director prefers that all staff attends the briefing in person.",
+      "The director prefers that all staff to attend the briefing.",
+      "The director prefers that all staff attend the briefing in person.",
+      "The director prefers that all staff attending the briefing."
+    ],
+    "ans": 2,
+    "exp": "Mandative Subjunctive ('prefer that'): আনুষ্ঠানিক ইংরেজিতে 'prefer that + Subject + Base Verb (V1)' ('that all staff attend') ব্যবহৃত হয় ('attends / to attend / attending' ভুল)।"
+  },
+  {
+    "id": "en08_084",
+    "q": "The court ordered that the seized property _____ returned to its rightful owner.",
+    "options": [
+      "was",
+      "were",
+      "is",
+      "be"
+    ],
+    "ans": 3,
+    "exp": "Passive Mandative Subjunctive ('order that'): আদালতের নির্দেশে 'ordered that + Subject + be + V3' ('that the seized property be returned') — Main Verb Past ('ordered') হলেও 'be' অপরিবর্তিত থাকে।"
+  },
+  {
+    "id": "en08_085",
+    "q": "Identify the sentence where 'insist' does NOT trigger the subjunctive because it reports a FACT rather than a demand.",
+    "options": [
+      "He insisted that he was innocent of the charges.",
+      "She insisted that the gate be locked at nine.",
+      "He insisted that the clerk refund his deposit.",
+      "They insisted that he resign immediately."
+    ],
+    "ans": 0,
+    "exp": "High-Level Exception! 'insist that' বা 'suggest that' যখন কোনো দাবি/পরামর্শ নয় বরং কোনো 'সত্য ঘটনা বা বিশ্বাস' (fact/assertion) প্রকাশ করে, তখন Subjunctive বসে না — সাধারণ Indicative Tense ('was innocent') বসে!"
+  },
+  {
+    "id": "en08_086",
+    "q": "Recent studies suggest that sleep deprivation _____ memory.",
+    "options": [
+      "impair",
+      "impairs",
+      "not impair",
+      "be impaired"
+    ],
+    "ans": 1,
+    "exp": "Crucial Modern Rule! এখানে 'suggest' মানে 'পরামর্শ দেওয়া' নয়, বরং 'ইঙ্গিত করা / প্রমাণ দেওয়া' (indicate a fact)। তাই Subjunctive ('impair') নয়, সাধারণ Present Simple ('impairs') সঠিক!"
+  },
+  {
+    "id": "en08_087",
+    "q": "I wish I _____ fluent in three foreign languages.",
+    "options": [
+      "have been",
+      "will be",
+      "were",
+      "am"
+    ],
+    "ans": 2,
+    "exp": "Rule (Past/Were-Subjunctive): অবাস্তব ইচ্ছা বা কল্পনা বোঝাতে 'wish, if only, as if, as though, suppose'-এর পর সব Subject-এর (I/he/she/it) সাথে প্রমিত ইংরেজিতে 'were' বসে।"
+  },
+  {
+    "id": "en08_088",
+    "q": "In modern spoken English, how is \"If I was you\" viewed compared with \"If I were you\"?",
+    "options": [
+      "Both are considered completely ungrammatical",
+      "'If I were you' is now obsolete",
+      "'If I was you' is required in all formal exams",
+      "'If I were you' remains the standard in formal writing and exams, while 'was' occurs in casual speech"
+    ],
+    "ans": 3,
+    "exp": "Formal vs Spoken Subjunctive ('If I were you'): দৈনন্দিন কথ্য ইংরেজিতে 'If I was you' শোনা গেলেও প্রমিত লিখিত, একাডেমিক ও পরীক্ষার ইংরেজিতে সর্বদা Past Subjunctive 'If I were you' মানক।"
+  },
+  {
+    "id": "en08_089",
+    "q": "He talks as though he _____ the entire corporation.",
+    "options": [
+      "owned",
+      "will own",
+      "has owned",
+      "owns"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'as if / as though'-এর আগের Clause Present Tense হলে অবাস্তব কল্পনায় পরের Clause Past Simple (বা 'were') হয় ('talks as though he owned')।"
+  },
+  {
+    "id": "en08_090",
+    "q": "He talked as if he _____ the whole event personally.",
+    "options": [
+      "witnesses",
+      "had witnessed",
+      "has witnessed",
+      "will witness"
+    ],
+    "ans": 1,
+    "exp": "Past Unreal Comparison ('as if + Past Perfect'): 'as if / as though'-এর আগের Verb Past Tense ('talked') হলে অবাস্তব অতীত কল্পনা প্রকাশে পরের Clause-এ Past Perfect ('had witnessed') বসে।"
+  },
+  {
+    "id": "en08_091",
+    "q": "I wish I _____ your advice before signing that lease last year.",
+    "options": [
+      "followed",
+      "follow",
+      "had followed",
+      "would follow"
+    ],
+    "ans": 2,
+    "exp": "Past Regret ('wish + Past Perfect'): 'last year' অতীতের অপূর্ণ ইচ্ছা ও অনুশোচনা নির্দেশ করছে; তাই 'wish + Past Perfect' ('had followed') সঠিক ('followed' বর্তমানের ইচ্ছা বোঝাত)।"
+  },
+  {
+    "id": "en08_092",
+    "q": "It is high time the municipality _____ the drainage canals.",
+    "options": [
+      "has dredged",
+      "will dredge",
+      "dredges",
+      "dredged"
+    ],
+    "ans": 3,
+    "exp": "Unreal Past ('It is high time'): 'It is time / It is high time / It is about time'-এর পর নতুন Subject ('the municipality') থাকলে Verb সর্বদা Past Simple (V2: 'dredged') হয়, যদিও অর্থ বর্তমান।"
+  },
+  {
+    "id": "en08_093",
+    "q": "It is time _____ our luggage and head to the terminal.",
+    "options": [
+      "to pack",
+      "pack",
+      "packed",
+      "packing"
+    ],
+    "ans": 0,
+    "exp": "Infinitive After 'It is time': 'It is time'-এর পর যদি কোনো নতুন Subject না থাকে, তবে সরাসরি To-Infinitive ('to pack') বসে। (Subject থাকলে Past Simple 'It is time we packed' বসত।)"
+  },
+  {
+    "id": "en08_094",
+    "q": "I would rather you _____ anyone about this draft yet.",
+    "options": [
+      "not tell",
+      "didn't tell",
+      "haven't told",
+      "don't tell"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'would rather + ভিন্ন Subject + Past Simple (V2)' (বর্তমান/ভবিষ্যৎ পছন্দে: 'would rather you didn't tell')। আর একই Subject হলে Bare Infinitive ('I would rather not tell')।"
+  },
+  {
+    "id": "en08_095",
+    "q": "I would rather she _____ the offer yesterday.",
+    "options": [
+      "accepted",
+      "accept",
+      "had accepted",
+      "accepts"
+    ],
+    "ans": 2,
+    "exp": "Past Preference ('would rather + ভিন্ন Subject + Past Perfect'): 'yesterday' থাকায় অতীতের অপূর্ণ পছন্দ বোঝাতে 'would rather + she + had accepted' (Past Perfect) একমাত্র সঠিক।"
+  },
+  {
+    "id": "en08_096",
+    "q": "_____ it from me to criticize a veteran scholar.",
+    "options": [
+      "Far is",
+      "Far was",
+      "Far being",
+      "Far be"
+    ],
+    "ans": 3,
+    "exp": "Formulaic Subjunctive: প্রচলিত কিছু স্থায়ী ইংরেজি বাগধারায় Base Form Subjunctive টিকে আছে — যেমন: 'Far be it from me', 'Be that as it may', 'Suffice it to say', 'God bless you', 'Long live the republic'।"
+  },
+  {
+    "id": "en08_097",
+    "q": "Choose the correct formulaic subjunctive phrase meaning 'even if that is true'.",
+    "options": [
+      "Be that as it may",
+      "Is that as it may",
+      "Was that as it may",
+      "Being that as it may"
+    ],
+    "ans": 0,
+    "exp": "Formulaic Subjunctive ('Be that as it may'): 'Be that as it may' (= তা যা-ই হোক না কেন / even if that is true) একটি প্রচলিত Formulaic Subjunctive বাগধারা, যেখানে 'Be' Base Form-এ থাকে।"
+  },
+  {
+    "id": "en08_098",
+    "q": "_____ it to say, the negotiations collapsed before midnight.",
+    "options": [
+      "Suffices",
+      "Suffice",
+      "Sufficing",
+      "Sufficed"
+    ],
+    "ans": 1,
+    "exp": "Formulaic Subjunctive ('Suffice it to say'): 'Suffice it to say' (= এটুকু বলাই যথেষ্ট যে) একটি স্থায়ী Subjunctive Idiom; ৩য় পুরুষ 'it' হওয়া সত্ত্বেও '-s' ছাড়া 'Suffice' বসে ('Suffices' নয়!)।"
+  },
+  {
+    "id": "en08_099",
+    "q": "Come what _____, we will honor our commitment to the villagers.",
+    "options": [
+      "might to",
+      "is",
+      "may",
+      "does"
+    ],
+    "ans": 2,
+    "exp": "Formulaic Subjunctive ('Come what may'): 'Come what may' (= যা-ই ঘটুক না কেন / whatever happens) একটি ধ্রুপদী Formulaic Subjunctive বাগধারা, যেখানে সর্বদা 'may' বসে।"
+  },
+  {
+    "id": "en08_100",
+    "q": "Heaven _____ that another cyclone strikes the coast!",
+    "options": [
+      "forbidding",
+      "forbade",
+      "forbids",
+      "forbid"
+    ],
+    "ans": 3,
+    "exp": "Formulaic Subjunctive ('Heaven forbid!'): 'Heaven forbid!' বা 'God forbid!' (= ঈশ্বর না করুন!) প্রার্থনামূলক Formulaic Subjunctive হওয়ায় ৩য় পুরুষের পরেও '-s' ছাড়া Base Form 'forbid' বসে।"
+  },
+  {
+    "id": "en08_101",
+    "q": "The board proposed that the vice-chair _____ the meeting in the president's absence.",
+    "options": [
+      "preside over",
+      "presides over",
+      "presided over",
+      "to preside over"
+    ],
+    "ans": 0,
+    "exp": "Mandative Subjunctive ('propose that'): 'propose that + Subject + Base Verb (V1)' — এখানে 'the vice-chair' ৩য় পুরুষ একবচন এবং 'proposed' Past হওয়া সত্ত্বেও 'preside over' (V1) বসবে।"
+  },
+  {
+    "id": "en08_102",
+    "q": "It is essential that he _____ not late for the tribunal.",
+    "options": [
+      "were",
+      "be",
+      "is",
+      "was"
+    ],
+    "ans": 1,
+    "exp": "Negative Subjunctive with 'be': 'that he not be late' (আমেরিকান/প্রমিত) অথবা 'that he be not late' (পুরোনো/সাহিত্যিক) — এখানে 'not' পরে থাকায় 'be' একমাত্র শুদ্ধ Subjunctive।"
+  },
+  {
+    "id": "en08_103",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The protesters demanded that the minister apologizes publicly.",
+      "The protesters demanded that the minister to apologize publicly.",
+      "The protesters demanded that the minister apologize publicly.",
+      "The protesters demanded that the minister apologizing publicly."
+    ],
+    "ans": 2,
+    "exp": "Mandative Subjunctive ('demand that'): 'demand that + Subject + Base Verb (V1)' ('demanded that the minister apologize publicly') — '-s' বা 'to' বা Past '-ed' বসানো অশুদ্ধ।"
+  },
+  {
+    "id": "en08_104",
+    "q": "I wish my neighbor _____ playing loud music after midnight.",
+    "options": [
+      "has stopped",
+      "stops",
+      "stopping",
+      "would stop"
+    ],
+    "ans": 3,
+    "exp": "Rule: অন্য কারো বিরক্তিকর অভ্যাস বা আচরণ পরিবর্তনের ইচ্ছা প্রকাশে 'wish + subject + would + V1' বসে ('wish my neighbor would stop')। (নিজের ক্ষেত্রে 'I wish I would' বসে না!)"
+  },
+  {
+    "id": "en08_105",
+    "q": "Which sentence correctly uses 'if only' for a present unreal wish?",
+    "options": [
+      "If only I knew her current phone number!",
+      "If only I know her current phone number!",
+      "If only I will know her current phone number!",
+      "If only I am knowing her phone number!"
+    ],
+    "ans": 0,
+    "exp": "Present Unreal Wish ('If only + V2'): বর্তমানের অবাস্তব ইচ্ছা ('হায়, আমার যদি জানা থাকত!') প্রকাশ করতে 'If only + Past Simple (V2)' ('If only I knew her current phone number!') বসে।"
+  },
+  {
+    "id": "en08_106",
+    "q": "Whether the plan _____ approved or rejected, we must publish the data.",
+    "options": [
+      "been",
+      "be",
+      "to be",
+      "being"
+    ],
+    "ans": 1,
+    "exp": "Formal Subjunctive Concession: 'Whether it be... or...' ('Whether the plan be approved or rejected'; আধুনিক সাধারণ ইংরেজিতে 'is' বেশি চললেও প্রদত্ত অপশনগুলোতে 'be' একমাত্র ব্যাকরণগতভাবে শুদ্ধ)।"
+  },
+  {
+    "id": "en08_107",
+    "q": "The constitution mandates that every citizen _____ equal protection.",
+    "options": [
+      "receives",
+      "received",
+      "receive",
+      "receiving"
+    ],
+    "ans": 2,
+    "exp": "Mandative Subjunctive ('mandate that'): 'mandate that + Subject + Base Verb (V1)' — 'every citizen' ৩য় পুরুষ একবচন হওয়া সত্ত্বেও Subjunctive-এ '-s' ছাড়া 'receive' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en08_108",
+    "q": "Suppose you _____ stranded on an island without a phone; what would you do?",
+    "options": [
+      "will be",
+      "are being",
+      "have been",
+      "were"
+    ],
+    "ans": 3,
+    "exp": "Hypothetical 'Suppose + were': অবাস্তব কল্পনা ('what would you do?' = 2nd Conditional) হওয়ায় 'Suppose + Subject + Past Subjunctive' ('Suppose you were stranded...') একমাত্র সঠিক।"
+  },
+  {
+    "id": "en08_109",
+    "q": "The treaty requires that all troops _____ within ninety days.",
+    "options": [
+      "withdraw",
+      "to withdraw",
+      "withdrew",
+      "withdraws"
+    ],
+    "ans": 0,
+    "exp": "Mandative Subjunctive ('require that'): 'require that + Subject + Base Verb (V1)' ('requires that all troops withdraw') — এখানে 'to withdraw' বা Past 'withdrew' ব্যাকরণগতভাবে অশুদ্ধ।"
+  },
+  {
+    "id": "en08_110",
+    "q": "It is advisable that a novice climber _____ attempt that ridge alone.",
+    "options": [
+      "isn't",
+      "not",
+      "doesn't",
+      "didn't"
+    ],
+    "ans": 1,
+    "exp": "Negative Mandative Subjunctive ('It is advisable that'): নেতিবাচক Subjunctive গঠনে 'doesn't / didn't' বসে না; সরাসরি 'not + Base Verb' ('that a novice climber not attempt') বসে।"
+  },
+  {
+    "id": "en08_111",
+    "q": "She requested that the invoice _____ sent directly to the finance office.",
+    "options": [
+      "is",
+      "were",
+      "be",
+      "was"
+    ],
+    "ans": 2,
+    "exp": "Passive Mandative Subjunctive ('request that'): কর্মের শিকার Subject ('the invoice') হওয়ায় 'request that + Subject + be + V3' ('that the invoice be sent') একমাত্র প্রমিত রূপ।"
+  },
+  {
+    "id": "en08_112",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "I move that the committee adjourns until Monday.",
+      "I move that the committee adjourned until Monday.",
+      "I move that the committee to adjourn until Monday.",
+      "I move that the committee adjourn until Monday."
+    ],
+    "ans": 3,
+    "exp": "Parliamentary Subjunctive ('move that'): আনুষ্ঠানিক সভা বা সংসদে প্রস্তাব উত্থাপনের সময় 'I move that + Subject + Base Verb (V1)' ('the committee adjourn') একটি ধ্রুপদী Mandative Subjunctive।"
+  },
+  {
+    "id": "en08_113",
+    "q": "The policy dictates that no confidential file _____ removed from the building.",
+    "options": [
+      "be",
+      "is",
+      "has been",
+      "was"
+    ],
+    "ans": 0,
+    "exp": "Passive Mandative Subjunctive ('dictate that'): নীতিগত বাধ্যবাধকতা বোঝাতে 'dictate that + Subject + be + V3' ('that no confidential file be removed') — 'is / was / has been' অশুদ্ধ।"
+  },
+  {
+    "id": "en08_114",
+    "q": "It is urgent that the mechanic _____ the brake fluid immediately.",
+    "options": [
+      "to inspect",
+      "inspect",
+      "inspected",
+      "inspects"
+    ],
+    "ans": 1,
+    "exp": "Mandative Subjunctive ('It is urgent that'): 'It is urgent that + Subject + Base Verb (V1)' — ৩য় পুরুষ একবচন 'the mechanic' সত্ত্বেও '-s' ছাড়া Base Form 'inspect' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en08_115",
+    "q": "He behaves as if he _____ never made a single error in his life.",
+    "options": [
+      "will have",
+      "has",
+      "had",
+      "is"
+    ],
+    "ans": 2,
+    "exp": "Past Unreal Comparison ('as if + Past Perfect'): 'made' (V3) এবং 'in his life' অতীতের অবাস্তব কল্পনা বোঝাচ্ছে; তাই 'as if + had + V3' ('as if he had never made') একমাত্র সঠিক।"
+  },
+  {
+    "id": "en08_116",
+    "q": "Which of the following sentences is grammatically incorrect?",
+    "options": [
+      "It is mandatory that she sign tomorrow.",
+      "It is essential that she attend tomorrow.",
+      "It is vital that she be punctual tomorrow.",
+      "It is probable that she be late tomorrow."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'probable, likely, certain, possible'-এর মতো সম্ভাবনা/নিশ্চয়তা সূচক Adjective-এর পর Mandative Subjunctive বসে না (এগুলোতে 'will be / is' বসে)। কেবল বাধ্যবাধকতা বা জরুরি পরামর্শসূচক Adjective ('vital, essential, mandatory, imperative')-এর পর Subjunctive বসে।"
+  }
+]

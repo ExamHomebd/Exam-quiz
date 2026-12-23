@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en30_001",
+    "q": "সকাল থেকে গুঁড়ি গুঁড়ি বৃষ্টি হচ্ছে।",
+    "options": [
+      "It has been drizzling since morning.",
+      "It is drizzling from morning.",
+      "It has been raining cats and dogs since morning.",
+      "It was drizzling since morning."
+    ],
+    "ans": 0,
+    "exp": "Translation Rule (Present Perfect Continuous): অতীতে শুরু হয়ে এখনো চলমান কাজ বোঝাতে Present Perfect Continuous ('has been drizzling') এবং নির্দিষ্ট সময়-বিন্দুর আগে 'since' ('since morning') বসে। 'গুঁড়ি গুঁড়ি বৃষ্টি' = 'drizzle', আর 'raining cats and dogs' = মুষলধারে বৃষ্টি।"
+  },
+  {
+    "id": "en30_002",
+    "q": "আমি তাকে না হেসে পারলাম না।",
+    "options": [
+      "I could not but laughing at him.",
+      "I could not help laughing at him.",
+      "I could not help to laugh at him.",
+      "I cannot help laughing at him."
+    ],
+    "ans": 1,
+    "exp": "Translation Rule ('না ... পারলাম না'): অতীতের অনিয়ন্ত্রিত আচরণ বোঝাতে 'could not help + V-ing' ('could not help laughing') অথবা 'could not but + V1' ('could not but laugh') বসে। 'could not help to laugh' এবং 'could not but laughing' দুটিই অশুদ্ধ।"
+  },
+  {
+    "id": "en30_003",
+    "q": "ডাক্তার আসার আগেই রোগীটি মারা গেল।",
+    "options": [
+      "The patient died before the doctor had come.",
+      "The patient was dying before the doctor came.",
+      "The patient had died before the doctor came.",
+      "The patient had died before the doctor had come."
+    ],
+    "ans": 2,
+    "exp": "Translation Rule ('before' + Past Perfect): অতীতের দুটি কাজের মধ্যে যেটি আগে ঘটে ('রোগীটি মারা গেল'), সেটি Past Perfect ('had died') এবং 'before'-এর পরের কাজটি ('ডাক্তার আসা') Past Simple ('came') হয়।"
+  },
+  {
+    "id": "en30_004",
+    "q": "সে সাঁতার কাটতে জানে না।",
+    "options": [
+      "He does not know to swim.",
+      "He is not knowing how to swim.",
+      "He does not know swimming to do.",
+      "He does not know how to swim."
+    ],
+    "ans": 3,
+    "exp": "Translation Rule ('know how to + V1'): কোনো দক্ষতা বা কৌশল জানা বোঝাতে 'know'-এর পর সরাসরি 'to + V1' ('know to swim') বসে না — সর্বদা 'know how to + V1' ('know how to swim') বসে!"
+  },
+  {
+    "id": "en30_005",
+    "q": "মানুষ মরণশীল।",
+    "options": [
+      "Man is mortal.",
+      "Men are the mortal.",
+      "A man is mortal.",
+      "The man is mortal."
+    ],
+    "ans": 0,
+    "exp": "Translation Rule (Generic 'Man'): সমগ্র মানবজাতি অর্থে 'Man' বা 'Woman'-এর আগে কখনোই Article ('the / a') বসে না! তাই 'Man is mortal' একমাত্র প্রমিত অনুবাদ।"
+  },
+  {
+    "id": "en30_006",
+    "q": "অতি লোভে তাঁতি নষ্ট।",
+    "options": [
+      "All weavers lose everything by greed.",
+      "Grasp all, lose all.",
+      "Greed makes a weaver very poor.",
+      "Too much greed breaks the loom."
+    ],
+    "ans": 1,
+    "exp": "Idiomatic Proverb Translation: বাংলা প্রবাদের আক্ষরিক ('word-for-word') অনুবাদ নয়, বরং প্রতিষ্ঠিত ইংরেজি সমার্থক প্রবাদ বসাতে হয় — 'অতি লোভে তাঁতি নষ্ট' = 'Grasp all, lose all' (অথবা 'All covet, all lose')!"
+  },
+  {
+    "id": "en30_007",
+    "q": "চকচক করলেই সোনা হয় না।",
+    "options": [
+      "All which glitters are not gold.",
+      "Gold does not glitter always.",
+      "All that glitters is not gold.",
+      "Everything shining is never gold."
+    ],
+    "ans": 2,
+    "exp": "Idiomatic Proverb Translation: 'চকচক করলেই সোনা হয় না'-এর চিরায়ত ইংরেজি প্রবাদ হলো 'All that glitters is not gold' (লক্ষ্য করুন: 'All that' এখানে Singular বস্তু/সমষ্টি বোঝানোয় Singular Verb 'is' বসে, 'are' নয়)।"
+  },
+  {
+    "id": "en30_008",
+    "q": "এক হাতে তালি বাজে না।",
+    "options": [
+      "One hand cannot clap loudly.",
+      "Nobody claps with single hand.",
+      "Clapping needs two hands always.",
+      "It takes two to make a quarrel."
+    ],
+    "ans": 3,
+    "exp": "Idiomatic Proverb Translation: 'এক হাতে তালি বাজে না' (= বিবাদ বা সমঝোতা একা হয় না)-এর প্রমিত ইংরেজি প্রবাদ হলো 'It takes two to make a quarrel' (অথবা 'It takes two to tango')।"
+  },
+  {
+    "id": "en30_009",
+    "q": "দশের লাঠি একের বোঝা।",
+    "options": [
+      "Many hands make light work.",
+      "Many workers carry heavy sticks alone.",
+      "Ten sticks weigh like one load.",
+      "One burden breaks ten wooden sticks."
+    ],
+    "ans": 0,
+    "exp": "Idiomatic Proverb Translation: 'দশের লাঠি একের বোঝা' (= সম্মিলিতভাবে করলে কঠিন কাজও হালকা হয়ে যায়)-এর নিখুঁত ও প্রতিষ্ঠিত ইংরেজি প্রবাদ হলো 'Many hands make light work'!"
+  },
+  {
+    "id": "en30_010",
+    "q": "চোর পালালে বুদ্ধি বাড়ে।",
+    "options": [
+      "Wisdom increases after the thief runs away.",
+      "To lock the stable door after the horse has bolted.",
+      "A clever thief runs faster than wisdom.",
+      "To be wise after the thief enters."
+    ],
+    "ans": 1,
+    "exp": "Idiomatic Proverb Translation: 'চোর পালালে বুদ্ধি বাড়ে' (= ক্ষতি হয়ে যাওয়ার পর সতর্ক হওয়া)-এর নিখুঁত ইংরেজি বাগধারা হলো 'To lock / shut the stable door after the horse has bolted' (অথবা 'To be wise after the event')।"
+  },
+  {
+    "id": "en30_011",
+    "q": "আমাকে এক গ্লাস জল দাও, নইলে আমি অজ্ঞান হয়ে যাব।",
+    "options": [
+      "Give me a glass of water, unless I shall faint.",
+      "Give me one glass water, otherwise I fainted.",
+      "Give me a glass of water, or I shall faint.",
+      "Give me a glass of water, and I shall faint."
+    ],
+    "ans": 2,
+    "exp": "Translation Rule ('নইলে'): সতর্কতামূলক নেতিবাচক শর্ত বোঝাতে Imperative-এর পর ', or' (বা '; otherwise,') + Future Simple ('or I shall faint') বসে। ', and' দিলে অর্থ উল্টে যেত।"
+  },
+  {
+    "id": "en30_012",
+    "q": "সে এমনভাবে কথা বলে যেন সে সবকিছু জানে।",
+    "options": [
+      "He talks as if he knows everything.",
+      "He talked as if he knows everything.",
+      "He talks as if he had known everything.",
+      "He talks as if he knew everything."
+    ],
+    "ans": 3,
+    "exp": "Translation Rule ('যেন' = 'as if / as though'): প্রথম Clause Present ('talks') হলে 'as if / as though'-এর পর অবাস্তব কল্পনা বোঝাতে Past Subjunctive / Past Simple ('knew') বসে! (প্রথম অংশ Past হলে Past Perfect হতো।)"
+  },
+  {
+    "id": "en30_013",
+    "q": "গাছটি কাটা হয়েছে।",
+    "options": [
+      "The tree has been cut down.",
+      "The tree was cutting down.",
+      "The tree had cut down.",
+      "The tree has cut down."
+    ],
+    "ans": 0,
+    "exp": "Translation Rule (Present Perfect Passive): কাজটি সম্প্রতি সম্পন্ন হয়েছে ('কাটা হয়েছে') এবং গাছ নিজে কর্তা নয় (Passive) — তাই Present Perfect Passive 'The tree has been cut down' সঠিক ('cut'-এর V3 হলো 'cut')।"
+  },
+  {
+    "id": "en30_014",
+    "q": "গতকাল রাতে আমার ঘড়িটি চুরি হয়ে গেছে।",
+    "options": [
+      "My watch has been stolen last night.",
+      "My watch was stolen last night.",
+      "My watch had stolen last night.",
+      "My watch stole last night."
+    ],
+    "ans": 1,
+    "exp": "Translation Rule (Past Time Marker): বাংলায় 'চুরি হয়ে গেছে' থাকলেও নির্দিষ্ট অতীত সময় ('গতকাল রাতে / last night') উল্লেখ থাকায় ইংরেজিতে কখনোই Present Perfect ('has been stolen') বসে না — অবশ্যই Past Simple Passive ('was stolen last night') বসবে!"
+  },
+  {
+    "id": "en30_015",
+    "q": "তুমি কি কখনো কক্সবাজার গিয়েছ?",
+    "options": [
+      "Did you ever went to Cox's Bazar?",
+      "Have you ever gone to Cox's Bazar?",
+      "Have you ever been to Cox's Bazar?",
+      "Are you ever going to Cox's Bazar?"
+    ],
+    "ans": 2,
+    "exp": "Translation Rule ('been to' vs 'gone to'): জীবনের অভিজ্ঞতা ('গিয়ে ফিরে এসেছ') বোঝাতে 'Have you ever been to...?' বসে! 'Have you ever gone to...?' লিখলে বোঝায় তুমি গিয়ে আর ফেরোনি, যা অশুদ্ধ।"
+  },
+  {
+    "id": "en30_016",
+    "q": "সময়মতো স্টেশনে না পৌঁছালে আমরা ট্রেনটি মিস করব।",
+    "options": [
+      "Unless we will reach the station on time, we miss the train.",
+      "Unless we do not reach the station on time, we will miss the train.",
+      "If we reach the station on time, we will miss the train.",
+      "Unless we reach the station on time, we will miss the train."
+    ],
+    "ans": 3,
+    "exp": "Translation Rule ('না ...-লে'): 'Unless' নিজেই নেতিবাচক হওয়ায় এর পর 'do not' বসবে না এবং 1st Conditional-এ If/Unless-Clause-এ Present Simple ('reach') ও Main Clause-এ 'will miss' বসে।"
+  },
+  {
+    "id": "en30_017",
+    "q": "তিনি শুধু একজন দক্ষ চিকিৎসকই নন, একজন মানবপ্রেমিকও।",
+    "options": [
+      "He is not only a skilled physician but also a philanthropist.",
+      "He is not only a skilled physician and also a philanthropist.",
+      "Not only he is a skilled physician but also a philanthropist.",
+      "He is not only skilled physician but a philanthropist also."
+    ],
+    "ans": 0,
+    "exp": "Translation Rule ('শুধু ...-ই নন, ...-ও'): প্রমিত Correlative জোড়া হলো 'not only + Noun Phrase + but also + Noun Phrase' ('not only a skilled physician but also a philanthropist')।"
+  },
+  {
+    "id": "en30_018",
+    "q": "বইটি পড়তে দারুণ সুখপাঠ্য।",
+    "options": [
+      "The book is reading wonderfully well.",
+      "The book reads wonderfully well.",
+      "The book is read wonderfully well by itself.",
+      "The book reads wonderful good."
+    ],
+    "ans": 1,
+    "exp": "Translation Rule (Quasi-Passive 'read'): 'বইটি পড়তে ভালো লাগে' — এ ধরনের ক্ষেত্রে Ergative/Middle Verb 'read + Adverb' ('reads wonderfully well') সবচেয়ে স্বাভাবিক ও প্রমিত ইংরেজি!"
+  },
+  {
+    "id": "en30_019",
+    "q": "সে গতকাল আমার সাথে দেখা করতে এসেছিল।",
+    "options": [
+      "He came for seeing me yesterday.",
+      "He has come to see me yesterday.",
+      "He came to see me yesterday.",
+      "He had come to see me yesterday."
+    ],
+    "ans": 2,
+    "exp": "Translation Rule: নির্দিষ্ট অতীত সময় ('yesterday') থাকায় Past Simple ('came') এবং উদ্দেশ্য বোঝাতে Infinitive ('to see me') বসে ('for seeing' অপ্রমিত এবং 'has come yesterday' ভুল)।"
+  },
+  {
+    "id": "en30_020",
+    "q": "ঢাকা থেকে দিনাজপুর যেতে প্রায় সাত ঘণ্টা লাগে।",
+    "options": [
+      "It is taking about seven hours to go from Dhaka to Dinajpur.",
+      "Going from Dhaka to Dinajpur takes around seven hour.",
+      "It needs about seven hours going from Dhaka to Dinajpur.",
+      "It takes about seven hours to go from Dhaka to Dinajpur."
+    ],
+    "ans": 3,
+    "exp": "Translation Rule ('সময় লাগে'): কোনো কাজে কত সময় লাগে তা প্রকাশের স্থায়ী প্রমিত ইংরেজি কাঠামো হলো 'It takes + Time + to + V1' ('It takes about seven hours to go...')।"
+  },
+  {
+    "id": "en30_021",
+    "q": "অন্যের দোষ ধরা সহজ, কিন্তু নিজেকে সংশোধন করা কঠিন।",
+    "options": [
+      "It is easy to find fault with others, but hard to correct oneself.",
+      "It is easy to find fault in others, but hardly to correct oneself.",
+      "It is easy finding fault of others, but hard to correct himself.",
+      "Finding fault to others is easy, but correcting oneself is hard."
+    ],
+    "ans": 0,
+    "exp": "Translation Rule ('দোষ ধরা'): প্রমিত ইংরেজি বাগধারা হলো 'find fault with (someone)' ('fault of / to' নয়!) এবং সাধারণ অর্থে Reflexive Pronoun 'oneself' বসে।"
+  },
+  {
+    "id": "en30_022",
+    "q": "নদীটি এখন কানায় কানায় পূর্ণ।",
+    "options": [
+      "The river is now filled to the shore.",
+      "The river is now full to the brim.",
+      "The river is now full to the edge.",
+      "The river is now brimmed full."
+    ],
+    "ans": 1,
+    "exp": "Idiomatic Translation: 'কানায় কানায় পূর্ণ'-এর প্রতিষ্ঠিত ইংরেজি Idiom হলো 'full to the brim' ('The river / pond is full to the brim'); 'to the edge / shore' এখানে অপ্রমিত।"
+  },
+  {
+    "id": "en30_023",
+    "q": "আমার যদি পাখির মতো ডানা থাকত!",
+    "options": [
+      "Would that I am having the wings of a bird!",
+      "I wish I have the wings of a bird!",
+      "Had I the wings of a bird!",
+      "If I have the wings of a bird!"
+    ],
+    "ans": 2,
+    "exp": "Translation Rule (Unreal Wish): অবাস্তব বর্তমান ইচ্ছা ('যদি আমার থাকত!') বোঝাতে 'Had I the wings of a bird!' অথবা 'If I had / I wish I had the wings of a bird!' (Past Subjunctive) বসে — 'have' ভুল!"
+  },
+  {
+    "id": "en30_024",
+    "q": "বিপদ কখনো একা আসে না।",
+    "options": [
+      "Misfortune is never coming single.",
+      "Danger does not walk singly.",
+      "A trouble never arrives lonely.",
+      "Misfortunes never come alone."
+    ],
+    "ans": 3,
+    "exp": "Idiomatic Proverb Translation: 'বিপদ কখনো একা আসে না'-এর প্রতিষ্ঠিত ইংরেজি প্রবাদ হলো 'Misfortunes never come alone' (অথবা 'Misfortunes never come singly / It never rains but it pours')।"
+  },
+  {
+    "id": "en30_025",
+    "q": "আমরা স্টেশনে পৌঁছাতে না পৌঁছাতেই ট্রেনটি ছেড়ে দিল।",
+    "options": [
+      "No sooner had we reached the station than the train left.",
+      "No sooner had we reached the station when the train left.",
+      "Scarcely had we reached the station than the train left.",
+      "No sooner we had reached the station than the train left."
+    ],
+    "ans": 0,
+    "exp": "Translation Rule ('পৌঁছাতে না পৌঁছাতেই'): 'No sooner had + S + V3 + than + Past Simple' ('No sooner had we reached ... than the train left')। লক্ষণীয়: Inversion ও 'than' উভয়ই বাধ্যতামূলক।"
+  },
+  {
+    "id": "en30_026",
+    "q": "তার জ্বর জ্বর ভাব হয়েছে।",
+    "options": [
+      "He is feeling a double fever.",
+      "He feels feverish.",
+      "He got feverishness feeling.",
+      "He has fever fever feeling."
+    ],
+    "ans": 1,
+    "exp": "Idiomatic Translation: বাংলা দ্বিরুক্ত বিশেষণ 'জ্বর জ্বর ভাব' = 'feverish' ('He feels feverish' বা 'He is running a slight temperature')। আক্ষরিক 'fever fever' সম্পূর্ণ ভুল।"
+  },
+  {
+    "id": "en30_027",
+    "q": "অসময়ের বন্ধুই প্রকৃত বন্ধু।",
+    "options": [
+      "True friends come only in late hours.",
+      "A friend in hard need is real indeed.",
+      "A friend in need is a friend indeed.",
+      "A friend of bad time is real friend."
+    ],
+    "ans": 2,
+    "exp": "Idiomatic Proverb Translation: 'অসময়ের বন্ধুই প্রকৃত বন্ধু'-এর বিশ্বখ্যাত ইংরেজি প্রবাদ হলো 'A friend in need is a friend indeed' (অর্থাৎ বিপদের সময় যে পাশে থাকে সেই আসল বন্ধু)।"
+  },
+  {
+    "id": "en30_028",
+    "q": "কতক্ষণ ধরে তুমি এখানে অপেক্ষা করছ?",
+    "options": [
+      "Since how long do you wait here?",
+      "How much time were you waiting here?",
+      "How long are you waiting here?",
+      "How long have you been waiting here?"
+    ],
+    "ans": 3,
+    "exp": "Translation Rule ('কতক্ষণ ধরে ... করছ'): অতীত থেকে বর্তমান পর্যন্ত চলমান সময়কাল জানতে 'How long + have/has + Subject + been + V-ing?' ('How long have you been waiting here?') বসে, Present Continuous নয়!"
+  },
+  {
+    "id": "en30_029",
+    "q": "সে ইংরেজিতে বেশ কাঁচা, কিন্তু অঙ্কে খুব ভালো।",
+    "options": [
+      "He is rather weak in English, but very good at mathematics.",
+      "He is rather weak at English, but very good on mathematics.",
+      "He is green in English, but very good in mathematics.",
+      "He is rather raw in English, but very good in mathematics."
+    ],
+    "ans": 0,
+    "exp": "Preposition & Idiom Translation: কোনো বিষয়ে 'কাঁচা/দুর্বল' = 'weak in (English)', আর কোনো বিষয়ে 'দক্ষ/ভালো' = 'good at (mathematics)'! ('raw in' ও 'good in' বাংলা থেকে আক্ষরিক অনুবাদের ভুল।)"
+  },
+  {
+    "id": "en30_030",
+    "q": "সে কথায় কথায় রেগে যায়।",
+    "options": [
+      "He becomes angry in talks and talks.",
+      "He loses his temper on the slightest pretext.",
+      "He loses anger at every word.",
+      "He gets angry word by word."
+    ],
+    "ans": 1,
+    "exp": "Idiomatic Translation: 'কথায় কথায় রেগে যাওয়া' (= সামান্য অজুহাতেই মেজাজ হারানো)-এর প্রমিত ও স্বাভাবিক ইংরেজি হলো 'lose one's temper on the slightest pretext / at the drop of a hat'।"
+  },
+  {
+    "id": "en30_031",
+    "q": "রোগীটির অবস্থা এখন আশঙ্কামুক্ত।",
+    "options": [
+      "The patient is now outside of danger.",
+      "The patient has no danger condition now.",
+      "The patient is now out of danger.",
+      "The patient's condition is free from fear now."
+    ],
+    "ans": 2,
+    "exp": "Idiomatic Translation: 'আশঙ্কামুক্ত' = 'out of danger' ('outside of danger' নয়)। তাই 'The patient is now out of danger' একমাত্র প্রমিত ও স্বাভাবিক অনুবাদ।"
+  },
+  {
+    "id": "en30_032",
+    "q": "আজ বেশ গুমোট গরম পড়েছে।",
+    "options": [
+      "Today is fallen heavy closed heat.",
+      "It is very suffocating hotness today.",
+      "Today has much sultry weather fallen.",
+      "It is quite sultry today."
+    ],
+    "ans": 3,
+    "exp": "Idiomatic Weather Translation: বাংলায় 'গুমোট গরম' (বাতাসহীন আর্দ্র গরম)-এর একক নিখুঁত ইংরেজি Adjective হলো 'sultry' (অথবা 'muggy') এবং আবহাওয়ার বাক্যে Dummy Subject 'It' বসে ('It is quite sultry today')।"
+  },
+  {
+    "id": "en30_033",
+    "q": "Make hay while the sun shines.",
+    "options": [
+      "ঝোপ বুঝে কোপ মারো।",
+      "রোদ উঠলেই কেবল খড় শুকাতে হয়।",
+      "খড়ের গাদা সবসময় রোদে রাখা নিরাপদ।",
+      "সূর্য ডুবে গেলে খড় সংগ্রহ করা উচিত।"
+    ],
+    "ans": 0,
+    "exp": "English-to-Bengali Idiomatic Translation: 'Make hay while the sun shines' (= অনুকূল সুযোগ থাকতে থাকতেই কাজ সেরে নেওয়া)-এর প্রচলিত বাংলা ভাবানুবাদ হলো 'ঝোপ বুঝে কোপ মারো'।"
+  },
+  {
+    "id": "en30_034",
+    "q": "The proposal was turned down unanimously.",
+    "options": [
+      "প্রস্তাবটি সর্বসম্মতিক্রমে অনুমোদন করা হয়েছিল।",
+      "প্রস্তাবটি সর্বসম্মতিক্রমে প্রত্যাখ্যান করা হয়েছিল।",
+      "প্রস্তাবটি একতরফাভাবে উল্টে দেওয়া হয়েছিল।",
+      "প্রস্তাবটি গোপনে স্থগিত রাখা হয়েছিল।"
+    ],
+    "ans": 1,
+    "exp": "English-to-Bengali Translation: Group Verb 'turn down' = প্রত্যাখ্যান/নাকচ করা ('reject'), এবং 'unanimously' = সর্বসম্মতিক্রমে। তাই 'প্রস্তাবটি সর্বসম্মতিক্রমে প্রত্যাখ্যান করা হয়েছিল' নিখুঁত অনুবাদ।"
+  },
+  {
+    "id": "en30_035",
+    "q": "Hardly had he stepped outside when it began to pour.",
+    "options": [
+      "বৃষ্টি শুরু হওয়ার অনেক আগে সে বাইরে বেরিয়ে গিয়েছিল।",
+      "সে বাইরে যাওয়ার কথা ভাবতেই ঝড় উঠেছিল।",
+      "সে বাইরে পা রাখতে না রাখতেই মুষলধারে বৃষ্টি শুরু হলো।",
+      "সে অনেক কষ্টে বাইরে পা রাখার পর বৃষ্টি থেমে গেল।"
+    ],
+    "ans": 2,
+    "exp": "English-to-Bengali Translation: 'Hardly had + S + V3 + when...' = '...করতে না করতেই' এবং 'pour' = মুষলধারে বৃষ্টি পড়া। 'Hardly' মানে এখানে 'অনেক কষ্টে' নয়!"
+  },
+  {
+    "id": "en30_036",
+    "q": "Charity begins at home.",
+    "options": [
+      "ঘরের ভেতরেই কেবল দান করতে হয়।",
+      "নিজ পরিবারে কখনো সাহায্য করা উচিত নয়।",
+      "দরিদ্রদের বাড়ি গিয়ে দান করা কর্তব্য।",
+      "আগে ঘর, তবে তো পর।"
+    ],
+    "ans": 3,
+    "exp": "English-to-Bengali Proverb Translation: 'Charity begins at home'-এর প্রচলিত বাংলা ভাবানুবাদ হলো 'আগে ঘর, তবে তো পর' (অর্থাৎ অন্যকে সাহায্য করার আগে নিজ পরিবার ও স্বজনদের প্রতি দায়িত্ব পালন করা উচিত)।"
+  },
+  {
+    "id": "en30_037",
+    "q": "He was taken to task for neglecting his duty.",
+    "options": [
+      "দায়িত্বে অবহেলার জন্য তাকে তিরস্কার করা হয়েছিল।",
+      "দায়িত্ব পালনের জন্য তাকে নতুন কাজ দেওয়া হয়েছিল।",
+      "তাকে একটি গোপন কাজের দায়িত্বে পাঠানো হয়েছিল।",
+      "অবহেলার কারণে তাকে পদোন্নতি দেওয়া হয়েছিল।"
+    ],
+    "ans": 0,
+    "exp": "English-to-Bengali Idiom Translation: 'take someone to task' একটি Idiom, যার অর্থ 'তিরস্কার বা জবাবদিহি করা' ('reprimand/scold'), 'কাজে নেওয়া' নয়! তাই প্রথম অনুবাদই একমাত্র সঠিক।"
+  },
+  {
+    "id": "en30_038",
+    "q": "A stitch in time saves nine.",
+    "options": [
+      "দর্জিরা ঠিক সময়ে নয়টি কাপড় সেলাই করে।",
+      "সময়ের এক ফোঁড়, অসময়ের দশ ফোঁড়।",
+      "দেরিতে সেলাই করলে কাপড় বেশি টেকসই হয়।",
+      "একটি সুতো দিয়ে নয়টি কাজ সম্পন্ন করা যায়।"
+    ],
+    "ans": 1,
+    "exp": "English-to-Bengali Proverb Translation: 'A stitch in time saves nine'-এর চিরায়ত বাংলা প্রবাদ হলো 'সময়ের এক ফোঁড়, অসময়ের দশ ফোঁড়' (অর্থাৎ ছোট ত্রুটি শুরুতেই মেরামত করলে ভবিষ্যতের বড় ক্ষতি ও পরিশ্রম এড়ানো যায়)।"
+  },
+  {
+    "id": "en30_039",
+    "q": "What figure of speech is used in \"Her voice was as soothing as a twilight monsoon breeze\"?",
+    "options": [
+      "Metaphor",
+      "Oxymoron",
+      "Simile",
+      "Synecdoche"
+    ],
+    "ans": 2,
+    "exp": "Literary Device (Simile): দুটি ভিন্নধর্মী বস্তুর ('her voice' ও 'monsoon breeze') মধ্যে 'as' বা 'like' শব্দ ব্যবহার করে প্রত্যক্ষ তুলনা করাকে 'Simile' (উপমা) বলে। ('as/like' বাদ দিলে তা 'Metaphor' হয়ে যেত।)"
+  },
+  {
+    "id": "en30_040",
+    "q": "What figure of speech is used in \"All the world's a stage, and all the men and women merely players\"?",
+    "options": [
+      "Alliteration",
+      "Simile",
+      "Onomatopoeia",
+      "Metaphor"
+    ],
+    "ans": 3,
+    "exp": "Literary Device (Metaphor): শেক্সপিয়ারের 'As You Like It'-এর এই বিখ্যাত পঙ্‌ক্তিতে 'like/as' ছাড়াই পৃথিবীকে সরাসরি মঞ্চ ('a stage') বলা হয়েছে — এরূপ পরোক্ষ বা অভেদ তুলনাকে 'Metaphor' (রূপক) বলে।"
+  },
+  {
+    "id": "en30_041",
+    "q": "What figure of speech is used in \"The angry Padma swallowed three riverside orchards overnight\"?",
+    "options": [
+      "Personification",
+      "Metonymy",
+      "Litotes",
+      "Paradox"
+    ],
+    "ans": 0,
+    "exp": "Literary Device (Personification): অচেতন বস্তু বা প্রাকৃতিক শক্তিকে ('the Padma') মানুষের আবেগ ও ক্রিয়া ('angry', 'swallowed') আরোপ করাকে 'Personification' (ব্যক্তিত্বারোপ) বলে।"
+  },
+  {
+    "id": "en30_042",
+    "q": "What figure of speech is used in \"I have told you a million times to lock the laboratory cabinet\"?",
+    "options": [
+      "Allusion",
+      "Hyperbole",
+      "Understatement",
+      "Irony"
+    ],
+    "ans": 1,
+    "exp": "Literary Device (Hyperbole): কোনো বক্তব্যে জোর দেওয়া বা নাটকীয় প্রভাব সৃষ্টির জন্য ইচ্ছাকৃত অতিরঞ্জন ('a million times') করাকে 'Hyperbole' (অতিশয়োক্তি) বলে।"
+  },
+  {
+    "id": "en30_043",
+    "q": "What figure of speech is illustrated by 'deafening silence', 'bittersweet', and 'living dead'?",
+    "options": [
+      "Simile",
+      "Allegory",
+      "Oxymoron",
+      "Alliteration"
+    ],
+    "ans": 2,
+    "exp": "Literary Device (Oxymoron): দুটি সরাসরি পরস্পরবিরোধী শব্দ ঠিক পাশাপাশি বসে নতুন ব্যঞ্জনা তৈরি করলে তাকে 'Oxymoron' (বিরোধাভাস/বিরোধালঙ্কার) বলে ('deafening silence, open secret, cruel kindness')।"
+  },
+  {
+    "id": "en30_044",
+    "q": "Which statement is a classic PARADOX?",
+    "options": [
+      "Parting is such sweet sorrow.",
+      "The buzzing bees filled the orchard.",
+      "O Death, where is thy sting?",
+      "The child is father of the man."
+    ],
+    "ans": 3,
+    "exp": "Literary Device (Paradox): পুরো একটি বিবৃতি বা বাক্য আপাতদৃষ্টিতে স্ববিরোধী মনে হলেও গভীর অর্থে সত্য বহন করলে তাকে 'Paradox' বলে (ওয়ার্ডসওয়ার্থের 'The child is father of the man')। ('sweet sorrow' হলো দুই শব্দের 'Oxymoron'।)"
+  },
+  {
+    "id": "en30_045",
+    "q": "What figure of speech is used in \"The Crown announced new maritime trade charters\"?",
+    "options": [
+      "Metonymy",
+      "Synecdoche",
+      "Hyperbole",
+      "Simile"
+    ],
+    "ans": 0,
+    "exp": "Literary Device (Metonymy): কোনো কিছুর নামের বদলে তার সাথে ঘনিষ্ঠভাবে সম্পর্কিত অন্য বস্তুর নাম ব্যবহার করাকে 'Metonymy' বলে — এখানে 'the Crown' দিয়ে রাজতন্ত্র বা শাসকগোষ্ঠী বোঝানো হয়েছে (যেমন 'the White House' = মার্কিন প্রশাসন)।"
+  },
+  {
+    "id": "en30_046",
+    "q": "\"All hands on deck!\" and \"Give us this day our daily bread\" illustrate —",
+    "options": [
+      "Metonymy",
+      "Synecdoche",
+      "Personification",
+      "Assonance"
+    ],
+    "ans": 1,
+    "exp": "Literary Device (Synecdoche): সমগ্রের পরিবর্তে কেবল তার একটি ভৌত অংশ ('hands' = নাবিকেরা, 'wheels' = গাড়ি, 'bread' = সমস্ত খাদ্য) অথবা অংশের পরিবর্তে সমগ্র বোঝালে তাকে 'Synecdoche' বলে!"
+  },
+  {
+    "id": "en30_047",
+    "q": "What sound device is used in \"Peter Piper picked a peck of pickled peppers\"?",
+    "options": [
+      "Onomatopoeia",
+      "Euphemism",
+      "Alliteration",
+      "Assonance"
+    ],
+    "ans": 2,
+    "exp": "Sound Device (Alliteration): পাশাপাশি বা কাছাকাছি শব্দের শুরুতে একই ব্যঞ্জনধ্বনির ('p' consonant sound) ছন্দময় পুনরাবৃত্তিকে 'Alliteration' (অনুপ্রাস) বলে।"
+  },
+  {
+    "id": "en30_048",
+    "q": "\"The rain in Spain stays mainly in the plain\" illustrates —",
+    "options": [
+      "Alliteration",
+      "Consonance",
+      "Oxymoron",
+      "Assonance"
+    ],
+    "ans": 3,
+    "exp": "Sound Device (Assonance): কাছাকাছি শব্দের ভেতরে একই স্বরধ্বনির ('ai' — দীর্ঘ /eɪ/ vowel sound) সুরেলা পুনরাবৃত্তিকে 'Assonance' (স্বরানুপ্রাস) বলে।"
+  },
+  {
+    "id": "en30_049",
+    "q": "What sound device is used in \"The bees buzzed, the kettle hissed, and thunder boomed across the valley\"?",
+    "options": [
+      "Onomatopoeia",
+      "Metaphor",
+      "Allusion",
+      "Hyperbole"
+    ],
+    "ans": 0,
+    "exp": "Sound Device (Onomatopoeia): যেসব শব্দ প্রকৃতির প্রকৃত ধ্বনির অনুকরণে তৈরি ('buzz, hiss, boom, splash, murmur, bang'), সেগুলোকে 'Onomatopoeia' (ধ্বন্যাত্মক শব্দ) বলে।"
+  },
+  {
+    "id": "en30_050",
+    "q": "What literary device is used in \"O wild West Wind, thou breath of Autumn's being!\"?",
+    "options": [
+      "Soliloquy",
+      "Apostrophe",
+      "Elegy",
+      "Satire"
+    ],
+    "ans": 1,
+    "exp": "Literary Device (Apostrophe): শেলির এই পঙ্‌ক্তির মতো কোনো অনুপস্থিত ব্যক্তি, মৃত মানুষ বা বিমূর্ত/অচেতন প্রকৃতিকে ('O wild West Wind') সরাসরি সম্বোধন করাকে 'Apostrophe' বলে!"
+  },
+  {
+    "id": "en30_051",
+    "q": "What type of irony occurs when the AUDIENCE knows a crucial truth that the characters on stage do NOT know?",
+    "options": [
+      "Verbal irony",
+      "Situational irony",
+      "Dramatic irony",
+      "Socratic irony"
+    ],
+    "ans": 2,
+    "exp": "Literary Device (Dramatic Irony): নাটক বা উপন্যাসে দর্শক/পাঠক আসল সত্য (যেমন ওথেলোর ক্ষেত্রে ইয়াগোর ষড়যন্ত্র বা ইডিপাসের পরিচয়) জানে কিন্তু চরিত্র নিজে জানে না — একে 'Dramatic Irony' বলে।"
+  },
+  {
+    "id": "en30_052",
+    "q": "What type of irony occurs when a fire station burns to the ground or a swimming instructor drowns in a shallow pool?",
+    "options": [
+      "Cosmic allegory",
+      "Dramatic irony",
+      "Verbal irony",
+      "Situational irony"
+    ],
+    "ans": 3,
+    "exp": "Literary Device (Situational Irony): প্রত্যাশিত ফলাফলের ঠিক উল্টো ঘটনা বাস্তবে ঘটে যাওয়াকে 'Situational Irony' বলে। (বিপরীতে বক্তা যা বোঝাতে চায় তার উল্টো কথা বলা হলো 'Verbal Irony'।)"
+  },
+  {
+    "id": "en30_053",
+    "q": "What literary device is used in \"A bicycle cannot stand on its own because it is two-tired\"?",
+    "options": [
+      "Pun",
+      "Paradox",
+      "Climax",
+      "Elegy"
+    ],
+    "ans": 0,
+    "exp": "Literary Device (Pun / Paronomasia): একই উচ্চারণের দুটি শব্দ ('two-tired' = দুই চাকাযুক্ত বনাম 'too tired' = অতি ক্লান্ত) নিয়ে রসিক শ্লেষ তৈরি করাকে 'Pun' (শ্লেষ) বলে।"
+  },
+  {
+    "id": "en30_054",
+    "q": "What figure of speech is used in \"He is not an unkind man\"?",
+    "options": [
+      "Hyperbole",
+      "Litotes",
+      "Metonymy",
+      "Oxymoron"
+    ],
+    "ans": 1,
+    "exp": "Literary Device (Litotes): বিপরীত শব্দের আগে 'not' বসিয়ে বিনয়ী বা সংযতভাবে ইতিবাচক ভাব প্রকাশ করাকে 'Litotes' (এক ধরনের Understatement) বলে ('not unkind' = বেশ দয়ালু; 'no small feat' = বিরাট কৃতিত্ব)!"
+  },
+  {
+    "id": "en30_055",
+    "q": "What rhetorical figure is used in \"I came, I saw, I conquered\"?",
+    "options": [
+      "Anticlimax",
+      "Allusion",
+      "Climax",
+      "Bathos"
+    ],
+    "ans": 2,
+    "exp": "Literary Device (Climax): ভাব বা গুরুত্বের ক্রমবর্ধমান ধাপে শব্দ বা বাক্যাংশ সাজানোকে 'Climax' (উৎকর্ষ) বলে। এর উল্টোটা — হঠাৎ মহৎ ভাব থেকে হাস্যকর তুচ্ছ বিষয়ে নেমে আসা — হলো 'Anticlimax / Bathos'!"
+  },
+  {
+    "id": "en30_056",
+    "q": "What figure of speech is used in \"She lost her husband, her estate, and her favorite umbrella\"?",
+    "options": [
+      "Climax",
+      "Apostrophe",
+      "Allegory",
+      "Anticlimax"
+    ],
+    "ans": 3,
+    "exp": "Literary Device (Anticlimax / Bathos): গুরুগম্ভীর ও করুণ বিষয় ('husband, estate') থেকে হঠাৎ তুচ্ছ ও হাস্যকর বিষয়ে ('favorite umbrella') নেমে এসে ব্যঙ্গাত্মক প্রভাব সৃষ্টি করাকে 'Anticlimax' (অপকর্ষ) বলে।"
+  },
+  {
+    "id": "en30_057",
+    "q": "What is an ELEGY in English literature?",
+    "options": [
+      "A mournful, reflective lyric poem lamenting the death of someone",
+      "A humorous five-line poem with a bouncy rhythm",
+      "A long narrative poem celebrating heroic deeds of a warrior",
+      "A fourteen-line poem in iambic pentameter"
+    ],
+    "ans": 0,
+    "exp": "Poetic Form (Elegy): কোনো প্রিয়জন বা বরেণ্য ব্যক্তির মৃত্যুতে শোক ও গভীর ভাবনা প্রকাশক গীতিকবিতাকে 'Elegy' (শোকগাথা) বলে (যেমন টমাস গ্রের 'Elegy Written in a Country Churchyard', টেনিসনের 'In Memoriam')।"
+  },
+  {
+    "id": "en30_058",
+    "q": "How many lines does a traditional SONNET have, and what is its standard meter in English?",
+    "options": [
+      "Ten lines in free verse",
+      "Fourteen lines in iambic pentameter",
+      "Twelve lines in trochaic tetrameter",
+      "Sixteen lines in anapestic hexameter"
+    ],
+    "ans": 1,
+    "exp": "Poetic Form (Sonnet): প্রথাগত সনেট (Petrarchan = 8+6 lines; Shakespearean = 4+4+4+2 lines) সর্বদা ১৪ পঙ্‌ক্তির হয় এবং ইংরেজিতে এর প্রমিত ছন্দ হলো 'Iambic Pentameter' (প্রতি চরণে ১০ সিলেবল / ৫টি iambic foot)।"
+  },
+  {
+    "id": "en30_059",
+    "q": "What is the defining feature of BLANK VERSE?",
+    "options": [
+      "Poetry with neither rhyme nor regular meter",
+      "Short witty verses of four lines",
+      "Unrhymed iambic pentameter",
+      "Rhymed couplets with no fixed meter"
+    ],
+    "ans": 2,
+    "exp": "Crucial Prosody Distinction! 'Blank Verse' = অন্ত্যমিলহীন কিন্তু নিয়মিত 'Iambic Pentameter' ছন্দযুক্ত কবিতা (শেক্সপিয়ারের নাটক ও মিলটনের 'Paradise Lost')! আর 'Free Verse' = অন্ত্যমিল ও নির্দিষ্ট ছন্দ কোনোটাই নেই!"
+  },
+  {
+    "id": "en30_060",
+    "q": "How does free verse differ from blank verse?",
+    "options": [
+      "Free verse rhymes every alternate line",
+      "Free verse must always contain fourteen lines",
+      "Free verse strictly uses heroic couplets",
+      "Free verse has neither a regular meter nor a fixed rhyme scheme"
+    ],
+    "ans": 3,
+    "exp": "Prosody Rule: 'Free Verse' (মুক্তছন্দ — যেমন ওয়াল্ট হুইটম্যানের কবিতা)-এ কোনো বাঁধাধরা অন্ত্যমিল (rhyme scheme) বা নির্দিষ্ট মাত্রাবৃত্ত ছন্দ (regular meter) থাকে না।"
+  },
+  {
+    "id": "en30_061",
+    "q": "What is a BALLAD in literature?",
+    "options": [
+      "A narrative poem or folk song telling a dramatic story in short stanzas",
+      "A witty epigram inscribed on stone",
+      "A five-act tragedy set in royal palaces",
+      "A solemn philosophical essay on ethics"
+    ],
+    "ans": 0,
+    "exp": "Poetic Form (Ballad): সংক্ষিপ্ত স্তবকে নাটকীয় কাহিনি বর্ণনাকারী লোকগীতি বা কাহিনিকাব্যকে 'Ballad' (গাথা/পালাগান) বলে (যেমন কোলরিজের 'The Rime of the Ancient Mariner' ও মৈমনসিংহ গীতিকা)।"
+  },
+  {
+    "id": "en30_062",
+    "q": "What is an ODE?",
+    "options": [
+      "A brief satirical epigram mocking politicians",
+      "A formal, elevated lyric poem written in praise of a person, object, or abstract idea",
+      "A light comedy relying on mistaken identity",
+      "A tragic monologue spoken before death"
+    ],
+    "ans": 1,
+    "exp": "Poetic Form (Ode): কোনো ব্যক্তি, প্রকৃতি বা মহৎ ধারণাকে সম্বোধন করে গাম্ভীর্যপূর্ণ ও উচ্চমার্গীয় প্রশস্তিমূলক গীতিকবিতাকে 'Ode' (স্তোত্রকবিতা) বলে (যেমন কিটসের 'Ode to a Nightingale', শেলির 'Ode to the West Wind')।"
+  },
+  {
+    "id": "en30_063",
+    "q": "What is an EPIC?",
+    "options": [
+      "A one-act farce performed in village squares",
+      "A brief fable teaching morals through animals",
+      "A long, dignified narrative poem recounting heroic deeds of legendary figures",
+      "A short lyric expressing sudden personal grief"
+    ],
+    "ans": 2,
+    "exp": "Literary Genre (Epic): দেবতা, বীরযোদ্ধা বা জাতির ইতিহাস নিয়ে রচিত দীর্ঘ ও মহিমান্বিত কাহিনিকাব্যকে 'Epic' (মহাকাব্য) বলে (যেমন হোমারের 'Iliad', মিলটনের 'Paradise Lost', মধুসূদনের 'মেঘনাদবধ কাব্য')।"
+  },
+  {
+    "id": "en30_064",
+    "q": "How does a soliloquy differ from a dramatic monologue?",
+    "options": [
+      "Both require at least three active speakers conversing onstage",
+      "In a soliloquy two actors debate loudly; in a dramatic monologue the audience sings",
+      "A soliloquy is always comic, whereas a dramatic monologue is always tragic",
+      "In a soliloquy a character speaks thoughts aloud while alone; in a dramatic monologue a speaker addresses a silent listener"
+    ],
+    "ans": 3,
+    "exp": "Key Drama Distinction! 'Soliloquy' (স্বগতোক্তি — যেমন হ্যামলেটের 'To be, or not to be') = মঞ্চে একা দাঁড়িয়ে নিজের অন্তরের চিন্তা প্রকাশ; আর 'Dramatic Monologue' (যেমন ব্রাউনিংয়ের 'My Last Duchess') = একজন নীরব শ্রোতার উদ্দেশ্যে বক্তার একক ভাষণ।"
+  },
+  {
+    "id": "en30_065",
+    "q": "What is an ASIDE in drama?",
+    "options": [
+      "A brief remark spoken by a character to the audience that other onstage characters cannot hear",
+      "A lengthy speech delivered when the stage is completely empty",
+      "The concluding moral delivered after the final curtain",
+      "The printed stage directions describing costumes"
+    ],
+    "ans": 0,
+    "exp": "Drama Term (Aside): মঞ্চে অন্যান্য চরিত্র উপস্থিত থাকা সত্ত্বেও তাদের অগোচরে কোনো চরিত্র সরাসরি দর্শকদের উদ্দেশ্যে যে সংক্ষিপ্ত গোপন মন্তব্য করে, তাকে 'Aside' (স্বগত/জনান্তিকে উক্তি) বলে।"
+  },
+  {
+    "id": "en30_066",
+    "q": "In Aristotle's 'Poetics', what does CATHARSIS mean in tragedy?",
+    "options": [
+      "The comic relief inserted between tragic acts",
+      "The emotional purification or release of pity and fear experienced by the audience",
+      "The fatal error made by the tragic hero",
+      "The sudden twist that reveals a hidden villain"
+    ],
+    "ans": 1,
+    "exp": "Aristotelian Tragedy Terms: 'Catharsis' = ট্র্যাজেডি দেখে দর্শকের মনে করুণা (pity) ও ভীতি (fear)-র মাধ্যমে আবেগের পরিশুদ্ধি/মুক্তি। (আর ট্র্যাজিক নায়কের মারাত্মক ত্রুটিকে বলে 'Hamartia'!)"
+  },
+  {
+    "id": "en30_067",
+    "q": "In classical tragedy, what is HAMARTIA?",
+    "options": [
+      "The excessive pride that gods bestow on winners",
+      "The joyful reunion at the end of a comedy",
+      "A tragic flaw or fatal error in judgment that leads to the hero's downfall",
+      "The opening chorus summarizing historical background"
+    ],
+    "ans": 2,
+    "exp": "Aristotelian Term (Hamartia): ট্র্যাজিক নায়কের চরিত্রগত ত্রুটি বা বিচারবুদ্ধির মারাত্মক ভুল — যার ফলে তাঁর পতন অনিবার্য হয় — তাকে 'Hamartia' (Tragic Flaw) বলে (আর চরম অহংকারকে বলে 'Hubris')।"
+  },
+  {
+    "id": "en30_068",
+    "q": "What is an ALLEGORY?",
+    "options": [
+      "A scientific manual written in dialogue form",
+      "A brief factual biography of a historical monarch",
+      "A poem relying purely on musical sound with zero plot",
+      "A narrative in which characters, events, and settings symbolize deeper moral, political, or spiritual meanings"
+    ],
+    "ans": 3,
+    "exp": "Literary Form (Allegory): যে কাহিনিতে চরিত্র, স্থান ও ঘটনাবলি বাহ্যিক গল্পের আড়ালে একটি ধারাবাহিক নৈতিক, রাজনৈতিক বা আধ্যাত্মিক প্রতীকী অর্থ বহন করে, তাকে 'Allegory' (রূপককাহিনি) বলে।"
+  },
+  {
+    "id": "en30_069",
+    "q": "What is SATIRE?",
+    "options": [
+      "The use of humor, irony, and exaggeration to expose and ridicule human folly or social vices",
+      "An objective historical chronicle free of opinion",
+      "A tender romantic poem praising rustic simplicity",
+      "A solemn eulogy honoring fallen soldiers"
+    ],
+    "ans": 0,
+    "exp": "Literary Mode (Satire): হাস্যরস, বিদ্রূপ ও ব্যঙ্গের মাধ্যমে সমাজ, রাজনীতি বা মানুষের মূর্খতা ও দুর্নীতিকে আঘাত করে সংশোধনের প্রয়াসকে 'Satire' (ব্যঙ্গরচনা) বলে।"
+  },
+  {
+    "id": "en30_070",
+    "q": "What is ALLUSION in literature?",
+    "options": [
+      "A false optical perception caused by desert heat",
+      "An indirect reference to a well-known historical event, myth, literary work, or cultural figure",
+      "A lengthy literal quotation placed in footnotes",
+      "The repetition of consonant sounds at the end of lines"
+    ],
+    "ans": 1,
+    "exp": "Literary Device (Allusion): কোনো সুপরিচিত পৌরাণিক, ঐতিহাসিক বা সাহিত্যিক চরিত্র/ঘটনার পরোক্ষ ইঙ্গিত বা উল্লেখকে 'Allusion' বলে (যেমন কাউকে 'a real Romeo' বা 'an Achilles' heel' বলা)।"
+  },
+  {
+    "id": "en30_071",
+    "q": "What is FORESHADOWING in fiction?",
+    "options": [
+      "The abrupt resolution of a plot through an unlikely miracle",
+      "The narrator's direct lecture to the reader about grammar",
+      "The author's subtle hints or clues suggesting events that will occur later in the story",
+      "A sudden shift backward in time to explain a character's childhood"
+    ],
+    "ans": 2,
+    "exp": "Narrative Technique (Foreshadowing): গল্পের শুরু বা মাঝখানে সূক্ষ্ম ইঙ্গিতের মাধ্যমে ভবিষ্যতে ঘটতে যাওয়া কোনো বড় ঘটনার পূর্বাভাস দেওয়াকে 'Foreshadowing' বলে। (অতীতে ফিরে যাওয়াকে বলে 'Flashback'।)"
+  },
+  {
+    "id": "en30_072",
+    "q": "What is ENJAMBMENT in poetry?",
+    "options": [
+      "The deliberate omission of conjunctions for dramatic speed",
+      "The exact matching of final syllables in consecutive lines",
+      "A sharp pause marked by punctuation in the middle of a poetic line",
+      "The continuation of a sentence or clause across a line break without a grammatical pause at the end of the line"
+    ],
+    "ans": 3,
+    "exp": "Poetic Device (Enjambment): কবিতার একটি চরণের শেষে যতিচিহ্ন বা অর্থের বিরতি ছাড়াই বাক্যটি পরের চরণে গড়িয়ে পড়াকে 'Enjambment' (প্রবহমানতা) বলে। (আর চরণের মাঝখানের বিরতিকে বলে 'Caesura'।)"
+  },
+  {
+    "id": "en30_073",
+    "q": "What is PATHOS in rhetoric and literature?",
+    "options": [
+      "A quality in a speech or story that evokes deep pity, sadness, or compassion in the audience",
+      "An abrupt fall from sublime grandeur into absurdity",
+      "A logical appeal based strictly on statistical charts",
+      "The credibility and moral character of the speaker"
+    ],
+    "ans": 0,
+    "exp": "Rhetorical Appeals (Aristotle): 'Pathos' = আবেগ ও করুণরসের আবেদন; 'Logos' = যুক্তি ও তথ্যের আবেদন; আর 'Ethos' = বক্তার বিশ্বাসযোগ্যতা ও নৈতিক চরিত্রের আবেদন! (আর 'Bathos' = গাম্ভীর্য থেকে হাস্যকর পতন।)"
+  },
+  {
+    "id": "en30_074",
+    "q": "What is a HEROIC COUPLET?",
+    "options": [
+      "Four unrhymed lines celebrating a mythic hero",
+      "Two consecutive rhyming lines written in iambic pentameter",
+      "A three-line Japanese poem of 5-7-5 syllables",
+      "A stanza of nine lines ending in an alexandrine"
+    ],
+    "ans": 1,
+    "exp": "Poetic Form (Heroic Couplet): 'Iambic Pentameter' ছন্দে রচিত পরপর দুটি অন্ত্যমিলযুক্ত পঙ্‌ক্তি (AA, BB)-কে 'Heroic Couplet' বলে। (তিন চরণের ৫-৭-৫ সিলেবলের জাপানি কবিতা হলো 'Haiku'।)"
+  },
+  {
+    "id": "en30_075",
+    "q": "What does the literary device 'POETIC JUSTICE' mean?",
+    "options": [
+      "A courtroom trial narrated entirely in verse",
+      "The freedom of poets to bend ordinary grammar rules",
+      "An outcome in which virtue is ultimately rewarded and vice is fittingly punished",
+      "The exact rhythm of classical Greek drama"
+    ],
+    "ans": 2,
+    "exp": "Literary Term (Poetic Justice): গল্প বা নাটকের শেষে সৎ ব্যক্তির যথাযথ পুরস্কার এবং দুষ্ট ব্যক্তির উপযুক্ত শাস্তি পাওয়াকে 'Poetic Justice' বলে। (কবিদের ব্যাকরণ/তথ্যের স্বাধীনতাকে বলে 'Poetic License'।)"
+  },
+  {
+    "id": "en30_076",
+    "q": "What is an ANTI-HERO in modern fiction?",
+    "options": [
+      "The main villain who opposes the protagonist in every chapter",
+      "An omniscient narrator who never joins the plot",
+      "A minor comic servant who appears only in Act One",
+      "A central protagonist who lacks conventional heroic virtues such as nobility, courage, or idealism"
+    ],
+    "ans": 3,
+    "exp": "Literary Term (Anti-Hero): আধুনিক উপন্যাস বা নাটকের এমন কেন্দ্রীয় চরিত্র (Protagonist) যার মধ্যে প্রথাগত নায়কোচিত মহত্ত্ব, সাহস বা আদর্শবাদ অনুপস্থিত (যেমন দস্তয়েভস্কির 'Underground Man' বা শেক্সপিয়ারের ম্যাকবেথ/জয়সের স্টিফেন)।"
+  },
+  {
+    "id": "en30_077",
+    "q": "\"Unlike inland timber forests, mangrove belts thrive in brackish tidal mud by filtering salt through specialized root membranes. During cyclones, their tangled prop roots dissipate up to sixty percent of storm-surge wave energy before water reaches coastal villages.\" What is the main idea of this excerpt?",
+    "options": [
+      "Mangroves possess unique salt-filtering adaptations that also shield coastal communities from storm surges.",
+      "Saltwater prevents any root system from surviving near estuaries.",
+      "Inland timber forests provide stronger cyclone protection than coastal wetlands.",
+      "Coastal villages should relocate away from tidal mudflats immediately."
+    ],
+    "ans": 0,
+    "exp": "RC Skill (Main Idea): অনুচ্ছেদটির প্রথম বাক্যে ম্যানগ্রোভের লবণ-ছাঁকনি অভিযোজন এবং দ্বিতীয় বাক্যে ঘূর্ণিঝড়ের জলোচ্ছ্বাস থেকে উপকূলীয় গ্রাম রক্ষার ভূমিকার কথা বলা হয়েছে — প্রথম অপশনটিই দুটি মূল ভাবকে নিখুঁতভাবে ধারণ করেছে।"
+  },
+  {
+    "id": "en30_078",
+    "q": "\"Satellite mapping between 2005 and 2025 showed that districts with intact mangrove buffers suffered less than half the embankment breaches recorded in adjacent cleared shorelines, even when both faced identical wind speeds.\" What can be logically inferred?",
+    "options": [
+      "Satellite mapping cannot measure shoreline erosion accurately.",
+      "Clearing coastal mangroves significantly increases embankment vulnerability during cyclones.",
+      "Wind speed alone determines whether an embankment collapses.",
+      "Embankments are completely unnecessary wherever mangroves exist."
+    ],
+    "ans": 1,
+    "exp": "RC Skill (Inference): সমান বাতাসের গতিবেগ থাকা সত্ত্বেও ম্যানগ্রোভ-বেষ্টিত জেলায় বাঁধ ভাঙার হার অর্ধেকের কম ছিল — এর সরাসরি যৌক্তিক অনুসিদ্ধান্ত হলো ম্যানগ্রোভ উজাড় করলে বাঁধের ঝুঁকি অনেক বেড়ে যায়। ('completely unnecessary' চরম ও অপ্রমাণিত।)"
+  },
+  {
+    "id": "en30_079",
+    "q": "\"Although commercial shrimp enclosures initially raised local cash incomes, the accompanying excavation of protective mangrove saplings left low-lying polders exposed to chronic saline intrusion.\" In context, the word 'chronic' most nearly means —",
+    "options": [
+      "Mild and easily reversible",
+      "Seasonal and harmless",
+      "Persistent and long-lasting",
+      "Sudden yet beneficial"
+    ],
+    "ans": 2,
+    "exp": "RC Skill (Vocabulary in Context): ম্যানগ্রোভ চারা কেটে ফেলার ফলে নিচু পোল্ডারগুলো দীর্ঘমেয়াদি ও অবিরাম লবণাক্ততার শিকার হয়েছে — এখানে 'chronic' মানে 'persistent and long-lasting' (= দীর্ঘস্থায়ী)।"
+  },
+  {
+    "id": "en30_080",
+    "q": "\"Restoration biologists now favor 'ecological mangrove rehabilitation'—restoring natural tidal hydrology first rather than merely planting seedlings in dry silt, where mortality often exceeds eighty percent.\" Why does the author mention the eighty-percent mortality figure?",
+    "options": [
+      "To prove that tidal hydrology destroys young trees",
+      "To argue that mangrove seedlings cannot grow anywhere in South Asia",
+      "To claim that reforestation projects should cease completely",
+      "To illustrate why simple tree-planting fails without restoring natural tidal flow"
+    ],
+    "ans": 3,
+    "exp": "RC Skill (Author's Purpose / Function of Evidence): ৮০% চারা মারা যাওয়ার পরিসংখ্যানটি দিয়ে লেখক প্রমাণ করেছেন যে শুধু শুকনো পলিতে চারা রোপণ করলে কাজ হয় না, আগে প্রাকৃতিক জোয়ার-ভাটার জলপ্রবাহ পুনরুদ্ধার করতে হয়।"
+  },
+  {
+    "id": "en30_081",
+    "q": "\"Critics who dismiss wetland conservation as a luxury forget that every taka spent maintaining coastal mangroves averts roughly six taka in post-disaster dike reconstruction.\" What is the author's tone in this sentence?",
+    "options": [
+      "Persuasive and pragmatic",
+      "Nostalgic and melancholic",
+      "Indifferent and detached",
+      "Playful and humorous"
+    ],
+    "ans": 0,
+    "exp": "RC Skill (Author's Tone): 'every taka spent ... averts roughly six taka' — বাস্তব অর্থনৈতিক যুক্তি দিয়ে সমালোচকদের খণ্ডন করায় লেখকের সুর স্পষ্টত 'persuasive and pragmatic' (যুক্তিনিষ্ঠ, বাস্তববাদী ও প্ররোচিত করার মতো)।"
+  },
+  {
+    "id": "en30_082",
+    "q": "\"By pairing community honey-harvesting cooperatives with strict logging bans, several Sundarbans-edge unions transformed local residents from reluctant bystanders into active guardians of the forest.\" Which factor best explains the residents' shift in attitude?",
+    "options": [
+      "Replacing honey cooperatives with industrial logging",
+      "Aligning forest protection with sustainable local livelihoods",
+      "Increasing fines without offering alternative incomes",
+      "Banning all residents from entering nearby rivers"
+    ],
+    "ans": 1,
+    "exp": "RC Skill (Cause & Effect): মধু সংগ্রহের সমবায় (টেকসই জীবিকা) এবং বৃক্ষনিধন নিষেধাজ্ঞাকে একসাথে জুড়ে দেওয়ায় স্থানীয়রা বনের সক্রিয় রক্ষকে পরিণত হয়েছে।"
+  },
+  {
+    "id": "en30_083",
+    "q": "\"For centuries, Dhaka grew outward from the Buriganga River, relying on an intricate web of canals that drained monsoon water while carrying cargo barges into the city's heart. Twentieth-century road expansion filled many of these waterways, trading natural drainage for gridlock.\" What paradox does the excerpt highlight?",
+    "options": [
+      "Road expansion completely solved seasonal monsoon flooding.",
+      "Cargo barges caused far more road congestion than modern trucks.",
+      "Replacing canals with roads worsened both flooding and traffic congestion.",
+      "Dhaka had no rivers or canals before the twentieth century."
+    ],
+    "ans": 2,
+    "exp": "RC Skill (Identifying Paradox/Contrast): খাল ভরাট করে রাস্তা বানানোয় প্রাকৃতিক পানি নিষ্কাশন ব্যবস্থা হারিয়ে গেল এবং একই সাথে যানজট ('gridlock') তৈরি হলো — প্রথম অপশনটি এই বিপরীতধর্মী ফলাফলটি স্পষ্টভাবে তুলে ধরে।"
+  },
+  {
+    "id": "en30_084",
+    "q": "\"When a city introduces elevated mass transit without coordinating feeder buses and shaded pedestrian walkways, commuters still depend on private vehicles for the first and last two kilometers of their journey.\" What is the author's central recommendation implied here?",
+    "options": [
+      "Feeder buses make elevated trains financially unprofitable.",
+      "Elevated rail systems should be dismantled in favor of private cars.",
+      "Pedestrians prefer walking in direct midday sun rather than riding buses.",
+      "Mass transit networks must be integrated with accessible first- and last-mile transport."
+    ],
+    "ans": 3,
+    "exp": "RC Skill (Implied Recommendation): মেট্রোরেলের সাথে ফিডার বাস ও হাঁটার পথ যুক্ত না করলে যাত্রীরা প্রথম ও শেষ ২ কিলোমিটারে ব্যক্তিগত গাড়িতেই নির্ভরশীল থেকে যায় — অর্থাৎ সমন্বিত ফিডার সংযোগ গড়ে তোলা অপরিহার্য।"
+  },
+  {
+    "id": "en30_085",
+    "q": "\"Proponents of urban widening assume that adding two highway lanes permanently eliminates congestion; yet traffic engineers observe 'induced demand,' whereby smoother roads quickly attract additional drivers until bottlenecks reappear.\" According to the excerpt, why do wider highways rarely cure traffic congestion permanently?",
+    "options": [
+      "Easier driving encourages more people to use cars, refilling the extra capacity.",
+      "Traffic engineers refuse to open newly built lanes during rush hour.",
+      "Highway lanes automatically narrow due to weather erosion.",
+      "Drivers avoid newly paved highways because of high tolls."
+    ],
+    "ans": 0,
+    "exp": "RC Skill (Cause & Mechanism): 'induced demand' তত্ত্ব অনুযায়ী রাস্তা চওড়া ও মসৃণ হলে আরও বেশি চালক গাড়ি নিয়ে বের হন, ফলে নতুন লেন দ্রুতই ভরে গিয়ে যানজট আবার ফিরে আসে।"
+  },
+  {
+    "id": "en30_086",
+    "q": "\"In contrast to diesel ferries that rattle passengers and coat river surfaces with oily sheen, newly piloted solar-electric catamarans glide silently across short commuter crossings with lower operating costs.\" Which advantage of solar-electric catamarans is NOT mentioned in the excerpt?",
+    "options": [
+      "Cleaner river surfaces without oily discharge",
+      "Higher top cruising speed than highway trains",
+      "Reduced noise for passengers",
+      "Lower routine operating costs"
+    ],
+    "ans": 1,
+    "exp": "RC Skill (EXCEPT / Negative Fact): নীরব চলাচল ('glide silently'), তেল না পড়া ('without oily sheen'), এবং কম পরিচালনা ব্যয় ('lower operating costs') অনুচ্ছেদে আছে; কিন্তু ট্রেনের চেয়ে বেশি গতির কথা কোথাও বলা হয়নি!"
+  },
+  {
+    "id": "en30_087",
+    "q": "\"A 2024 commuter survey found that predictability of arrival time mattered more to office workers than sheer top speed; riders willingly chose a 35-minute rail trip with zero variance over a road ride averaging 28 minutes but ranging up to 70.\" What conclusion does this survey support?",
+    "options": [
+      "Road rides in 2024 never exceeded 35 minutes.",
+      "Office workers always select whichever route has the lowest average travel time.",
+      "Schedule reliability can outweigh faster average speeds when commuters choose transit.",
+      "Rail commuters are indifferent to how long their journey lasts."
+    ],
+    "ans": 2,
+    "exp": "RC Skill (Data Interpretation): গড় সময় ২৮ মিনিট হলেও ৭০ মিনিট লাগার অনিশ্চয়তা থাকায় যাত্রীরা স্থির ও নিশ্চিত ৩৫ মিনিটের রেলযাত্রা বেছে নিয়েছেন — অর্থাৎ সময়ানুবর্তিতা ও নির্ভরযোগ্যতা বেশি গুরুত্বপূর্ণ।"
+  },
+  {
+    "id": "en30_088",
+    "q": "\"Urban planners increasingly treat street trees not as mere ornament, but as vital thermal infrastructure capable of lowering pavement temperatures by up to eight degrees Celsius.\" In context, calling street trees 'thermal infrastructure' serves to —",
+    "options": [
+      "Suggest that trees require electrical wiring to survive",
+      "Argue that concrete pavements should replace all urban parks",
+      "Minimize the aesthetic value of roadside greenery",
+      "Emphasize their practical engineering role in cooling overheated cities"
+    ],
+    "ans": 3,
+    "exp": "RC Skill (Figurative Meaning / Rhetoric): সড়কের গাছকে শুধু সাজসজ্জা নয় বরং 'thermal infrastructure' (তাপ-নিয়ন্ত্রণ অবকাঠামো) বলে লেখক শহর ঠান্ডা রাখার ক্ষেত্রে এদের বাস্তব ও অপরিহার্য প্রকৌশলগত গুরুত্ব তুলে ধরেছেন।"
+  },
+  {
+    "id": "en30_089",
+    "q": "\"When learners memorize isolated vocabulary lists without reading sentences in context, they often confuse near-synonyms such as 'flout' and 'flaunt' or misapply formal words in casual conversation.\" According to the excerpt, what is a key drawback of rote list memorization?",
+    "options": [
+      "It leaves learners weak in nuanced usage and register.",
+      "It takes far less time than reading full novels.",
+      "It permanently prevents learners from spelling short words.",
+      "It guarantees fluency in casual conversation."
+    ],
+    "ans": 0,
+    "exp": "RC Skill (Detail & Concept): প্রসঙ্গ ছাড়া শুধু শব্দতালিকা মুখস্থ করলে কাছাকাছি শব্দের সূক্ষ্ম পার্থক্য ('nuanced usage') এবং কোথায় আনুষ্ঠানিক বনাম ঘরোয়া শব্দ বসবে ('register') তা গুলিয়ে যায়।"
+  },
+  {
+    "id": "en30_090",
+    "q": "\"Early bilingual dictionaries in nineteenth-century Bengal were compiled painstakingly by hand on index slips, yet their editors' careful cross-referencing of idioms laid the foundation for modern Bengali lexicography.\" What attitude does the author display toward those nineteenth-century editors?",
+    "options": [
+      "Mockery of their outdated manual methods",
+      "Admiration for their meticulous foundational scholarship",
+      "Skepticism about whether Bengali idioms existed then",
+      "Anger at their failure to use digital databases"
+    ],
+    "ans": 1,
+    "exp": "RC Skill (Author's Attitude): 'painstakingly', 'careful cross-referencing', এবং 'laid the foundation' শব্দগুচ্ছ ১৯শ শতকের অভিধানপ্রণেতাদের প্রতি লেখকের গভীর শ্রদ্ধা ও প্রশংসা ('admiration') প্রকাশ করছে।"
+  },
+  {
+    "id": "en30_091",
+    "q": "\"Offline-first educational apps prove transformative in rural regions where mobile broadband remains intermittent; once a compact compressed database is downloaded, students can query over a hundred thousand entries without spending a single megabyte.\" Which structural feature makes such apps especially valuable in rural areas?",
+    "options": [
+      "Requirement of high-speed fiber connections for every search",
+      "Continuous live video streaming from overseas servers",
+      "Local on-device storage that functions reliably without continuous internet access",
+      "Automatic deletion of dictionary entries after twenty-four hours"
+    ],
+    "ans": 2,
+    "exp": "RC Skill (Specific Detail): নিরবচ্ছিন্ন ইন্টারনেট ছাড়াই ('without spending a single megabyte') ডিভাইসের নিজস্ব সংকুচিত ডেটাবেস থেকে এক লক্ষের বেশি শব্দ খোঁজার সুবিধাই গ্রামীণ শিক্ষার্থীদের জন্য একে রূপান্তরমূলক করেছে।"
+  },
+  {
+    "id": "en30_092",
+    "q": "\"Although purists frequently lament that digital messaging erodes standard grammar, sociolinguists note that bilingual youths deftly code-switch—using clipped abbreviations with peers while preserving formal syntax in academic essays.\" What is the sociolinguists' viewpoint in this excerpt?",
+    "options": [
+      "Digital messaging has completely destroyed students' ability to write academic essays.",
+      "Bilingual youths never use informal abbreviations with their friends.",
+      "Purists and sociolinguists fully agree that abbreviations should be outlawed.",
+      "Young speakers adapt their language style appropriately to different contexts rather than losing formal grammar."
+    ],
+    "ans": 3,
+    "exp": "RC Skill (Contrasting Viewpoints): সমাজভাষাবিজ্ঞানীদের ('sociolinguists') মতে, তরুণেরা পরিস্থিতি অনুযায়ী ভাষা বদলাতে ('code-switch') জানে — বন্ধুদের সাথে সংক্ষিপ্ত ভাষা বললেও অ্যাকাডেমিক রচনায় প্রমিত ব্যাকরণ ঠিকই বজায় রাখে।"
+  },
+  {
+    "id": "en30_093",
+    "q": "\"Reading aloud with deliberate diaphragmatic breathing slows rushed articulation, allowing listeners to absorb complex clauses instead of struggling to parse a blur of syllables.\" Based on this excerpt, what is a direct benefit of slower, breath-supported reading?",
+    "options": [
+      "Clearer vocal delivery that improves listener comprehension",
+      "Reduction of vocabulary complexity in formal speeches",
+      "Elimination of the need for punctuation in written essays",
+      "Ability to speak twice as many words per minute"
+    ],
+    "ans": 0,
+    "exp": "RC Skill (Direct Cause-Effect): ডায়াফ্র্যাম্যাটিক শ্বাস-প্রশ্বাসসহ ধীর ও স্পষ্ট উচ্চারণ ('slows rushed articulation') শ্রোতাদের জটিল বাক্য সহজে বুঝতে ('absorb complex clauses') সাহায্য করে।"
+  },
+  {
+    "id": "en30_094",
+    "q": "\"Every living language borrows words across trade routes: English absorbed 'jute,' 'bungalow,' and 'veranda' from South Asia, just as Bengali adopted 'table,' 'chair,' and 'station' from English.\" What principle of linguistics does this excerpt best exemplify?",
+    "options": [
+      "Borrowed words disappear within a single generation.",
+      "Mutual lexical borrowing is a natural outcome of cultural and commercial contact.",
+      "Languages remain pure only when international trade is prohibited.",
+      "Bengali borrowed words from English, but English never borrowed from South Asia."
+    ],
+    "ans": 1,
+    "exp": "RC Skill (Generalization / Principle): উভয় ভাষাই বাণিজ্য ও সাংস্কৃতিক যোগাযোগের মাধ্যমে পরস্পর থেকে শব্দ গ্রহণ করেছে — প্রথম অপশনটি এই ভাষাতাত্ত্বিক সত্যটিকে যথাযথভাবে প্রকাশ করছে।"
+  },
+  {
+    "id": "en30_095",
+    "q": "\"During the seventeenth century, fine Dhaka muslin was woven so sheer from native Phuti Karpas cotton that an entire sari could pass through a signet ring; colonial tariffs and mechanized British mills eventually devastated this artisanal guild.\" According to the excerpt, what led to the decline of the Dhaka muslin guild?",
+    "options": [
+      "A volcanic eruption that destroyed every loom in Bengal",
+      "A complete lack of international demand for sheer cotton fabrics",
+      "A combination of colonial trade tariffs and competition from mechanized textile mills",
+      "The refusal of Bengal weavers to use native Phuti Karpas cotton"
+    ],
+    "ans": 2,
+    "exp": "RC Skill (Factual Comprehension): 'colonial tariffs and mechanized British mills' — ঔপনিবেশিক শুল্কনীতি ও ব্রিটিশ যান্ত্রিক বস্ত্রকলের প্রতিযোগিতাই ঐতিহ্যবাহী ঢাকাই মসলিন শিল্পের পতনের কারণ হিসেবে উল্লেখ করা হয়েছে।"
+  },
+  {
+    "id": "en30_096",
+    "q": "\"Unlike gold, whose supply grows slowly through costly mining, paper currency derives its purchasing power not from intrinsic metal value, but from collective public trust in the issuing central institution.\" What underpins the value of modern paper currency according to the excerpt?",
+    "options": [
+      "Periodic mining of rare minerals inside commercial institutions",
+      "Equal weight in gold coins carried beside every bill",
+      "The high physical cost of printing cotton-rag banknotes",
+      "Public confidence in the stability and credibility of the issuing central authority"
+    ],
+    "ans": 3,
+    "exp": "RC Skill (Core Concept): আধুনিক কাগজি মুদ্রার ক্রয়ক্ষমতার ভিত্তি হলো ইস্যুকারী কেন্দ্রীয় প্রতিষ্ঠানের প্রতি জনগণের সম্মিলিত আস্থা ('collective public trust')।"
+  },
+  {
+    "id": "en30_097",
+    "q": "\"When astronomers first detected unexpected wobbles in the orbit of Uranus, they did not discard Newton's law of gravitation; instead, they calculated where an unseen outer planet must lie—and promptly discovered Neptune in 1846.\" What does this historical episode demonstrate about scientific inquiry?",
+    "options": [
+      "Apparent anomalies can lead to major new discoveries when tested against robust theories.",
+      "Newton's law of gravitation failed to apply beyond the orbit of Saturn.",
+      "Neptune was discovered purely by random naked-eye stargazing.",
+      "Scientists immediately abandon established laws at the first unexpected observation."
+    ],
+    "ans": 0,
+    "exp": "RC Skill (Inference / Scientific Method): ইউরেনাসের কক্ষপথের বিচ্যুতি দেখে বিজ্ঞানীরা নিউটনের সূত্র বাতিল না করে বরং তার ভিত্তিতে অদেখা গ্রহ নেপচুন আবিষ্কার করেন — অর্থাৎ অসঙ্গতি পরীক্ষা করে বড় বৈজ্ঞানিক আবিষ্কার সম্ভব।"
+  },
+  {
+    "id": "en30_098",
+    "q": "\"Although antibiotics revolutionized twentieth-century medicine, their indiscriminate use in minor viral colds—against which antibiotics are biologically powerless—accelerates the evolution of drug-resistant bacteria.\" Which statement is directly supported by the excerpt?",
+    "options": [
+      "Drug-resistant bacteria evolved before antibiotics were ever invented.",
+      "Antibiotics do not cure viral colds and overusing them fuels bacterial resistance.",
+      "Antibiotics are equally effective against both viral colds and bacterial infections.",
+      "Physicians should prescribe antibiotics routinely for mild seasonal colds."
+    ],
+    "ans": 1,
+    "exp": "RC Skill (Factual Inference): অ্যান্টিবায়োটিক ভাইরাসজনিত সর্দির বিরুদ্ধে কাজ করে না ('biologically powerless'), অথচ অবিবেচকভাবে প্রয়োগ করলে অ্যান্টিবায়োটিক-প্রতিরোধী ব্যাকটেরিয়া তৈরি হয়।"
+  },
+  {
+    "id": "en30_099",
+    "q": "\"Archaeological digs at Wari-Bateshwar have uncovered punch-marked silver coins, semi-precious stone beads, and fortified ramparts, overturning older assumptions that ancient Bengal lacked early urban trading centers.\" In context, the word 'overturning' most nearly means —",
+    "options": [
+      "Confirming and praising",
+      "Physically burying",
+      "Refuting and replacing",
+      "Politely ignoring"
+    ],
+    "ans": 2,
+    "exp": "RC Skill (Vocabulary in Context): উয়ারী-বটেশ্বরের প্রত্নতাত্ত্বিক নিদর্শন প্রাচীন বাংলায় নগর বাণিজ্যকেন্দ্র না থাকার পুরোনো ধারণাকে ভুল প্রমাণ করে বদলে দিয়েছে — তাই 'overturning' = 'refuting and replacing'।"
+  },
+  {
+    "id": "en30_100",
+    "q": "\"Micro-insurance schemes that trigger automatic payouts whenever rainfall drops below a satellite-verified threshold eliminate lengthy field inspections, getting relief cash to drought-hit farmers within days instead of months.\" What is the chief operational advantage of index-based micro-insurance described here?",
+    "options": [
+      "Elimination of the need for any weather monitoring data",
+      "Guaranteed bumper harvests even during severe droughts",
+      "Zero premium costs funded entirely by private satellites",
+      "Rapid, automated disbursements without bureaucratic inspection delays"
+    ],
+    "ans": 3,
+    "exp": "RC Skill (Main Advantage): স্যাটেলাইট তথ্যের ভিত্তিতে স্বয়ংক্রিয়ভাবে দ্রুত অর্থ ছাড় ('automatic payouts ... within days instead of months') — এটাই দীর্ঘ পরিদর্শন-জটিলতা এড়িয়ে মূল সুবিধা।"
+  },
+  {
+    "id": "en30_101",
+    "q": "\"Because social media algorithms reward content that provokes outrage, sensational half-truths frequently outpace sober, fact-checked journalism—forcing readers to treat viral headlines with disciplined skepticism.\" According to the excerpt, why do sensational half-truths spread faster online?",
+    "options": [
+      "Platform algorithms prioritize engagement driven by strong emotional outrage.",
+      "Most readers actively prefer reading long statistical footnotes.",
+      "Algorithms automatically delete headlines that contain verified facts.",
+      "Fact-checked journalism is legally barred from appearing on social networks."
+    ],
+    "ans": 0,
+    "exp": "RC Skill (Cause-Effect): সোশ্যাল মিডিয়ার অ্যালগরিদম ক্ষোভ বা উত্তেজনা ('outrage') সৃষ্টিকারী কনটেন্টকে বেশি প্রচার করে, ফলে অর্ধসত্য গুজব দ্রুত ছড়িয়ে পড়ে।"
+  },
+  {
+    "id": "en30_102",
+    "q": "\"Traditional Bengali courtyard homes—with shaded verandas, high ceilings, and cross-ventilated mud or brick walls—maintained comfortable indoor air long before mechanical air conditioning existed.\" What is the author's main point about traditional courtyard architecture?",
+    "options": [
+      "It was structurally weaker than modern glass office towers.",
+      "It achieved passive climate comfort through smart, locally adapted design.",
+      "It relied heavily on imported mechanical cooling systems.",
+      "It functioned well only during cold winter months."
+    ],
+    "ans": 1,
+    "exp": "RC Skill (Main Idea): ছায়াযুক্ত বারান্দা, উঁচু ছাদ ও বাতাস চলাচলের ব্যবস্থার মাধ্যমে ঐতিহ্যবাহী উঠোন-বাড়িগুলো যান্ত্রিক এসি ছাড়াই প্রাকৃতিকভাবে ঘর ঠান্ডা রাখত ('passive climate comfort')।"
+  },
+  {
+    "id": "en30_103",
+    "q": "\"While automation displaces repetitive clerical tasks, historical waves of technological change suggest that productivity gains also generate entirely new categories of skilled work—provided education systems adapt swiftly.\" Under what condition does the author expect positive job outcomes from automation?",
+    "options": [
+      "Technological change must slow down to a complete halt.",
+      "Workers must accept lower wages indefinitely without retraining.",
+      "Education and training systems must update rapidly to equip workers for new roles.",
+      "Governments must ban all clerical automation permanently."
+    ],
+    "ans": 2,
+    "exp": "RC Skill (Conditional Clause Comprehension): 'provided education systems adapt swiftly' (= এই শর্তে যে শিক্ষাব্যবস্থা দ্রুত মানিয়ে নেয়) — এই শর্তটিই প্রথম অপশনে স্পষ্টভাবে প্রতিফলিত হয়েছে।"
+  },
+  {
+    "id": "en30_104",
+    "q": "\"A well-designed scientific experiment alters only a single variable at a time while holding all other conditions constant; otherwise, researchers cannot determine which factor actually produced the observed change.\" What happens if a researcher alters three variables simultaneously?",
+    "options": [
+      "The experiment automatically produces three times more accurate data.",
+      "Holding other conditions constant becomes unnecessary.",
+      "The hypothesis is immediately proven true without peer review.",
+      "It becomes impossible to isolate which specific variable caused the result."
+    ],
+    "ans": 3,
+    "exp": "RC Skill (Logical Application): একসাথে একাধিক চলক (variable) বদলালে ঠিক কোনটির প্রভাবে ফলাফল বদলেছে তা আর আলাদাভাবে নির্ণয় করা ('isolate') সম্ভব হয় না।"
+  },
+  {
+    "id": "en30_105",
+    "q": "\"Critics often treat solitude and loneliness as identical, yet solitude is a chosen stillness that nurtures reflection and creativity, whereas loneliness is an unwanted ache of disconnection.\" How does the author organize this sentence?",
+    "options": [
+      "By contrasting two commonly confused concepts",
+      "By presenting a cause-and-effect chain of economic decline",
+      "By listing statistical evidence from clinical surveys",
+      "By narrating a chronological sequence of childhood memories"
+    ],
+    "ans": 0,
+    "exp": "RC Skill (Rhetorical Structure): 'yet ... whereas' ব্যবহার করে দুটি প্রায়ই গুলিয়ে ফেলা ধারণা ('solitude' = স্বেচ্ছানির্জনতা বনাম 'loneliness' = নিঃসঙ্গতার বেদনা)-র মধ্যে স্পষ্ট পার্থক্য ('contrasting') দেখানো হয়েছে।"
+  },
+  {
+    "id": "en30_106",
+    "q": "\"When a coastal town pumps groundwater faster than monsoon rains can recharge the aquifer, seawater creeps inland underground, turning once-sweet tubewells brackish.\" What triggers saltwater intrusion into coastal tubewells?",
+    "options": [
+      "Planting deep-rooted coastal trees near the shore",
+      "Over-extraction of groundwater beyond the natural rate of monsoon recharge",
+      "Excessive monsoon rainfall overflowing freshwater ponds",
+      "Installing solar pumps instead of manual handpumps"
+    ],
+    "ans": 1,
+    "exp": "RC Skill (Scientific Process): বর্ষার পানি দিয়ে ভূগর্ভস্থ স্তর পুনর্ভরণের চেয়ে দ্রুত হারে পানি উত্তোলন করলে ('pumps groundwater faster than ... recharge') সমুদ্রের লোনা পানি মাটির নিচ দিয়ে ভেতরে ঢুকে পড়ে।"
+  },
+  {
+    "id": "en30_107",
+    "q": "\"Although the committee's final report runs to four hundred pages, its core recommendation is disarmingly simple: publish every municipal procurement contract online in a searchable open format.\" What does 'disarmingly simple' imply about the recommendation?",
+    "options": [
+      "It removes all security measures from government websites.",
+      "It is dangerously naive and impossible to implement.",
+      "It is unexpectedly straightforward and sensible despite the report's massive length.",
+      "It was written to confuse municipal contractors intentionally."
+    ],
+    "ans": 2,
+    "exp": "RC Skill (Tone & Phrase Meaning): ৪০০ পৃষ্ঠার বিশাল প্রতিবেদনের মূল সুপারিশটি অপ্রত্যাশিতভাবে সহজ, স্বচ্ছ ও কার্যকর — 'disarmingly simple' ইতিবাচক ও প্রশংসাসূচক অর্থে ব্যবহৃত হয়েছে।"
+  },
+  {
+    "id": "en30_108",
+    "q": "\"Early twentieth-century polymath Jagadish Chandra Bose refused to patent his pioneering radio-wave receivers, believing that scientific discoveries belonged to humanity rather than private monopolies.\" Which trait of Jagadish Chandra Bose is most emphasized in this excerpt?",
+    "options": [
+      "Doubt about whether radio waves could travel long distances",
+      "A desire to maximize personal commercial royalties",
+      "Reluctance to share experimental findings with colleagues",
+      "Altruistic commitment to open, shared scientific knowledge"
+    ],
+    "ans": 3,
+    "exp": "RC Skill (Character Inference): পেটেন্ট না নিয়ে বিজ্ঞানকে মানবজাতির কল্যাণে উন্মুক্ত রাখার সিদ্ধান্ত জগদীশ চন্দ্র বসুর নিঃস্বার্থ ও পরোপকারী ('altruistic') বিজ্ঞানমনস্কতাকে তুলে ধরে।"
+  },
+  {
+    "id": "en30_109",
+    "q": "\"Comparing two regions solely by their gross domestic product overlooks unpaid caregiving, ecological health, and income distribution—vital dimensions that determine whether ordinary families actually flourish.\" What is the author's main criticism of relying only on GDP?",
+    "options": [
+      "It omits crucial social, environmental, and equity indicators of real well-being.",
+      "It focuses too heavily on ecological health rather than industrial output.",
+      "It exaggerates the financial value of unpaid household caregiving.",
+      "It cannot be calculated in countries with large agricultural sectors."
+    ],
+    "ans": 0,
+    "exp": "RC Skill (Argument Analysis): শুধু জিডিপি দিয়ে বিচার করলে গৃহস্থালি শ্রম, পরিবেশের স্বাস্থ্য ও আয়ের সুষম বণ্টনের মতো জীবনমানের মৌলিক দিকগুলো বাদ পড়ে যায়।"
+  },
+  {
+    "id": "en30_110",
+    "q": "\"In the Sundarbans, honey collectors traditionally leave a portion of every wild comb intact so the bee colony can regenerate before the next season—an unwritten rule that modern conservationists recognize as sustainable harvesting.\" What does this traditional practice demonstrate?",
+    "options": [
+      "Wild bee colonies thrive only when entire hives are cleared completely.",
+      "Indigenous resource customs can embody sound ecological sustainability.",
+      "Honey harvesting in the Sundarbans takes place exclusively in winter.",
+      "Modern conservationists reject all traditional rural customs."
+    ],
+    "ans": 1,
+    "exp": "RC Skill (Inference): মৌয়ালদের মৌচাকের অংশবিশেষ অক্ষত রেখে মধু সংগ্রহের অলিখিত প্রথা প্রমাণ করে যে স্থানীয় ঐতিহ্যবাহী জ্ঞান অনেক সময় গভীর পরিবেশগত টেকসই নীতির ধারক।"
+  },
+  {
+    "id": "en30_111",
+    "q": "\"When a leader surrounds herself exclusively with yes-men who echo every proposal without scrutiny, minor strategic blind spots silently compound into institutional crises.\" Which phrase best summarizes the danger warned against in this excerpt?",
+    "options": [
+      "Healthy dissent during board meetings",
+      "Overly slow democratic deliberation",
+      "Groupthink fueled by sycophancy",
+      "Transparent external auditing"
+    ],
+    "ans": 2,
+    "exp": "RC Skill (Synthesis & Vocabulary): কেবল 'yes-men' (চাটুকার) পরিবেষ্টিত থাকলে কোনো প্রস্তাবের ত্রুটি ধরা পড়ে না এবং ছোট ভুল বড় সংকটে রূপ নেয় — এর নিখুঁত সংশ্লেষণ হলো 'Groupthink fueled by sycophancy'।"
+  },
+  {
+    "id": "en30_112",
+    "q": "\"Rather than memorizing formulas mechanically, top problem-solvers test extreme cases—asking what happens when a value approaches zero or infinity—to verify whether an algebraic expression makes intuitive sense.\" What strategy do top problem-solvers use according to the excerpt?",
+    "options": [
+      "Memorizing every textbook derivation word for word without testing",
+      "Guessing answers randomly before reading the problem statement",
+      "Avoiding algebra whenever numbers exceed one hundred",
+      "Checking boundary or extreme values to validate whether a formula behaves logically"
+    ],
+    "ans": 3,
+    "exp": "RC Skill (Comprehension): চরম মান ('zero or infinity') বসিয়ে সূত্রটি যুক্তিসঙ্গত আচরণ করছে কিনা তা যাচাই করাই ('Checking boundary or extreme values') এখানে মূল কৌশল হিসেবে বর্ণিত হয়েছে।"
+  }
+]

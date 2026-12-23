@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en27_001",
+    "q": "What does the idiom 'burn the midnight oil' mean?",
+    "options": [
+      "To study or work late into the night",
+      "To abandon a difficult project",
+      "To start a fire accidentally",
+      "To waste valuable fuel carelessly"
+    ],
+    "ans": 0,
+    "exp": "Idiom Meaning: 'burn the midnight oil' = গভীর রাত পর্যন্ত জেগে পড়াশোনা বা কঠোর পরিশ্রম করা (প্রাচীনকালে রাত জেগে তেলের বাতি জ্বালিয়ে কাজ করার প্রথা থেকে এর উৎপত্তি)।"
+  },
+  {
+    "id": "en27_002",
+    "q": "What does 'a white elephant' mean?",
+    "options": [
+      "An extremely rare lucky omen",
+      "A costly possession that is burdensome and of little practical use",
+      "A huge charitable donation",
+      "A priceless national treasure loved by everyone"
+    ],
+    "ans": 1,
+    "exp": "Idiom Meaning: 'a white elephant' = দেখতে জাঁকজমকপূর্ণ কিন্তু অত্যন্ত ব্যয়বহুল ও কাজের চেয়ে বোঝা বেশি এমন সম্পত্তি ('a costly but useless burden')।"
+  },
+  {
+    "id": "en27_003",
+    "q": "What does 'to smell a rat' mean in \"The auditor began to smell a rat when two invoices carried identical serial numbers\"?",
+    "options": [
+      "To notice a foul odor in the basement",
+      "To catch a literal rodent in the office",
+      "To suspect trickery, fraud, or something wrong",
+      "To verify a document quickly"
+    ],
+    "ans": 2,
+    "exp": "Idiom Meaning: 'smell a rat' = কোনো ষড়যন্ত্র, প্রতারণা বা গোপন গড়মিলের গন্ধ পাওয়া / সন্দেহ হওয়া ('suspect deception, trickery, or foul play')।"
+  },
+  {
+    "id": "en27_004",
+    "q": "What does 'once in a blue moon' mean?",
+    "options": [
+      "Without any prior warning",
+      "Every full-moon night",
+      "Once every single week",
+      "Very rarely"
+    ],
+    "ans": 3,
+    "exp": "Idiom Meaning: 'once in a blue moon' = কদাচিৎ / খুব কম সময়ই ঘটে এমন ('very rarely'; বাংলায় 'ডুমুরের ফুল' বা 'অমাবস্যার চাঁদ'-এর কাছাকাছি)।"
+  },
+  {
+    "id": "en27_005",
+    "q": "What does the idiom 'spill the beans' mean?",
+    "options": [
+      "To reveal secret or confidential information prematurely",
+      "To cancel a planned gathering",
+      "To drop groceries on the kitchen floor",
+      "To waste a generous research grant"
+    ],
+    "ans": 0,
+    "exp": "Idiom Meaning: 'spill the beans' = অনিচ্ছাকৃতভাবে বা আগেভাগেই কোনো গোপন তথ্য ফাঁস করে দেওয়া ('divulge a secret')। একই অর্থে 'let the cat out of the bag' বসে।"
+  },
+  {
+    "id": "en27_006",
+    "q": "What does 'to bury the hatchet' mean?",
+    "options": [
+      "To postpone an urgent decision",
+      "To end a quarrel and make peace",
+      "To hide criminal evidence underground",
+      "To sharpen weapons for battle"
+    ],
+    "ans": 1,
+    "exp": "Idiom Meaning: 'bury the hatchet' = পুরোনো শত্রুতা, ক্ষোভ বা বিবাদ চিরতরে মিটিয়ে শান্তি ও বন্ধুত্ব স্থাপন করা ('make peace / end a long-standing feud')।"
+  },
+  {
+    "id": "en27_007",
+    "q": "What does 'Achilles' heel' signify?",
+    "options": [
+      "An unbeatable physical advantage",
+      "A minor foot injury from running",
+      "A single fatal weakness in an otherwise strong person or system",
+      "A heroic victory against great odds"
+    ],
+    "ans": 2,
+    "exp": "Idiom Origin & Meaning: গ্রিক বীর অ্যাকিলিসের গোড়ালিই ছিল তাঁর একমাত্র দুর্বল স্থান; তাই 'Achilles' heel' = কোনো শক্তিশালী ব্যক্তি বা ব্যবস্থার একমাত্র মারাত্মক দুর্বল দিক ('a vulnerable weak point')।"
+  },
+  {
+    "id": "en27_008",
+    "q": "What does 'at sixes and sevens' mean?",
+    "options": [
+      "Divided equally among partners",
+      "Arranged in neat numerical order",
+      "Working continuously for thirteen hours",
+      "In a state of total confusion or disarray"
+    ],
+    "ans": 3,
+    "exp": "Idiom Meaning: 'at sixes and sevens' = সম্পূর্ণ এলোমেলো, বিশৃঙ্খল বা হতভম্ব অবস্থায় থাকা ('in a state of total disorder, confusion, or disarray')।"
+  },
+  {
+    "id": "en27_009",
+    "q": "What does 'to beat around the bush' mean?",
+    "options": [
+      "To avoid getting directly to the main point",
+      "To clear wild shrubs along a trail",
+      "To speak with blunt, harsh honesty",
+      "To investigate a rumor thoroughly"
+    ],
+    "ans": 0,
+    "exp": "Idiom Meaning: 'beat around / about the bush' = মূল বা অস্বস্তিকর প্রসঙ্গে সরাসরি না এসে ঘুরিয়ে-পেঁচিয়ে অপ্রাসঙ্গিক কথা বলা ('avoid getting directly to the main point')।"
+  },
+  {
+    "id": "en27_010",
+    "q": "What does 'a bolt from the blue' mean?",
+    "options": [
+      "A scientific breakthrough after decades of work",
+      "A sudden, completely unexpected event or shock",
+      "A predictable seasonal monsoon shower",
+      "A welcome financial bonus"
+    ],
+    "ans": 1,
+    "exp": "Idiom Meaning: 'a bolt from the blue' = বিনা মেঘে বজ্রপাত — অর্থাৎ সম্পূর্ণ অপ্রত্যাশিত ও আকস্মিক কোনো দুঃসংবাদ বা ঘটনা ('a sudden unexpected shock')।"
+  },
+  {
+    "id": "en27_011",
+    "q": "What does 'to bite the bullet' mean?",
+    "options": [
+      "To surrender immediately without a fight",
+      "To argue over trivial details",
+      "To endure a painful or difficult situation with courage",
+      "To criticize someone harshly in public"
+    ],
+    "ans": 2,
+    "exp": "Idiom Meaning: 'bite the bullet' = দাঁত চেপে সাহসের সাথে কোনো অনিবার্য কঠিন, অপ্রীতিকর বা কষ্টকর কাজ মেনে নেওয়া ('face a painful or hard task bravely')।"
+  },
+  {
+    "id": "en27_012",
+    "q": "What does 'by hook or by crook' mean?",
+    "options": [
+      "Purely by lucky coincidence",
+      "Strictly through lawful channels",
+      "Only with the help of a skilled mentor",
+      "By any means possible, fair or unfair"
+    ],
+    "ans": 3,
+    "exp": "Idiom Meaning: 'by hook or by crook' = যেকোনো উপায়েই হোক — তা ন্যায়সঙ্গত হোক বা অন্যায় পথেই হোক ('by any means whatsoever, whether fair or foul')।"
+  },
+  {
+    "id": "en27_013",
+    "q": "What does 'to call a spade a spade' mean?",
+    "options": [
+      "To speak plainly and bluntly without euphemisms",
+      "To work diligently in agriculture",
+      "To flatter powerful officials",
+      "To exaggerate minor flaws unfairly"
+    ],
+    "ans": 0,
+    "exp": "Idiom Meaning: 'call a spade a spade' = কোনো রাখঢাক, ভণিতা বা কোমল ছদ্মবেশ না রেখে স্পষ্ট ভাষায় সরাসরি সত্য কথা বলা ('speak frankly and plainly')।"
+  },
+  {
+    "id": "en27_014",
+    "q": "What does 'a dark horse' mean?",
+    "options": [
+      "An obsolete machine kept in storage",
+      "An unexpected winner or candidate whose abilities were previously unknown",
+      "A dishonest competitor who breaks every rule",
+      "A famous champion expected to win easily"
+    ],
+    "ans": 1,
+    "exp": "Idiom Meaning: 'a dark horse' = অখ্যাত বা কম পরিচিত প্রতিযোগী যে নিজের লুকানো সামর্থ্যে অপ্রত্যাশিতভাবে জয়ী হয়ে সবাইকে চমকে দেয় ('an unexpected winner')।"
+  },
+  {
+    "id": "en27_015",
+    "q": "What does 'crocodile tears' refer to?",
+    "options": [
+      "Deep sorrow after a tragic loss",
+      "Sudden irritation from river dust",
+      "Insincere or hypocritical display of grief",
+      "Tears of overwhelming joy"
+    ],
+    "ans": 2,
+    "exp": "Idiom Meaning: 'crocodile tears' = মায়াকান্না — অর্থাৎ হৃদয়ে দুঃখ না থাকলেও লোকদেখানো কৃত্রিম শোক প্রকাশ করা ('hypocritical or insincere display of grief')।"
+  },
+  {
+    "id": "en27_016",
+    "q": "What does 'to cut corners' mean?",
+    "options": [
+      "To exceed quality standards voluntarily",
+      "To design sharp geometric blueprints",
+      "To travel along a scenic mountain route",
+      "To do something cheaply or carelessly by skipping essential steps"
+    ],
+    "ans": 3,
+    "exp": "Idiom Meaning: 'cut corners' = সময় বা খরচ বাঁচাতে গিয়ে জরুরি ধাপ বাদ দিয়ে ও মান নষ্ট করে শর্টকাট নেওয়া ('sacrifice quality to save time or money')।"
+  },
+  {
+    "id": "en27_017",
+    "q": "What does 'a feather in one's cap' mean?",
+    "options": [
+      "An achievement to be proud of",
+      "A foolish decorative habit",
+      "A trivial excuse for failure",
+      "A heavy burden of guilt"
+    ],
+    "ans": 0,
+    "exp": "Idiom Meaning: 'a feather in one's cap' = গর্ব করার মতো নতুন কোনো কৃতিত্ব, সাফল্য বা সম্মানজনক অর্জন ('a notable personal achievement or honor')।"
+  },
+  {
+    "id": "en27_018",
+    "q": "What does 'to sit on the fence' mean?",
+    "options": [
+      "To guard a property vigilantly",
+      "To remain undecided and refuse to take either side",
+      "To support the winning candidate early",
+      "To mediate a dispute boldly"
+    ],
+    "ans": 1,
+    "exp": "Idiom Meaning: 'sit on the fence' = কোনো বিবাদ বা নির্বাচনে কোনো পক্ষ না নিয়ে দোদুল্যমান বা নিরপেক্ষ অবস্থান নেওয়া ('remain neutral or undecided')।"
+  },
+  {
+    "id": "en27_019",
+    "q": "What does 'to leave no stone unturned' mean?",
+    "options": [
+      "To abandon a search after the first obstacle",
+      "To ruin an archaeological excavation",
+      "To make every possible effort to achieve a goal",
+      "To delegate all work to assistants"
+    ],
+    "ans": 2,
+    "exp": "Idiom Meaning: 'leave no stone unturned' = কোনো লক্ষ্য অর্জনে বা নিবিড় অনুসন্ধানে সম্ভাব্য কোনো চেষ্টার ত্রুটি না রাখা ('try every possible means')।"
+  },
+  {
+    "id": "en27_020",
+    "q": "What does 'at the eleventh hour' mean?",
+    "options": [
+      "Well ahead of the planned schedule",
+      "After the deadline has already expired",
+      "Exactly at eleven in the morning",
+      "At the very last possible moment before a deadline"
+    ],
+    "ans": 3,
+    "exp": "Idiom Meaning: 'at the eleventh hour' = একদম শেষ মুহূর্তে, সময়সীমা ফুরিয়ে যাওয়ার ঠিক আগে ('at the very last possible moment before a deadline')।"
+  },
+  {
+    "id": "en27_021",
+    "q": "What does 'to hit the nail on the head' mean?",
+    "options": [
+      "To identify the exact cause or state something with pinpoint accuracy",
+      "To make a clumsy carpentry mistake",
+      "To postpone a difficult conversation",
+      "To punish someone excessively"
+    ],
+    "ans": 0,
+    "exp": "Idiom Meaning: 'hit the nail on the head' = ঠিক আসল কথাটি বলা বা সমস্যার মূল কারণটি একদম নিখুঁতভাবে চিহ্নিত করা ('state something with pinpoint accuracy')।"
+  },
+  {
+    "id": "en27_022",
+    "q": "What does 'to add fuel to the fire' mean?",
+    "options": [
+      "To inspire hardworking volunteers",
+      "To make an already bad conflict or problem even worse",
+      "To warm up a freezing camp safely",
+      "To resolve a heated argument calmly"
+    ],
+    "ans": 1,
+    "exp": "Idiom Meaning: 'add fuel to the fire / flames' = আগুনে ঘি ঢালা — অর্থাৎ চলমান বিবাদ বা সংকটকে আরও উসকে দিয়ে তীব্রতর করা ('worsen an existing conflict')।"
+  },
+  {
+    "id": "en27_023",
+    "q": "What does 'a wild-goose chase' signify?",
+    "options": [
+      "An exciting wildlife expedition",
+      "A well-organized rescue operation",
+      "A futile, hopeless pursuit of something unattainable",
+      "A swift and profitable business venture"
+    ],
+    "ans": 2,
+    "exp": "Idiom Meaning: 'a wild-goose chase' = পণ্ডশ্রম বা ব্যর্থ অন্বেষণ — এমন কিছুর পেছনে ছুটে সময় নষ্ট করা যা কখনো পাওয়া যাবে না ('a foolish and hopeless pursuit')।"
+  },
+  {
+    "id": "en27_024",
+    "q": "What does 'to throw in the towel' mean?",
+    "options": [
+      "To offer generous help to a rival",
+      "To start a rigorous training regimen",
+      "To celebrate an unexpected triumph",
+      "To admit defeat and give up"
+    ],
+    "ans": 3,
+    "exp": "Idiom Meaning: বক্সিং রিং-এ পরাজয় মেনে তোয়ালে ছুড়ে ফেলার প্রথা থেকে 'throw in the towel' = হার মেনে হাল ছেড়ে দেওয়া ('surrender / quit')।"
+  },
+  {
+    "id": "en27_025",
+    "q": "What does 'under the weather' mean?",
+    "options": [
+      "Feeling slightly ill or unwell",
+      "Forecasting regional rainfall accurately",
+      "Protected by a sturdy cyclone shelter",
+      "Standing outdoors during a monsoon storm"
+    ],
+    "ans": 0,
+    "exp": "Idiom Meaning: 'under the weather' = শারীরিকভাবে সামান্য অসুস্থ, দুর্বল বা কিছুটা ক্লান্ত বোধ করা ('feeling slightly unwell, sick, or out of sorts')।"
+  },
+  {
+    "id": "en27_026",
+    "q": "What does 'in cold blood' mean?",
+    "options": [
+      "Accidentally in a moment of panic",
+      "Deliberately and ruthlessly without emotion",
+      "During freezing winter temperatures",
+      "Out of noble self-defense"
+    ],
+    "ans": 1,
+    "exp": "Idiom Meaning: 'in cold blood' = ঠান্ডা মাথায়, নিষ্ঠুরভাবে, কোনো মায়া-মমতা ছাড়াই পূর্বপরিকল্পিতভাবে ('cruelly and deliberately without mercy or emotion')।"
+  },
+  {
+    "id": "en27_027",
+    "q": "What does 'to read between the lines' mean?",
+    "options": [
+      "To memorize every sentence word for word",
+      "To check a manuscript only for typos",
+      "To grasp the hidden or implied meaning not stated directly",
+      "To skim a book superficially"
+    ],
+    "ans": 2,
+    "exp": "Idiom Meaning: 'read between the lines' = সরাসরি স্পষ্ট ভাষায় লেখা নেই এমন অন্তর্নিহিত বা গূঢ় অর্থ বুঝে নেওয়া ('understand the implicit or hidden meaning')।"
+  },
+  {
+    "id": "en27_028",
+    "q": "What does 'a blessing in disguise' mean?",
+    "options": [
+      "A sudden stroke of pure bad luck",
+      "A public award given anonymously",
+      "A deceptive scam pretending to be charity",
+      "An apparent misfortune that ultimately brings good results"
+    ],
+    "ans": 3,
+    "exp": "Idiom Meaning: 'a blessing in disguise' = ছদ্মবেশী আশীর্বাদ — শুরুতে খারাপ মনে হলেও শেষ পর্যন্ত যা কল্যাণ বয়ে আনে ('a hidden benefit from an apparent setback')।"
+  },
+  {
+    "id": "en27_029",
+    "q": "What does 'to burn one's boats / bridges' mean?",
+    "options": [
+      "To make a decision that eliminates any possibility of turning back",
+      "To repair damaged coastal infrastructure",
+      "To hesitate before taking a bold step",
+      "To sabotage an opponent's ferry service"
+    ],
+    "ans": 0,
+    "exp": "Idiom Meaning: 'burn one's boats / bridges' = পেছনে ফেরার সব পথ চিরতরে বন্ধ করে চূড়ান্ত অঙ্গীকার করা ('cut off all retreat / commit irrevocably')।"
+  },
+  {
+    "id": "en27_030",
+    "q": "What does 'to face the music' mean?",
+    "options": [
+      "To ignore valid criticism cheerfully",
+      "To accept and confront the unpleasant consequences of one's actions",
+      "To boast loudly about minor victories",
+      "To attend a classical sitar recital"
+    ],
+    "ans": 1,
+    "exp": "Idiom Meaning: 'face the music' = নিজের ভুল বা কাজের অপ্রিয় পরিণতি, সমালোচনা বা শাস্তির সাহসের সাথে মুখোমুখি হওয়া ('accept unpleasant consequences')।"
+  },
+  {
+    "id": "en27_031",
+    "q": "What does 'to keep someone at arm's length' mean?",
+    "options": [
+      "To offer unconditional financial backing",
+      "To embrace a returning relative warmly",
+      "To avoid becoming overly friendly or intimate with someone",
+      "To measure distances precisely without tools"
+    ],
+    "ans": 2,
+    "exp": "Idiom Meaning: 'keep at arm's length' = কাউকে নিরাপদ দূরত্বে রাখা এবং অতিরিক্ত ঘনিষ্ঠতা বা জড়িত হওয়া এড়িয়ে চলা ('avoid intimacy or close involvement')।"
+  },
+  {
+    "id": "en27_032",
+    "q": "What does 'a maiden speech' mean?",
+    "options": [
+      "An improvised joke told at a banquet",
+      "A farewell lecture delivered upon retirement",
+      "A speech criticizing outdated customs",
+      "A person's very first public speech, especially in parliament"
+    ],
+    "ans": 3,
+    "exp": "Idiom Meaning: 'a maiden speech' = কোনো বক্তা বা সংসদ সদস্যের জীবনের প্রথম আনুষ্ঠানিক ভাষণ ('first formal public speech')। (একইভাবে 'maiden voyage' = জাহাজের প্রথম সমুদ্রযাত্রা।)"
+  },
+  {
+    "id": "en27_033",
+    "q": "What does 'red tape' mean in public administration?",
+    "options": [
+      "Excessive bureaucratic rules and paperwork that cause delays",
+      "Rapid digital approval of civic permits",
+      "An emergency ribbon marking a flood zone",
+      "A ceremonial ribbon cut at inaugurations"
+    ],
+    "ans": 0,
+    "exp": "Idiom Meaning: 'red tape' = লাল ফিতার দৌরাত্ম্য — অর্থাৎ অযথা আমলাতান্ত্রিক জটিলতা ও দীর্ঘসূত্রতা ('excessive official bureaucracy causing delay')।"
+  },
+  {
+    "id": "en27_034",
+    "q": "What does 'to take something with a grain of salt' mean?",
+    "options": [
+      "To accept every rumor as indisputable fact",
+      "To view a claim with healthy skepticism rather than full belief",
+      "To season a bland dish generously",
+      "To reject an eyewitness report angrily"
+    ],
+    "ans": 1,
+    "exp": "Idiom Meaning: 'take with a grain / pinch of salt' = কোনো দাবি বা গুজব পুরোপুরি বিশ্বাস না করে কিছুটা সন্দেহের চোখে যাচাই করা ('view with skepticism')।"
+  },
+  {
+    "id": "en27_035",
+    "q": "What does 'to let sleeping dogs lie' advise?",
+    "options": [
+      "To neglect urgent structural repairs",
+      "To confront every past grievance immediately",
+      "Not to stir up old conflicts or troubles that have settled down",
+      "To feed stray animals near the harbor"
+    ],
+    "ans": 2,
+    "exp": "Idiom Meaning: 'let sleeping dogs lie' = মিটে যাওয়া পুরোনো ঝামেলা, বিতর্ক বা বিবাদ নতুন করে খুঁচিয়ে না তোলা ('avoid restarting past trouble or conflict')।"
+  },
+  {
+    "id": "en27_036",
+    "q": "What does 'to see eye to eye' mean?",
+    "options": [
+      "To disagree sharply on policy",
+      "To inspect a specimen under a lens",
+      "To stare angrily at a rival",
+      "To agree completely with someone"
+    ],
+    "ans": 3,
+    "exp": "Idiom Meaning: 'see eye to eye (with someone)' = কারো সাথে দৃষ্টিভঙ্গি বা মতামতে সম্পূর্ণ একমত হওয়া ('be in full and complete agreement with someone')।"
+  },
+  {
+    "id": "en27_037",
+    "q": "What does 'to break the ice' mean?",
+    "options": [
+      "To ease initial awkwardness and start friendly conversation",
+      "To end a long-standing friendship abruptly",
+      "To announce a shocking resignation",
+      "To shatter frozen pipes during winter"
+    ],
+    "ans": 0,
+    "exp": "Idiom Meaning: 'break the ice' = প্রথম সাক্ষাতের জড়তা বা গম্ভীর নীরবতা ভেঙে সহজ পরিবেশ তৈরি করা ('relieve social tension and initiate conversation')।"
+  },
+  {
+    "id": "en27_038",
+    "q": "What does 'a storm in a teacup' mean?",
+    "options": [
+      "A dangerous cyclone forming offshore",
+      "Great fuss or uproar over a trivial matter",
+      "A quiet, thoughtful afternoon debate",
+      "A bitter war between major powers"
+    ],
+    "ans": 1,
+    "exp": "Idiom Meaning: 'a storm in a teacup' (আমেরিকান রূপ: 'tempest in a teapot') = তুচ্ছ ও সামান্য বিষয় নিয়ে অযথা বিরাট হইচই করা ('big fuss over a small issue')।"
+  },
+  {
+    "id": "en27_039",
+    "q": "What does 'to go the extra mile' mean?",
+    "options": [
+      "To take a wrong highway exit accidentally",
+      "To refuse additional assignments politely",
+      "To make a greater effort than what is normally expected",
+      "To charge customers extra shipping fees"
+    ],
+    "ans": 2,
+    "exp": "Idiom Meaning: 'go the extra mile' = স্বাভাবিক দায়িত্ব বা প্রত্যাশার চেয়েও বেশি আন্তরিক শ্রম ও চেষ্টা দেওয়া ('make extra effort beyond duty')।"
+  },
+  {
+    "id": "en27_040",
+    "q": "What does 'by fits and starts' mean?",
+    "options": [
+      "With steady, uninterrupted discipline",
+      "At astonishingly high speed",
+      "Following a strict scientific timetable",
+      "Irregularly, with frequent stops and restarts"
+    ],
+    "ans": 3,
+    "exp": "Idiom Meaning: 'by fits and starts' = অনিয়মিতভাবে / থেমে থেমে কাজ করা, একটানা ধারাবাহিকতা ছাড়া ('irregularly, with frequent stops and restarts')।"
+  },
+  {
+    "id": "en27_041",
+    "q": "What does 'to turn a blind eye to' mean?",
+    "options": [
+      "To pretend not to notice something wrong or illegal",
+      "To lose eyesight due to an injury",
+      "To examine an invoice with extreme care",
+      "To punish minor errors severely"
+    ],
+    "ans": 0,
+    "exp": "Idiom Meaning: 'turn a blind eye to' = কোনো অন্যায়, অনিয়ম বা ত্রুটি জেনেও না দেখার ভান করে উপেক্ষা করা ('deliberately ignore wrongdoing')।"
+  },
+  {
+    "id": "en27_042",
+    "q": "What does 'in the nick of time' mean?",
+    "options": [
+      "Several weeks ahead of schedule",
+      "Just before it is too late",
+      "At an unspecified date next year",
+      "Hours after the deadline closed"
+    ],
+    "ans": 1,
+    "exp": "Idiom Meaning: 'in the nick of time' = একদম ঠিক সময়মতো, আর এক মুহূর্ত দেরি হলেই বড় বিপদ বা ক্ষতি ঘটত ('just in time / at the last critical moment')।"
+  },
+  {
+    "id": "en27_043",
+    "q": "What does 'to weather the storm' mean?",
+    "options": [
+      "To surrender during a financial downturn",
+      "To cancel a voyage before rain starts",
+      "To survive a severe crisis or period of hardship successfully",
+      "To forecast seasonal cyclones accurately"
+    ],
+    "ans": 2,
+    "exp": "Idiom Meaning: 'weather the storm' = বড় কোনো সংকট, অর্থনৈতিক মন্দা বা কঠিন দুর্দিন সাহসের সাথে কাটিয়ে টিকে থাকা ('survive a difficult crisis successfully')।"
+  },
+  {
+    "id": "en27_044",
+    "q": "What does 'to pull someone's leg' mean?",
+    "options": [
+      "To exploit a colleague's hard work",
+      "To trip a rival during a race",
+      "To rescue a hiker from a steep cliff",
+      "To tease or joke with someone playfully"
+    ],
+    "ans": 3,
+    "exp": "Idiom Meaning: 'pull someone's leg' = কাউকে নির্দোষ হাসিঠাট্টা বা কৌতুক করে মজার ছলে সাময়িকভাবে বোকা বানানো ('tease playfully / joke with someone')।"
+  },
+  {
+    "id": "en27_045",
+    "q": "What does 'a Pyrrhic victory' denote?",
+    "options": [
+      "A victory won at such an enormous cost that it feels like a defeat",
+      "An effortless triumph with zero losses",
+      "A draw where neither side scores",
+      "A dishonest win achieved by bribery"
+    ],
+    "ans": 0,
+    "exp": "Historical Idiom! রাজা পিরাস রোমানদের হারালেও তাঁর প্রায় পুরো সেনাবাহিনী ধ্বংস হয়ে যায়; তাই 'a Pyrrhic victory' = এমন জয় যার মূল্য এত চড়া যে তা পরাজয়েরই শামিল!"
+  },
+  {
+    "id": "en27_046",
+    "q": "What does 'to cross the Rubicon' mean?",
+    "options": [
+      "To retreat from a risky negotiation",
+      "To take an irrevocable, decisive step of major consequence",
+      "To postpone a border survey",
+      "To ferry goods safely across a calm canal"
+    ],
+    "ans": 1,
+    "exp": "Historical Idiom! জুলিয়াস সিজার রুবিকন নদী পার হয়ে রোমের গৃহযুদ্ধ অনিবার্য করে তোলেন; তাই 'cross the Rubicon' = এমন চূড়ান্ত ও অপরিবর্তনীয় পদক্ষেপ নেওয়া যা থেকে আর ফেরা যায় না।"
+  },
+  {
+    "id": "en27_047",
+    "q": "What does 'a swan song' mean?",
+    "options": [
+      "A joyous celebration of a beginner's debut",
+      "A harsh criticism from a rival critic",
+      "A person's final public performance or work before retirement or death",
+      "A folk melody sung during spring harvests"
+    ],
+    "ans": 2,
+    "exp": "Idiom Meaning: 'a swan song' = কোনো শিল্পী, লেখক বা খেলোয়াড়ের অবসর বা মৃত্যুর আগে শেষ উল্লেখযোগ্য কীর্তি বা পরিবেশনা ('final work or farewell performance')।"
+  },
+  {
+    "id": "en27_048",
+    "q": "What does 'to throw cold water on' mean?",
+    "options": [
+      "To praise a bold innovation warmly",
+      "To extinguish a kitchen grease fire safely",
+      "To refresh exhausted marathon runners",
+      "To discourage or dampen enthusiasm for a plan"
+    ],
+    "ans": 3,
+    "exp": "Idiom Meaning: 'throw / pour cold water on (a plan)' = কোনো উৎসাহ, প্রস্তাব বা পরিকল্পনাকে নিরুৎসাহিত করে দমিয়ে দেওয়া ('discourage / dampen enthusiasm')।"
+  },
+  {
+    "id": "en27_049",
+    "q": "What does 'the lion's share' signify?",
+    "options": [
+      "The largest and most substantial portion of something",
+      "A dangerous wildlife habitat",
+      "An exact fifty-fifty split",
+      "A tiny leftover fraction"
+    ],
+    "ans": 0,
+    "exp": "Idiom Meaning: ঈশপের উপকথা থেকে আগত 'the lion's share' = সিংহভাগ — অর্থাৎ কোনো সম্পদ বা অংশের সবচেয়ে বড় ও প্রধান ভাগ ('the largest and best portion')।"
+  },
+  {
+    "id": "en27_050",
+    "q": "What does 'to make both ends meet' mean?",
+    "options": [
+      "To accumulate massive surplus wealth",
+      "To earn just enough money to cover basic living expenses",
+      "To tie two broken mooring ropes together",
+      "To reconcile two feuding neighbors"
+    ],
+    "ans": 1,
+    "exp": "Idiom Meaning: 'make both ends meet' = আয় ও ব্যয়ের সামঞ্জস্য রেখে কোনোমতে সংসার চালানো ('manage basic living expenses within one's income')।"
+  },
+  {
+    "id": "en27_051",
+    "q": "What does 'a bone of contention' mean?",
+    "options": [
+      "A symbol of lasting friendship",
+      "A compromise signed by both parties",
+      "A subject or issue that causes ongoing dispute or disagreement",
+      "A rare fossil discovered by geologists"
+    ],
+    "ans": 2,
+    "exp": "Idiom Meaning: 'a bone of contention' = বিবাদের মূল কারণ বা ঝগড়ার বিষয়বস্তু ('a source of dispute or disagreement'; একই অর্থে 'apple of discord')।"
+  },
+  {
+    "id": "en27_052",
+    "q": "What does 'to have an axe to grind' mean?",
+    "options": [
+      "To work diligently as a village carpenter",
+      "To forgive an old insult generously",
+      "To remain completely impartial as a judge",
+      "To have a selfish personal motive or private grievance behind one's actions"
+    ],
+    "ans": 3,
+    "exp": "Idiom Meaning: 'have an axe to grind' = কোনো কাজের আড়ালে নিজস্ব গোপন স্বার্থ বা ব্যক্তিগত ক্ষোভ ও উদ্দেশ্য থাকা ('have a selfish ulterior motive')।"
+  },
+  {
+    "id": "en27_053",
+    "q": "What does 'to steer clear of' mean?",
+    "options": [
+      "To carefully avoid someone or something troublesome",
+      "To guide tourists through a narrow bazaar",
+      "To sail directly into the center of a whirlpool",
+      "To confront a corrupt official publicly"
+    ],
+    "ans": 0,
+    "exp": "Idiom Meaning: 'steer clear of' = কোনো বিপদ, ঝামেলা, বিতর্ক বা ক্ষতিকর ব্যক্তিকে সচেতনভাবে এড়িয়ে চলা ('avoid someone or something carefully')।"
+  },
+  {
+    "id": "en27_054",
+    "q": "What does 'to take the bull by the horns' mean?",
+    "options": [
+      "To flee from a challenging responsibility",
+      "To confront a difficult problem directly and decisively",
+      "To delegate risky tasks to novices",
+      "To wait passively for luck to intervene"
+    ],
+    "ans": 1,
+    "exp": "Idiom Meaning: 'take the bull by the horns' = দ্বিধা ঝেড়ে ফেলে সরাসরি ও সাহসের সাথে কঠিন সমস্যার মোকাবিলা করা ('tackle a hard problem boldly')।"
+  },
+  {
+    "id": "en27_055",
+    "q": "What does 'a dime a dozen' mean?",
+    "options": [
+      "Worth exactly ten percent more",
+      "Extremely rare and expensive",
+      "Very common and easy to find, therefore of little special value",
+      "Sold strictly in groups of twelve"
+    ],
+    "ans": 2,
+    "exp": "Idiom Meaning: 'a dime a dozen' = অত্যন্ত সস্তা, সহজলভ্য ও সাধারণ মানের হওয়ায় বিশেষ মূল্যহীন ('very common and easy to find, of little special value')।"
+  },
+  {
+    "id": "en27_056",
+    "q": "What does 'to keep one's ear to the ground' mean?",
+    "options": [
+      "To sleep outdoors during an expedition",
+      "To eavesdrop illegally on private calls",
+      "To ignore public feedback completely",
+      "To stay alert and well-informed about current trends or rumors"
+    ],
+    "ans": 3,
+    "exp": "Idiom Meaning: 'keep one's ear to the ground' = চারপাশের খবরাখবর, পরিবর্তনের ধারা ও জনমত সম্পর্কে সদা সতর্ক থাকা ('stay alert to new developments')।"
+  },
+  {
+    "id": "en27_057",
+    "q": "What truth does the proverb \"Empty vessels make the most sound\" convey?",
+    "options": [
+      "People with the least knowledge often talk the loudest",
+      "Hollow brass pots are ideal for musical concerts",
+      "Generous people boast about their wealth",
+      "Quiet scholars rarely accomplish practical work"
+    ],
+    "ans": 0,
+    "exp": "Proverb Meaning: 'Empty vessels make the most sound / noise' (= খালি কলসি বাজে বেশি) — অল্পবিদ্যা বা কম জ্ঞানের মানুষই সবচেয়ে বেশি বাগাড়ম্বর ও চিৎকার করে।"
+  },
+  {
+    "id": "en27_058",
+    "q": "What does 'Don't put all your eggs in one basket' mean?",
+    "options": [
+      "Avoid investing in agricultural markets",
+      "Do not risk all your resources on a single venture",
+      "Focus every effort exclusively on one hobby",
+      "Always store fragile farm produce separately"
+    ],
+    "ans": 1,
+    "exp": "Proverb Meaning: 'Don't put all your eggs in one basket' = সব পুঁজি বা আশা একটিমাত্র ঝুঁকিপূর্ণ খাতে না রেখে বৈচিত্র্যময় রাখা উচিত, যাতে একটি ব্যর্থ হলে সব শেষ না হয়।"
+  },
+  {
+    "id": "en27_059",
+    "q": "What does the proverb \"Necessity is the mother of invention\" mean?",
+    "options": [
+      "Most modern tools were created by pure accident",
+      "Inventors work best only when they are wealthy",
+      "Urgent practical needs drive people to create ingenious solutions",
+      "Luxury goods inspire the greatest scientific theories"
+    ],
+    "ans": 2,
+    "exp": "Proverb Meaning: 'Necessity is the mother of invention' (= প্রয়োজনই উদ্ভাবনের জননী) — তীব্র অভাব বা জরুরি প্রয়োজন মানুষকে নতুন ও সৃজনশীল সমাধান আবিষ্কারে উদ্বুদ্ধ করে।"
+  },
+  {
+    "id": "en27_060",
+    "q": "What does 'Cut your coat according to your cloth' mean?",
+    "options": [
+      "Borrow generously whenever you want to expand your lifestyle",
+      "Tailors should never waste leftover fabric during winter",
+      "Always buy oversized garments to save money later",
+      "Live and spend strictly within the limits of your available income"
+    ],
+    "ans": 3,
+    "exp": "Proverb Meaning: 'Cut your coat according to your cloth' (= আয় বুঝে ব্যয় করো) — নিজের সামর্থ্য ও আয়ের সীমার মধ্যেই ব্যয় ও পরিকল্পনা সীমাবদ্ধ রাখা বুদ্ধিমানের কাজ।"
+  },
+  {
+    "id": "en27_061",
+    "q": "What does the proverb \"Too many cooks spoil the broth\" warn against?",
+    "options": [
+      "Excessive people interfering in one task ruins the outcome",
+      "Experienced chefs should never train apprentices",
+      "Large restaurant kitchens produce poor food",
+      "Teamwork is always inferior to working alone"
+    ],
+    "ans": 0,
+    "exp": "Proverb Meaning: 'Too many cooks spoil the broth' (= অধিক সন্ন্যাসীতে গাজন নষ্ট) — একটি কাজে অতিরিক্ত লোকজন হস্তক্ষেপ করলে বিশৃঙ্খলা তৈরি হয়ে কাজটি নষ্ট হয়।"
+  },
+  {
+    "id": "en27_062",
+    "q": "What does 'Where there is a will, there is a way' mean?",
+    "options": [
+      "Legal inheritance documents always guarantee future wealth",
+      "Strong determination enables a person to overcome obstacles and find a path forward",
+      "Luck matters far more than effort in achieving ambitious goals",
+      "Waiting passively eventually removes every roadblock automatically"
+    ],
+    "ans": 1,
+    "exp": "Proverb Meaning: 'Where there is a will, there is a way' (= ইচ্ছা থাকলেই উপায় হয়) — দৃঢ় সংকল্প ও অদম্য ইচ্ছাশক্তি থাকলে কঠিনতম বাধা পেরিয়েও সাফল্যের পথ বের করা সম্ভব।"
+  },
+  {
+    "id": "en27_063",
+    "q": "What does \"Strike while the iron is hot\" advise?",
+    "options": [
+      "Handle hot metalwork without protective gloves",
+      "Postpone difficult choices until next season",
+      "Act decisively when the opportunity is most favorable",
+      "Wait indefinitely until all risk disappears"
+    ],
+    "ans": 2,
+    "exp": "Proverb Meaning: 'Strike while the iron is hot' (= ঝোপ বুঝে কোপ মারা) — উপযুক্ত সুযোগ সামনে এলে দেরি না করে ঠিক সেই মুহূর্তেই পদক্ষেপ নেওয়া উচিত।"
+  },
+  {
+    "id": "en27_064",
+    "q": "What does 'The early bird catches the worm' mean?",
+    "options": [
+      "Only zoologists who study dawn wildlife succeed in research",
+      "Delaying a difficult decision usually yields better opportunities",
+      "Working late into the night is harmful for productivity",
+      "Those who act promptly and start early gain the best advantages"
+    ],
+    "ans": 3,
+    "exp": "Proverb Meaning: 'The early bird catches the worm' = যারা অলসতা না করে আগেভাগেই উদ্যোগী হয়ে কাজ শুরু করে, তারাই সেরা সুযোগ ও সাফল্য লাভ করে।"
+  },
+  {
+    "id": "en27_065",
+    "q": "What does \"Rome wasn't built in a day\" remind us?",
+    "options": [
+      "Great and lasting achievements require time, patience, and steady effort",
+      "Speed is always more important than craftsmanship",
+      "Ambitious projects should be abandoned if they take long",
+      "Ancient cities lacked modern construction cranes"
+    ],
+    "ans": 0,
+    "exp": "Proverb Meaning: 'Rome wasn't built in a day' = মহৎ ও স্থায়ী কোনো অর্জন কখনো রাতারাতি হয় না; এর জন্য দীর্ঘ ধৈর্য, পরিকল্পনা ও নিরলস পরিশ্রম প্রয়োজন।"
+  },
+  {
+    "id": "en27_066",
+    "q": "What does 'The grass is always greener on the other side' mean?",
+    "options": [
+      "Contentment comes only from owning vast land",
+      "Other people's situations always seem more enviable than our own",
+      "Neighboring farms always have more fertile soil",
+      "Traveling abroad solves every personal difficulty"
+    ],
+    "ans": 1,
+    "exp": "Proverb Meaning: 'The grass is always greener on the other side (of the fence)' = অন্যের অবস্থা বা প্রাপ্তি সবসময় নিজের চেয়ে ভালো মনে হয়, যদিও বাস্তবে তা না-ও হতে পারে।"
+  },
+  {
+    "id": "en27_067",
+    "q": "What does \"Actions speak louder than words\" emphasize?",
+    "options": [
+      "Public speeches are completely useless in leadership",
+      "Quiet workers never receive fair recognition",
+      "What a person actually does reveals far more than what they merely promise",
+      "Written contracts are weaker than oral pledges"
+    ],
+    "ans": 2,
+    "exp": "Proverb Meaning: 'Actions speak louder than words' = মুখের কথার চেয়ে কাজের প্রমাণ অনেক বেশি শক্তিশালী ও বিশ্বাসযোগ্য ('কথার চেয়ে কাজ বড়')।"
+  },
+  {
+    "id": "en27_068",
+    "q": "What does 'Don't judge a book by its cover' mean?",
+    "options": [
+      "Publishers should avoid designing ornate book jackets",
+      "First impressions are always completely reliable",
+      "Short essays are always superior to thick novels",
+      "Never form a final opinion of someone or something solely from outward appearance"
+    ],
+    "ans": 3,
+    "exp": "Proverb Meaning: 'Don't judge a book by its cover' = কেবল বাহ্যিক চেহারা বা চাকচিক্য দেখে কোনো ব্যক্তি বা বস্তুর প্রকৃত গুণাগুণ বিচার করা উচিত নয়।"
+  },
+  {
+    "id": "en27_069",
+    "q": "What does \"You can't have your cake and eat it too\" signify?",
+    "options": [
+      "You cannot enjoy two mutually exclusive benefits at the same time",
+      "Hard work always yields double rewards",
+      "Sharing dessert generously brings lasting joy",
+      "Saving food for tomorrow is always wiser"
+    ],
+    "ans": 0,
+    "exp": "Proverb Meaning: 'You can't have your cake and eat it too' = পরস্পরবিরোধী দুটি সুবিধা একসাথে পাওয়া সম্ভব নয় ('উভয় কূল রক্ষা করে চলা যায় না')।"
+  },
+  {
+    "id": "en27_070",
+    "q": "What does 'A penny saved is a penny earned' mean?",
+    "options": [
+      "Spending freely stimulates personal wealth",
+      "Saving money wisely is just as valuable as earning additional income",
+      "Borrowing small sums never harms a budget",
+      "Small coins have negligible value in modern trade"
+    ],
+    "ans": 1,
+    "exp": "Proverb Meaning: 'A penny saved is a penny earned' = অযথা ব্যয় না করে মিতব্যয়ী হয়ে অর্থ সঞ্চয় করা নতুন করে অর্থ উপার্জনেরই সমান ('সঞ্চয়ই সম্পদ')।"
+  },
+  {
+    "id": "en27_071",
+    "q": "What does \"Beggars can't be choosers\" mean?",
+    "options": [
+      "Poor communities lack refined artistic taste",
+      "Wealthy buyers never negotiate over prices",
+      "Those who rely on charity or favors must accept what is offered without fussy demands",
+      "Generous donors should always ask for preferences"
+    ],
+    "ans": 2,
+    "exp": "Proverb Meaning: 'Beggars can't be choosers' (= ভিক্ষার চাল কাঁড়া আর আঁকাড়া) — অনুগ্রহ বা দানের ওপর নির্ভরশীল হলে শর্ত আরোপ বা বাছবিচার করা সাজে না।"
+  },
+  {
+    "id": "en27_072",
+    "q": "What does 'Every cloud has a silver lining' mean?",
+    "options": [
+      "Silver mining thrives during rainy seasons",
+      "Monsoon storms always bring bright sunshine at noon",
+      "Pessimism is the safest attitude during a crisis",
+      "Even the darkest misfortune contains a hidden element of hope or benefit"
+    ],
+    "ans": 3,
+    "exp": "Proverb Meaning: 'Every cloud has a silver lining' (= মেঘ দেখে কেউ করিস নে ভয়, আড়ালে তার সূর্য হাসে) — গভীরতম বিপদ বা হতাশার মাঝেও আশার আলো ও কল্যাণের দিক লুকিয়ে থাকে।"
+  },
+  {
+    "id": "en27_073",
+    "q": "A person who loves humanity and donates generously to promote human welfare —",
+    "options": [
+      "Philanthropist",
+      "Altruism",
+      "Iconoclast",
+      "Misanthrope"
+    ],
+    "ans": 0,
+    "exp": "One-Word Substitution: গ্রিক 'philos' (প্রেম) + 'anthropos' (মানুষ) = 'Philanthropist' (= মানবপ্রেমিক/লোকহিতৈষী)। বিপরীতে 'Misanthrope' = মানববিদ্বেষী। ('Altruism' হলো গুণ/Abstract Noun, ব্যক্তি নয়।)"
+  },
+  {
+    "id": "en27_074",
+    "q": "A person who dislikes or distrusts humankind in general —",
+    "options": [
+      "Philanthropist",
+      "Misanthrope",
+      "Polyglot",
+      "Misogynist"
+    ],
+    "ans": 1,
+    "exp": "One-Word Substitution: 'mis-' (ঘৃণা) + 'anthropos' (মানুষ) = 'Misanthrope' (= মানববিদ্বেষী)। বিপরীতে 'Misogynist' = নারীবিদ্বেষী এবং 'Misogamist' = বিবাহবিদ্বেষী।"
+  },
+  {
+    "id": "en27_075",
+    "q": "A person who knows and speaks several languages fluently —",
+    "options": [
+      "Cartographer",
+      "Calligrapher",
+      "Polyglot",
+      "Lexicographer"
+    ],
+    "ans": 2,
+    "exp": "One-Word Substitution: 'poly' (বহু) + 'glotta' (ভাষা) = 'Polyglot' (= বহুভাষী)। ('Lexicographer' = অভিধান রচয়িতা; 'Calligrapher' = সুন্দর হস্তাক্ষরশিল্পী; 'Cartographer' = মানচিত্র অঙ্কনকারী।)"
+  },
+  {
+    "id": "en27_076",
+    "q": "A person who compiles or writes a dictionary —",
+    "options": [
+      "Biographer",
+      "Choreographer",
+      "Bibliophile",
+      "Lexicographer"
+    ],
+    "ans": 3,
+    "exp": "One-Word Substitution: 'Lexicographer' = অভিধান-সংকলক বা অভিধানপ্রণেতা। ('Bibliophile' = বইপ্রেমিক; 'Choreographer' = নৃত্যপরিচালক; 'Biographer' = জীবনীকার।)"
+  },
+  {
+    "id": "en27_077",
+    "q": "A person who is able to use both hands with equal skill —",
+    "options": [
+      "Ambidextrous",
+      "Ambiguous",
+      "Amphibious",
+      "Omnipotent"
+    ],
+    "ans": 0,
+    "exp": "One-Word Substitution: ল্যাটিন 'ambi' (উভয়) + 'dexter' (ডান হাত/দক্ষ) = 'Ambidextrous' (= সব্যসাচী — দুই হাত সমান দক্ষতায় ব্যবহারে সক্ষম; 'Amphibious' = উভচর)।"
+  },
+  {
+    "id": "en27_078",
+    "q": "A government ruled by a small, privileged group of powerful people —",
+    "options": [
+      "Plutocracy",
+      "Oligarchy",
+      "Theocracy",
+      "Autocracy"
+    ],
+    "ans": 1,
+    "exp": "One-Word Substitution: 'Oligarchy' = কতিপয় লোকের শাসন ('rule by a small group')। ('Plutocracy' = কেবল ধনীদের শাসন; 'Theocracy' = ধর্মগুরুদের শাসন; 'Autocracy' = এক ব্যক্তির স্বৈরশাসন।)"
+  },
+  {
+    "id": "en27_079",
+    "q": "A government specifically run by the wealthy class —",
+    "options": [
+      "Meritocracy",
+      "Anarchy",
+      "Plutocracy",
+      "Democracy"
+    ],
+    "ans": 2,
+    "exp": "One-Word Substitution: গ্রিক 'ploutos' (ধনসম্পদ) + 'kratos' (শাসন) = 'Plutocracy' (= ধনিকতন্ত্র)। ('Anarchy' = অরাজকতা বা শাসনহীনতা; 'Meritocracy' = মেধাতন্ত্র।)"
+  },
+  {
+    "id": "en27_080",
+    "q": "A remedy believed to cure all diseases or solve all problems —",
+    "options": [
+      "Antidote",
+      "Placebo",
+      "Narcotic",
+      "Panacea"
+    ],
+    "ans": 3,
+    "exp": "One-Word Substitution: 'Panacea' = সর্বরোগহর মহৌষধ বা সব সমস্যার একমাত্র সমাধান ('cure-all')। ('Antidote' = কেবল বিষের প্রতিষেধক; 'Placebo' = মানসিক সান্ত্বনার জন্য নিষ্ক্রিয় ওষুধ।)"
+  },
+  {
+    "id": "en27_081",
+    "q": "A person who believes that nothing can be known about the existence of God —",
+    "options": [
+      "Agnostic",
+      "Fanatic",
+      "Atheist",
+      "Theist"
+    ],
+    "ans": 0,
+    "exp": "One-Word Substitution: 'Agnostic' (= অজ্ঞেয়বাদী — যিনি মনে করেন ঈশ্বরের অস্তিত্ব প্রমাণ বা অপ্রমাণ করা মানুষের জ্ঞানের বাইরে)। বিপরীতে 'Atheist' সরাসরি ঈশ্বরের অস্তিত্ব অস্বীকার করেন।"
+  },
+  {
+    "id": "en27_082",
+    "q": "A person who leaves their own country to settle permanently in another —",
+    "options": [
+      "Expatriate",
+      "Emigrant",
+      "Refugee",
+      "Immigrant"
+    ],
+    "ans": 1,
+    "exp": "One-Word Substitution: নিজ দেশ ত্যাগকারী = 'Emigrant'; নতুন দেশে আগত অভিবাসী = 'Immigrant'; নিপীড়ন/যুদ্ধের কারণে আশ্রয়প্রার্থী = 'Refugee'; আর কর্মসূত্রে প্রবাসী = 'Expatriate'।"
+  },
+  {
+    "id": "en27_083",
+    "q": "A speech delivered without any previous preparation —",
+    "options": [
+      "Soliloquy",
+      "Eulogy",
+      "Extempore",
+      "Epilogue"
+    ],
+    "ans": 2,
+    "exp": "One-Word Substitution: 'Extempore' (বা 'Impromptu') = পূর্বপ্রস্তুতি ছাড়া তাৎক্ষণিক উপস্থিত বক্তৃতা। ('Soliloquy' = নাটকে একাকী স্বগতোক্তি; 'Eulogy' = মৃতের স্মরণে প্রশস্তি; 'Epilogue' = নাটক/বইয়ের উপসংহার।)"
+  },
+  {
+    "id": "en27_084",
+    "q": "A formal speech or piece of writing praising someone who has recently died —",
+    "options": [
+      "Epitaph",
+      "Elegy",
+      "Prologue",
+      "Eulogy"
+    ],
+    "ans": 3,
+    "exp": "Crucial Trio! 'Eulogy' = প্রশস্তিমূলক ভাষণ বা রচনা (বিশেষত মৃতের স্মরণে); 'Elegy' = শোকগাথা বা শোককবিতা; আর 'Epitaph' = সমাধিস্তম্ভে খোদাই করা স্মৃতিলিপি!"
+  },
+  {
+    "id": "en27_085",
+    "q": "An inscription carved on a tomb or gravestone in memory of the deceased —",
+    "options": [
+      "Epitaph",
+      "Epilogue",
+      "Epitome",
+      "Epigram"
+    ],
+    "ans": 0,
+    "exp": "One-Word Substitution: 'Epitaph' = সমাধিলিপি (সমাধিফলকে খোদাই করা বাণী)। ('Epigram' = ক্ষুদ্র তীক্ষ্ণ রসিক উক্তি; 'Epitome' = কোনো গুণের মূর্ত প্রতীক বা সর্বোত্তম উদাহরণ।)"
+  },
+  {
+    "id": "en27_086",
+    "q": "A person who collects or studies postage stamps —",
+    "options": [
+      "Ornithologist",
+      "Philatelist",
+      "Numismatist",
+      "Entomologist"
+    ],
+    "ans": 1,
+    "exp": "One-Word Substitution: 'Philatelist' = ডাকটিকিট সংগ্রাহক। ('Numismatist' = মুদ্রা সংগ্রাহক/বিশেষজ্ঞ; 'Ornithologist' = পক্ষীবিজ্ঞানী; 'Entomologist' = কীটতত্ত্ববিদ।)"
+  },
+  {
+    "id": "en27_087",
+    "q": "A specialist who studies or collects coins and medals —",
+    "options": [
+      "Philatelist",
+      "Archaeologist",
+      "Numismatist",
+      "Anthropologist"
+    ],
+    "ans": 2,
+    "exp": "One-Word Substitution: 'Numismatist' = প্রাচীন মুদ্রা ও পদক সংগ্রাহক বা মুদ্রাবিশেষজ্ঞ। ('Philatelist' = ডাকটিকিট সংগ্রাহক; 'Archaeologist' = প্রত্নতত্ত্ববিদ; 'Anthropologist' = নৃবিজ্ঞানী।)"
+  },
+  {
+    "id": "en27_088",
+    "q": "A scientist who studies birds —",
+    "options": [
+      "Entomologist",
+      "Herpetologist",
+      "Ichthyologist",
+      "Ornithologist"
+    ],
+    "ans": 3,
+    "exp": "One-Word Substitution: 'Ornithologist' = পক্ষীবিজ্ঞানী। ('Entomologist' = কীটপতঙ্গবিজ্ঞানী; 'Ichthyologist' = মৎস্যবিজ্ঞানী; 'Herpetologist' = সরীসৃপ ও উভচরবিজ্ঞানী।)"
+  },
+  {
+    "id": "en27_089",
+    "q": "A person who walks in their sleep —",
+    "options": [
+      "Somnambulist",
+      "Somniloquist",
+      "Insomniac",
+      "Hypochondriac"
+    ],
+    "ans": 0,
+    "exp": "One-Word Substitution: ল্যাটিন 'somnus' (ঘুম) + 'ambulare' (হাঁটা) = 'Somnambulist' (= ঘুমের মধ্যে হাঁটার রোগী)। ('Insomniac' = অনিদ্রা রোগী; 'Somniloquist' = ঘুমের মধ্যে কথা বলা ব্যক্তি।)"
+  },
+  {
+    "id": "en27_090",
+    "q": "A person who talks excessively about themselves and their own achievements —",
+    "options": [
+      "Ascetic",
+      "Egotist",
+      "Altruist",
+      "Stoic"
+    ],
+    "ans": 1,
+    "exp": "One-Word Substitution: 'Egotist' ('t' for Talk!) = আত্মপ্রচারকারী ব্যক্তি যিনি সারাক্ষণ নিজের গুণগান করেন। ('Egoist' = আত্মকেন্দ্রিক/স্বার্থপর ব্যক্তি; 'Altruist' = পরোপকারী।)"
+  },
+  {
+    "id": "en27_091",
+    "q": "A person who endures pain or hardship without showing feelings or complaining —",
+    "options": [
+      "Epicure",
+      "Hedonist",
+      "Stoic",
+      "Cynic"
+    ],
+    "ans": 2,
+    "exp": "One-Word Substitution: 'Stoic' = সুখ-দুঃখে নির্বিকার ও ধৈর্যশীল ব্যক্তি। ('Epicure' = সূক্ষ্ম খাদ্য-পানীয়ের রসজ্ঞ; 'Hedonist' = ভোগবাদী; 'Cynic' = অন্যের সৎ উদ্দেশ্যে সর্বদা সন্দিহান ব্যক্তি।)"
+  },
+  {
+    "id": "en27_092",
+    "q": "A person who abstains completely from alcoholic drinks —",
+    "options": [
+      "Gourmet",
+      "Glutton",
+      "Connoisseur",
+      "Teetotaler"
+    ],
+    "ans": 3,
+    "exp": "One-Word Substitution: 'Teetotaler' (UK: 'Teetotaller') = মদ্যপান থেকে সম্পূর্ণ বিরত ব্যক্তি। ('Gourmet' = সূক্ষ্ম খাদ্যের রসজ্ঞ; 'Glutton' = অতিভোজী বা পেটুক।)"
+  },
+  {
+    "id": "en27_093",
+    "q": "A person who is incapable of making mistakes or being wrong —",
+    "options": [
+      "Infallible",
+      "Invincible",
+      "Inevitable",
+      "Incorrigible"
+    ],
+    "ans": 0,
+    "exp": "One-Word Substitution: 'Infallible' = অভ্রান্ত/ভুলত্রুটির ঊর্ধ্বে। ('Invincible' = অজেয়; 'Inevitable' = অনিবার্য; 'Incorrigible' = অসংশোধনীয়।)"
+  },
+  {
+    "id": "en27_094",
+    "q": "Something that is certain to happen and impossible to avoid —",
+    "options": [
+      "Improbable",
+      "Inevitable",
+      "Intangible",
+      "Infallible"
+    ],
+    "ans": 1,
+    "exp": "One-Word Substitution: 'Inevitable' = অনিবার্য বা অবশ্যম্ভাবী ('unavoidable')। ('Infallible' = অভ্রান্ত; 'Intangible' = অস্পৃশ্য বা অমূর্ত; 'Improbable' = অসম্ভাব্য।)"
+  },
+  {
+    "id": "en27_095",
+    "q": "A person who is beyond reform or impossible to correct —",
+    "options": [
+      "Inaudible",
+      "Indelible",
+      "Incorrigible",
+      "Ineligible"
+    ],
+    "ans": 2,
+    "exp": "One-Word Substitution: 'Incorrigible' = অসংশোধনীয় (যার বদ-অভ্যাস শোধরানো যায় না)। ('Indelible' = অমোচনীয়; 'Ineligible' = অযোগ্য; 'Inaudible' = অশ্রাব্য।)"
+  },
+  {
+    "id": "en27_096",
+    "q": "A mark or memory that cannot be erased or forgotten —",
+    "options": [
+      "Infallible",
+      "Inedible",
+      "Illegible",
+      "Indelible"
+    ],
+    "ans": 3,
+    "exp": "One-Word Substitution: 'Indelible' = অমোচনীয় ('indelible ink / indelible impression')। বিপরীতে 'Inedible' = অখাদ্য, 'Illegible' = অপাঠ্য, এবং 'Infallible' = অভ্রান্ত।"
+  },
+  {
+    "id": "en27_097",
+    "q": "The practice of deliberately taking someone else's writing or ideas and passing them off as one's own —",
+    "options": [
+      "Plagiarism",
+      "Criticism",
+      "Vandalism",
+      "Nepotism"
+    ],
+    "ans": 0,
+    "exp": "One-Word Substitution: 'Plagiarism' = সাহিত্যচুরি বা অন্যের মেধাস্বত্ব নিজের নামে চালানো। ('Nepotism' = স্বজনপ্রীতি; 'Vandalism' = জনসম্পত্তি ভাঙচুর বা ধ্বংসযজ্ঞ।)"
+  },
+  {
+    "id": "en27_098",
+    "q": "Undue favoritism shown to relatives or close friends in jobs and appointments —",
+    "options": [
+      "Altruism",
+      "Nepotism",
+      "Patriotism",
+      "Despotism"
+    ],
+    "ans": 1,
+    "exp": "One-Word Substitution: 'Nepotism' = স্বজনপ্রীতি (ইতালীয় 'nipote' = ভাগ্নে/ভাইপো থেকে উদ্ভূত)। ('Despotism' = স্বৈরশাসন; 'Patriotism' = দেশপ্রেম; 'Altruism' = পরার্থপরতা।)"
+  },
+  {
+    "id": "en27_099",
+    "q": "A person who attacks or criticizes cherished traditional beliefs or institutions —",
+    "options": [
+      "Conformist",
+      "Sybarite",
+      "Iconoclast",
+      "Orthodox"
+    ],
+    "ans": 2,
+    "exp": "One-Word Substitution: গ্রিক 'eikon' (মূর্তি) + 'klan' (ভাঙা) = 'Iconoclast' (= প্রথাভাঙা বিদ্রোহী বা গতানুগতিক বিশ্বাসে আঘাতকারী ব্যক্তি; 'Orthodox' = গোঁড়া রক্ষণশীল)।"
+  },
+  {
+    "id": "en27_100",
+    "q": "A person who loves and collects fine books —",
+    "options": [
+      "Palaeographer",
+      "Calligrapher",
+      "Bibliophobia",
+      "Bibliophile"
+    ],
+    "ans": 3,
+    "exp": "One-Word Substitution: গ্রিক 'biblion' (বই) + 'philos' (প্রেমিক) = 'Bibliophile' (= পুস্তকপ্রেমী)। ('Bibliophobia' = বইভীতি; 'Palaeographer' = প্রাচীন লিপিবিশেষজ্ঞ।)"
+  },
+  {
+    "id": "en27_101",
+    "q": "An extreme or irrational fear of confined or enclosed spaces —",
+    "options": [
+      "Claustrophobia",
+      "Acrophobia",
+      "Agoraphobia",
+      "Hydrophobia"
+    ],
+    "ans": 0,
+    "exp": "One-Word Substitution: 'Claustrophobia' = বদ্ধ জায়গার ভীতি। ('Agoraphobia' = খোলা বা জনাকীর্ণ স্থানের ভীতি; 'Acrophobia' = উচ্চতাভীতি; 'Hydrophobia' = জলাতঙ্ক/পানিভীতি।)"
+  },
+  {
+    "id": "en27_102",
+    "q": "An intense, irrational fear of heights —",
+    "options": [
+      "Claustrophobia",
+      "Acrophobia",
+      "Xenophobia",
+      "Pyrophobia"
+    ],
+    "ans": 1,
+    "exp": "One-Word Substitution: গ্রিক 'akros' (শীর্ষ/উচ্চতা) + 'phobos' (ভয়) = 'Acrophobia' (= উচ্চতাভীতি)। ('Xenophobia' = বিদেশি বা অচেনা মানুষের প্রতি ভীতি; 'Pyrophobia' = অগ্নিভীতি।)"
+  },
+  {
+    "id": "en27_103",
+    "q": "A strong dislike or fear of people from other countries or cultures —",
+    "options": [
+      "Agoraphobia",
+      "Homophobia",
+      "Xenophobia",
+      "Arachnophobia"
+    ],
+    "ans": 2,
+    "exp": "One-Word Substitution: গ্রিক 'xenos' (আগন্তুক/বিদেশি) + 'phobos' (ভয়) = 'Xenophobia' (= বিদেশি-ভীতি বা ভিন্ন সংস্কৃতির প্রতি বিদ্বেষ; 'Arachnophobia' = মাকড়সাভীতি)।"
+  },
+  {
+    "id": "en27_104",
+    "q": "A person who pretends to have virtues, beliefs, or feelings that they do not possess —",
+    "options": [
+      "Pragmatist",
+      "Optimist",
+      "Pessimist",
+      "Hypocrite"
+    ],
+    "ans": 3,
+    "exp": "One-Word Substitution: 'Hypocrite' = ভণ্ড বা কপট ব্যক্তি (যার ভেতর ও বাইরে মিল নেই)। ('Optimist' = আশাবাদী; 'Pessimist' = নিরাশাবাদী; 'Pragmatist' = বাস্তববাদী।)"
+  },
+  {
+    "id": "en27_105",
+    "q": "A being that is present everywhere at the same time —",
+    "options": [
+      "Omnipresent",
+      "Omnipotent",
+      "Omniscient",
+      "Omnivorous"
+    ],
+    "ans": 0,
+    "exp": "One-Word Substitution (Omni- Quartet): 'Omnipresent' = সর্বব্যাপী; 'Omniscient' = সর্বজ্ঞ; 'Omnipotent' = সর্বশক্তিমান; আর 'Omnivorous' = সর্বভুক (মাংস ও উদ্ভিদ উভয়ই খায় এমন)!"
+  },
+  {
+    "id": "en27_106",
+    "q": "A being who possesses complete and unlimited knowledge of everything —",
+    "options": [
+      "Oblivious",
+      "Omniscient",
+      "Omnipotent",
+      "Omnipresent"
+    ],
+    "ans": 1,
+    "exp": "One-Word Substitution: ল্যাটিন 'omni' (সব) + 'sciens' (জ্ঞান) = 'Omniscient' (= সর্বজ্ঞ)। ('Omnipotent' = সর্বশক্তিমান; 'Omnipresent' = সর্বব্যাপী; 'Oblivious' = বেখবর।)"
+  },
+  {
+    "id": "en27_107",
+    "q": "An office or position that requires little or no work yet provides salary or status —",
+    "options": [
+      "Emissary",
+      "Mercenary",
+      "Sinecure",
+      "Honorary"
+    ],
+    "ans": 2,
+    "exp": "One-Word Substitution: ল্যাটিন 'sine' (ছাড়া) + 'cura' (দায়িত্ব/যত্ন) = 'Sinecure' (= কর্মহীন বেতনভুক্ত পদ)। বিপরীতে 'Honorary' = অবৈতনিক সম্মানসূচক পদ!"
+  },
+  {
+    "id": "en27_108",
+    "q": "A post or title held without receiving any financial payment —",
+    "options": [
+      "Arbitrary",
+      "Sinecure",
+      "Mercenary",
+      "Honorary"
+    ],
+    "ans": 3,
+    "exp": "One-Word Substitution: 'Honorary' = অবৈতনিক ('an honorary secretary / honorary doctorate')। বিপরীতে 'Mercenary' = কেবল অর্থের লোভে কাজ করা ব্যক্তি বা ভাড়াটে সৈনিক।"
+  },
+  {
+    "id": "en27_109",
+    "q": "A specialist who draws or produces geographical maps —",
+    "options": [
+      "Cartographer",
+      "Cinematographer",
+      "Choreographer",
+      "Demographer"
+    ],
+    "ans": 0,
+    "exp": "One-Word Substitution: 'Cartographer' = মানচিত্রকার। ('Demographer' = জনসংখ্যাতত্ত্ববিদ; 'Choreographer' = নৃত্যপরিচালক; 'Cinematographer' = চলচ্চিত্র চিত্রগ্রাহক।)"
+  },
+  {
+    "id": "en27_110",
+    "q": "A person who is extremely attentive to accuracy and minor details —",
+    "options": [
+      "Lethargic",
+      "Meticulous",
+      "Superficial",
+      "Capricious"
+    ],
+    "ans": 1,
+    "exp": "One-Word Substitution: 'Meticulous' = খুঁতখুঁতে ও অতি-সতর্কভাবে নিখুঁত। ('Capricious' = খামখেয়ালি; 'Superficial' = ভাসা-ভাসা; 'Lethargic' = আলস্যগ্রস্ত।)"
+  },
+  {
+    "id": "en27_111",
+    "q": "A short, witty, and memorable saying expressing a general truth —",
+    "options": [
+      "Euphemism",
+      "Anachronism",
+      "Aphorism",
+      "Neologism"
+    ],
+    "ans": 2,
+    "exp": "One-Word Substitution: 'Aphorism' = সংক্ষিপ্ত ও প্রজ্ঞাময় সুভাষণ/সূত্রবাক্য। ('Anachronism' = কালদোষ; 'Euphemism' = কঠোর কথার কোমল প্রকাশ; 'Neologism' = নবসৃষ্ট শব্দ।)"
+  },
+  {
+    "id": "en27_112",
+    "q": "The substitution of a mild or indirect expression for one considered too harsh or blunt —",
+    "options": [
+      "Oxymoron",
+      "Paradox",
+      "Hyperbole",
+      "Euphemism"
+    ],
+    "ans": 3,
+    "exp": "One-Word Substitution: 'Euphemism' = শ্রুতিমধুর কোমল প্রতিশব্দ (যেমন 'died'-এর বদলে 'passed away' বলা)। ('Hyperbole' = অতিশয়োক্তি; 'Oxymoron' = বিরোধালঙ্কার।)"
+  }
+]

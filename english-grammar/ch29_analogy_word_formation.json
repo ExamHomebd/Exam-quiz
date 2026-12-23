@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en29_001",
+    "q": "ARCHITECT : BLUEPRINT :: _____ : _____",
+    "options": [
+      "COMPOSER : SCORE",
+      "PAINTER : GALLERY",
+      "DRIVER : TRAFFIC",
+      "READER : LIBRARY"
+    ],
+    "ans": 0,
+    "exp": "Analogy (Creator : Plan/Notation): স্থপতি ('Architect') তাঁর কাজের বিস্তারিত নকশা তৈরি করেন 'Blueprint'-এ; ঠিক তেমনি সুরকার ('Composer') তাঁর সংগীতের বিস্তারিত স্বরলিপি তৈরি করেন 'Score'-এ।"
+  },
+  {
+    "id": "en29_002",
+    "q": "SCALPEL : SURGEON :: _____ : _____",
+    "options": [
+      "BOOK : PAPER",
+      "CHISEL : SCULPTOR",
+      "HOSPITAL : PATIENT",
+      "MEDICINE : ILLNESS"
+    ],
+    "ans": 1,
+    "exp": "Analogy (Precision Tool : Professional): 'Scalpel' (অস্ত্রোপচারের ছুরি) হলো 'Surgeon'-এর প্রধান সূক্ষ্ম যন্ত্র; ঠিক তেমনি 'Chisel' (বাটালি) হলো 'Sculptor' (ভাস্কর)-এর প্রধান সূক্ষ্ম যন্ত্র।"
+  },
+  {
+    "id": "en29_003",
+    "q": "DROUGHT : FAMINE :: _____ : _____",
+    "options": [
+      "RIVER : BRIDGE",
+      "WINTER : SNOWFLAKE",
+      "SPARK : WILDFIRE",
+      "CLOUD : MOUNTAIN"
+    ],
+    "ans": 2,
+    "exp": "Analogy (Cause : Severe Effect): দীর্ঘ 'Drought' (খরা) থেকে ভয়াবহ 'Famine' (দুর্ভিক্ষ) সৃষ্টি হয়; ঠিক তেমনি একটি 'Spark' (স্ফুলিঙ্গ) থেকে ভয়াবহ 'Wildfire' (দাবানল) সৃষ্টি হয়।"
+  },
+  {
+    "id": "en29_004",
+    "q": "STETHOSCOPE : PHYSICIAN :: _____ : _____",
+    "options": [
+      "CANVAS : MUSEUM",
+      "NOVEL : PUBLISHER",
+      "THEATER : AUDIENCE",
+      "SEXTANT : NAVIGATOR"
+    ],
+    "ans": 3,
+    "exp": "Analogy (Measuring/Diagnostic Instrument : User): চিকিৎসক ('Physician') পরীক্ষার জন্য 'Stethoscope' ব্যবহার করেন; ঠিক তেমনি নাবিক ('Navigator') অবস্থান নির্ণয়ের জন্য 'Sextant' ব্যবহার করেন।"
+  },
+  {
+    "id": "en29_005",
+    "q": "FRUGAL : PARSIMONIOUS :: _____ : _____",
+    "options": [
+      "CAUTIOUS : TIMID",
+      "BRIGHT : OPAQUE",
+      "BRAVE : COWARDLY",
+      "SWIFT : STATIONARY"
+    ],
+    "ans": 0,
+    "exp": "Analogy (Degree of Intensity — Mild Positive : Extreme Negative): 'Frugal' (মিতব্যয়ী)-এর চরম নেতিবাচক মাত্রা হলো 'Parsimonious' (অতিকৃপণ); ঠিক তেমনি 'Cautious' (সতর্ক)-এর চরম নেতিবাচক মাত্রা হলো 'Timid' (ভীরু)।"
+  },
+  {
+    "id": "en29_006",
+    "q": "EPILOGUE : NOVEL :: _____ : _____",
+    "options": [
+      "PROLOGUE : ACTOR",
+      "CODA : SYMPHONY",
+      "COVER : SHELF",
+      "CHAPTER : AUTHOR"
+    ],
+    "ans": 1,
+    "exp": "Analogy (Concluding Section : Artistic Work): উপন্যাসের ('Novel') একদম শেষ অংশকে বলে 'Epilogue'; ঠিক তেমনি সিম্ফনি বা সংগীত রচনার ('Symphony') একদম সমাপ্তি অংশকে বলে 'Coda'।"
+  },
+  {
+    "id": "en29_007",
+    "q": "ORNITHOLOGIST : BIRDS :: _____ : _____",
+    "options": [
+      "GEOLOGIST : GALAXIES",
+      "BOTANIST : FOSSILS",
+      "ENTOMOLOGIST : INSECTS",
+      "ARCHAEOLOGIST : WEATHER"
+    ],
+    "ans": 2,
+    "exp": "Analogy (Specialist : Field of Study): 'Ornithologist' পাখি ('Birds') নিয়ে গবেষণা করেন; ঠিক তেমনি 'Entomologist' কীটপতঙ্গ ('Insects') নিয়ে গবেষণা করেন।"
+  },
+  {
+    "id": "en29_008",
+    "q": "ARCHIPELAGO : ISLANDS :: _____ : _____",
+    "options": [
+      "OCEAN : DESERTS",
+      "RIVER : GLACIERS",
+      "PEAK : VALLEYS",
+      "CONSTELLATION : STARS"
+    ],
+    "ans": 3,
+    "exp": "Analogy (Collective Group : Individual Members): অনেকগুলো 'Islands' (দ্বীপ) মিলে গঠিত হয় 'Archipelago' (দ্বীপপুঞ্জ); ঠিক তেমনি অনেকগুলো 'Stars' (নক্ষত্র) মিলে গঠিত হয় 'Constellation' (নক্ষত্রমণ্ডলী)।"
+  },
+  {
+    "id": "en29_009",
+    "q": "ANECDOTE : STORY :: _____ : _____",
+    "options": [
+      "SKETCH : PAINTING",
+      "NOVEL : FOOTNOTE",
+      "POEM : DICTIONARY",
+      "CHAPTER : INDEX"
+    ],
+    "ans": 0,
+    "exp": "Analogy (Brief/Informal Version : Larger Form): 'Anecdote' হলো 'Story'-এর সংক্ষিপ্ত ও ঘরোয়া রূপ; ঠিক তেমনি 'Sketch' হলো 'Painting'-এর সংক্ষিপ্ত বা প্রাথমিক রূপ।"
+  },
+  {
+    "id": "en29_010",
+    "q": "MENDACIOUS : TRUTHFULNESS :: _____ : _____",
+    "options": [
+      "ARTICULATE : FLUENCY",
+      "LUGUBRIOUS : CHEERFULNESS",
+      "GENEROUS : CHARITY",
+      "DILIGENT : EFFORT"
+    ],
+    "ans": 1,
+    "exp": "Analogy (Adjective : Lacked Quality / Antonymic Pair): 'Mendacious' (মিথ্যাবাদী) ব্যক্তির মধ্যে 'Truthfulness' (সত্যবাদিতা)-এর অভাব থাকে; ঠিক তেমনি 'Lugubrious' (বিষণ্ণ) ব্যক্তির মধ্যে 'Cheerfulness' (প্রফুল্লতা)-এর অভাব থাকে।"
+  },
+  {
+    "id": "en29_011",
+    "q": "LUBRICANT : FRICTION :: _____ : _____",
+    "options": [
+      "RUST : IRON",
+      "FUEL : ENGINE",
+      "BALM : PAIN",
+      "WIND : SAIL"
+    ],
+    "ans": 2,
+    "exp": "Analogy (Substance : What It Reduces/Eliminates): 'Lubricant' (পিচ্ছিলকারক) 'Friction' (ঘর্ষণ) কমায়; ঠিক তেমনি 'Balm' (মলম/প্রলেপ) 'Pain' (ব্যথা) প্রশমিত করে।"
+  },
+  {
+    "id": "en29_012",
+    "q": "ANTHOLOGY : POEMS :: _____ : _____",
+    "options": [
+      "PALETTE : FRAMES",
+      "GLOSSARY : CHAPTERS",
+      "CHRONICLE : CLOCKS",
+      "ATLAS : MAPS"
+    ],
+    "ans": 3,
+    "exp": "Analogy (Compiled Collection : Contents): 'Anthology' হলো 'Poems' (কবিতা বা রচনা)-এর সংকলন; ঠিক তেমনি 'Atlas' হলো 'Maps' (মানচিত্র)-এর সংকলন।"
+  },
+  {
+    "id": "en29_013",
+    "q": "CATERPILLAR : BUTTERFLY :: _____ : _____",
+    "options": [
+      "TADPOLE : FROG",
+      "ACORN : LEAF",
+      "NEST : SPARROW",
+      "KITTEN : LION"
+    ],
+    "ans": 0,
+    "exp": "Analogy (Larval/Juvenile Stage : Metamorphosed Adult): 'Caterpillar' (শুঁয়োপোকা) রূপান্তরিত হয়ে 'Butterfly' (প্রজাপতি) হয়; ঠিক তেমনি 'Tadpole' (ব্যাঙাচি) রূপান্তরিত হয়ে 'Frog' (ব্যাঙ) হয়।"
+  },
+  {
+    "id": "en29_014",
+    "q": "PLAGIARISM : IDEAS :: _____ : _____",
+    "options": [
+      "PATENT : INVENTORS",
+      "EMBEZZLEMENT : FUNDS",
+      "CRITICISM : NOVELS",
+      "CENSORSHIP : READERS"
+    ],
+    "ans": 1,
+    "exp": "Analogy (Type of Theft : Stolen Object): 'Plagiarism' হলো অন্যের 'Ideas' (মেধাস্বত্ব/লেখা) চুরি করা; ঠিক তেমনি 'Embezzlement' হলো গচ্ছিত 'Funds' (অর্থ/তহবিল) আত্মসাৎ করা।"
+  },
+  {
+    "id": "en29_015",
+    "q": "THERMOMETER : TEMPERATURE :: _____ : _____",
+    "options": [
+      "ODOMETER : HUMIDITY",
+      "SEISMOGRAPH : VELOCITY",
+      "BAROMETER : PRESSURE",
+      "COMPASS : ALTITUDE"
+    ],
+    "ans": 2,
+    "exp": "Analogy (Instrument : Physical Quantity Measured): 'Thermometer' মাপে 'Temperature' (তাপমাত্রা); ঠিক তেমনি 'Barometer' মাপে বায়ুমণ্ডলীয় 'Pressure' (চাপ)। (অন্যদিকে 'Odometer' মাপে দূরত্ব ও 'Seismograph' ভূমিকম্প।)"
+  },
+  {
+    "id": "en29_016",
+    "q": "GRAIN : SILO :: _____ : _____",
+    "options": [
+      "BREAD : BAKER",
+      "SAND : HOUR",
+      "TIMBER : FOREST",
+      "WATER : RESERVOIR"
+    ],
+    "ans": 3,
+    "exp": "Analogy (Stored Commodity : Large Storage Structure): 'Grain' (শস্য) মজুত করা হয় 'Silo' (শস্যভাণ্ডার)-তে; ঠিক তেমনি 'Water' (জল) মজুত করা হয় 'Reservoir' (জলাধার)-এ।"
+  },
+  {
+    "id": "en29_017",
+    "q": "VACCINE : IMMUNITY :: _____ : _____",
+    "options": [
+      "EXERCISE : STAMINA",
+      "DISEASE : RECOVERY",
+      "DROUGHT : HARVEST",
+      "FATIGUE : VIGOR"
+    ],
+    "ans": 0,
+    "exp": "Analogy (Preventive/Building Input : Resulting Strength): 'Vaccine' (টিকা) শরীরে 'Immunity' (রোগপ্রতিরোধ ক্ষমতা) গড়ে তোলে; ঠিক তেমনি 'Exercise' (ব্যায়াম) শরীরে 'Stamina' (সহনশক্তি) গড়ে তোলে।"
+  },
+  {
+    "id": "en29_018",
+    "q": "CARTOGRAPHER : MAP :: _____ : _____",
+    "options": [
+      "CALLIGRAPHER : BUILDING",
+      "LEXICOGRAPHER : DICTIONARY",
+      "CHOREOGRAPHER : PAINTING",
+      "BIOGRAPHER : STATUE"
+    ],
+    "ans": 1,
+    "exp": "Analogy (Creator : Specific Product): 'Cartographer' (মানচিত্রকার) তৈরি করেন 'Map' (মানচিত্র); ঠিক তেমনি 'Lexicographer' (অভিধান-সংকলক) তৈরি করেন 'Dictionary' (অভিধান)।"
+  },
+  {
+    "id": "en29_019",
+    "q": "WHISPER : SHOUT :: _____ : _____",
+    "options": [
+      "FREEZE : MELT",
+      "WALK : SLEEP",
+      "DRIZZLE : DOWNPOUR",
+      "SMILE : FROWN"
+    ],
+    "ans": 2,
+    "exp": "Analogy (Low Intensity : High Intensity of Same Phenomenon): 'Whisper' (ফিসফিস)-এর তীব্র রূপ হলো 'Shout' (চিৎকার); ঠিক তেমনি 'Drizzle' (গুঁড়িগুঁড়ি বৃষ্টি)-এর তীব্র রূপ হলো 'Downpour' (মুষলধারে বর্ষণ)।"
+  },
+  {
+    "id": "en29_020",
+    "q": "JUDGE : COURTROOM :: _____ : _____",
+    "options": [
+      "PILOT : LUGGAGE",
+      "CHEF : RECIPE",
+      "ACTOR : TICKET",
+      "CURATOR : MUSEUM"
+    ],
+    "ans": 3,
+    "exp": "Analogy (Authority/Professional : Workplace): 'Judge' দায়িত্ব পালন করেন 'Courtroom'-এ; ঠিক তেমনি 'Curator' (তত্ত্বাবধায়ক) দায়িত্ব পালন করেন 'Museum' (জাদুঘর)-এ।"
+  },
+  {
+    "id": "en29_021",
+    "q": "STAMMER : SPEAK :: _____ : _____",
+    "options": [
+      "STUMBLE : WALK",
+      "BREATHE : RUN",
+      "LISTEN : WRITE",
+      "GLANCE : HEAR"
+    ],
+    "ans": 0,
+    "exp": "Analogy (Halting/Impaired Action : Smooth Action): 'Stammer' (তোতলানো) হলো বাধাপ্রাপ্তভাবে 'Speak' (কথা বলা); ঠিক তেমনি 'Stumble' (হোঁচট খাওয়া) হলো বাধাপ্রাপ্তভাবে 'Walk' (হাঁটা)।"
+  },
+  {
+    "id": "en29_022",
+    "q": "MARBLE : QUARRY :: _____ : _____",
+    "options": [
+      "GLASS : WINDOW",
+      "COAL : MINE",
+      "BRICK : PALACE",
+      "PAPER : LIBRARY"
+    ],
+    "ans": 1,
+    "exp": "Analogy (Raw Natural Resource : Extraction Site): 'Marble' (মার্বেল পাথর) উত্তোলন করা হয় 'Quarry' (পাথরখনি) থেকে; ঠিক তেমনি 'Coal' (কয়লা) উত্তোলন করা হয় 'Mine' (খনি) থেকে।"
+  },
+  {
+    "id": "en29_023",
+    "q": "ARID : MOISTURE :: _____ : _____",
+    "options": [
+      "DENSE : CROWD",
+      "VOLATILE : CHANGE",
+      "BARREN : VEGETATION",
+      "LUCID : CLARITY"
+    ],
+    "ans": 2,
+    "exp": "Analogy (Adjective : What It Lacks): 'Arid' (শুষ্ক) অঞ্চলে 'Moisture' (আর্দ্রতা) থাকে না; ঠিক তেমনি 'Barren' (ঊষর/অনুর্বর) জমিতে 'Vegetation' (গাছপালা) থাকে না।"
+  },
+  {
+    "id": "en29_024",
+    "q": "PROLOGUE : PLAY :: _____ : _____",
+    "options": [
+      "VERDICT : TRIAL",
+      "CLIMAX : NOVEL",
+      "FOOTNOTE : ESSAY",
+      "OVERTURE : OPERA"
+    ],
+    "ans": 3,
+    "exp": "Analogy (Opening Introduction : Performance): নাটকের ('Play') সূচনা অংশকে বলে 'Prologue'; ঠিক তেমনি অপেরার ('Opera') সূচনা যন্ত্রসংগীতকে বলে 'Overture'।"
+  },
+  {
+    "id": "en29_025",
+    "q": "KILN : POTTERY :: _____ : _____",
+    "options": [
+      "OVEN : BREAD",
+      "SILO : CLOTH",
+      "LOOM : METAL",
+      "ANVIL : PAPER"
+    ],
+    "ans": 0,
+    "exp": "Analogy (Heating Chamber : Baked Product): 'Kiln' (ভাটা)-এ পুড়িয়ে 'Pottery' (মৃৎশিল্প) তৈরি হয়; ঠিক তেমনি 'Oven' (চুল্লি)-এ সেঁকে 'Bread' (পাউরুটি) তৈরি হয়।"
+  },
+  {
+    "id": "en29_026",
+    "q": "ICONOCLAST : TRADITION :: _____ : _____",
+    "options": [
+      "PHILANTHROPIST : CHARITY",
+      "HERETIC : ORTHODOXY",
+      "PACIFIST : HARMONY",
+      "PATRIOT : TREASON"
+    ],
+    "ans": 1,
+    "exp": "Analogy (Challenger : What They Oppose): 'Iconoclast' প্রচলিত 'Tradition' (প্রথা)-কে আঘাত করে; ঠিক তেমনি 'Heretic' (ধর্মদ্রোহী/ভিন্নমতাবলম্বী) প্রচলিত 'Orthodoxy' (গোঁড়া মতবাদ)-কে আঘাত করে।"
+  },
+  {
+    "id": "en29_027",
+    "q": "GILLS : FISH :: _____ : _____",
+    "options": [
+      "FINS : INSECT",
+      "SCALES : BIRD",
+      "LUNGS : MAMMAL",
+      "FEATHERS : REPTILE"
+    ],
+    "ans": 2,
+    "exp": "Analogy (Respiratory Organ : Organism): 'Fish' (মাছ) শ্বাস নেয় 'Gills' (ফুলকা) দিয়ে; ঠিক তেমনি 'Mammal' (স্তন্যপায়ী প্রাণী) শ্বাস নেয় 'Lungs' (ফুসফুস) দিয়ে।"
+  },
+  {
+    "id": "en29_028",
+    "q": "SYCOPHANT : FLATTERY :: _____ : _____",
+    "options": [
+      "ASCETIC : LUXURY",
+      "STALWART : COWARDICE",
+      "ARBITRATOR : PARTIALITY",
+      "EXTORTIONIST : INTIMIDATION"
+    ],
+    "ans": 3,
+    "exp": "Analogy (Person : Characteristic Tactic): 'Sycophant' (চাটুকার) উদ্দেশ্য হাসিলের জন্য 'Flattery' (তোষামোদ) ব্যবহার করে; ঠিক তেমনি 'Extortionist' (চাঁদাবাজ) 'Intimidation' (ভয়ভীতি প্রদর্শন) ব্যবহার করে।"
+  },
+  {
+    "id": "en29_029",
+    "q": "VERBOSE : CONCISENESS :: _____ : _____",
+    "options": [
+      "RECKLESS : PRUDENCE",
+      "ASTUTE : INSIGHT",
+      "AMENABLE : COOPERATION",
+      "CANDID : HONESTY"
+    ],
+    "ans": 0,
+    "exp": "Analogy (Negative Trait : Opposite Virtue): 'Verbose' (শব্দবহুল) লেখায় 'Conciseness' (সংক্ষিপ্ততা) থাকে না; ঠিক তেমনি 'Reckless' (বেপরোয়া) আচরণে 'Prudence' (বিচক্ষণতা) থাকে না।"
+  },
+  {
+    "id": "en29_030",
+    "q": "PEDAL : BICYCLE :: _____ : _____",
+    "options": [
+      "ANCHOR : HARBOR",
+      "OAR : ROWBOAT",
+      "HELMET : RIDER",
+      "RUNWAY : AIRPLANE"
+    ],
+    "ans": 1,
+    "exp": "Analogy (Propulsion Mechanism : Vehicle): 'Pedal' চালিয়ে 'Bicycle' এগিয়ে নেওয়া হয়; ঠিক তেমনি 'Oar' (বৈঠা) চালিয়ে 'Rowboat' (নৌকা) এগিয়ে নেওয়া হয়।"
+  },
+  {
+    "id": "en29_031",
+    "q": "ANTIDOTE : POISON :: _____ : _____",
+    "options": [
+      "CATALYST : DELAY",
+      "SPICE : HUNGER",
+      "REMEDY : DISEASE",
+      "TOXIN : HEALTH"
+    ],
+    "ans": 2,
+    "exp": "Analogy (Counteragent : Problem It Neutralizes): 'Antidote' প্রতিহত করে 'Poison' (বিষ)-কে; ঠিক তেমনি 'Remedy' নিরাময় করে 'Disease' (রোগ)-কে।"
+  },
+  {
+    "id": "en29_032",
+    "q": "BARK : TREE :: _____ : _____",
+    "options": [
+      "ROOT : BRANCH",
+      "PETAL : THORN",
+      "LEAF : SOIL",
+      "SHELL : WALNUT"
+    ],
+    "ans": 3,
+    "exp": "Analogy (Protective Outer Covering : Object): 'Bark' (বাকল) হলো 'Tree' (গাছ)-এর প্রতিরক্ষামূলক বাইরের আবরণ; ঠিক তেমনি 'Shell' (খোসা) হলো 'Walnut' (আখরোট)-এর প্রতিরক্ষামূলক বাইরের আবরণ।"
+  },
+  {
+    "id": "en29_033",
+    "q": "EPHEMERAL : PERMANENCE :: _____ : _____",
+    "options": [
+      "ERRATIC : PREDICTABILITY",
+      "RIGID : STIFFNESS",
+      "LIMP : FLEXIBILITY",
+      "PERPETUAL : DURATION"
+    ],
+    "ans": 0,
+    "exp": "Analogy (Adjective : Antonymic Noun): 'Ephemeral' (ক্ষণস্থায়ী) বস্তুর মধ্যে 'Permanence' (স্থায়িত্ব) থাকে না; ঠিক তেমনি 'Erratic' (অনিয়মিত/খামখেয়ালি) আচরণের মধ্যে 'Predictability' (পূর্বাভাসযোগ্যতা) থাকে না।"
+  },
+  {
+    "id": "en29_034",
+    "q": "CONDUCTOR : ORCHESTRA :: _____ : _____",
+    "options": [
+      "AUTHOR : PAPER",
+      "DIRECTOR : CAST",
+      "SOLDIER : TRENCH",
+      "PASSENGER : FERRY"
+    ],
+    "ans": 1,
+    "exp": "Analogy (Leader : Performing Group): 'Conductor' নির্দেশনা দেন পুরো 'Orchestra' (বাদকদল)-কে; ঠিক তেমনি 'Director' নির্দেশনা দেন পুরো 'Cast' (অভিনয়শিল্পী দল)-কে।"
+  },
+  {
+    "id": "en29_035",
+    "q": "GLACIER : ICE :: _____ : _____",
+    "options": [
+      "DELTA : MARBLE",
+      "FOREST : STONE",
+      "DUNE : SAND",
+      "VOLCANO : WATER"
+    ],
+    "ans": 2,
+    "exp": "Analogy (Landform : Primary Material): 'Glacier' (হিমবাহ) গঠিত হয় বিপুল 'Ice' (বরফ) দিয়ে; ঠিক তেমনি 'Dune' (বালিয়াড়ি) গঠিত হয় বিপুল 'Sand' (বালি) দিয়ে।"
+  },
+  {
+    "id": "en29_036",
+    "q": "EULOGY : PRAISE :: _____ : _____",
+    "options": [
+      "APOLOGY : ARROGANCE",
+      "PARODY : SOLEMNITY",
+      "ELEGY : MIRTH",
+      "DIATRIBE : CRITICISM"
+    ],
+    "ans": 3,
+    "exp": "Analogy (Speech/Writing Type : Expressive Purpose): 'Eulogy' হলো প্রশংসাসূচক ভাষণ ('Praise'); ঠিক তেমনি 'Diatribe' হলো তীব্র আক্রমণাত্মক সমালোচনামূলক ভাষণ ('Criticism')।"
+  },
+  {
+    "id": "en29_037",
+    "q": "PRUNE : HEDGE :: _____ : _____",
+    "options": [
+      "EDIT : MANUSCRIPT",
+      "PLANT : SEED",
+      "PAINT : WALL",
+      "MEND : FABRIC"
+    ],
+    "ans": 0,
+    "exp": "Analogy (Trimming Unnecessary Parts : Object Improved): অপ্রয়োজনীয় ডালপালা ছেঁটে ('Prune') ঝোপ ('Hedge') সুন্দর করা হয়; ঠিক তেমনি অপ্রয়োজনীয় অংশ ছেঁটে ('Edit') পাণ্ডুলিপি ('Manuscript') পরিমার্জিত করা হয়।"
+  },
+  {
+    "id": "en29_038",
+    "q": "SEISMOLOGIST : EARTHQUAKES :: _____ : _____",
+    "options": [
+      "ASTRONOMER : MINERALS",
+      "METEOROLOGIST : WEATHER",
+      "CARDIOLOGIST : BONES",
+      "DERMATOLOGIST : LUNGS"
+    ],
+    "ans": 1,
+    "exp": "Analogy (Scientist : Phenomenon Studied): 'Seismologist' ভূমিকম্প ('Earthquakes') নিয়ে গবেষণা করেন; ঠিক তেমনি 'Meteorologist' আবহাওয়া ('Weather') নিয়ে গবেষণা করেন।"
+  },
+  {
+    "id": "en29_039",
+    "q": "EMBER : FIRE :: _____ : _____",
+    "options": [
+      "SPARK : SMOKE",
+      "DROPLET : OCEAN",
+      "REMNANT : BOLT",
+      "PETAL : GARDEN"
+    ],
+    "ans": 2,
+    "exp": "Analogy (Small Remaining Part After Consumption): আগুন ('Fire') প্রায় নিভে যাওয়ার পর অবশিষ্ট ক্ষুদ্র জ্বলন্ত অংশ হলো 'Ember' (অঙ্গার); ঠিক তেমনি কাপড়ের থান ('Bolt') কেটে বিক্রি হওয়ার পর অবশিষ্ট ক্ষুদ্র টুকরো অংশ হলো 'Remnant'।"
+  },
+  {
+    "id": "en29_040",
+    "q": "TIMID : INTREPID :: _____ : _____",
+    "options": [
+      "LUCID : CLEAR",
+      "DILIGENT : ASSIDUOUS",
+      "CANDID : SINCERE",
+      "STINGY : MUNIFICENT"
+    ],
+    "ans": 3,
+    "exp": "Analogy (Direct Antonyms): 'Timid' (ভীরু) এবং 'Intrepid' (অকুতোভয়) সরাসরি বিপরীত শব্দ; ঠিক তেমনি 'Stingy' (কৃপণ) এবং 'Munificent' (অতিদানশীল) সরাসরি বিপরীত শব্দ। বাকি তিনটি সমার্থক জোড়া।"
+  },
+  {
+    "id": "en29_041",
+    "q": "Which word-formation process created 'SMOG' (smoke + fog) and 'BRUNCH' (breakfast + lunch)?",
+    "options": [
+      "Blending",
+      "Back-formation",
+      "Acronymy",
+      "Clipping"
+    ],
+    "ans": 0,
+    "exp": "Word Formation (Blending / Portmanteau): দুটি আলাদা শব্দের অংশবিশেষ জোড়া দিয়ে নতুন শব্দ তৈরি করাকে 'Blending' বলে ('smoke + fog = smog', 'breakfast + lunch = brunch', 'motor + hotel = motel')।"
+  },
+  {
+    "id": "en29_042",
+    "q": "Which word-formation process shortened 'TELEPHONE' to 'PHONE' and 'EXAMINATION' to 'EXAM'?",
+    "options": [
+      "Compounding",
+      "Clipping",
+      "Reduplication",
+      "Derivation"
+    ],
+    "ans": 1,
+    "exp": "Word Formation (Clipping): কোনো দীর্ঘ শব্দের এক বা একাধিক সিলেবল ছেঁটে ছোট করে নতুন প্রচলিত রূপ তৈরি করাকে 'Clipping' বলে ('laboratory -> lab', 'influenza -> flu', 'advertisement -> ad')।"
+  },
+  {
+    "id": "en29_043",
+    "q": "Which word-formation process created the verb 'EDIT' from the older noun 'EDITOR'?",
+    "options": [
+      "Coinage",
+      "Conversion",
+      "Back-formation",
+      "Blending"
+    ],
+    "ans": 2,
+    "exp": "Word Formation (Back-formation): পুরোনো শব্দের শেষে থাকা প্রকৃত বা আপাত Suffix ('-or / -ion') বাদ দিয়ে নতুন Verb তৈরি করাকে 'Back-formation' বলে ('editor -> edit', 'television -> televise', 'donation -> donate', 'burgle' from 'burglar')!"
+  },
+  {
+    "id": "en29_044",
+    "q": "Which word-formation process turns a noun into a verb without any spelling change, as in \"Please email the dossier\"?",
+    "options": [
+      "Blending",
+      "Affixation",
+      "Clipping",
+      "Conversion"
+    ],
+    "ans": 3,
+    "exp": "Word Formation (Conversion / Zero-Derivation): কোনো Prefix বা Suffix যোগ না করেই একটি পদের শব্দকে অন্য পদে ব্যবহার করাকে 'Conversion' বলে ('google' [N->V], 'email' [N->V], 'water the plants' [N->V])!"
+  },
+  {
+    "id": "en29_045",
+    "q": "Which pair shows an acronym (pronounced as one word) first and an initialism (pronounced letter by letter) second?",
+    "options": [
+      "LASER and BBC",
+      "UNESCO and NATO",
+      "FBI and ATM",
+      "PDF and HTML"
+    ],
+    "ans": 0,
+    "exp": "Modern Linguistics Rule! যে সংক্ষিপ্ত রূপ একটি পূর্ণ শব্দের মতো উচ্চারিত হয় তা হলো 'Acronym' ('LASER, NATO, UNESCO, RADAR, SCUBA'); আর যেটি অক্ষর ধরে ধরে পড়া হয় তা হলো 'Initialism' ('BBC, FBI, ATM, PDF')!"
+  },
+  {
+    "id": "en29_046",
+    "q": "What does the Greek root 'CHRON-' mean in 'chronology, synchronize, anachronism, chronic'?",
+    "options": [
+      "Sound",
+      "Time",
+      "Color",
+      "Earth"
+    ],
+    "ans": 1,
+    "exp": "Root Etymology ('CHRON-'): গ্রিক 'khronos' = সময় ('Time')। তাই 'chronology' = কালানুক্রম, 'synchronize' = একই সময়ে ঘটানো, 'anachronism' = কালদোষ, এবং 'chronic' = দীর্ঘস্থায়ী।"
+  },
+  {
+    "id": "en29_047",
+    "q": "What does the Latin root 'BENE-' mean in 'benefactor, benign, benediction, benevolent'?",
+    "options": [
+      "Bad or evil",
+      "Large or great",
+      "Good or well",
+      "Hidden or secret"
+    ],
+    "ans": 2,
+    "exp": "Root Etymology ('BENE-'): ল্যাটিন 'bene' = ভালো বা কল্যাণকর ('Good / Well')। বিপরীতে 'MAL-' = মন্দ বা খারাপ ('malevolent, malfunction, malediction')।"
+  },
+  {
+    "id": "en29_048",
+    "q": "What does the Latin root 'LOQU- / LOCUT-' mean in 'eloquent, loquacious, soliloquy, circumlocution'?",
+    "options": [
+      "To walk",
+      "To write",
+      "To see",
+      "To speak"
+    ],
+    "ans": 3,
+    "exp": "Root Etymology ('LOQU- / LOCUT-'): ল্যাটিন 'loqui' = কথা বলা ('To speak')। তাই 'eloquent' = বাগ্মী, 'loquacious' = বাচাল, 'soliloquy' = স্বগতোক্তি, এবং 'circumlocution' = ঘুরিয়ে কথা বলা।"
+  },
+  {
+    "id": "en29_049",
+    "q": "What does the Latin root 'SPECT- / SPIC-' mean in 'inspect, retrospect, conspicuous, perspicacious'?",
+    "options": [
+      "To look or see",
+      "To break or burst",
+      "To hear or listen",
+      "To carry or bear"
+    ],
+    "ans": 0,
+    "exp": "Root Etymology ('SPECT- / SPIC-'): ল্যাটিন 'specere' = দেখা বা তাকানো ('To look / see')। তাই 'retrospect' = পেছনে ফিরে দেখা, 'conspicuous' = চোখে পড়ার মতো স্পষ্ট, এবং 'perspicacious' = তীক্ষ্ণ অন্তর্দৃষ্টিসম্পন্ন।"
+  },
+  {
+    "id": "en29_050",
+    "q": "What does the Latin root 'CRED-' mean in 'credible, incredulous, credence, credentials'?",
+    "options": [
+      "To rule or govern",
+      "To believe or trust",
+      "To write or carve",
+      "To create or build"
+    ],
+    "ans": 1,
+    "exp": "Root Etymology ('CRED-'): ল্যাটিন 'credere' = বিশ্বাস বা আস্থা রাখা ('To believe / trust')। তাই 'incredulous' = অবিশ্বাসী, 'credence' = বিশ্বাসযোগ্যতা, এবং 'credentials' = পরিচয় ও যোগ্যতার প্রমাণপত্র।"
+  },
+  {
+    "id": "en29_051",
+    "q": "What does the Greek root 'PATH-' mean in 'empathy, apathy, antipathy, pathology'?",
+    "options": [
+      "Stone or rock",
+      "Road or journey",
+      "Feeling or suffering",
+      "Life or breath"
+    ],
+    "ans": 2,
+    "exp": "Root Etymology ('PATH-'): গ্রিক 'pathos' = অনুভূতি, আবেগ বা রোগযন্ত্রণা ('Feeling / Suffering')। তাই 'empathy' = সমানুভূতি, 'apathy' = অনুভূতিহীনতা, 'antipathy' = তীব্র বিদ্বেষ, এবং 'pathology' = রোগতত্ত্ব।"
+  },
+  {
+    "id": "en29_052",
+    "q": "What does the Latin root 'FER-' mean in 'transfer, conifer, vociferous, defer'?",
+    "options": [
+      "To cut or divide",
+      "To bend or turn",
+      "To shine or glow",
+      "To carry or bear"
+    ],
+    "ans": 3,
+    "exp": "Root Etymology ('FER-'): ল্যাটিন 'ferre' = বহন করা বা নিয়ে যাওয়া ('To carry / bear')। যেমন: 'vociferous' = উচ্চকণ্ঠ (কণ্ঠ বহনকারী), 'conifer' = শঙ্কু-বহনকারী বৃক্ষ, 'transfer' = স্থানান্তর করা।"
+  },
+  {
+    "id": "en29_053",
+    "q": "What does the Latin root 'GREG-' mean in 'gregarious, congregate, segregate, egregious'?",
+    "options": [
+      "Flock or herd",
+      "Name or title",
+      "Law or justice",
+      "Step or degree"
+    ],
+    "ans": 0,
+    "exp": "Root Etymology ('GREG-'): ল্যাটিন 'grex' = পাল, ঝাঁক বা দল ('Flock / Herd')। তাই 'congregate' = একত্রিত হওয়া, 'segregate' = দল থেকে আলাদা করা, এবং 'egregious' = দলের বাইরে (অর্থাৎ চরম জঘন্য!)।"
+  },
+  {
+    "id": "en29_054",
+    "q": "What does the Greek prefix 'EU-' mean in 'eulogy, euphemism, euphony, euphoria'?",
+    "options": [
+      "Around or surrounding",
+      "Good, well, or pleasant",
+      "Against or opposite",
+      "Beneath or below"
+    ],
+    "ans": 1,
+    "exp": "Prefix Etymology ('EU-'): গ্রিক 'eu-' = ভালো, সুন্দর বা শ্রুতিমধুর ('Good / Well')। তাই 'euphony' = সুমধুর ধ্বনি (বিপরীত 'cacophony'), 'eulogy' = সুপ্রশস্তি, এবং 'euphoria' = প্রবল আনন্দানুভূতি।"
+  },
+  {
+    "id": "en29_055",
+    "q": "What does the Latin prefix 'CIRCUM-' mean in 'circumvent, circumspect, circumnavigate, circumlocution'?",
+    "options": [
+      "Before",
+      "Between",
+      "Around",
+      "Through"
+    ],
+    "ans": 2,
+    "exp": "Prefix Etymology ('CIRCUM-'): ল্যাটিন 'circum' = চারপাশে বা ঘুরে ('Around')। তাই 'circumspect' = চারদিকে তাকিয়ে সতর্ক, 'circumvent' = পাশ কাটিয়ে এড়ানো, এবং 'circumnavigate' = জলপথে পৃথিবী প্রদক্ষিণ করা।"
+  },
+  {
+    "id": "en29_056",
+    "q": "Which negative prefix correctly combines with adjectives beginning with 'r' like 'regular, relevant, reparable'?",
+    "options": [
+      "im-",
+      "in-",
+      "il-",
+      "ir-"
+    ],
+    "ans": 3,
+    "exp": "Prefix Assimilation Rule! মূল শব্দ 'r' দিয়ে শুরু হলে 'in-' বদলে 'ir-' হয় ('irregular, irrelevant, irreparable'); 'l' দিয়ে শুরু হলে 'il-' ('illegal, illegible'); এবং 'm/p/b' দিয়ে শুরু হলে 'im-' ('immoral, impossible, imbalance') হয়!"
+  },
+  {
+    "id": "en29_057",
+    "q": "Which negative prefix forms the standard antonym of 'LEGAL', 'LEGIBLE', and 'LITERATE'?",
+    "options": [
+      "il-",
+      "un-",
+      "im-",
+      "ir-"
+    ],
+    "ans": 0,
+    "exp": "Rule (Assimilation before 'l'): 'l' দিয়ে শুরু হওয়া ল্যাটিন মূল শব্দের আগে 'in-' পরিবর্তিত হয়ে 'il-' হয় — 'illegal, illegible, illiterate, illogical'। (তবে জার্মানিক শব্দের আগে 'un-' বসে, যেমন 'unlucky'।)"
+  },
+  {
+    "id": "en29_058",
+    "q": "Which verb-forming prefix or suffix turns the adjective 'LARGE' into a verb?",
+    "options": [
+      "-ize forming largize",
+      "en- forming enlarge",
+      "be- forming belarge",
+      "-fy forming largefy"
+    ],
+    "ans": 1,
+    "exp": "Word Formation (Verb-Forming Prefix 'en-'): 'en- / em-' Prefix যুক্ত হয়ে অনেক Noun ও Adjective-কে Verb করে ('enlarge, enrich, enable, ensure, empower, embody')।"
+  },
+  {
+    "id": "en29_059",
+    "q": "Which suffix converts the adjective 'PURE' into a verb meaning 'to make pure'?",
+    "options": [
+      "-ate forming purate",
+      "-en forming puren",
+      "-ify forming purify",
+      "-ize forming purize"
+    ],
+    "ans": 2,
+    "exp": "Word Formation (Verb Suffix '-ify'): 'pure -> purify, clear -> clarify, simple -> simplify, intense -> intensify, solid -> solidify' — '-ify' মানে 'to make / cause to become'।"
+  },
+  {
+    "id": "en29_060",
+    "q": "What is the verb form of 'courage'?",
+    "options": [
+      "Courageize",
+      "Courageous",
+      "Couragify",
+      "Encourage"
+    ],
+    "ans": 3,
+    "exp": "Word Formation (Noun -> Verb): Noun 'courage' থেকে Prefix 'en-' যোগে Verb হয় 'encourage' (= উৎসাহিত করা; বিপরীত 'discourage')। 'courageous' হলো Adjective ('সাহসী')।"
+  },
+  {
+    "id": "en29_061",
+    "q": "What is the noun form of 'tenacious'?",
+    "options": [
+      "Tenacity",
+      "Tenacify",
+      "Tenaciously",
+      "Tenacion"
+    ],
+    "ans": 0,
+    "exp": "Word Formation ('-ious' -> '-ity'): '-cious' যুক্ত অনেক Adjective থেকে '-ity' যোগে Abstract Noun গঠিত হয় — 'tenacious -> tenacity, audacious -> audacity, capacious -> capacity, voracious -> voracity'।"
+  },
+  {
+    "id": "en29_062",
+    "q": "What is the adjective form of 'chaos'?",
+    "options": [
+      "Chaosful",
+      "Chaotic",
+      "Chaous",
+      "Chaotical"
+    ],
+    "ans": 1,
+    "exp": "Word Formation: গ্রিক উৎসজাত 'chaos' থেকে প্রমিত Adjective হলো 'chaotic' ('a chaotic intersection')। একইভাবে 'neurosis -> neurotic, hypnosis -> hypnotic'।"
+  },
+  {
+    "id": "en29_063",
+    "q": "What is the noun form of 'abstain'?",
+    "options": [
+      "Abstainance",
+      "Abstainment",
+      "Abstinence",
+      "Abstination"
+    ],
+    "ans": 2,
+    "exp": "Word Formation Trap! Verb 'abstain' থেকে Abstract Noun হলো 'abstinence' (= সংযম/বিরত থাকা) — যেমন 'maintain -> maintenance' ও 'sustain -> sustenance'!"
+  },
+  {
+    "id": "en29_064",
+    "q": "What is the verb form of 'breath'?",
+    "options": [
+      "Breathify",
+      "Breathless",
+      "Enbreath",
+      "Breathe"
+    ],
+    "ans": 3,
+    "exp": "Word Formation (Consonant Voicing + '-e'): ইংরেজিতে কয়েকটি Noun-এর শেষে '-e' যোগ হয়ে Verb হয় এবং শেষের ব্যঞ্জনধ্বনি ঘোষ (voiced) হয় — 'breath -> breathe, bath -> bathe, cloth -> clothe, glass -> glaze, half -> halve'।"
+  },
+  {
+    "id": "en29_065",
+    "q": "What does the Latin root 'AMBUL-' mean in 'ambulance, somnambulist, preamble, perambulate'?",
+    "options": [
+      "To walk or move",
+      "To fight or conquer",
+      "To love or befriend",
+      "To judge or decide"
+    ],
+    "ans": 0,
+    "exp": "Root Etymology ('AMBUL-'): ল্যাটিন 'ambulare' = হাঁটা বা চলা ('To walk')। তাই 'somnambulist' = ঘুমের মধ্যে হাঁটা ব্যক্তি, 'perambulate' = পায়ে হেঁটে পরিদর্শন করা, এবং 'preamble' = মূল দলিলের আগে হাঁটা (প্রস্তাবনা)!"
+  },
+  {
+    "id": "en29_066",
+    "q": "What does the Latin root 'MAL-' mean in 'malice, dismal, malediction, malady'?",
+    "options": [
+      "Sweet or honey",
+      "Bad or ill",
+      "Hand or manual",
+      "New or recent"
+    ],
+    "ans": 1,
+    "exp": "Root Etymology ('MAL-'): ল্যাটিন 'malus' = খারাপ বা মন্দ ('Bad / Ill')। তাই 'malady' = ব্যাধি, 'malediction' = অভিশাপ (বিপরীত 'benediction'), এবং 'malice' = বিদ্বেষ।"
+  },
+  {
+    "id": "en29_067",
+    "q": "What does the Greek root 'GRAPH- / GRAM-' mean in 'calligraphy, seismograph, epigram, biography'?",
+    "options": [
+      "To rule or command",
+      "To measure or weigh",
+      "To write or record",
+      "To heal or cure"
+    ],
+    "ans": 2,
+    "exp": "Root Etymology ('GRAPH- / GRAM-'): গ্রিক 'graphein' = লেখা বা অঙ্কন করা ('To write / record')। তাই 'calligraphy' = সুন্দর লিপি, 'epigram' = সংক্ষিপ্ত সরস উক্তি, এবং 'biography' = জীবনচরিত।"
+  },
+  {
+    "id": "en29_068",
+    "q": "What does the Latin root 'OMNI-' mean in 'omnipotent, omnivorous, omnibus, omnipresent'?",
+    "options": [
+      "Self or auto",
+      "Half or semi",
+      "Many or poly",
+      "All or every"
+    ],
+    "ans": 3,
+    "exp": "Prefix Etymology ('OMNI-'): ল্যাটিন 'omnis' = সব বা সর্ব ('All / Every')। (বিপরীতে গ্রিক 'pan-' মানেও সব, যেমন 'pandemic, panacea, panorama', আর 'poly-' মানে বহু।)"
+  },
+  {
+    "id": "en29_069",
+    "q": "Which word-formation process created 'ping-pong', 'zigzag', and 'wishy-washy'?",
+    "options": [
+      "Reduplication",
+      "Back-formation",
+      "Acronymy",
+      "Borrowing"
+    ],
+    "ans": 0,
+    "exp": "Word Formation (Reduplication): একটি ধ্বনি বা শব্দাংশের সামান্য স্বর বা ব্যঞ্জন বদলে পুনরাবৃত্তি করে নতুন শব্দ গঠনকে 'Reduplication' বলে ('zigzag, ping-pong, criss-cross, wishy-washy, hodgepodge')।"
+  },
+  {
+    "id": "en29_070",
+    "q": "What is the formal adjective derived from 'enemy'?",
+    "options": [
+      "Enemical",
+      "Inimical",
+      "Enemious",
+      "Unfriendlyful"
+    ],
+    "ans": 1,
+    "exp": "Classic Vocabulary Formation! ল্যাটিন 'inimicus' (শত্রু) থেকে 'enemy'-এর আনুষ্ঠানিক ও উচ্চতর Adjective রূপ হলো 'inimical' (= শত্রুভাবাপন্ন বা ক্ষতিকর: 'inimical to public health')!"
+  },
+  {
+    "id": "en29_071",
+    "q": "What is the formal adjective derived from 'brother'?",
+    "options": [
+      "Paternal",
+      "Maternal",
+      "Fraternal",
+      "Filial"
+    ],
+    "ans": 2,
+    "exp": "Latin Kinship Adjectives! 'fraternal' = ভ্রাতৃসুলভ ('brother'); 'maternal' = মাতৃসুলভ ('mother'); 'paternal' = পিতৃসুলভ ('father'); 'filial' = সন্তানসুলভ ('son/daughter'); এবং 'sororal' = ভগ্নীসুলভ ('sister')!"
+  },
+  {
+    "id": "en29_072",
+    "q": "What is the adjective relating to the moon?",
+    "options": [
+      "Solar",
+      "Terrestrial",
+      "Stellar",
+      "Lunar"
+    ],
+    "ans": 3,
+    "exp": "Latin Celestial Adjectives! 'lunar' = চান্দ্র ('moon'); 'solar' = সৌর ('sun'); 'stellar' = নাক্ষত্রিক ('star'); এবং 'terrestrial' = পার্থিব/স্থলজ ('earth')।"
+  },
+  {
+    "id": "en29_073",
+    "q": "What is the adjective relating to rivers?",
+    "options": [
+      "Fluvial",
+      "Arboreal",
+      "Avian",
+      "Marine"
+    ],
+    "ans": 0,
+    "exp": "Latin Nature Adjectives! 'fluvial' = নদী-সংশ্লিষ্ট ('rivers'); 'marine' = সামুদ্রিক ('sea'); 'arboreal' = বৃক্ষবাসী ('trees'); 'avian' = পক্ষী-সংক্রান্ত ('birds')।"
+  },
+  {
+    "id": "en29_074",
+    "q": "What is the noun form of 'proceed'?",
+    "options": [
+      "Proceedment",
+      "Procedure",
+      "Proceedance",
+      "Procedity"
+    ],
+    "ans": 1,
+    "exp": "Word Formation & Spelling Trap! Verb 'proceed'-এ দুটি 'e' ('-ceed'), কিন্তু এর Noun 'procedure' (প্রক্রিয়া) এবং 'procession' (শোভাযাত্রা)-এ একটিমাত্র 'e' থাকে!"
+  },
+  {
+    "id": "en29_075",
+    "q": "What does the Greek suffix '-CRACY' mean in 'bureaucracy, plutocracy, meritocracy, theocracy'?",
+    "options": [
+      "Fear or phobia",
+      "Love or fondness",
+      "Rule or government",
+      "Study or science"
+    ],
+    "ans": 2,
+    "exp": "Suffix Etymology ('-CRACY'): গ্রিক 'kratos' = শাসন বা ক্ষমতা ('Rule / Government')। অন্যদিকে '-logy' = বিজ্ঞান/অধ্যয়ন, '-phobia' = ভীতি, এবং '-philia' = প্রেম/আসক্তি।"
+  },
+  {
+    "id": "en29_076",
+    "q": "What does the Latin suffix '-CIDE' mean in 'homicide, genocide, herbicide, regicide'?",
+    "options": [
+      "Speaking or speech",
+      "Writing or book",
+      "Cutting or shaping",
+      "Killing or killer"
+    ],
+    "ans": 3,
+    "exp": "Suffix Etymology ('-CIDE'): ল্যাটিন 'caedere' = হত্যা করা ('Killing')। তাই 'regicide' = রাজহত্যা, 'fratricide' = ভ্রাতৃহত্যা, 'patricide' = পিতৃহত্যা, এবং 'herbicide' = আগাছানাশক।"
+  },
+  {
+    "id": "en29_077",
+    "q": "What does the Latin phrase 'AD HOC' mean in \"The ministry formed an ad hoc committee to investigate the bridge collapse\"?",
+    "options": [
+      "Created or arranged for a specific, immediate purpose only",
+      "Conducted secretly behind closed doors",
+      "Delayed indefinitely without funding",
+      "Permanent and written into the constitution"
+    ],
+    "ans": 0,
+    "exp": "Foreign Expression (Latin): 'ad hoc' (আক্ষরিক: 'to this') = কেবল নির্দিষ্ট ও তাৎক্ষণিক একটি উদ্দেশ্য সাধনের জন্য গঠিত ('for a particular purpose only')।"
+  },
+  {
+    "id": "en29_078",
+    "q": "What does the Latin phrase 'BONA FIDE' mean in \"Only bona fide coastal fishermen are eligible for the boat subsidy\"?",
+    "options": [
+      "Temporary and unverified",
+      "Genuine, authentic, and in good faith",
+      "Wealthy and politically influential",
+      "Foreign and non-resident"
+    ],
+    "ans": 1,
+    "exp": "Foreign Expression (Latin): 'bona fide' (= সদ্ভাবে / খাঁটি ও প্রকৃত: 'genuine / in good faith')। এর বিপরীত ল্যাটিন বাগধারা হলো 'mala fide' (= অসৎ উদ্দেশ্যে / in bad faith)।"
+  },
+  {
+    "id": "en29_079",
+    "q": "What does the Latin phrase 'DE FACTO' mean in contrast to 'DE JURE'?",
+    "options": [
+      "Strictly established by written legislation",
+      "Postponed until the next parliamentary session",
+      "Existing in actual practice even if not formally established by law",
+      "Declared invalid by a high court"
+    ],
+    "ans": 2,
+    "exp": "Crucial Legal Pair (Latin)! 'de facto' = বাস্তবে বা কার্যত বিদ্যমান ('in fact / in practice'); আর 'de jure' = আইনত বা বিধিবদ্ধভাবে প্রতিষ্ঠিত ('by law')!"
+  },
+  {
+    "id": "en29_080",
+    "q": "What does the Latin phrase 'STATUS QUO' mean?",
+    "options": [
+      "A formal apology issued by a tribunal",
+      "A binding international trade treaty",
+      "A sudden radical revolution",
+      "The existing state of affairs, especially regarding social or political issues"
+    ],
+    "ans": 3,
+    "exp": "Foreign Expression (Latin): 'status quo' = বর্তমান বা বিদ্যমান স্থিতাবস্থা ('the existing state of affairs'; যেমন 'maintain the status quo')।"
+  },
+  {
+    "id": "en29_081",
+    "q": "What does the Latin phrase 'QUID PRO QUO' mean?",
+    "options": [
+      "A favor or advantage granted in return for something else",
+      "A gift given with zero expectation of return",
+      "A unanimous court judgment",
+      "A sudden withdrawal from negotiations"
+    ],
+    "ans": 0,
+    "exp": "Foreign Expression (Latin): 'quid pro quo' (আক্ষরিক: 'something for something') = এক সুবিধার বিনিময়ে আরেকটি পাল্টা সুবিধা ('a reciprocal exchange / tit for tat')।"
+  },
+  {
+    "id": "en29_082",
+    "q": "What does the Latin phrase 'PER SE' mean in \"Rain per se is not harmful, but poor drainage causes urban flooding\"?",
+    "options": [
+      "Once every calendar year",
+      "By or in itself, intrinsically",
+      "On behalf of another party",
+      "According to official statistics"
+    ],
+    "ans": 1,
+    "exp": "Foreign Expression (Latin): 'per se' = নিজগুণে বা স্বয়ং নিজেই ('by itself / intrinsically')। ('per annum' = প্রতি বছর; 'per capita' = মাথাপিছু।)"
+  },
+  {
+    "id": "en29_083",
+    "q": "What does the Latin phrase 'PRIMA FACIE' mean in law and logic?",
+    "options": [
+      "Dismissed immediately for lacking jurisdiction",
+      "Proven beyond any shadow of doubt after final trial",
+      "Based on the first impression; accepted as valid until disproved",
+      "Hidden deliberately from public scrutiny"
+    ],
+    "ans": 2,
+    "exp": "Foreign Expression (Latin): 'prima facie' (আক্ষরিক: 'at first face') = প্রাথমিক দৃষ্টিতে প্রতীয়মান ('at first sight / sufficient to establish a case unless disproved')।"
+  },
+  {
+    "id": "en29_084",
+    "q": "What does the Latin phrase 'PRO BONO' mean when describing legal or medical work?",
+    "options": [
+      "Completed solely for corporate shareholders",
+      "Paid at double the standard hourly rate",
+      "Performed by trainees without supervision",
+      "Done voluntarily for the public good without charging a fee"
+    ],
+    "ans": 3,
+    "exp": "Foreign Expression (Latin): 'pro bono (publico)' = জনকল্যাণের উদ্দেশ্যে সম্পূর্ণ বিনা পারিশ্রমিকে পেশাদার সেবা দান ('free of charge for the public good')।"
+  },
+  {
+    "id": "en29_085",
+    "q": "What does the Latin phrase 'MODUS OPERANDI' signify?",
+    "options": [
+      "A particular way or habitual method of operating or working",
+      "The final stage of an engineering blueprint",
+      "A temporary truce during a conflict",
+      "A formal ceremony opening a parliament"
+    ],
+    "ans": 0,
+    "exp": "Foreign Expression (Latin): 'modus operandi' (সংক্ষেপে M.O.) = কোনো ব্যক্তি, প্রতিষ্ঠান বা অপরাধীর কাজ করার নিজস্ব ও স্বভাবগত পদ্ধতি ('method of operating')।"
+  },
+  {
+    "id": "en29_086",
+    "q": "What does the Latin phrase 'PERSONA NON GRATA' refer to in diplomacy?",
+    "options": [
+      "An honored guest awarded citizenship",
+      "An unwelcome or unacceptable person, especially an expelled foreign diplomat",
+      "A neutral arbitrator appointed by treaty",
+      "An anonymous donor to a charity"
+    ],
+    "ans": 1,
+    "exp": "Foreign Expression (Latin): 'persona non grata' = অবাঞ্ছিত বা অগ্রহণযোগ্য ব্যক্তি (আন্তর্জাতিক কূটনীতিতে কোনো রাষ্ট্র যখন বিদেশি কূটনীতিককে বহিষ্কার বা অবাঞ্ছিত ঘোষণা করে)।"
+  },
+  {
+    "id": "en29_087",
+    "q": "What does the Latin phrase 'SINE QUA NON' mean?",
+    "options": [
+      "An optional luxury added at the end",
+      "An indefinite suspension of a trial",
+      "An indispensable, essential condition without which something cannot exist",
+      "A minor clerical error in a deed"
+    ],
+    "ans": 2,
+    "exp": "Foreign Expression (Latin): 'sine qua non' (আক্ষরিক: 'without which not') = অপরিহার্য ও অত্যাবশ্যক পূর্বশর্ত ('an indispensable condition')। (বিপরীতে 'sine die' = অনির্দিষ্টকালের জন্য স্থগিত!)"
+  },
+  {
+    "id": "en29_088",
+    "q": "What does 'SINE DIE' in \"The speaker adjourned the assembly sine die\" mean?",
+    "options": [
+      "With unanimous approval of every clause",
+      "For an emergency closed-door vote",
+      "Until exactly ten o'clock the next morning",
+      "Indefinitely, without setting a future date to reconvene"
+    ],
+    "ans": 3,
+    "exp": "Foreign Expression (Latin): 'sine die' (আক্ষরিক: 'without a day') = পরবর্তী কোনো তারিখ নির্ধারণ না করেই অনির্দিষ্টকালের জন্য মুলতবি ('indefinitely, with no appointed date')।"
+  },
+  {
+    "id": "en29_089",
+    "q": "What does the Latin phrase 'MEA CULPA' express?",
+    "options": [
+      "An acknowledgment of one's own fault or error",
+      "A blessing offered before a voyage",
+      "A fierce denial of any responsibility",
+      "A formal claim of legal ownership"
+    ],
+    "ans": 0,
+    "exp": "Foreign Expression (Latin): 'mea culpa' (আক্ষরিক: 'through my fault') = নিজের দোষ বা ভুলের অকপট স্বীকারোক্তি ('my fault / formal admission of error')।"
+  },
+  {
+    "id": "en29_090",
+    "q": "What does the Latin phrase 'CAVEAT EMPTOR' warn in commerce?",
+    "options": [
+      "The seller must refund every purchase automatically",
+      "Let the buyer beware — the buyer is responsible for checking quality before purchasing",
+      "All wholesale tariffs are fixed by the state",
+      "Import duties must be paid at the harbor"
+    ],
+    "ans": 1,
+    "exp": "Foreign Expression (Latin): 'caveat emptor' = ক্রেতা সাবধান! অর্থাৎ পণ্য কেনার আগে তার মান ও ত্রুটি যাচাই করার দায়িত্ব ক্রেতার নিজের ('let the buyer beware')।"
+  },
+  {
+    "id": "en29_091",
+    "q": "What does the Latin phrase 'CARPE DIEM' urge?",
+    "options": [
+      "Remember past grievances forever",
+      "Wait patiently until all danger passes",
+      "Seize the day and make the most of the present moment",
+      "Avoid every earthly pleasure strictly"
+    ],
+    "ans": 2,
+    "exp": "Foreign Expression (Latin): প্রাচীন রোমান কবি হোরেসের বিখ্যাত পঙ্‌ক্তি 'carpe diem' = অনিশ্চিত ভবিষ্যতের অপেক্ষা না করে বর্তমান মুহূর্তকে পূর্ণভাবে কাজে লাগাও ('seize the day')।"
+  },
+  {
+    "id": "en29_092",
+    "q": "What does the Latin phrase 'ALMA MATER' refer to?",
+    "options": [
+      "An ancient handwritten family chronicle",
+      "A lifelong childhood mentor",
+      "A national botanical conservatory",
+      "The school, college, or university from which a person graduated"
+    ],
+    "ans": 3,
+    "exp": "Foreign Expression (Latin): 'alma mater' (আক্ষরিক: 'nourishing mother') = যে বিদ্যাপীঠ বা বিশ্ববিদ্যালয়ে কেউ পড়াশোনা করে স্নাতক হয়েছে ('one's former university or school')।"
+  },
+  {
+    "id": "en29_093",
+    "q": "What does the Latin phrase 'CURRICULUM VITAE' literally mean?",
+    "options": [
+      "Course of life",
+      "Letter of recommendation",
+      "Summary of grades",
+      "Certificate of conduct"
+    ],
+    "ans": 0,
+    "exp": "Foreign Expression (Latin): 'curriculum vitae' (সংক্ষেপে CV) এর আক্ষরিক অর্থ 'জীবনবৃত্তান্ত / জীবনের গতিপথ' ('course of life') — যেখানে শিক্ষা, গবেষণা ও কর্মঅভিজ্ঞতার বিস্তারিত বিবরণ থাকে।"
+  },
+  {
+    "id": "en29_094",
+    "q": "What does the Latin phrase 'EX OFFICIO' mean in \"The vice-chancellor serves as ex officio chair of the senate\"?",
+    "options": [
+      "Following a competitive public election",
+      "By virtue of holding a particular office or official position",
+      "After retiring from public service",
+      "On a temporary unpaid trial basis"
+    ],
+    "ans": 1,
+    "exp": "Foreign Expression (Latin): 'ex officio' = পদাধিকারবলে — অর্থাৎ কোনো নির্দিষ্ট পদে আসীন থাকার সুবাদেই স্বয়ংক্রিয়ভাবে আরেকটি দায়িত্ব লাভ করা ('by virtue of one's office')।"
+  },
+  {
+    "id": "en29_095",
+    "q": "What does the Latin phrase 'IN CAMERA' mean in judicial proceedings?",
+    "options": [
+      "Recorded solely through still photography",
+      "Broadcast live on national television",
+      "In private, behind closed doors without public or press access",
+      "Conducted outdoors at the scene of a dispute"
+    ],
+    "ans": 2,
+    "exp": "Classic Legal Trap (Latin)! 'camera' মানে এখানে ক্যামেরা নয়, বরং ল্যাটিনে 'বিচারকের খাস কামরা' (chamber)! তাই 'in camera' = জনসাধারণ ও সংবাদমাধ্যমের অনুপস্থিতিতে রুদ্ধদ্বার বিচার বা শুনানি ('in private')!"
+  },
+  {
+    "id": "en29_096",
+    "q": "What does the Latin phrase 'IN LOCO PARENTIS' mean?",
+    "options": [
+      "Living permanently in one's ancestral village",
+      "Sharing equal custody across borders",
+      "Acting against a family's legal wishes",
+      "In the place of a parent, assuming parental responsibility for a minor"
+    ],
+    "ans": 3,
+    "exp": "Foreign Expression (Latin): 'in loco parentis' = পিতামাতার স্থলাভিষিক্ত হয়ে অভিভাবকের দায়িত্ব পালন করা (যেমন আবাসিক বিদ্যালয়ে শিক্ষকরা শিক্ষার্থীদের ক্ষেত্রে করেন)।"
+  },
+  {
+    "id": "en29_097",
+    "q": "What does the Latin phrase 'INTER ALIA' mean in formal writing?",
+    "options": [
+      "Among other things",
+      "Above all else",
+      "Without any exception",
+      "In the exact same words"
+    ],
+    "ans": 0,
+    "exp": "Foreign Expression (Latin): 'inter alia' = অন্যান্য বিষয়ের মধ্যে ('among other things'; উদাহরণ: 'The charter covers, inter alia, coastal dikes and flood shelters')।"
+  },
+  {
+    "id": "en29_098",
+    "q": "What does the Latin phrase 'IPSO FACTO' signify?",
+    "options": [
+      "Against all available evidence",
+      "By that very fact or act itself",
+      "Under threat of severe penalty",
+      "By mutual spoken agreement"
+    ],
+    "ans": 1,
+    "exp": "Foreign Expression (Latin): 'ipso facto' = সেই ঘটনা, অবস্থান বা কাজের ফলেই স্বয়ংক্রিয়ভাবে ও অনিবার্যভাবে ('by the very fact or act itself')।"
+  },
+  {
+    "id": "en29_099",
+    "q": "What does the Latin phrase 'MAGNUM OPUS' denote?",
+    "options": [
+      "An encyclopedic index of minor essays",
+      "A fierce debate among rival critics",
+      "An artist's or writer's greatest and most renowned work",
+      "A minor draft left unfinished at death"
+    ],
+    "ans": 2,
+    "exp": "Foreign Expression (Latin): 'magnum opus' (আক্ষরিক: 'great work') = কোনো লেখক, শিল্পী বা সুরকারের জীবনের সর্বশ্রেষ্ঠ ও সর্বাধিক খ্যাতিমান সৃষ্টি!"
+  },
+  {
+    "id": "en29_100",
+    "q": "What does the Latin phrase 'MUTATIS MUTANDIS' mean in legal and academic texts?",
+    "options": [
+      "Leaving all older clauses unexamined",
+      "Without altering a single comma or figure",
+      "Repeating the exact same argument twice",
+      "With the necessary changes having been made"
+    ],
+    "ans": 3,
+    "exp": "Foreign Expression (Latin): 'mutatis mutandis' = প্রয়োজনীয় প্রাসঙ্গিক পরিবর্তনগুলো সাপেক্ষে ('the necessary changes having been made', যেমন এক চুক্তির ধারা অন্য ক্ষেত্রে প্রয়োগের সময় নাম-তারিখ বদলে নেওয়া)।"
+  },
+  {
+    "id": "en29_101",
+    "q": "What does the Latin phrase 'SUB JUDICE' mean regarding a legal matter?",
+    "options": [
+      "Under judicial consideration and therefore prohibited from prejudicial public comment",
+      "Already settled by an irreversible supreme verdict",
+      "Transferred to an international arbitration panel",
+      "Dismissed permanently for insufficient evidence"
+    ],
+    "ans": 0,
+    "exp": "Foreign Expression (Latin): 'sub judice' = বিচারাধীন — অর্থাৎ আদালতে বর্তমানে বিচার চলছে এমন বিষয়, যা নিয়ে বিচার প্রভাবিত হয় এমন মন্তব্য করা অনুচিত বা নিষিদ্ধ।"
+  },
+  {
+    "id": "en29_102",
+    "q": "What does the Latin phrase 'TABULA RASA' literally and figuratively refer to?",
+    "options": [
+      "A carved stone monument preserving royal decrees",
+      "A blank slate; the mind in its unformed state before receiving impressions",
+      "A balanced ledger with equal credits and debits",
+      "A sacred dining hall in an ancient abbey"
+    ],
+    "ans": 1,
+    "exp": "Foreign Expression (Latin): জন লকের দর্শনে বিখ্যাত 'tabula rasa' = পরিষ্কার স্লেট বা শূন্য ফলক ('a clean/blank slate') — অভিজ্ঞতার আগে মানুষের মনের আদিম ও প্রভাবমুক্ত অবস্থা।"
+  },
+  {
+    "id": "en29_103",
+    "q": "What does the French phrase 'FAIT ACCOMPLI' mean?",
+    "options": [
+      "An accidental error corrected immediately",
+      "A tentative proposal open to public debate",
+      "An accomplished, irreversible fact decided before those affected can oppose it",
+      "A polite compliment paid to a host"
+    ],
+    "ans": 2,
+    "exp": "Foreign Expression (French): 'fait accompli' = ইতিমধ্যেই ঘটে যাওয়া অপরিবর্তনীয় বাস্তবতা, যা নিয়ে আপত্তি করে আর কোনো লাভ নেই ('an accomplished and irreversible fact')।"
+  },
+  {
+    "id": "en29_104",
+    "q": "What does the French phrase 'LAISSEZ-FAIRE' signify in economics?",
+    "options": [
+      "Heavy import tariffs on agricultural produce",
+      "Mandatory price controls on essential fuel",
+      "Strict state ownership of all major industries",
+      "A policy of minimal government interference in private business and markets"
+    ],
+    "ans": 3,
+    "exp": "Foreign Expression (French): 'laissez-faire' (আক্ষরিক: 'let do / leave alone') = অর্থনীতি ও বাজারে সরকারি হস্তক্ষেপ যথাসম্ভব কম রাখার অবাধ বাণিজ্যনীতি।"
+  },
+  {
+    "id": "en29_105",
+    "q": "What does the French phrase 'CRÈME DE LA CRÈME' refer to?",
+    "options": [
+      "The very best people or things of a particular kind",
+      "An overly rich dessert served at banquets",
+      "The least experienced members of a cohort",
+      "An outdated custom kept for nostalgia"
+    ],
+    "ans": 0,
+    "exp": "Foreign Expression (French): 'crème de la crème' (আক্ষরিক: 'cream of the cream') = সেরাদের সেরা বা অভিজাততম অংশ ('the very best of the best')।"
+  },
+  {
+    "id": "en29_106",
+    "q": "What does the French phrase 'CARTE BLANCHE' mean?",
+    "options": [
+      "A formal written refusal of a visa",
+      "Complete freedom and unlimited authority to act as one wishes",
+      "A strict checklist of mandatory rules",
+      "An unpaid invoice returned to a vendor"
+    ],
+    "ans": 1,
+    "exp": "Foreign Expression (French): 'carte blanche' (আক্ষরিক: 'blank card/paper') = ইচ্ছামতো কাজ করার পূর্ণ স্বাধীনতা ও অবাধ ক্ষমতা ('unrestricted authority / free hand')।"
+  },
+  {
+    "id": "en29_107",
+    "q": "What does the French phrase 'COUP DE GRÂCE' mean?",
+    "options": [
+      "A polite diplomatic apology between rivals",
+      "A graceful opening dance at a festival",
+      "A decisive finishing blow that ends a struggle or puts an end to suffering",
+      "An unexpected stroke of unearned good fortune"
+    ],
+    "ans": 2,
+    "exp": "Foreign Expression (French): 'coup de grâce' (আক্ষরিক: 'blow of mercy') = কোনো সংগ্রাম, সংকট বা প্রচেষ্টার চূড়ান্ত নিষ্পত্তিকারী আঘাত ('decisive finishing stroke')।"
+  },
+  {
+    "id": "en29_108",
+    "q": "What does the French phrase 'RAISON D'ÊTRE' signify?",
+    "options": [
+      "An alibi offered during a court inquiry",
+      "A sudden change of mind under pressure",
+      "A nostalgic longing for one's homeland",
+      "The most important reason or purpose for someone or something's existence"
+    ],
+    "ans": 3,
+    "exp": "Foreign Expression (French): 'raison d'être' (আক্ষরিক: 'reason for being') = কোনো ব্যক্তি, প্রতিষ্ঠান বা উদ্যোগের অস্তিত্বের মূল কারণ ও সার্থকতা ('the sole or central purpose of existence')।"
+  },
+  {
+    "id": "en29_109",
+    "q": "What does the French phrase 'SAVOIR-FAIRE' denote?",
+    "options": [
+      "Tactful social skill and the ability to act appropriately in any situation",
+      "Severe clumsiness during formal dinners",
+      "Deep expertise in antique clockmaking",
+      "Stubborn refusal to follow local etiquette"
+    ],
+    "ans": 0,
+    "exp": "Foreign Expression (French): 'savoir-faire' (আক্ষরিক: 'know-how') = যেকোনো সামাজিক পরিস্থিতিতে বিচক্ষণতা, মার্জিত রুচি ও কৌশলের সাথে আচরণ করার দক্ষতা ('social tact and poise')।"
+  },
+  {
+    "id": "en29_110",
+    "q": "What does the French phrase 'EN MASSE' mean in \"The factory workers resigned en masse\"?",
+    "options": [
+      "Only after receiving written court orders",
+      "All together as a single large group",
+      "Quietly one by one over several months",
+      "Under strict anonymity without signatures"
+    ],
+    "ans": 1,
+    "exp": "Foreign Expression (French): 'en masse' = দলবদ্ধভাবে, গণহারে বা সবাই একযোগে একত্রে ('in a mass / all together as one large group at the same time')।"
+  },
+  {
+    "id": "en29_111",
+    "q": "What does the German loanword 'ZEITGEIST' mean?",
+    "options": [
+      "A terrifying ghost story told in winter",
+      "A strict military timetable during drills",
+      "The defining spirit, mood, or intellectual climate of a particular era",
+      "A nostalgic memory of one's childhood home"
+    ],
+    "ans": 2,
+    "exp": "Foreign Expression (German): জার্মান 'Zeit' (সময়/যুগ) + 'Geist' (আত্মা/চেতনা) = 'Zeitgeist' (= যুগচেতনা বা কোনো নির্দিষ্ট যুগের প্রধান সাংস্কৃতিক ও বুদ্ধিবৃত্তিক আবহ)।"
+  },
+  {
+    "id": "en29_112",
+    "q": "What does the German loanword 'SCHADENFREUDE' mean?",
+    "options": [
+      "Exhaustion caused by long winter commutes",
+      "Deep empathy felt for a grieving neighbor",
+      "Generous hospitality offered to weary travelers",
+      "Malicious pleasure derived from witnessing someone else's misfortune"
+    ],
+    "ans": 3,
+    "exp": "Foreign Expression (German): জার্মান 'Schaden' (ক্ষতি) + 'Freude' (আনন্দ) = 'Schadenfreude' (= পরশ্রীকাতর বা বিদ্বেষপূর্ণ পৈশাচিক আনন্দ, যা অন্যের দুর্দশা দেখে অনুভূত হয়)।"
+  }
+]

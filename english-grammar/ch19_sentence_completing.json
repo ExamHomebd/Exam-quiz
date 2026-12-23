@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en19_001",
+    "q": "What type of sentence is \"May your research bring lasting relief to coastal farmers!\"?",
+    "options": [
+      "Optative sentence",
+      "Exclamatory sentence",
+      "Interrogative sentence",
+      "Imperative sentence"
+    ],
+    "ans": 0,
+    "exp": "Rule (Optative Sentence): প্রার্থনা, আশীর্বাদ বা শুভকামনা প্রকাশ করে এমন বাক্যকে Optative Sentence বলে ('May you prosper!', 'Long live the republic!', 'Would that I were young again!')।"
+  },
+  {
+    "id": "en19_002",
+    "q": "What type of sentence is \"Let us verify the compass bearings before casting off.\"?",
+    "options": [
+      "Exclamatory sentence",
+      "Imperative sentence",
+      "Optative sentence",
+      "Assertive sentence"
+    ],
+    "ans": 1,
+    "exp": "Rule (Imperative Sentence): আদেশ, উপদেশ, অনুরোধ বা প্রস্তাব ('Let us / Let's + V1', 'Please open...', 'Do not touch...') প্রকাশক বাক্যকে Imperative Sentence বলে।"
+  },
+  {
+    "id": "en19_003",
+    "q": "What type of sentence is \"How swiftly the monsoon clouds gather over the haor!\"?",
+    "options": [
+      "Optative sentence",
+      "Imperative sentence",
+      "Exclamatory sentence",
+      "Interrogative sentence"
+    ],
+    "ans": 2,
+    "exp": "Rule (Exclamatory Sentence): 'How + Adj/Adv + S + V!' বা 'What + a/an + Adj + Noun + S + V!' কাঠামোতে তীব্র বিস্ময় বা আবেগ প্রকাশ করলে এবং শেষে আশ্চর্যবোধক চিহ্ন (!) থাকলে তা Exclamatory Sentence। (প্রশ্নবোধক হলে 'How swiftly do...?' হতো।)"
+  },
+  {
+    "id": "en19_004",
+    "q": "\"Having inspected the faulty valve, the engineer replaced the seal and logged the repair.\" is a —",
+    "options": [
+      "Compound sentence",
+      "Complex sentence",
+      "Compound-complex sentence",
+      "Simple sentence"
+    ],
+    "ans": 3,
+    "exp": "Exam Classic Trap! 'and' দেখে অনেকেই একে Compound ভাবেন, কিন্তু লক্ষ্য করুন — এখানে Subject একটিই ('the engineer') এবং তার দুটি Verb ('replaced' ও 'logged') যুক্ত হয়ে Compound Predicate তৈরি করেছে; আর 'Having inspected...' একটি Phrase। একটিমাত্র Independent Clause থাকায় এটি Simple Sentence!"
+  },
+  {
+    "id": "en19_005",
+    "q": "\"The lighthouse flickered once, and the foghorn echoed across the bay.\" is a —",
+    "options": [
+      "Compound sentence",
+      "Simple sentence",
+      "Complex sentence",
+      "Compound-complex sentence"
+    ],
+    "ans": 0,
+    "exp": "Rule (Compound Sentence): দুটি স্বাধীন Independent Clause ('The lighthouse flickered once' এবং 'the foghorn echoed...') Coordinating Conjunction 'and' দিয়ে যুক্ত হয়েছে এবং কোনো Subordinate Clause নেই — তাই এটি Compound Sentence।"
+  },
+  {
+    "id": "en19_006",
+    "q": "\"Although the river ferry was delayed by fog, all passengers reached Barishal safely.\" is a —",
+    "options": [
+      "Compound-complex sentence",
+      "Complex sentence",
+      "Compound sentence",
+      "Simple sentence"
+    ],
+    "ans": 1,
+    "exp": "Rule (Complex Sentence): একটি Principal Clause ('all passengers reached...') এবং অন্তত একটি Subordinate Clause ('Although the river ferry was delayed...') থাকায় এটি Complex Sentence।"
+  },
+  {
+    "id": "en19_007",
+    "q": "\"Although the wind howled outside, the archivist stayed at her desk, and she finished cataloging the maps before dawn.\" is a —",
+    "options": [
+      "Complex sentence",
+      "Compound sentence",
+      "Compound-complex sentence",
+      "Simple sentence"
+    ],
+    "ans": 2,
+    "exp": "Rule (Compound-Complex Sentence): এতে কমপক্ষে দুটি Independent Clause ('the archivist stayed...' এবং 'she finished...') এবং কমপক্ষে একটি Subordinate Clause ('Although the wind howled...') রয়েছে — তাই এটি Compound-Complex Sentence।"
+  },
+  {
+    "id": "en19_008",
+    "q": "\"Neither the heavy drizzle nor the muddy lanes deterred the morning commuters.\" is a —",
+    "options": [
+      "Compound-complex sentence",
+      "Compound sentence",
+      "Complex sentence",
+      "Simple sentence"
+    ],
+    "ans": 3,
+    "exp": "Exam Trap! 'Neither ... nor' এখানে দুটি Clause নয় বরং দুটি Noun Phrase যুক্ত করে একটি Compound Subject তৈরি করেছে এবং বাক্যে একটিমাত্র Finite Verb ('deterred') রয়েছে। তাই এটি একটি Simple Sentence!"
+  },
+  {
+    "id": "en19_009",
+    "q": "\"In spite of his severe exhaustion, the courier delivered every urgent parcel before noon.\" is a —",
+    "options": [
+      "Simple sentence",
+      "Complex sentence",
+      "Compound sentence",
+      "Compound-complex sentence"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'In spite of his severe exhaustion' একটি Prepositional Phrase (কোনো Finite Verb নেই), আর মূল বাক্যে একটিমাত্র Finite Verb ('delivered') আছে। তাই এটি Simple Sentence। ('Although he was exhausted...' হলে Complex হতো।)"
+  },
+  {
+    "id": "en19_010",
+    "q": "\"To avoid the midday heat, we started at dawn; consequently, we reached Rajshahi by ten.\" is a —",
+    "options": [
+      "Simple sentence",
+      "Compound sentence",
+      "Complex sentence",
+      "Compound-complex sentence"
+    ],
+    "ans": 1,
+    "exp": "Rule: সেমিকোলন + Conjunctive Adverb ('; consequently,') দিয়ে দুটি Independent Clause ('we started...' এবং 'we reached...') যুক্ত হয়েছে; আর 'To avoid the midday heat' কেবল একটি Infinitive Phrase। তাই এটি Compound Sentence।"
+  },
+  {
+    "id": "en19_011",
+    "q": "\"Barking dogs seldom bite.\" is a —",
+    "options": [
+      "Complex sentence",
+      "Compound sentence",
+      "Simple sentence",
+      "Imperative sentence"
+    ],
+    "ans": 2,
+    "exp": "Rule: এখানে 'Barking' হলো Present Participle Adjective (Non-finite) এবং পুরো বাক্যে একটিমাত্র Subject ('Barking dogs') ও একটিমাত্র Finite Verb ('bite') রয়েছে; কোনো Subordinate Clause না থাকায় এটি Simple Sentence।"
+  },
+  {
+    "id": "en19_012",
+    "q": "\"He who hesitates is lost.\" is a —",
+    "options": [
+      "Simple sentence",
+      "Compound-complex sentence",
+      "Compound sentence",
+      "Complex sentence"
+    ],
+    "ans": 3,
+    "exp": "Rule: এতে দুটি Finite Verb ('hesitates' এবং 'is') রয়েছে — Principal Clause হলো 'He is lost' এবং Subordinate Adjective Clause হলো 'who hesitates'। তাই এটি Complex Sentence।"
+  },
+  {
+    "id": "en19_013",
+    "q": "Identify the sentence error in: \"The ferry arrived late the commuters rushed onto the jetty.\"",
+    "options": [
+      "Fused sentence",
+      "Faulty parallelism",
+      "Dangling participle",
+      "Sentence fragment"
+    ],
+    "ans": 0,
+    "exp": "Rule (Run-on / Fused Sentence): দুটি পূর্ণ Independent Clause-কে কোনো যতিচিহ্ন বা Conjunction ছাড়াই পাশাপাশি জুড়ে দিলে তাকে Fused Sentence (Run-on error) বলে। সমাধান: সেমিকোলন (;), ফুলস্টপ, বা ', and / , so' বসানো।"
+  },
+  {
+    "id": "en19_014",
+    "q": "Identify the sentence error in: \"Because the coastal embankment breached overnight during the high tide.\"",
+    "options": [
+      "Fused sentence",
+      "Sentence fragment",
+      "Comma splice",
+      "Compound-complex sentence"
+    ],
+    "ans": 1,
+    "exp": "Rule (Sentence Fragment): একটি Subordinate Clause ('Because ...') একা কোনো Principal Clause ছাড়া বসলে তা সম্পূর্ণ ভাব প্রকাশ করে না — এই অসম্পূর্ণ বাক্যকে Sentence Fragment বলে।"
+  },
+  {
+    "id": "en19_015",
+    "q": "Identify the sentence error in: \"The monsoon ended early, therefore, farmers worried about winter irrigation.\"",
+    "options": [
+      "Double negative",
+      "Misplaced modifier",
+      "Comma splice",
+      "Sentence fragment"
+    ],
+    "ans": 2,
+    "exp": "Rule (Comma Splice): Conjunctive Adverb 'therefore' দুটি Independent Clause-কে শুধু কমা দিয়ে যুক্ত করতে পারে না! 'early,'-এর জায়গায় সেমিকোলন ('early; therefore,') বসালে তবেই Comma Splice ঠিক হবে।"
+  },
+  {
+    "id": "en19_016",
+    "q": "Which sentence is a grammatically COMPLETE simple sentence?",
+    "options": [
+      "Walking along the misty embankment before sunrise every Friday.",
+      "The volunteers walking along the misty embankment with lanterns.",
+      "Because walking along the misty embankment calmed her thoughts.",
+      "Walking along the misty embankment calmed her racing thoughts."
+    ],
+    "ans": 3,
+    "exp": "Rule: প্রথম বাক্যে 'Walking along the misty embankment' Subject এবং 'calmed' হলো Finite Verb। বাকি তিনটি বাক্যে কোনো মূল Finite Verb না থাকায় বা Subordinate Conjunction একা থাকায় সেগুলো Sentence Fragment!"
+  },
+  {
+    "id": "en19_017",
+    "q": "Identify the functional type of \"What a breathtaking sunrise over Kuakata beach!\"",
+    "options": [
+      "Exclamatory sentence",
+      "Optative sentence",
+      "Interrogative sentence",
+      "Assertive sentence"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'What + a/an + Adjective + Singular Countable Noun!' দিয়ে তীব্র মুগ্ধতা প্রকাশ করায় এটি Exclamatory Sentence (এখানে Verb 'it is' উহ্য রয়েছে)।"
+  },
+  {
+    "id": "en19_018",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "What extraordinary discovery did the archaeologists make!",
+      "What an extraordinary discovery the archaeologists made!",
+      "How extraordinary a discovery did the archaeologists make!",
+      "How an extraordinary discovery the archaeologists made!"
+    ],
+    "ans": 1,
+    "exp": "Rule (Exclamatory Word Order): (১) Noun Phrase থাকলে 'What + a/an + Adj + Noun + S + V!' (কখনো 'How a...' নয়; তবে 'How + Adj + a/an + Noun + S + V!' চলে)। (২) Exclamatory বাক্যে প্রশ্নবোধক Inversion ('did the archaeologists make') হয় না!"
+  },
+  {
+    "id": "en19_019",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Did you lock the chemical storage cabinet before leaving?",
+      "Which of these two maps shows the 1947 boundary?",
+      "Who does not wish to live in a peaceful and just society?",
+      "When does the next express train leave for Sylhet?"
+    ],
+    "ans": 2,
+    "exp": "Rule (Rhetorical Question): যে প্রশ্নের উদ্দেশ্য নতুন তথ্য জানা নয় বরং স্বতঃসিদ্ধ উত্তর ('Everyone wishes...') জোর দিয়ে প্রকাশ করা, তাকে Rhetorical Question বলে।"
+  },
+  {
+    "id": "en19_020",
+    "q": "In \"Long live the spirit of 1952!\" which mood and sentence type are used?",
+    "options": [
+      "Interrogative conditional mood",
+      "Passive imperative mood",
+      "Past indicative mood in an assertive sentence",
+      "Formulaic subjunctive mood in an optative sentence"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Long live...' (= দীর্ঘজীবী হোক) হলো একটি Formulaic Subjunctive (তাই 'lives' নয়, Base Form 'live') এবং শুভকামনা প্রকাশ করায় এটি Optative Sentence।"
+  },
+  {
+    "id": "en19_021",
+    "q": "\"Tell me the truth, or I shall report the discrepancy to the board.\" is a —",
+    "options": [
+      "Compound sentence",
+      "Complex sentence",
+      "Sentence fragment",
+      "Simple sentence"
+    ],
+    "ans": 0,
+    "exp": "Rule: প্রথম Independent Clause (Imperative: 'Tell me the truth') এবং দ্বিতীয় Independent Clause ('I shall report...') Coordinating Conjunction ', or' দিয়ে যুক্ত; তাই এটি Compound Sentence।"
+  },
+  {
+    "id": "en19_022",
+    "q": "\"Do not count your chickens before they are hatched.\" is a —",
+    "options": [
+      "Simple sentence",
+      "Complex sentence",
+      "Compound sentence",
+      "Compound-complex sentence"
+    ],
+    "ans": 1,
+    "exp": "Rule: Principal Imperative Clause ('Do not count your chickens') + Subordinate Adverbial Clause of Time ('before they are hatched') → একটি Principal ও একটি Subordinate Clause থাকায় এটি Complex Sentence।"
+  },
+  {
+    "id": "en19_023",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The printer jammed twice, so that we finished the handouts late.",
+      "Because the printer jammed twice, so we finished the handouts late.",
+      "The printer jammed twice; consequently, we finished the handouts late.",
+      "The printer jammed twice, therefore we finished the handouts late."
+    ],
+    "ans": 2,
+    "exp": "Rule: Comma Splice দূর করার শুদ্ধ উপায় হলো '; consequently,' (সেমিকোলন + Conjunctive Adverb + কমা) অথবা ', so'। অন্য অপশনগুলোতে Comma Splice বা Double Conjunction রয়ে গেছে।"
+  },
+  {
+    "id": "en19_024",
+    "q": "\"Besides being an accomplished sitarist, she teaches physics at a public university.\" is a —",
+    "options": [
+      "Compound-complex sentence",
+      "Complex sentence",
+      "Compound sentence",
+      "Simple sentence"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Besides being an accomplished sitarist' একটি Prepositional/Gerund Phrase (কোনো Finite Verb নেই) এবং 'teaches' একমাত্র Finite Verb। তাই এটি Simple Sentence।"
+  },
+  {
+    "id": "en19_025",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "You guard the north gate, and let Tariq watch the jetty.",
+      "You guarded the north gate admirably.",
+      "Did you guard the north gate last night?",
+      "If you guard the north gate, nobody will slip through."
+    ],
+    "ans": 0,
+    "exp": "Rule: Imperative বাক্যে Subject 'you' সাধারণত উহ্য থাকে, কিন্তু জোর বা দুটি ব্যক্তির কাজের পার্থক্য বোঝাতে Subject 'You' স্পষ্টভাবে বসানো যায় ('You wait here, and I will fetch the keys')।"
+  },
+  {
+    "id": "en19_026",
+    "q": "\"Uneasy lies the head that wears a crown.\" is a —",
+    "options": [
+      "Simple sentence",
+      "Complex sentence",
+      "Compound sentence",
+      "Exclamatory sentence"
+    ],
+    "ans": 1,
+    "exp": "Rule: শেকসপিয়ারের এই বিখ্যাত উক্তিতে Principal Clause হলো 'Uneasy lies the head' (Inverted) এবং Subordinate Adjective Clause হলো 'that wears a crown' — তাই এটি Complex Sentence।"
+  },
+  {
+    "id": "en19_027",
+    "q": "\"Wait until the green signal lights up, and then cross the railway track carefully.\" is a —",
+    "options": [
+      "Compound sentence",
+      "Simple sentence",
+      "Compound-complex sentence",
+      "Complex sentence"
+    ],
+    "ans": 2,
+    "exp": "Rule: এতে দুটি Independent Imperative Clause ('Wait...' এবং 'cross the railway track carefully') 'and' দিয়ে যুক্ত এবং একটি Subordinate Adverbial Clause ('until the green signal lights up') রয়েছে; তাই এটি Compound-Complex Sentence।"
+  },
+  {
+    "id": "en19_028",
+    "q": "Which sentence is a valid optative sentence using 'Would that'?",
+    "options": [
+      "Would that I am back in my village during the harvest festival!",
+      "Would that I will be back in my village next autumn!",
+      "Would that I have been back in my village tomorrow!",
+      "Would that I were back in my village during the harvest festival!"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Would that' (= 'I wish that' / হায়, যদি!) একটি সাহিত্যিক Optative কাঠামো যা সর্বদা অবাস্তব Past Subjunctive ('were' / 'could') বা Past Perfect ('had been') গ্রহণ করে।"
+  },
+  {
+    "id": "en19_029",
+    "q": "Walk steadily along the wet bamboo bridge lest _____.",
+    "options": [
+      "you should slip into the canal",
+      "you should not slip into the canal",
+      "you will slip into the canal",
+      "you slipped into the canal"
+    ],
+    "ans": 0,
+    "exp": "Rule (Completing with 'Lest'): 'lest' (= পাছে / যাতে না) নিজেই নেতিবাচক; তাই এর পর 'not' বসে না এবং প্রমিত গঠন হলো 'lest + Subject + should/might + V1' ('lest you should slip')।"
+  },
+  {
+    "id": "en19_030",
+    "q": "The antique brass chest was so heavy that _____.",
+    "options": [
+      "for two porters to lift it",
+      "two porters could barely lift it",
+      "two porters can barely lift it",
+      "two porters could not barely lifting it"
+    ],
+    "ans": 1,
+    "exp": "Rule (So ... that): প্রথম Clause Past Tense ('was so heavy') হওয়ায় পরের ফলাফল Clause-এ 'Subject + could/could not + V1' বসবে ('two porters could barely lift it')। 'for ... to lift' বসে 'too ... to'-এর সাথে!"
+  },
+  {
+    "id": "en19_031",
+    "q": "The mountain mist was too dense _____.",
+    "options": [
+      "for the rescue helicopter landing safely",
+      "so the rescue helicopter could not land safely",
+      "for the rescue helicopter to land safely",
+      "that the rescue helicopter could not land"
+    ],
+    "ans": 2,
+    "exp": "Rule (Too ... to): 'too + Adjective + (for + object) + to + V1' ('too dense for the rescue helicopter to land safely')। 'too ... that' মারাত্মক পরীক্ষা-ভুল!"
+  },
+  {
+    "id": "en19_032",
+    "q": "Scarcely had the jury entered the courtroom _____.",
+    "options": [
+      "then an uneasy silence fell over the gallery",
+      "when an uneasy silence had fallen over the gallery",
+      "than an uneasy silence fell over the gallery",
+      "when an uneasy silence fell over the gallery"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Scarcely / Hardly + had + S + V3 + when + Past Simple' ('when an uneasy silence fell')। 'than' বসে কেবল 'No sooner'-এর সাথে এবং দ্বিতীয় অংশে Past Perfect ('had fallen') নয়, Past Simple বসে।"
+  },
+  {
+    "id": "en19_033",
+    "q": "No sooner had the monsoon rains ceased _____.",
+    "options": [
+      "than farmers began preparing the seedbeds",
+      "than farmers begin preparing the seedbeds",
+      "then farmers began preparing the seedbeds",
+      "when farmers began preparing the seedbeds"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'No sooner had + Subject + V3 + than + Past Simple' ('than farmers began')। লক্ষ্য করুন: তুলনামূলক 'than' বসবে (সময়বাচক 'then' নয়) এবং দ্বিতীয় অংশে Past Simple 'began' হবে।"
+  },
+  {
+    "id": "en19_034",
+    "q": "It is high time the municipal authority _____.",
+    "options": [
+      "has upgraded the century-old storm drains",
+      "upgraded the century-old storm drains",
+      "upgrades the century-old storm drains",
+      "will upgrade the century-old storm drains"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'It is high time / It is time + Subject + Past Simple (V2)' ('upgraded') — যদিও অর্থ বর্তমানের জরুরি তাগিদ বোঝায়। Present বা Future Tense এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en19_035",
+    "q": "Had I been informed about the ferry strike earlier, _____.",
+    "options": [
+      "I will have taken the overnight train instead",
+      "I had taken the overnight train instead",
+      "I would have taken the overnight train instead",
+      "I would take the overnight train instead"
+    ],
+    "ans": 2,
+    "exp": "Rule (3rd Conditional Completion): 'Had I been informed...' (= If I had been informed) অতীতের অবাস্তব শর্ত; তাই পরের অংশে 'would/could/might have + V3' ('would have taken') বসবে।"
+  },
+  {
+    "id": "en19_036",
+    "q": "Were I in charge of the coastal forest department, _____.",
+    "options": [
+      "I will expand the mangrove shelterbelt immediately",
+      "I would have expanded the mangrove shelterbelt tomorrow",
+      "I expanded the mangrove shelterbelt immediately",
+      "I would expand the mangrove shelterbelt immediately"
+    ],
+    "ans": 3,
+    "exp": "Rule (2nd Conditional Completion): 'Were I...' (= If I were...) বর্তমানের কাল্পনিক শর্ত; তাই Main Clause-এ 'would / could / might + V1' ('would expand') বসবে।"
+  },
+  {
+    "id": "en19_037",
+    "q": "The harder you practice diaphragmatic breathing, _____.",
+    "options": [
+      "the stronger your vocal endurance becomes",
+      "the more stronger your vocal endurance becomes",
+      "the strongest your vocal endurance becomes",
+      "stronger your vocal endurance becomes"
+    ],
+    "ans": 0,
+    "exp": "Rule (Double Comparative): 'The + Comparative ..., the + Comparative ...' ('The harder ..., the stronger ...')। 'the' বাদ দেওয়া বা Superlative/Double Comparative ('more stronger') বসানো ভুল।"
+  },
+  {
+    "id": "en19_038",
+    "q": "He acted as though _____.",
+    "options": [
+      "he has never met the witness before",
+      "he had never met the witness before",
+      "he never meets the witness before",
+      "he will never meet the witness before"
+    ],
+    "ans": 1,
+    "exp": "Rule (As though / As if): প্রথম অংশ Past Tense ('acted') হওয়ায় পরের অংশে Past Perfect ('had + V3' = 'had never met') বসবে। প্রথম অংশ Present ('acts') হলে Past Simple বসত।"
+  },
+  {
+    "id": "en19_039",
+    "q": "Five years have elapsed since _____.",
+    "options": [
+      "the coastal observatory has been renovated",
+      "the coastal observatory had been renovated",
+      "the coastal observatory was renovated",
+      "the coastal observatory is renovated"
+    ],
+    "ans": 2,
+    "exp": "Rule (Since): প্রথম Clause Present Indefinite বা Present Perfect ('have elapsed') হলে 'since'-এর পরের Clause-টি অবশ্যই Past Simple ('was renovated') হয়; এখানে Present Perfect বা Past Perfect বসালে Tense-এর নিয়ম ভঙ্গ হয়।"
+  },
+  {
+    "id": "en19_040",
+    "q": "Many decades had passed since _____.",
+    "options": [
+      "the two river ports will trade directly",
+      "the two river ports last trade directly",
+      "the two river ports have last traded directly",
+      "the two river ports had last traded directly"
+    ],
+    "ans": 3,
+    "exp": "Rule (Past + Since): প্রথম Clause Past Simple বা Past Perfect ('had passed') হলে 'since'-এর পরের Clause-টি অবশ্যই Past Perfect ('had last traded') হয়।"
+  },
+  {
+    "id": "en19_041",
+    "q": "I would rather you _____.",
+    "options": [
+      "consulted a structural engineer before altering that wall",
+      "consult a structural engineer before altering that wall",
+      "will consult a structural engineer before altering that wall",
+      "have consulted a structural engineer before altering that wall"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'would rather + ভিন্ন Subject ('you') + Past Simple (V2)' ('consulted') — বর্তমান বা ভবিষ্যৎ বিষয়ে অন্যের কাছে প্রত্যাশা বোঝাতে Past Simple বসে।"
+  },
+  {
+    "id": "en19_042",
+    "q": "Would you mind _____?",
+    "options": [
+      "to lower the studio lamp slightly",
+      "lowering the studio lamp slightly",
+      "if you will lowering the studio lamp",
+      "lower the studio lamp slightly"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Would you mind'-এর পর সরাসরি Gerund ('V-ing' = 'lowering') বসে (অথবা 'Would you mind if I + Past Simple...?')। কখনোই 'to + V1' বা Bare Infinitive বসে না।"
+  },
+  {
+    "id": "en19_043",
+    "q": "She came to the archive with a view to _____.",
+    "options": [
+      "examine the original 1905 land survey maps",
+      "be examine the original 1905 land survey maps",
+      "examining the original 1905 land survey maps",
+      "examined the original 1905 land survey maps"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'with a view to, look forward to, addicted to, devoted to'-এর শেষে থাকা 'to' হলো Preposition; তাই এর পর অবশ্যই Gerund ('examining') বসে।"
+  },
+  {
+    "id": "en19_044",
+    "q": "The river embankment is not strong enough _____.",
+    "options": [
+      "for withstanding a category-four storm surge that",
+      "withstanding a category-four storm surge",
+      "that it can withstand a category-four storm surge",
+      "to withstand a category-four storm surge"
+    ],
+    "ans": 3,
+    "exp": "Rule (Enough ... to): 'Adjective + enough + (for sb) + to + V1' ('not strong enough to withstand') হলো প্রমিত গঠন। 'enough ... that' অপ্রমিত।"
+  },
+  {
+    "id": "en19_045",
+    "q": "Read the tender notice carefully so that _____.",
+    "options": [
+      "you may not overlook any mandatory clause",
+      "you might not overlooked any mandatory clause",
+      "you could not overlooked any mandatory clause",
+      "you would not overlook any mandatory clause"
+    ],
+    "ans": 0,
+    "exp": "Rule (Purpose Clause): Imperative/Present ('Read') + 'so that' + 'Subject + can / may / will + V1' ('you may not overlook')। Past Modal ('would') এখানে Tense-এর সাথে অসঙ্গত।"
+  },
+  {
+    "id": "en19_046",
+    "q": "The surgeon spoke in a calm tone in order that _____.",
+    "options": [
+      "the anxious family understands every option",
+      "the anxious family could understand every option",
+      "the anxious family can understand every option",
+      "the anxious family will understand every option"
+    ],
+    "ans": 1,
+    "exp": "Rule: Main Verb Past Tense ('spoke') + 'in order that / so that' + 'Subject + could / might + V1' ('could understand')। Sequence of Tenses অনুযায়ী 'can/will' ভুল।"
+  },
+  {
+    "id": "en19_047",
+    "q": "We cannot help _____.",
+    "options": [
+      "to admire the resilience of coastal fishermen",
+      "admired the resilience of coastal fishermen",
+      "admiring the resilience of coastal fishermen",
+      "admire the resilience of coastal fishermen"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'cannot help / could not help'-এর পর সর্বদা Gerund ('V-ing' = 'admiring') বসে। বিপরীতে 'cannot but / could not but'-এর পর Bare Infinitive ('cannot but admire') বসে।"
+  },
+  {
+    "id": "en19_048",
+    "q": "You had better leave before dusk, _____.",
+    "options": [
+      "otherwise you getting stuck in highway fog",
+      "lest you will get stuck in highway fog",
+      "unless you will get stuck in highway fog",
+      "or you will get stuck in highway fog"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'had better + V1, or + Future' ('or you will get stuck') সম্পূর্ণ শুদ্ধ। ('lest'-এর পর 'will' বসে না, 'should' বসে; আর 'otherwise'-এর পর Finite Verb দরকার।)"
+  },
+  {
+    "id": "en19_049",
+    "q": "United we stand, _____.",
+    "options": [
+      "divided we fall",
+      "separating we fall",
+      "divided we will fallen",
+      "division makes us fall"
+    ],
+    "ans": 0,
+    "exp": "Proverb Completion: বিখ্যাত ইংরেজি প্রবাদ 'United we stand, divided we fall' (= একতায় উত্থান, বিভেদে পতন) — এখানে দুটি Participial Adjective ('United' এবং 'divided') সমান্তরালভাবে বসেছে।"
+  },
+  {
+    "id": "en19_050",
+    "q": "A stitch in time _____.",
+    "options": [
+      "is saving nine",
+      "saves nine",
+      "will save ten",
+      "saved nine"
+    ],
+    "ans": 1,
+    "exp": "Proverb Completion: 'A stitch in time saves nine' (= সময়ের এক ফোঁড়, অসময়ের দশ ফোঁড়) — চিরন্তন প্রবাদ সর্বদা Present Simple ('saves')-এ বসে।"
+  },
+  {
+    "id": "en19_051",
+    "q": "Danger often comes _____.",
+    "options": [
+      "where danger was fearing",
+      "when danger feared",
+      "where danger is feared",
+      "which danger is feared"
+    ],
+    "ans": 2,
+    "exp": "Proverb Completion: 'Danger often comes where danger is feared' (= যেখানে বাঘের ভয়, সেখানেই সন্ধ্যা হয়) — এটি একটি প্রচলিত প্রবাদ যেখানে 'where danger is feared' হলো Adverbial Clause of Place।"
+  },
+  {
+    "id": "en19_052",
+    "q": "All that glitters _____.",
+    "options": [
+      "has not gold",
+      "were not gold",
+      "are not gold",
+      "is not gold"
+    ],
+    "ans": 3,
+    "exp": "Proverb Completion: 'All that glitters is not gold' (= চকচক করলেই সোনা হয় না)। এখানে 'All' সমষ্টিগত বস্তুবাচক হওয়ায় Singular Verb ('glitters ... is') বসে।"
+  },
+  {
+    "id": "en19_053",
+    "q": "Make hay _____.",
+    "options": [
+      "while the sun shines",
+      "when the sun will shine",
+      "until the sun shone",
+      "if the sun has shone"
+    ],
+    "ans": 0,
+    "exp": "Proverb Completion: 'Make hay while the sun shines' (= ঝোপ বুঝে কোপ মারা / সুযোগের সদ্ব্যবহার করা)। 'while'-যুক্ত Clause-এ Present Simple ('shines') বসে।"
+  },
+  {
+    "id": "en19_054",
+    "q": "Provided that the monsoon remains moderate, _____.",
+    "options": [
+      "the aman harvest would exceed last year's record",
+      "the aman harvest will exceed last year's record",
+      "the aman harvest had exceeded last year's record",
+      "the aman harvest exceeded last year's record"
+    ],
+    "ans": 1,
+    "exp": "Rule (1st Conditional): 'Provided that + Present Simple ('remains')' বাস্তব ভবিষ্যৎ শর্ত নির্দেশ করায় Main Clause-এ Future Simple ('will exceed') বসবে; 'would/had' ভুল।"
+  },
+  {
+    "id": "en19_055",
+    "q": "Not only did the cyclone uproot ancient trees, _____.",
+    "options": [
+      "yet it also snapped the coastal power grid",
+      "but also it snapping the coastal power grid",
+      "but it also snapped the coastal power grid",
+      "and it also snapped the coastal power grid"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Not only + Inversion (did the cyclone uproot...)' + ', but + Subject + also + Verb' ('but it also snapped...')। 'and also' বা 'yet also' অশুদ্ধ।"
+  },
+  {
+    "id": "en19_056",
+    "q": "Wait at the reception lounge until _____.",
+    "options": [
+      "the archivist would bring the catalog",
+      "the archivist does not bring the catalog",
+      "the archivist will bring the catalog",
+      "the archivist brings the catalog"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'until' নিজেই সময়সীমা ও নেতিবাচক অর্থ ('যতক্ষণ না') বহন করে; তাই এর পর 'not' বসে না এবং ভবিষ্যৎ অর্থে 'will' নয় বরং Present Simple ('brings') বসে।"
+  },
+  {
+    "id": "en19_057",
+    "q": "I wish I _____.",
+    "options": [
+      "had learned statistical programming during college",
+      "learn statistical programming during college",
+      "have learned statistical programming during college",
+      "will learn statistical programming during college"
+    ],
+    "ans": 0,
+    "exp": "Rule (Past Wish / Regret): 'during college' অতীতের অপূর্ণ ইচ্ছা বা অনুশোচনা নির্দেশ করায় 'I wish + Past Perfect (had + V3)' ('had learned') একমাত্র সঠিক উত্তর; Present/Future ভুল।"
+  },
+  {
+    "id": "en19_058",
+    "q": "It is no use _____.",
+    "options": [
+      "argued over a bylaw that was repealed last year",
+      "arguing over a bylaw that was repealed last year",
+      "to argue over a bylaw that was repealed last year",
+      "argue over a bylaw that was repealed last year"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'It is no use / It is no good / There is no point in'-এর পর সর্বদা Gerund ('V-ing' = 'arguing') বসে। Infinitive ('to argue') বা Base Verb ('argue') এখানে ব্যাকরণগতভাবে অশুদ্ধ।"
+  },
+  {
+    "id": "en19_059",
+    "q": "Hardly had the ferry cast off from Paturia _____.",
+    "options": [
+      "when dense fog had blanketed the river",
+      "that dense fog blanketed the river",
+      "when dense fog blanketed the river",
+      "than dense fog blanketed the river"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Hardly had + Subject + V3 + when + Past Simple' ('when dense fog blanketed')। 'than' বসে কেবল 'No sooner'-এর সাথে এবং দ্বিতীয় অংশে Past Perfect ('had blanketed') ভুল।"
+  },
+  {
+    "id": "en19_060",
+    "q": "Unless you verify the raw data, _____.",
+    "options": [
+      "the peer reviewers would have rejected the paper",
+      "the peer reviewers rejected the paper yesterday",
+      "the peer reviewers do not rejecting the paper",
+      "the peer reviewers will reject the paper"
+    ],
+    "ans": 3,
+    "exp": "Rule (1st Conditional): 'Unless + Present Simple ('verify')' বাস্তব ভবিষ্যৎ শর্ত নির্দেশ করায় Main Clause-এ 'will / can / may + V1' ('will reject') বসবে।"
+  },
+  {
+    "id": "en19_061",
+    "q": "He could not afford a bicycle, let alone _____.",
+    "options": [
+      "a four-wheel-drive vehicle",
+      "he bought a four-wheel-drive vehicle",
+      "buying a four-wheel-drive vehicle to",
+      "to owning a four-wheel-drive vehicle"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Let alone' Parallelism): 'let alone' (= তো দূরের কথা) সর্বদা নেতিবাচক বিবৃতির পর আসে এবং এর আগে ও পরে হুবহু সমজাতীয় ব্যাকরণগত রূপ বসে — এখানে 'a bicycle' (Noun Phrase)-এর সাথে সমান্তরাল Noun Phrase 'a four-wheel-drive vehicle' সঠিক!"
+  },
+  {
+    "id": "en19_062",
+    "q": "The exhausted climber could barely stand upright, let alone _____.",
+    "options": [
+      "carried a twenty-kilo backpack up the ridge",
+      "carry a twenty-kilo backpack up the ridge",
+      "to carrying a twenty-kilo backpack up the ridge",
+      "carrying a twenty-kilo backpack up the ridge"
+    ],
+    "ans": 1,
+    "exp": "Rule: আগের অংশে Modal 'could' + Bare Infinitive 'stand' থাকায় Parallelism রক্ষার্থে 'let alone'-এর পরেও সমজাতীয় Bare Infinitive 'carry' বসবে ('carrying/carried' অশুদ্ধ)!"
+  },
+  {
+    "id": "en19_063",
+    "q": "Five years is a long time _____.",
+    "options": [
+      "that one waits for a single bridge",
+      "for waiting a single bridge opening",
+      "to wait for a single bridge to open",
+      "wait for a single bridge to open"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Five years is a long time + to + V1' ('to wait for a single bridge to open') হলো প্রমিত Post-modifying Infinitive Completion; 'for waiting' বা bare 'wait' এখানে অপ্রমিত।"
+  },
+  {
+    "id": "en19_064",
+    "q": "If only the coastal warning had been broadcast an hour earlier, _____.",
+    "options": [
+      "dozens of fishing trawlers can reach shelter",
+      "dozens of fishing trawlers will reach shelter",
+      "dozens of fishing trawlers reach shelter",
+      "dozens of fishing trawlers could have reached shelter"
+    ],
+    "ans": 3,
+    "exp": "Rule (3rd Conditional / Regret): 'If only + Past Perfect ('had been broadcast')' → Main Clause-এ 'would / could / might have + V3' ('could have reached') বসে।"
+  },
+  {
+    "id": "en19_065",
+    "q": "She studied architecture in Dhaka so that _____.",
+    "options": [
+      "she might design flood-resilient rural homes",
+      "she designs flood-resilient rural homes",
+      "she may design flood-resilient rural homes",
+      "she will design flood-resilient rural homes"
+    ],
+    "ans": 0,
+    "exp": "Rule: Main Clause Past ('studied') + 'so that' + Past Modal ('could / might + V1' = 'might design')। Present Modal ('may/will') Sequence of Tenses ভঙ্গ করে।"
+  },
+  {
+    "id": "en19_066",
+    "q": "Such was the clarity of her explanation that _____.",
+    "options": [
+      "for first-year novices grasping the theorem",
+      "even first-year novices grasped the theorem instantly",
+      "even first-year novices to grasp the theorem instantly",
+      "even first-year novices grasp the theorem yesterday"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Such + was + Noun Phrase + that + Past Simple Clause' ('even first-year novices grasped...')। 'that'-এর পর পূর্ণ Finite Clause বাধ্যতামূলক।"
+  },
+  {
+    "id": "en19_067",
+    "q": "No matter how complex the dispute becomes, _____.",
+    "options": [
+      "but the mediator must remain strictly impartial",
+      "so the mediator must remain strictly impartial",
+      "the mediator must remain strictly impartial",
+      "yet the mediator must remain strictly impartial"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'No matter how...' নিজেই Concessive Subordinate Clause তৈরি করে; তাই পরের Main Clause-এর শুরুতে 'but / yet / so' বসানো Double Conjunction ভুল! কেবল কমা বসে।"
+  },
+  {
+    "id": "en19_068",
+    "q": "Take a printed copy of the map in case _____.",
+    "options": [
+      "your phone lost signal tomorrow",
+      "your phone will lose signal in the hill tracts",
+      "your phone would losing signal",
+      "your phone loses signal in the hill tracts"
+    ],
+    "ans": 3,
+    "exp": "Rule: ভবিষ্যতের সম্ভাব্য সতর্কতায় 'in case'-এর পর কখনোই 'will' বসে না — সর্বদা Present Simple ('loses') বা 'should + V1' ('should lose') বসে। তাই প্রথম অপশনই সঠিক।"
+  },
+  {
+    "id": "en19_069",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Could you tell me where the nearest metro station is?",
+      "Could you tell me is where the nearest metro station?",
+      "Could you tell me where does the nearest metro station be?",
+      "Could you tell me where is the nearest metro station?"
+    ],
+    "ans": 0,
+    "exp": "Golden Exam Rule (Embedded Question Word Order): 'Could you tell me / Do you know / I wonder / Can you explain'-এর পর Wh-Clause-এ কখনোই প্রশ্নবোধক Inversion ('where is the station?') হয় না! সর্বদা সাধারণ Statement Order ('Wh-word + Subject + Verb' = 'where the nearest metro station is') বসে!"
+  },
+  {
+    "id": "en19_070",
+    "q": "Do you happen to know _____?",
+    "options": [
+      "what time does the museum close on Saturdays",
+      "what time the museum closes on Saturdays",
+      "what time closes the museum on Saturdays",
+      "what time did the museum closes on Saturdays"
+    ],
+    "ans": 1,
+    "exp": "Rule: Embedded Question-এ Auxiliary 'do / does / did' বাদ পড়ে এবং Subject-এর পর মূল Verb-এর স্বাভাবিক রূপ বসে ('what time the museum closes') — 'does the museum close' সরাসরি প্রশ্নে বসে, Embedded Question-এ নয়!"
+  },
+  {
+    "id": "en19_071",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "I wonder if has the ferry already departed.",
+      "I wonder has the ferry already departed.",
+      "I wonder whether the ferry has already departed.",
+      "I wonder that has the ferry already departed."
+    ],
+    "ans": 2,
+    "exp": "Rule: Yes/No প্রশ্নকে Embedded করলে 'whether / if + Subject + Verb' (Statement Order: 'whether the ferry has already departed') হয় — এবং বাক্যের শেষে প্রশ্নবোধক চিহ্ন নয়, ফুলস্টপ বসে কারণ 'I wonder...' একটি Assertive বাক্য!"
+  },
+  {
+    "id": "en19_072",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "She asked when the train would arrive? / Do you know when the train will arrive.",
+      "She asked when the train would arrive? / Do you know when the train will arrive?",
+      "She asked when would the train arrive? / Do you know when will the train arrive?",
+      "She asked when the train would arrive. / Do you know when the train will arrive?"
+    ],
+    "ans": 3,
+    "exp": "Rule: মূল Clause-টি Statement ('She asked...') হলে শেষে ফুলস্টপ (.); আর মূল Clause-টি Question ('Do you know...?') হলে শেষে প্রশ্নবোধক চিহ্ন (?) বসে। উভয় ক্ষেত্রেই Embedded অংশের ক্রম Statement Order!"
+  },
+  {
+    "id": "en19_073",
+    "q": "Which cleft sentence emphasizes the time of an event?",
+    "options": [
+      "It was in 1952 that the historic language movement peaked.",
+      "It took three hours to cross the river.",
+      "It is essential that everyone arrive promptly.",
+      "It was raining heavily when the parade began."
+    ],
+    "ans": 0,
+    "exp": "Rule (It-Cleft Structure): 'It + is/was + emphasized element + that/who + rest of clause' ('It was in 1952 that...'). এর কাজ হলো বাক্যের নির্দিষ্ট একটি অংশের ('in 1952') ওপর বিশেষ জোর দেওয়া। (দ্বিতীয় ও তৃতীয় বাক্যে 'It' সাধারণ Weather/Extraposition dummy subject।)"
+  },
+  {
+    "id": "en19_074",
+    "q": "Which cleft sentence emphasizes a person?",
+    "options": [
+      "It were my grandmother who taught me to read Bengali poetry.",
+      "It was my grandmother who taught me to read Bengali poetry.",
+      "It was my grandmother which taught me to read Bengali poetry.",
+      "It was my grandmother whom taught me to read Bengali poetry."
+    ],
+    "ans": 1,
+    "exp": "Rule: It-cleft-এ Verb 'be' সর্বদা Singular ('It is / It was' — এমনকি জোর দেওয়া অংশ Plural হলেও: 'It was the villagers who saved the boat!'), এবং ব্যক্তির Subject হিসেবে 'who' (বা 'that') বসে।"
+  },
+  {
+    "id": "en19_075",
+    "q": "_____ the local boatmen who rescued all twelve passengers.",
+    "options": [
+      "There were",
+      "It were",
+      "It was",
+      "They were"
+    ],
+    "ans": 2,
+    "exp": "Exam Classic Trap! It-cleft-এ Subject হলো Singular 'It'; তাই পরের Noun Plural ('the local boatmen') হলেও Verb সর্বদা Singular 'It was' ('It was the local boatmen who rescued...') হয়!"
+  },
+  {
+    "id": "en19_076",
+    "q": "Which of the following is a wh-cleft sentence?",
+    "options": [
+      "Do you know what this coastal district needs?",
+      "Whatever this coastal district needs will be funded.",
+      "What a reliable cyclone shelter this district built!",
+      "What this coastal district needs most is a reliable cyclone shelter."
+    ],
+    "ans": 3,
+    "exp": "Rule (Wh-Cleft / Pseudo-Cleft): 'What + Clause + is/was + emphasized element' ('What this district needs most is a reliable cyclone shelter') — এভাবে নতুন বা গুরুত্বপূর্ণ তথ্যটিকে বাক্যের শেষে জোর দিয়ে উপস্থাপন করা হয়।"
+  },
+  {
+    "id": "en19_077",
+    "q": "What the technician did was _____ the corroded fuse.",
+    "options": [
+      "replace",
+      "has replaced",
+      "replaced",
+      "replacing to"
+    ],
+    "ans": 0,
+    "exp": "Modern Grammar Rule (Action Wh-Cleft): 'What + S + do/did + is/was + (to) + V1' ('What the technician did was replace / to replace the fuse') — Bare Infinitive ('replace') বা To-Infinitive ('to replace') উভয়ই প্রমিত, কিন্তু Past Tense 'replaced' ভুল!"
+  },
+  {
+    "id": "en19_078",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "All what she wants is a quiet corner to finish her translation.",
+      "All she wants is a quiet corner to finish her translation.",
+      "All that she wants are a quiet corner to finish her translation.",
+      "All she wants is to finishing her translation."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'All (that) she wants is...' সঠিক Pseudo-cleft! কখনোই 'All what...' লেখা যাবে না ('All' ও 'what' একসাথে বসে না — সঠিক হলো 'All that' বা শুধু 'All')।"
+  },
+  {
+    "id": "en19_079",
+    "q": "Will the ferry be canceled due to fog? — _____.",
+    "options": [
+      "I hope no",
+      "I not hope so",
+      "I hope not",
+      "I don't hope so"
+    ],
+    "ans": 2,
+    "exp": "Golden Substitution Rule! 'hope', 'be afraid', এবং 'suspect'-এর নেতিবাচক সংক্ষিপ্ত উত্তরে কখনোই 'don't hope so' হয় না — সর্বদা 'I hope not' / 'I am afraid not' হয়! (বিপরীতে 'think, believe, expect, suppose'-এ 'I don't think so' স্বাভাবিক।)"
+  },
+  {
+    "id": "en19_080",
+    "q": "Is the archive open on public holidays? — _____.",
+    "options": [
+      "I afraid not",
+      "I don't afraid so",
+      "I am not afraid so",
+      "I am afraid not"
+    ],
+    "ans": 3,
+    "exp": "Rule: ভদ্রভাবে নেতিবাচক উত্তর দিতে 'I am afraid not' বসে ('I am not afraid so' সম্পূর্ণ ভুল)। ইতিবাচক উত্তর হলে 'I am afraid so' ('দুঃখিত, কিন্তু হ্যাঁ') বসে।"
+  },
+  {
+    "id": "en19_081",
+    "q": "Do you think the proposal will pass tonight? — _____.",
+    "options": [
+      "I don't think so",
+      "I think no",
+      "I am not think so",
+      "I don't think not"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'think, believe, expect, suppose, imagine'-এর ক্ষেত্রে 'I don't think so' (সবচেয়ে স্বাভাবিক) বা আনুষ্ঠানিক 'I think not' প্রমিত। 'I think no' বা 'I don't think not' অশুদ্ধ।"
+  },
+  {
+    "id": "en19_082",
+    "q": "She promised to digitize the old ledgers, and she _____ within a fortnight.",
+    "options": [
+      "did it so",
+      "did so",
+      "was so",
+      "made so"
+    ],
+    "ans": 1,
+    "exp": "Rule (Verbal Substitution 'do so'): আগে উল্লিখিত একটি Action Verb Phrase ('digitize the old ledgers') পুনরাবৃত্তি না করে সংক্ষেপে বোঝাতে আনুষ্ঠানিক 'do so / did so / doing so' বসে ('and she did so')।"
+  },
+  {
+    "id": "en19_083",
+    "q": "This ceramic kettle is chipped; could you hand me the blue _____ on the top shelf?",
+    "options": [
+      "it",
+      "ones",
+      "one",
+      "some"
+    ],
+    "ans": 2,
+    "exp": "Rule (Nominal Substitution): Singular Countable Noun ('kettle')-এর পুনরাবৃত্তি এড়াতে 'one' ('the blue one') এবং Plural Countable Noun ('kettles') হলে 'ones' ('the blue ones') বসে। (Uncountable Noun-এ 'one' বসে না!)"
+  },
+  {
+    "id": "en19_084",
+    "q": "Which sentence is grammatically incorrect?",
+    "options": [
+      "I prefer green mangoes to ripe ones.",
+      "This woolen shawl is warmer than the cotton one.",
+      "I prefer fresh rainwater to stored rainwater.",
+      "I prefer fresh rainwater to stored one."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'rainwater' হলো Uncountable Noun; তাই এর পরিবর্তে 'stored one' বলা মারাত্মক ভুল! Uncountable-এর ক্ষেত্রে শব্দটি পুনরাবৃত্তি করতে হয় বা শুধু Adjective/Pronoun ('stored water / that') রাখতে হয়।"
+  },
+  {
+    "id": "en19_085",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Although he looks reserved, he does care deeply about rural literacy.",
+      "Although he looks reserved, he does cares deeply about rural literacy.",
+      "Although he looks reserved, he did cared deeply about rural literacy.",
+      "Although he looks reserved, he do care deeply about rural literacy."
+    ],
+    "ans": 0,
+    "exp": "Rule (Emphatic Do/Does/Did): Affirmative বাক্যে বক্তব্যের ওপর জোর দিতে বা সন্দেহ খণ্ডন করতে 'do / does / did + Base Verb (V1)' বসে ('he does care', 'She did submit it') — 'does'-এর পর কখনোই '-s' ('cares') বসে না!"
+  },
+  {
+    "id": "en19_086",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Many newcomers find it is challenging navigating Dhaka's older lanes.",
+      "Many newcomers find it challenging to navigate Dhaka's older lanes.",
+      "Many newcomers find that challenging to navigate Dhaka's older lanes.",
+      "Many newcomers find challenging to navigate Dhaka's older lanes."
+    ],
+    "ans": 1,
+    "exp": "Exam Classic Pattern! 'find, make, consider, think, deem + it (dummy object) + Adjective/Noun + to + V1 / that-clause' ('find it challenging to navigate', 'make it clear that...')। এখানে 'it' বাদ দিলে বাক্য অশুদ্ধ হয়!"
+  },
+  {
+    "id": "en19_087",
+    "q": "The strict deadline made _____ for the team to verify every appendix.",
+    "options": [
+      "it was impossible",
+      "impossible",
+      "it impossible",
+      "that impossible"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'make + it + Adjective + for someone + to + V1' ('made it impossible for the team to verify') — Dummy Object 'it' বাধ্যতামূলক; 'made impossible to verify' ব্যাকরণগতভাবে অশুদ্ধ।"
+  },
+  {
+    "id": "en19_088",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Is unwise to cross the estuary during a level-four storm alert.",
+      "That is unwise to cross the estuary during a level-four storm alert.",
+      "There is unwise to cross the estuary during a level-four storm alert.",
+      "It is unwise to cross the estuary during a level-four storm alert."
+    ],
+    "ans": 3,
+    "exp": "Rule (Extraposition — Dummy 'It' vs 'There'): মূল Infinitive Subject ('To cross the estuary...')-কে বাক্যের শেষে পাঠালে শুরুতে সর্বদা Dummy 'It' বসে ('It is unwise to cross...'), কখনোই 'There' নয়!"
+  },
+  {
+    "id": "en19_089",
+    "q": "_____ appears to be a minor leak in the southern sluice gate.",
+    "options": [
+      "There",
+      "That",
+      "It",
+      "Here is"
+    ],
+    "ans": 0,
+    "exp": "Rule ('There' vs 'It'): কোনো কিছুর অস্তিত্ব ('আছে / রয়েছে বলে মনে হয়') বোঝাতে 'There + be / seem to be / appear to be + Noun Phrase' ('There appears to be a minor leak') বসে — 'It appears to be a leak' কেবল আগে নির্দেশিত বস্তুকে শনাক্ত করতে বসে।"
+  },
+  {
+    "id": "en19_090",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "There are no telling when the northern river fog will lift.",
+      "There is no telling when the northern river fog will lift.",
+      "There is no to tell when the northern river fog will lift.",
+      "It is no telling when the northern river fog will lift."
+    ],
+    "ans": 1,
+    "exp": "Special Idiomatic Structure: 'There is no + V-ing' (= অসম্ভব / বলা যায় না: 'There is no telling / no denying / no knowing / no accounting for taste') সর্বদা 'There is' নেয়, 'It is' বা 'to tell' নয়!"
+  },
+  {
+    "id": "en19_091",
+    "q": "Strange _____ it may seem, the dry winter produced a bumper lychee crop.",
+    "options": [
+      "despite",
+      "although",
+      "as",
+      "like"
+    ],
+    "ans": 2,
+    "exp": "Rule (Adjective Fronting for Concession): 'Adjective + as / though + Subject + may seem / is' ('Strange as it may seem', 'Incredible though it sounds') একটি আনুষ্ঠানিক Concessive কাঠামো। 'Strange although it may seem' অশুদ্ধ।"
+  },
+  {
+    "id": "en19_092",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "She respects her mentor more than her brother is.",
+      "She respects her mentor more than does her brother respect to.",
+      "She respects her mentor more than her brother has.",
+      "She respects her mentor more than her brother does."
+    ],
+    "ans": 3,
+    "exp": "Rule (Ellipsis for Clarity): 'She respects her mentor more than her brother' দ্ব্যর্থবোধক হতে পারে (ভাইয়ের চেয়ে মেন্টরকে বেশি, নাকি ভাই যতটা শ্রদ্ধা করে তার চেয়ে বেশি?)। পরের Auxiliary 'does' ('respects'-এর প্রতিস্থাপন) বসালে অর্থ একদম স্পষ্ট হয়।"
+  },
+  {
+    "id": "en19_093",
+    "q": "No confidential dossier _____ removed from the vault without written authorization.",
+    "options": [
+      "is to be",
+      "are to be",
+      "has to being",
+      "is to being"
+    ],
+    "ans": 0,
+    "exp": "Rule (Formal Command/Rule): সরকারি নির্দেশনা বা নিয়মকানুনে 'is/are to + V1' (Passive হলে 'is/are to be + V3': 'No dossier is to be removed') ব্যবহৃত হয়। 'dossier' Singular হওয়ায় 'is to be' সঠিক।"
+  },
+  {
+    "id": "en19_094",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The ancient script has barely been deciphered, much less translating into modern Bangla.",
+      "The ancient script has barely been deciphered, much less translated into modern Bangla.",
+      "The ancient script has been fully deciphered, much less translated into modern Bangla.",
+      "The ancient script has barely been deciphered, much least translated."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'much less' ও 'still less' (= তো দূরের কথা) 'let alone'-এর মতোই কেবল নেতিবাচক বা প্রায়-নেতিবাচক ('barely, hardly, never, not') বিবৃতির পরে বসে এবং সমান্তরাল রূপ ('deciphered ... translated') নেয়!"
+  },
+  {
+    "id": "en19_095",
+    "q": "_____ the coastal road may appear, experienced drivers navigate it calmly.",
+    "options": [
+      "How treacherous",
+      "However treacherously",
+      "However treacherous",
+      "No matter however treacherous"
+    ],
+    "ans": 2,
+    "exp": "Rule: Linking Verb 'appear'-এর Complement হিসেবে Adjective লাগে; তাই 'However + Adjective ('treacherous') + Subject + Verb' ('However treacherous the road may appear') সঠিক! 'No matter however' Redundant ভুল।"
+  },
+  {
+    "id": "en19_096",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "It was such compelling a thesis that the board awarded it distinction.",
+      "It was a so compelling thesis that the board awarded it unanimous distinction.",
+      "It was so a compelling thesis that the board awarded it distinction.",
+      "It was so compelling a thesis that the board awarded it unanimous distinction."
+    ],
+    "ans": 3,
+    "exp": "High-Level Word Order Rule! 'so, too, as, how'-এর পর Singular Countable Noun এলে Article 'a/an' Adjective-এর পরে বসে: 'so + Adjective + a/an + Noun' ('so compelling a thesis', 'too heavy a load', 'how brave a deed')! বিপরীতে 'such' হলে 'such a compelling thesis' হয়!"
+  },
+  {
+    "id": "en19_097",
+    "q": "This fragile ceramic urn is _____ to ship without wooden crating.",
+    "options": [
+      "too delicate an artifact",
+      "a too delicate artifact",
+      "such delicate an artifact",
+      "too a delicate artifact"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'too + Adjective + a/an + Singular Noun' ('too delicate an artifact') একমাত্র প্রমিত ক্রম। 'a too delicate artifact' বা 'too a delicate artifact' পরীক্ষায় অশুদ্ধ!"
+  },
+  {
+    "id": "en19_098",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Dinajpur produces so fragrant a rice variety as any district in Bengal.",
+      "Dinajpur produces as fragrant a rice variety as any district in Bengal.",
+      "Dinajpur produces an as fragrant rice variety as any district in Bengal.",
+      "Dinajpur produces as a fragrant rice variety as any district in Bengal."
+    ],
+    "ans": 1,
+    "exp": "Rule: Affirmative তুলনায় 'as + Adjective + a/an + Singular Noun + as' ('as fragrant a rice variety as') প্রমিত ক্রম ('an as fragrant' ভুল)।"
+  },
+  {
+    "id": "en19_099",
+    "q": "It is not that the engineers lacked skill, _____.",
+    "options": [
+      "but because the monsoon delayed concrete curing",
+      "however the monsoon delayed concrete curing",
+      "but that the monsoon delayed concrete curing",
+      "that the monsoon delaying concrete curing"
+    ],
+    "ans": 2,
+    "exp": "Rule (Correlative Clarification): 'It is not that + Clause, but (that) + Clause' (= ব্যাপারটা এমন নয় যে..., বরং...) দুটি সমান্তরাল Noun Clause দিয়ে প্রকৃত কারণ স্পষ্ট করে।"
+  },
+  {
+    "id": "en19_100",
+    "q": "Which is the correct short agreement for \"I would love to visit Kuakata next winter\"?",
+    "options": [
+      "So did I.",
+      "Neither would I.",
+      "So had I.",
+      "So would I."
+    ],
+    "ans": 3,
+    "exp": "Rule: এখানে 'I'd love' = 'I would love' ('would' Modal, 'had' নয় কারণ পরে Base Form 'love' আছে)। ইতিবাচক বিবৃতির সাথে একমত হতে 'So + Modal ('would') + Subject ('I')' = 'So would I' সঠিক!"
+  },
+  {
+    "id": "en19_101",
+    "q": "Which is the correct short agreement for \"I'd already mailed the manuscript before noon\"?",
+    "options": [
+      "So had I.",
+      "Neither had I.",
+      "So did I.",
+      "So would I."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'already mailed' (V3) থাকায় 'I'd' এখানে 'I had' (Past Perfect)। তাই একমত প্রকাশে একই Auxiliary 'had' নিয়ে 'So had I' বসবে ('So would I' ভুল)।"
+  },
+  {
+    "id": "en19_102",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "What with repairing the bridge and because fog, the coach arrived late.",
+      "What with the bridge repairs and the dense fog, the coach arrived two hours late.",
+      "Which with the bridge repairs and the dense fog, the coach arrived late.",
+      "What with the bridge repairs, so the dense fog made the coach late."
+    ],
+    "ans": 1,
+    "exp": "Idiomatic Special Structure: 'What with A and B, ...' (= একদিকে A আর অন্যদিকে B-এর কারণে...) একটি প্রমিত ব্রিটিশ/আধুনিক কাঠামো যার পর Noun Phrase বা Gerund Phrase বসে।"
+  },
+  {
+    "id": "en19_103",
+    "q": "The researchers were on the verge of _____ the historic archive when a grant arrived.",
+    "options": [
+      "closed",
+      "close",
+      "closing",
+      "to close"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'be about to + V1' ('about to close'), কিন্তু 'be on the verge of / on the brink of + V-ing / Noun' ('on the verge of closing') — কারণ 'of' হলো Preposition!"
+  },
+  {
+    "id": "en19_104",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "It is no point in renovating a roof while the foundation is sinking.",
+      "There are no point in renovating a roof while the foundation is sinking.",
+      "There is no point to renovating a roof while the foundation is sinking.",
+      "There is no point in renovating a roof while the foundation is sinking."
+    ],
+    "ans": 3,
+    "exp": "Rule: প্রমিত গঠন হলো 'There is no point (in) + V-ing' ('There is no point in renovating...'). 'It is no point' অপ্রমিত (তবে 'It is pointless to renovate' শুদ্ধ)।"
+  },
+  {
+    "id": "en19_105",
+    "q": "He declined the directorship—_____ he doubted his own competence, but because he preferred teaching.",
+    "options": [
+      "not that",
+      "no that",
+      "not which",
+      "not because of"
+    ],
+    "ans": 0,
+    "exp": "Special Discourse Structure: 'not that + Clause, but because + Clause' (= এমন নয় যে..., বরং কারণ হলো...) কোনো ভুল ধারণা দূর করে আসল কারণ ব্যাখ্যা করে।"
+  },
+  {
+    "id": "en19_106",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "No sooner did the siren sounded than the volunteers opened the shelter gates.",
+      "No sooner had the siren sounded than the volunteers opened the shelter gates.",
+      "No sooner the siren had sounded than the volunteers opened the shelter gates.",
+      "No sooner had the siren sounded when the volunteers opened the shelter gates."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'No sooner + Auxiliary ('had') + Subject + V3 + than + Past Simple'। Inversion না করলে, 'when' বসালে বা 'did + V2' দিলে বাক্য অশুদ্ধ হয়।"
+  },
+  {
+    "id": "en19_107",
+    "q": "The more carefully you proofread your code, _____ bugs survive into production.",
+    "options": [
+      "the less",
+      "fewer",
+      "the fewer",
+      "the least"
+    ],
+    "ans": 2,
+    "exp": "Rule: Double Comparative ('The more ..., the + Comparative ...') + Countable Plural Noun 'bugs' → 'the fewer bugs' সঠিক! ('the less' Uncountable-এ বসে এবং 'the' ছাড়া 'fewer' অশুদ্ধ।)"
+  },
+  {
+    "id": "en19_108",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Needless to say that all emergency exits must remain completely unobstructed.",
+      "Needless of saying, all emergency exits must remain unobstructed.",
+      "It is needless to say but all emergency exits must remain unobstructed.",
+      "Needless to say, all emergency exits must remain completely unobstructed."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Needless to say,' (= বলাই বাহুল্য) একটি স্বাধীন Absolute Infinitive Phrase যা কমা দিয়ে মূল বাক্য থেকে আলাদা থাকে; এর পর 'that' বসালে বাক্যটি Fragment হয়ে ভুল হয়! (তবে 'It is needless to say that...' শুদ্ধ।)"
+  },
+  {
+    "id": "en19_109",
+    "q": "The rescued sailors wanted nothing _____ a warm meal and clean water.",
+    "options": [
+      "but",
+      "than",
+      "excepting that",
+      "unless"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'nothing but' (= কেবল / only: 'wanted nothing but a warm meal') একটি স্থায়ী প্রমিত কাঠামো। (কিন্তু 'nothing' না হয়ে 'no other' থাকলে 'than' বসে: 'no other choice than to wait'!)"
+  },
+  {
+    "id": "en19_110",
+    "q": "The council had no other option _____ to dredge the silted canal.",
+    "options": [
+      "excepting",
+      "than",
+      "but to",
+      "unless"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'other / otherwise / no other / none other'-এর পর সর্বদা 'than' বসে ('no other option than to dredge', 'none other than the dean') — 'no other ... but' অপ্রমিত!"
+  },
+  {
+    "id": "en19_111",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "As far as coastal safety concerned, early cyclone alerts save thousands of lives.",
+      "So far coastal safety is concerned, early cyclone alerts save lives.",
+      "As far as coastal safety is concerned, early cyclone alerts save thousands of lives.",
+      "As far coastal safety is concerned, early cyclone alerts save lives."
+    ],
+    "ans": 2,
+    "exp": "Rule (Topic-Framing Structure): 'As far as + Noun Phrase + is/are concerned, ...' (= ...-এর বিষয়ে বলতে গেলে) — এখানে 'is/are' Verb-টি বাদ দেওয়া ('As far as safety concerned') একটি বহুল প্রচলিত পরীক্ষা-ভুল!"
+  },
+  {
+    "id": "en19_112",
+    "q": "Every traveler—be it a scholar _____ a merchant—was welcomed at the caravanserai.",
+    "options": [
+      "nor",
+      "and",
+      "but",
+      "or"
+    ],
+    "ans": 3,
+    "exp": "Rule (Formulaic Subjunctive Concession): 'be it A or B' (= তা A হোক বা B হোক / 'whether it be A or B') সর্বদা 'or' দিয়ে দুটি বিকল্প যুক্ত করে ('nor' বা 'and' এখানে অশুদ্ধ)।"
+  }
+]

@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "en02_001",
+    "q": "In the sentence \"The jury has delivered its verdict,\" the word 'jury' is a —",
+    "options": [
+      "Collective noun",
+      "Abstract noun",
+      "Proper noun",
+      "Material noun"
+    ],
+    "ans": 0,
+    "exp": "একই জাতীয় ব্যক্তিদের সমষ্টি বোঝালে ('jury, committee, team, crowd, flock') সেটি Collective Noun। এখানে একমত হিসেবে Singular verb 'has' ও 'its' বসেছে।"
+  },
+  {
+    "id": "en02_002",
+    "q": "In the sentence \"Forgiveness is a noble virtue,\" the word 'forgiveness' is an —",
+    "options": [
+      "Common noun",
+      "Abstract noun",
+      "Collective noun",
+      "Material noun"
+    ],
+    "ans": 1,
+    "exp": "Abstract Noun: যা ইন্দ্রিয় দিয়ে স্পর্শ বা চোখে দেখা যায় না বরং কেবল মন দিয়ে অনুভব বা ধারণা করা যায় — এমন গুণ, অবস্থা বা ভাব ('forgiveness, honesty, wisdom, poverty, courage') হলো Abstract Noun।"
+  },
+  {
+    "id": "en02_003",
+    "q": "In the sentence \"A Nazrul is born once in a century,\" the word 'Nazrul' functions as a —",
+    "options": [
+      "Collective noun",
+      "Proper noun",
+      "Common noun",
+      "Abstract noun"
+    ],
+    "ans": 2,
+    "exp": "Rule: কোনো Proper Noun-এর আগে Article ('a/an/the') বসে যদি নির্দিষ্ট ব্যক্তি নয় বরং তাঁর মতো গুণসম্পন্ন ব্যক্তি বোঝায়, তখন তা Common Noun হয়ে যায়।"
+  },
+  {
+    "id": "en02_004",
+    "q": "In the sentence \"The mother in her rose at the sight of the orphan,\" the word 'mother' is used as an —",
+    "options": [
+      "Common noun",
+      "Proper noun",
+      "Collective noun",
+      "Abstract noun"
+    ],
+    "ans": 3,
+    "exp": "Common → Abstract Noun Shift: 'the + common noun + in + pronoun' কাঠামোতে ('The mother in her' = তার ভেতরের মাতৃত্ব; 'The beast in him' = তার ভেতরের পশুত্ব) ব্যক্তিকে নয় বরং গুণ/অনুভূতি বোঝালে তা Abstract Noun হয়।"
+  },
+  {
+    "id": "en02_005",
+    "q": "In the sentence \"This ring is made of pure platinum,\" the word 'platinum' is a —",
+    "options": [
+      "Material noun",
+      "Collective noun",
+      "Common noun",
+      "Abstract noun"
+    ],
+    "ans": 0,
+    "exp": "Material Noun: যে উপাদান বা পদার্থ গণনা নয় বরং ওজন বা পরিমাপ করা হয় এবং যা দিয়ে অন্য বস্তু তৈরি হয় ('platinum, gold, iron, water, cotton, clay'), তাকে Material Noun বলে এবং এগুলো Uncountable।"
+  },
+  {
+    "id": "en02_006",
+    "q": "In the sentence \"She accidentally dropped two glasses on the marble floor,\" the word 'glasses' is a —",
+    "options": [
+      "Proper noun",
+      "Common noun",
+      "Abstract noun",
+      "Material noun"
+    ],
+    "ans": 1,
+    "exp": "Material → Common Noun Shift: 'glass' (কাঁচ — উপাদান) হলো Material ও Uncountable Noun; কিন্তু সেই উপাদানে তৈরি পানপাত্র ('a glass / two glasses') গণনাযোগ্য হওয়ায় তা Countable Common Noun হয়ে যায়।"
+  },
+  {
+    "id": "en02_007",
+    "q": "In the sentence \"He showed me a rare kindness during the crisis,\" the word 'kindness' is used as a —",
+    "options": [
+      "Material noun",
+      "Collective noun",
+      "Common noun",
+      "Proper noun"
+    ],
+    "ans": 2,
+    "exp": "Abstract → Common Noun Shift: সাধারণত 'kindness' হলো Uncountable Abstract Noun; কিন্তু এর আগে Article 'a/an' বসিয়ে কোনো একটি নির্দিষ্ট সদয় কাজ ('a rare kindness') বোঝালে তা Countable Common Noun হয়ে যায়।"
+  },
+  {
+    "id": "en02_008",
+    "q": "Which of the following nouns is a 'material noun'?",
+    "options": [
+      "Carpenter",
+      "Workshop",
+      "Chair",
+      "Timber"
+    ],
+    "ans": 3,
+    "exp": "Material vs Common Noun: 'Timber' (= কাঠ, যা দিয়ে আসবাব বানানো হয়) হলো উপাদানবাচক Material Noun। অন্যদিকে 'chair' (বস্তু), 'carpenter' (ব্যক্তি), ও 'workshop' (স্থান) সবই Countable Common Noun।"
+  },
+  {
+    "id": "en02_009",
+    "q": "In the sentence \"He is the Shakespeare of our dramatic club,\" the word 'Shakespeare' is a —",
+    "options": [
+      "Common noun",
+      "Proper noun",
+      "Collective noun",
+      "Abstract noun"
+    ],
+    "ans": 0,
+    "exp": "Proper → Common Noun Shift: নির্দিষ্ট কবির নাম হলেও তুলনায় 'the + Proper Noun' ('the Shakespeare of our club' = শেক্সপিয়রের মতো প্রতিভাবান নাট্যকার) বসায় এটি এখানে শ্রেণিবাচক Common Noun হিসেবে কাজ করছে।"
+  },
+  {
+    "id": "en02_010",
+    "q": "Which word is an abstract noun formed from the verb 'depart'?",
+    "options": [
+      "Depart",
+      "Departure",
+      "Departing",
+      "Departed"
+    ],
+    "ans": 1,
+    "exp": "Verb → Abstract Noun: 'depart' (Verb = প্রস্থান করা) থেকে '-ure' Suffix যোগে গঠিত Abstract Noun হলো 'departure' (প্রস্থান)। একই ধারায়: 'fail → failure', 'expose → exposure', 'arrive → arrival'।"
+  },
+  {
+    "id": "en02_011",
+    "q": "Choose the abstract noun derived from the adjective 'broad'.",
+    "options": [
+      "Broader",
+      "Broaden",
+      "Breadth",
+      "Broadly"
+    ],
+    "ans": 2,
+    "exp": "Adjective → Abstract Noun: 'broad' (Adjective) থেকে গঠিত Abstract Noun হলো 'breadth' (প্রশস্ততা); 'broaden' Verb এবং 'broadly' Adverb। একই ধারায়: 'long → length', 'deep → depth', 'strong → strength', 'wide → width'।"
+  },
+  {
+    "id": "en02_012",
+    "q": "Identify the noun form of the adjective 'brief'.",
+    "options": [
+      "Briefness",
+      "Briefly",
+      "Briefing",
+      "Brevity"
+    ],
+    "ans": 3,
+    "exp": "Adjective → Abstract Noun: 'brief' (Adjective = সংক্ষিপ্ত)-এর প্রমিত ও উচ্চতর Abstract Noun রূপ হলো 'brevity' (সংক্ষিপ্ততা — যেমন 'Brevity is the soul of wit')। 'briefly' হলো Adverb এবং 'briefing' মানে সংক্ষিপ্ত নির্দেশনা।"
+  },
+  {
+    "id": "en02_013",
+    "q": "Which of the following is the abstract noun of the common noun 'slave'?",
+    "options": [
+      "Slavery",
+      "Enslave",
+      "Slavishly",
+      "Slavish"
+    ],
+    "ans": 0,
+    "exp": "Common → Abstract Noun: 'slave' (ক্রীতদাস — Common Noun) থেকে গঠিত অবস্থা/প্রথাবাচক Abstract Noun হলো 'slavery' (দাসত্ব)। একই ধারায়: 'thief → theft', 'beggar → beggary', 'hero → heroism', 'friend → friendship'।"
+  },
+  {
+    "id": "en02_014",
+    "q": "Choose the abstract noun formed from the verb 'deceive'.",
+    "options": [
+      "Deceptively",
+      "Deceit",
+      "Deceptive",
+      "Deceiving"
+    ],
+    "ans": 1,
+    "exp": "Verb → Abstract Noun: 'deceive' (Verb = প্রতারণা করা) থেকে গঠিত Abstract Noun হলো 'deceit' অথবা 'deception' (প্রতারণা)। 'deceptive' হলো Adjective এবং 'deceptively' হলো Adverb।"
+  },
+  {
+    "id": "en02_015",
+    "q": "In the sentence \"The poor deserve equal access to healthcare,\" the phrase 'the poor' acts as a —",
+    "options": [
+      "Collective noun",
+      "Singular abstract noun",
+      "Plural common noun phrase",
+      "Proper noun"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'the + adjective' ('the poor, the rich, the elderly, the blind') দিয়ে পুরো একটি শ্রেণির মানুষ বোঝায় এবং এটি Plural Verb ('deserve') গ্রহণ করে।"
+  },
+  {
+    "id": "en02_016",
+    "q": "Which of the following nouns is a 'proper noun'?",
+    "options": [
+      "River",
+      "Country",
+      "Bridge",
+      "Padma"
+    ],
+    "ans": 3,
+    "exp": "Proper Noun: কোনো নির্দিষ্ট ব্যক্তি, স্থান, নদী, পর্বত বা প্রতিষ্ঠানের নিজস্ব নাম হলো Proper Noun ('Padma, Dhaka, Bangladesh') এবং এর প্রথম অক্ষর সর্বদা Capital হয়। বিপরীতে 'river, country, bridge' Common Noun।"
+  },
+  {
+    "id": "en02_017",
+    "q": "In the sentence \"A fleet of ships anchored at Chattogram port,\" the word 'fleet' is a —",
+    "options": [
+      "Collective noun",
+      "Material noun",
+      "Abstract noun",
+      "Proper noun"
+    ],
+    "ans": 0,
+    "exp": "Collective Noun: একাধিক জাহাজ বা যানবাহনের সংঘবদ্ধ সমষ্টিকে এক নামে 'fleet' ('a fleet of ships') বলা হয়। একটিমাত্র নাম দিয়ে সমজাতীয় অনেক বস্তুর সমষ্টি বোঝানোয় এটি Collective Noun।"
+  },
+  {
+    "id": "en02_018",
+    "q": "In the sentence \"The crowd were pushing against the barricades in different directions,\" modern English grammar treats 'crowd' as —",
+    "options": [
+      "Always singular in every dialect",
+      "Plural because members act individually",
+      "Strictly uncountable",
+      "An abstract noun"
+    ],
+    "ans": 1,
+    "exp": "Old vs Modern Note: ব্রিটিশ ইংরেজিতে Collective Noun-এর সদস্যরা আলাদা আলাদা কাজ করলে ('noun of multitude') Plural Verb ('were') বসে। আমেরিকান ইংরেজিতে সাধারণত Singular ('was') বেশি ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en02_019",
+    "q": "Which word is the abstract noun corresponding to the verb 'laugh'?",
+    "options": [
+      "Laughable",
+      "Laughingly",
+      "Laughter",
+      "Laughs"
+    ],
+    "ans": 2,
+    "exp": "Verb → Abstract Noun: 'laugh' (Verb = হাসা) থেকে গঠিত Abstract Uncountable Noun হলো 'laughter' (হাসি)। 'laughable' হলো Adjective (= হাস্যকর) এবং 'laughingly' হলো Adverb।"
+  },
+  {
+    "id": "en02_020",
+    "q": "What kind of noun is 'childhood' in \"Her childhood was spent in Sylhet\"?",
+    "options": [
+      "Collective noun",
+      "Material noun",
+      "Common noun",
+      "Abstract noun"
+    ],
+    "ans": 3,
+    "exp": "Abstract Noun (Stage of Life): জীবনের বিভিন্ন বয়স বা পর্যায় ('childhood, youth, adulthood, infancy, old age') অদৃশ্য অবস্থা নির্দেশ করে বলে এগুলো Abstract Noun হিসেবে শ্রেণিবদ্ধ।"
+  },
+  {
+    "id": "en02_021",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "He gave me two pieces of advice.",
+      "He gave me two advices.",
+      "He gave me many advices.",
+      "He gave me an advice."
+    ],
+    "ans": 0,
+    "exp": "Uncountable Noun ('advice'): 'advice' সর্বদা Uncountable Noun; তাই এর আগে 'a/an' বা শেষে '-s' ('an advice / two advices') বসানো ভুল। গণনা করতে হলে Partitive Phrase 'two pieces of advice' ব্যবহার করতে হয়।"
+  },
+  {
+    "id": "en02_022",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The officer gave us useful informations.",
+      "The officer gave us useful information.",
+      "The officer gave us an useful information.",
+      "The officer gave us many information."
+    ],
+    "ans": 1,
+    "exp": "Uncountable Noun ('information'): 'information' সর্বদা Uncountable; তাই 'an information', 'informations' বা 'many information' সবই অশুদ্ধ। সঠিক প্রয়োগ: 'useful information' বা 'a piece/bit of information'।"
+  },
+  {
+    "id": "en02_023",
+    "q": "Which sentence uses 'furniture' correctly?",
+    "options": [
+      "We bought many furnitures yesterday.",
+      "We bought a new furniture yesterday.",
+      "We bought three items of furniture yesterday.",
+      "We bought three furnitures yesterday."
+    ],
+    "ans": 2,
+    "exp": "Uncountable Noun ('furniture'): 'furniture' (আসবাবপত্র) একটি Mass/Uncountable Noun; তাই 'a furniture' বা 'furnitures' ভুল। সংখ্যা বোঝাতে 'three items / pieces of furniture' ব্যবহার করতে হয়।"
+  },
+  {
+    "id": "en02_024",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "His luggages are too heavy to lift.",
+      "He carried a luggage to the airport.",
+      "How many luggages did you pack?",
+      "His luggage is too heavy to lift."
+    ],
+    "ans": 3,
+    "exp": "ব্রিটিশ ও আমেরিকান—উভয় ইংরেজিতেই 'luggage' এবং 'baggage' Uncountable Noun। Singular verb ('is') নেয়; গণনার জন্য 'pieces of luggage' বা 'bags/suitcases' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en02_025",
+    "q": "The _____ of Sajek Valley attracts thousands of visitors.",
+    "options": [
+      "scenery",
+      "sceneries",
+      "many sceneries",
+      "a scenery"
+    ],
+    "ans": 0,
+    "exp": "Uncountable Noun ('scenery'): 'scenery' (প্রাকৃতিক দৃশ্য) সর্বদা Uncountable; এর আগে 'a' বা শেষে '-s' ('sceneries') বসে না। একাধিক দৃশ্য বোঝাতে Countable Noun 'views' বা 'sights' ব্যবহার করা হয়।"
+  },
+  {
+    "id": "en02_026",
+    "q": "Which sentence is correct regarding 'poetry'?",
+    "options": [
+      "Those poetries are very famous.",
+      "She reads modern poetry every evening.",
+      "She reads many poetries every evening.",
+      "She wrote a poetry about rain."
+    ],
+    "ans": 1,
+    "exp": "Uncountable vs Countable ('poetry' vs 'poem'): 'poetry' (কবিতাশিল্প/কাব্যসমষ্টি) হলো Uncountable Noun ('a poetry / poetries' ভুল)। একটি বা একাধিক একক কবিতা বোঝাতে Countable Noun 'a poem / poems' বসে।"
+  },
+  {
+    "id": "en02_027",
+    "q": "The laboratory needs new _____ for chemical testing.",
+    "options": [
+      "an equipment",
+      "equipments",
+      "equipment",
+      "many equipments"
+    ],
+    "ans": 2,
+    "exp": "Uncountable Noun ('equipment'): 'equipment' (যন্ত্রপাতি) সর্বদা Uncountable Noun; তাই 'an equipment' বা 'equipments' অশুদ্ধ। একক সংখ্যা বোঝাতে 'pieces/items of equipment' অথবা 'tools/devices' বসে।"
+  },
+  {
+    "id": "en02_028",
+    "q": "Choose the correct sentence with 'machinery'.",
+    "options": [
+      "The factory bought a machinery last week.",
+      "Many machineries were imported.",
+      "Modern machineries have boosted factory output.",
+      "Modern machinery has boosted factory output."
+    ],
+    "ans": 3,
+    "exp": "Uncountable Noun ('machinery'): 'machinery' (যন্ত্রপাতিসমূহ) হলো Uncountable Mass Noun, যা সর্বদা Singular Verb ('has boosted') নেয় ('a machinery / machineries' ভুল)। একক যন্ত্র বোঝাতে 'a machine / machines' বসে।"
+  },
+  {
+    "id": "en02_029",
+    "q": "Which of the following is an uncountable noun?",
+    "options": [
+      "Jewelry",
+      "Bracelet",
+      "Necklace",
+      "Earring"
+    ],
+    "ans": 0,
+    "exp": "Uncountable vs Countable ('jewelry'): 'jewelry' (US) / 'jewellery' (UK) একটি সমষ্টিগত Uncountable Noun। বিপরীতে আলাদা আলাদা গহনার নাম 'bracelet, necklace, earring, ring' সবই Countable Common Noun।"
+  },
+  {
+    "id": "en02_030",
+    "q": "He ordered _____ for breakfast.",
+    "options": [
+      "a toast",
+      "a slice of toast",
+      "two toasts",
+      "many toast"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Toast' (সেঁকা পাউরুটি) খাদ্য হিসেবে Uncountable Noun; তাই 'a slice/piece of toast' হবে। (বিঃদ্রঃ কারো সম্মানার্থে 'শুভকামনা/পানীয়-উৎসর্গ' অর্থে 'propose a toast' Countable হয়।)"
+  },
+  {
+    "id": "en02_031",
+    "q": "Choose the correct sentence using 'news'.",
+    "options": [
+      "He brought a good news.",
+      "These news shocked everyone.",
+      "No news is good news.",
+      "No news are good news."
+    ],
+    "ans": 2,
+    "exp": "'News' দেখতে Plural (-s যুক্ত) হলেও এটি সর্বদা Uncountable ও Singular Noun। তাই verb হয় 'is' এবং 'a news' হয় না (বলতে হবে 'an item/a piece of news')।"
+  },
+  {
+    "id": "en02_032",
+    "q": "In standard English, which noun group contains ONLY uncountable nouns?",
+    "options": [
+      "Suggestion, clue, suitcase",
+      "Vehicle, cloud, result",
+      "Journey, storm, improvement",
+      "Traffic, weather, progress"
+    ],
+    "ans": 3,
+    "exp": "Uncountable Noun Group: 'traffic, weather, progress' তিনটিই সর্বদা Uncountable Noun (এদের Plural হয় না)। বিপরীতে 'journey, storm, vehicle, suggestion, clue, suitcase' সবই Countable Noun।"
+  },
+  {
+    "id": "en02_033",
+    "q": "Identify the correct sentence with 'research'.",
+    "options": [
+      "She conducted extensive research on climate change.",
+      "Those researches are incomplete.",
+      "She conducted many researches on climate change.",
+      "She published a research yesterday."
+    ],
+    "ans": 0,
+    "exp": "Old vs Modern Note: প্রমিত পরীক্ষামূলক ইংরেজিতে 'research' হলো Uncountable Noun ('a piece of research' বা 'a study'); কখনো 'a research' বা 'researches' ব্যবহার করা উচিত নয়।"
+  },
+  {
+    "id": "en02_034",
+    "q": "Which sentence uses 'evidence' correctly?",
+    "options": [
+      "They found an evidence at the scene.",
+      "There is no concrete evidence against him.",
+      "Many evidences were submitted.",
+      "There are no concrete evidences against him."
+    ],
+    "ans": 1,
+    "exp": "Uncountable Noun ('evidence'): আধুনিক প্রমিত ইংরেজিতে 'evidence' (প্রমাণ) Uncountable Noun; তাই 'an evidence' বা 'evidences' অশুদ্ধ। গণনা করতে হলে 'pieces of evidence' বা 'clues' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en02_035",
+    "q": "Choose the correct sentence with 'permission'.",
+    "options": [
+      "We need permissions to leave early.",
+      "Many permissions were given.",
+      "We need written permission from the dean.",
+      "We need a permission from the dean."
+    ],
+    "ans": 2,
+    "exp": "Uncountable Noun ('permission'): 'permission' (অনুমতি) হলো Uncountable Abstract Noun; তাই 'a permission' বা 'permissions' ভুল। একটি আনুষ্ঠানিক অনুমতিপত্র বোঝাতে Countable Noun 'a permit' ব্যবহার করতে হয়।"
+  },
+  {
+    "id": "en02_036",
+    "q": "In British versus American English, how does the noun 'accommodation' behave?",
+    "options": [
+      "Plural only in UK; singular only in US",
+      "Always countable in both UK and US",
+      "Always a proper noun in US",
+      "Uncountable in UK; often plural 'accommodations' in US"
+    ],
+    "ans": 3,
+    "exp": "Modern UK vs US Rule: ব্রিটিশ ইংরেজিতে 'accommodation' (থাকার ব্যবস্থা) সর্বদা Uncountable ('accommodation is scarce')। আমেরিকান ইংরেজিতে প্রায়ই Plural রূপ 'accommodations' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en02_037",
+    "q": "How is the noun 'data' most commonly used in everyday modern English vs strict academic style?",
+    "options": [
+      "Singular uncountable in everyday English; plural in formal academic prose",
+      "Plural only in casual speech; singular in science",
+      "Always takes 'a/an' before it",
+      "Never used as a subject"
+    ],
+    "ans": 0,
+    "exp": "Modern English Note: 'Data' মূলত ল্যাটিন 'datum'-এর Plural। প্রথাগত ও বৈজ্ঞানিক লেখায় 'The data are accurate' লেখা হয়; কিন্তু আধুনিক সাধারণ ইংরেজি ও কর্পোরেট ব্যবহারে 'The data is stored' (Uncountable singular) বহুল প্রচলিত ও স্বীকৃত।"
+  },
+  {
+    "id": "en02_038",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "I still have many homeworks to complete.",
+      "I still have a lot of homework to complete.",
+      "I did a homework before dinner.",
+      "Two homeworks are due tomorrow."
+    ],
+    "ans": 1,
+    "exp": "Uncountable Noun ('homework'): 'homework' এবং 'housework' দুটিই সর্বদা Uncountable Noun ('a homework / homeworks' ভুল)। নির্দিষ্ট কাজের সংখ্যা বোঝাতে 'an assignment / two tasks' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en02_039",
+    "q": "Which partitive expression correctly makes 'applause' countable?",
+    "options": [
+      "A bar of applause",
+      "A blade of applause",
+      "A round of applause",
+      "A slice of applause"
+    ],
+    "ans": 2,
+    "exp": "Partitive Collocation ('applause'): 'applause' (করতালি) Uncountable Noun-কে গণনাযোগ্য করতে নির্দিষ্ট Partitive Phrase 'a round of applause' বসে। (অন্যদিকে: 'a bar of soap', 'a slice of bread', 'a blade of grass'।)"
+  },
+  {
+    "id": "en02_040",
+    "q": "Which partitive correctly quantifies 'lightning'?",
+    "options": [
+      "A crumb of lightning",
+      "A peal of lightning",
+      "A drop of lightning",
+      "A flash of lightning"
+    ],
+    "ans": 3,
+    "exp": "Partitive Collocation ('lightning'): বিদ্যুতের ঝলকানি বোঝাতে 'a flash of lightning' (বা 'a bolt of lightning') বসে। বিপরীতে বজ্রের আওয়াজের ক্ষেত্রে 'a clap / peal of thunder' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en02_041",
+    "q": "Choose the correct partitive for 'dust' or 'dirt'.",
+    "options": [
+      "A speck of dust",
+      "A sheet of dust",
+      "A swarm of dust",
+      "A bar of dust"
+    ],
+    "ans": 0,
+    "exp": "Partitive Collocation ('dust'): ধুলার কণা বোঝাতে 'a speck of dust' (বা 'a particle of dust') বসে। একইভাবে: 'a sheet of paper', 'a grain of sand/rice', 'a pinch of salt', 'a drop of water'।"
+  },
+  {
+    "id": "en02_042",
+    "q": "She bought two _____ of soap at the pharmacy.",
+    "options": [
+      "blades",
+      "bars",
+      "slices",
+      "loaves"
+    ],
+    "ans": 1,
+    "exp": "Partitive Collocation ('soap'): 'soap' (সাবান) Uncountable Noun হওয়ায় একক সংখ্যা বোঝাতে 'a bar of soap' (বা 'a cake of soap') বসে; তাই বহুবচনে 'two bars of soap' একমাত্র প্রমিত উত্তর।"
+  },
+  {
+    "id": "en02_043",
+    "q": "Select the accurate sentence with 'clothing'.",
+    "options": [
+      "Winter clothings are expensive here.",
+      "A clothing was left behind.",
+      "Winter clothing is expensive here.",
+      "She packed three clothings."
+    ],
+    "ans": 2,
+    "exp": "'Clothing' (পোশাক-পরিচ্ছদ) Uncountable Mass Noun। কিন্তু 'clothes' সর্বদা Plural ('My clothes are clean') এবং 'garment' Countable ('a garment / three garments')।"
+  },
+  {
+    "id": "en02_044",
+    "q": "Which sentence uses 'bread' correctly?",
+    "options": [
+      "Pass me two breads, please.",
+      "Many breads are on the counter.",
+      "I ate a bread with butter.",
+      "Pass me two loaves of bread, please."
+    ],
+    "ans": 3,
+    "exp": "Partitive Collocation ('bread'): সাধারণ ইংরেজিতে 'bread' Uncountable Noun ('two breads / a bread' অপ্রমিত); তাই সংখ্যা বোঝাতে 'two loaves of bread' (আস্ত পাউরুটি) বা 'two slices of bread' (টুকরো) বসে।"
+  },
+  {
+    "id": "en02_045",
+    "q": "The audience erupted in _____ after the solo.",
+    "options": [
+      "laughter",
+      "laughters",
+      "many laughters",
+      "a laughter"
+    ],
+    "ans": 0,
+    "exp": "Uncountable Noun ('laughter'): 'laughter' (হাসির শব্দ) হলো Uncountable Abstract Noun; তাই 'a laughter', 'laughters' বা 'many laughters' ভুল। প্রয়োজনে 'bursts of laughter' বলা যায়।"
+  },
+  {
+    "id": "en02_046",
+    "q": "In modern workplace English, which statement about 'feedback' and 'software' is true?",
+    "options": [
+      "Both are countable nouns",
+      "Both are uncountable nouns",
+      "'Feedback' is countable; 'software' is uncountable",
+      "'Software' is countable; 'feedback' is uncountable"
+    ],
+    "ans": 1,
+    "exp": "'Feedback' ও 'software'—দুটিই আধুনিক ইংরেজিতে Uncountable Noun। তাই 'two softwares' বা 'a feedback' (formal writing-এ) ভুল; সঠিক: 'two pieces of feedback / two apps or programs'।"
+  },
+  {
+    "id": "en02_047",
+    "q": "Which of the following correctly uses 'work' as an uncountable noun?",
+    "options": [
+      "These work are difficult.",
+      "He finished a work before noon.",
+      "He has too much work today.",
+      "He has too many work today."
+    ],
+    "ans": 2,
+    "exp": "'Work' (কর্ম/কাজ) Uncountable। একটি নির্দিষ্ট কাজ বোঝাতে 'a job / a task' বসে। (তবে 'works' মানে শিল্পকর্ম বা সাহিত্যসমগ্র — যেমন 'the works of Rabindranath')।"
+  },
+  {
+    "id": "en02_048",
+    "q": "Which sentence illustrates 'travel' used accurately as an uncountable noun?",
+    "options": [
+      "Many travels were canceled.",
+      "We took a long travel to Cox's Bazar.",
+      "Air travels are very convenient.",
+      "Air travel has become safer over the decades."
+    ],
+    "ans": 3,
+    "exp": "Uncountable Noun ('travel'): সাধারণভাবে ভ্রমণ ('Air travel', 'foreign travel') বোঝাতে 'travel' Uncountable। একটি নির্দিষ্ট ভ্রমণ বোঝাতে Countable Noun 'a trip / a journey / a voyage' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en02_049",
+    "q": "What does the plural noun 'papers' mean in \"The officer asked for my papers at the border\"?",
+    "options": [
+      "Official documents",
+      "Exam grades",
+      "Sheets of blank wood pulp",
+      "Walls"
+    ],
+    "ans": 0,
+    "exp": "Meaning Shift in Plural ('paper' vs 'papers'): 'paper' (কাগজ) = Uncountable; 'a paper' (সংবাদপত্র বা গবেষণাপত্র) = Countable; কিন্তু Plural 'papers' = সরকারি বা পরিচয়-সংক্রান্ত নথিপত্র (official documents/ID)।"
+  },
+  {
+    "id": "en02_050",
+    "q": "In \"The artist exhibited three works of oil on canvas,\" the word 'works' means —",
+    "options": [
+      "Employment positions",
+      "Creative pieces of art",
+      "Physical labor",
+      "Factory repairs"
+    ],
+    "ans": 1,
+    "exp": "Meaning Shift in Plural ('work' vs 'works'): 'work' (শ্রম/কাজ) = Uncountable; কিন্তু 'work / works' = শিল্পকর্ম, সাহিত্যকর্ম ('three works of oil on canvas', 'Shakespeare's works') অথবা কারখানা ('steelworks')।"
+  },
+  {
+    "id": "en02_051",
+    "q": "What is the difference between 'light' (uncountable) and 'a light' (countable)?",
+    "options": [
+      "Weight vs darkness",
+      "Color vs shadow",
+      "Illumination vs a lamp or bulb",
+      "Fire vs water"
+    ],
+    "ans": 2,
+    "exp": "Uncountable vs Countable ('light'): 'light' (আলো — প্রাকৃতিক বা কৃত্রিম) Uncountable ('There isn't enough light'); কিন্তু 'a light / lights' (বাতি/ল্যাম্প) Countable ('Switch off the lights')।"
+  },
+  {
+    "id": "en02_052",
+    "q": "In the sentence \"They walked through the dense woods,\" the word 'woods' means —",
+    "options": [
+      "Dry firewood",
+      "Building timber",
+      "Wooden chairs",
+      "A small forest"
+    ],
+    "ans": 3,
+    "exp": "Meaning Shift in Plural ('wood' vs 'woods'): 'wood' (কাঠ — উপাদান) হলো Material Uncountable Noun; কিন্তু 'wood / woods' অর্থ ছোট বন বা জঙ্গল ('walked through the dense woods')।"
+  },
+  {
+    "id": "en02_053",
+    "q": "What does 'customs' mean in \"We had to clear customs before entering the city\"?",
+    "options": [
+      "Border duty and baggage inspection authority",
+      "Personal habits",
+      "Greeting rituals",
+      "Traditional weddings"
+    ],
+    "ans": 0,
+    "exp": "Meaning Shift in Plural ('custom' vs 'customs'): 'custom' (প্রথা/রীতিনীতি) → Plural 'customs' অর্থ 'প্রথাসমূহ' অথবা সীমান্ত ও বন্দরের 'শুল্ক বিভাগ ও তল্লাশি কর্তৃপক্ষ' ('clear customs', 'customs duty')।"
+  },
+  {
+    "id": "en02_054",
+    "q": "In the sentence \"The company ordered new goods from Chattogram,\" the word 'goods' means —",
+    "options": [
+      "Benefits",
+      "Merchandise or commodities",
+      "Kind acts",
+      "Good people"
+    ],
+    "ans": 1,
+    "exp": "Meaning Shift in Plural ('good' vs 'goods'): 'good' (মঙ্গল/কল্যাণ) হলো Abstract Uncountable Noun; কিন্তু Plural-only Noun 'goods' অর্থ বাণিজ্যিক পণ্যদ্রব্য বা মালপত্র ('merchandise / commodities')।"
+  },
+  {
+    "id": "en02_055",
+    "q": "What does 'waters' signify in \"The ship entered international waters\"?",
+    "options": [
+      "Drinking bottles",
+      "Raindrops",
+      "A specific sea, ocean, or territorial maritime area",
+      "Freshwater rivers only"
+    ],
+    "ans": 2,
+    "exp": "Meaning Shift in Plural ('water' vs 'waters'): 'water' (পানি) সাধারণত Uncountable; কিন্তু Plural 'waters' বলতে কোনো নির্দিষ্ট সাগর, মহাসাগর বা রাষ্ট্রীয় জলসীমা ('international waters / territorial waters') বোঝায়।"
+  },
+  {
+    "id": "en02_056",
+    "q": "In \"He took great pains to verify every citation,\" the word 'pains' means —",
+    "options": [
+      "Punishments",
+      "Physical injuries",
+      "Headaches",
+      "Great effort and care"
+    ],
+    "ans": 3,
+    "exp": "Meaning Shift in Plural ('pain' vs 'pains'): 'pain' (শারীরিক/মানসিক ব্যথা) → কিন্তু Plural 'pains' (বিশেষত 'take great pains to') অর্থ অত্যন্ত যত্ন, সতর্কতা ও কঠোর পরিশ্রম ('great effort and care')।"
+  },
+  {
+    "id": "en02_057",
+    "q": "What does 'airs' mean in \"She put on airs after winning the promotion\"?",
+    "options": [
+      "Artificial, arrogant manners",
+      "Songs",
+      "Cool breezes",
+      "Musical tunes"
+    ],
+    "ans": 0,
+    "exp": "Meaning Shift in Plural ('air' vs 'airs'): 'air' (বাতাস) Uncountable; কিন্তু Plural 'airs' (বিশেষত 'put on airs' বাগধারায়) অর্থ কৃত্রিম ভাবভঙ্গি, দেমাক বা অহংকারী আচরণ ('artificial, arrogant manners')।"
+  },
+  {
+    "id": "en02_058",
+    "q": "In \"The troops were ordered to lay down their arms,\" the word 'arms' means —",
+    "options": [
+      "Sleeves",
+      "Weapons",
+      "Branches",
+      "Body limbs"
+    ],
+    "ans": 1,
+    "exp": "Meaning Shift in Plural ('arm' vs 'arms'): 'arm' (মানুষের বাহু) → কিন্তু 'arms' (Plural) অর্থ যুদ্ধের অস্ত্রশস্ত্র ('lay down their arms', 'arms race', 'armed forces')।"
+  },
+  {
+    "id": "en02_059",
+    "q": "What is the meaning of 'manners' in \"Bad manners can ruin a first impression\"?",
+    "options": [
+      "Ways of speaking only",
+      "Methods of working",
+      "Polite social behavior",
+      "Types of food"
+    ],
+    "ans": 2,
+    "exp": "Meaning Shift in Plural ('manner' vs 'manners'): 'manner' (কোনো কাজের ধরন বা পদ্ধতি) → কিন্তু Plural 'manners' অর্থ সামাজিক শিষ্টাচার ও ভদ্র আচরণ ('good manners / bad manners')।"
+  },
+  {
+    "id": "en02_060",
+    "q": "In \"The coffee shop served two coffees,\" modern English treats 'coffees' as —",
+    "options": [
+      "A collective noun",
+      "A spelling error",
+      "An abstract noun",
+      "An elliptical countable use meaning two cups of coffee"
+    ],
+    "ans": 3,
+    "exp": "Modern Usage Note: চা/কফি সাধারণত Uncountable হলেও ক্যাফে বা রেস্তোরাঁয় 'two coffees / three teas' বলতে 'two cups of coffee / three cups of tea' বোঝায়, যা আধুনিক ইংরেজিতে সম্পূর্ণ শুদ্ধ।"
+  },
+  {
+    "id": "en02_061",
+    "q": "What does 'forces' mean in \"The armed forces rescued the flood victims\"?",
+    "options": [
+      "Military or organized troops",
+      "Physical pushes",
+      "Natural gravity",
+      "Arguments"
+    ],
+    "ans": 0,
+    "exp": "Meaning Shift in Plural ('force' vs 'forces'): 'force' (বল বা শক্তি) → কিন্তু Plural 'forces' (যেমন 'the armed forces') অর্থ সশস্ত্র বাহিনী বা সংগঠিত সেনাদল ('military troops')।"
+  },
+  {
+    "id": "en02_062",
+    "q": "In \"He handed the minutes of the meeting to the secretary,\" 'minutes' means —",
+    "options": [
+      "Brief breaks",
+      "The official written record of proceedings",
+      "Periods of sixty seconds",
+      "Small details"
+    ],
+    "ans": 1,
+    "exp": "Meaning Shift in Plural ('minute' vs 'minutes'): 'minute' (সময়ের একক — ৬০ সেকেন্ড) → কিন্তু অফিসিয়াল ইংরেজিতে Plural 'minutes' অর্থ কোনো সভা বা মিটিংয়ের আনুষ্ঠানিক লিখিত কার্যবিবরণী।"
+  },
+  {
+    "id": "en02_063",
+    "q": "What does 'damages' refer to in \"The court awarded heavy damages to the plaintiff\"?",
+    "options": [
+      "Physical harm done to property",
+      "Apologies",
+      "Financial compensation for loss or injury",
+      "Broken windows"
+    ],
+    "ans": 2,
+    "exp": "Legal Meaning Shift ('damage' vs 'damages'): 'damage' (ক্ষতি/ক্ষয়ক্ষতি) হলো Uncountable Noun; কিন্তু আইনি ও বাণিজ্যিক ইংরেজিতে Plural 'damages' অর্থ ক্ষতির বদলে আদালতের নির্ধারিত আর্থিক ক্ষতিপূরণ (compensation)!"
+  },
+  {
+    "id": "en02_064",
+    "q": "What does 'grounds' mean in \"They dismissed him on grounds of negligence\"?",
+    "options": [
+      "Playgrounds",
+      "Backyards",
+      "Coffee sediments",
+      "Reasons or basis for an action"
+    ],
+    "ans": 3,
+    "exp": "Meaning Shift in Plural ('ground' vs 'grounds'): 'ground' (মাটি/ভূপৃষ্ঠ) → কিন্তু Plural 'grounds' ('on grounds of negligence') অর্থ কোনো সিদ্ধান্ত বা পদক্ষেপের যুক্তি, কারণ বা ভিত্তি।"
+  },
+  {
+    "id": "en02_065",
+    "q": "In \"She looked at her hair in the mirror and plucked out a gray hair,\" the second 'hair' is countable because it refers to —",
+    "options": [
+      "A single strand of hair",
+      "A hairstyle",
+      "Wig material",
+      "Her entire scalp of hair"
+    ],
+    "ans": 0,
+    "exp": "Uncountable vs Countable ('hair'): মাথার সমস্ত চুল সামগ্রিকভাবে বোঝাতে 'hair' Uncountable ('Her hair is black'); কিন্তু এক বা একাধিক আলাদা চুলের আঁশ বোঝাতে এটি Countable ('plucked out a gray hair')।"
+  },
+  {
+    "id": "en02_066",
+    "q": "What does 'experience' mean when used as a countable noun in \"It was an unforgettable experience\"?",
+    "options": [
+      "Formal training",
+      "A particular event you lived through",
+      "Academic qualification",
+      "Total skill gained over years"
+    ],
+    "ans": 1,
+    "exp": "Uncountable vs Countable ('experience'): কাজের দক্ষতা বা অভিজ্ঞতা ('five years' experience') = Uncountable; কিন্তু জীবনে ঘটে যাওয়া কোনো নির্দিষ্ট স্মরণীয় ঘটনা ('an unforgettable experience') = Countable।"
+  },
+  {
+    "id": "en02_067",
+    "q": "In \"The principal inspected the boys' quarters,\" what does 'quarters' mean?",
+    "options": [
+      "Twenty-five cent coins",
+      "One-fourth parts",
+      "Assigned living accommodations",
+      "Three-month periods"
+    ],
+    "ans": 2,
+    "exp": "Meaning Shift in Plural ('quarter' vs 'quarters'): 'quarter' (এক-চতুর্থাংশ বা ১৫ মিনিট) → কিন্তু Plural 'quarters' অর্থ নির্ধারিত বাসভবন বা আবাসস্থল ('staff quarters, boys' quarters, living quarters')।"
+  },
+  {
+    "id": "en02_068",
+    "q": "What does 'letters' mean in \"He is celebrated as a man of letters\"?",
+    "options": [
+      "Alphabet characters",
+      "Printed fonts",
+      "Postal mail",
+      "Literature and scholarly learning"
+    ],
+    "ans": 3,
+    "exp": "Meaning Shift in Plural ('letter' vs 'letters'): 'letter' (বর্ণ বা চিঠি) → কিন্তু 'a man of letters' (= পণ্ডিত/সাহিত্যিক) বাগধারায় Plural 'letters' অর্থ সাহিত্য ও বিদ্যাচর্চা ('literature and scholarly learning')।"
+  },
+  {
+    "id": "en02_069",
+    "q": "In \"The new spectacles helped him read the fine print,\" the word 'spectacles' means —",
+    "options": [
+      "Eyeglasses",
+      "Theatrical scenes",
+      "Public shows",
+      "Impressive sights"
+    ],
+    "ans": 0,
+    "exp": "Meaning Shift in Plural ('spectacle' vs 'spectacles'): 'spectacle' (মনোরম বা বিশাল দৃশ্য) → কিন্তু Plural 'spectacles' অর্থ চশমা (eyeglasses), যা 'pair noun' হিসেবে সর্বদা Plural Verb নেয়।"
+  },
+  {
+    "id": "en02_070",
+    "q": "What does 'contents' mean in \"Check the table of contents before reading\"?",
+    "options": [
+      "State of happiness",
+      "List of items or material inside something",
+      "Agreement",
+      "Container lids"
+    ],
+    "ans": 1,
+    "exp": "Meaning Shift in Plural ('content' vs 'contents'): 'content' (সন্তুষ্টি বা মূল বিষয়বস্তু) → কিন্তু Plural 'contents' অর্থ বইয়ের সূচিপত্র ('table of contents') অথবা কোনো ব্যাগ/বাক্সের ভেতরে থাকা সমস্ত জিনিসপত্র।"
+  },
+  {
+    "id": "en02_071",
+    "q": "In \"An iron is essential for pressing linen shirts,\" 'an iron' denotes —",
+    "options": [
+      "A chemical metal",
+      "Great strength",
+      "A clothes-pressing appliance",
+      "A chain"
+    ],
+    "ans": 2,
+    "exp": "Material vs Common Noun ('iron'): 'iron' (লোহা) হলো Material Uncountable Noun; কিন্তু 'an iron' অর্থ কাপড় ইস্ত্রি করার যন্ত্র (a clothes-pressing appliance), যা Countable Common Noun।"
+  },
+  {
+    "id": "en02_072",
+    "q": "What is the meaning of 'sands' in \"The caravan crossed the shifting sands of the Sahara\"?",
+    "options": [
+      "Hourglasses",
+      "Individual grains",
+      "Building bricks",
+      "A vast desert or expanse of beach"
+    ],
+    "ans": 3,
+    "exp": "Meaning Shift in Plural ('sand' vs 'sands'): 'sand' (বালি) হলো Uncountable Noun; কিন্তু কাব্যিক ও ভৌগোলিক অর্থে Plural 'sands' বলতে বিশাল মরুভূমি বা বিস্তীর্ণ বালুময় সৈকত বোঝায়।"
+  },
+  {
+    "id": "en02_073",
+    "q": "There are _____ chairs left in the seminar room; please bring more.",
+    "options": [
+      "few",
+      "little",
+      "a few",
+      "a little"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'chairs' Plural Countable Noun। 'Please bring more' থেকে বোঝা যাচ্ছে প্রায় নেই বললেই চলে (নেতিবাচক অর্থ)। তাই 'few' সঠিক। ('a few' = অল্প কিন্তু কিছুটা আছে।)"
+  },
+  {
+    "id": "en02_074",
+    "q": "We still have _____ minutes before the bus departs, so stay calm.",
+    "options": [
+      "little",
+      "a few",
+      "a little",
+      "few"
+    ],
+    "ans": 1,
+    "exp": "Quantifier Rule ('a few' vs 'few'): 'minutes' Countable Plural Noun এবং 'stay calm' ইতিবাচক ইঙ্গিত দিচ্ছে ('এখনো অল্প কয়েক মিনিট হাতে আছে')। তাই 'a few' সঠিক ('few' নেতিবাচক এবং 'little' Uncountable-এ বসে)।"
+  },
+  {
+    "id": "en02_075",
+    "q": "There is _____ hope of recovering the lost data from the burned drive.",
+    "options": [
+      "a few",
+      "a little",
+      "little",
+      "few"
+    ],
+    "ans": 2,
+    "exp": "Quantifier Rule ('little' vs 'a little'): 'hope' Uncountable Noun এবং পুড়ে যাওয়া ড্রাইভ থেকে তথ্য উদ্ধারের আশা প্রায় শূন্য (নেতিবাচক অর্থ)। তাই 'a' ছাড়া 'little' সঠিক ('a little' ইতিবাচক অর্থ দিত)।"
+  },
+  {
+    "id": "en02_076",
+    "q": "Add _____ sugar to the tea; it tastes quite bitter.",
+    "options": [
+      "few",
+      "little",
+      "a few",
+      "a little"
+    ],
+    "ans": 3,
+    "exp": "Quantifier Rule ('a little'): 'sugar' Uncountable Noun এবং এখানে ইতিবাচক অনুরোধ ('চায়ে সামান্য চিনি যোগ করো') বোঝাচ্ছে। তাই 'a little' সঠিক ('little' মানে প্রায় শূন্য, আর 'few' Countable-এ বসে)।"
+  },
+  {
+    "id": "en02_077",
+    "q": "_____ money he had left was donated to the flood relief fund.",
+    "options": [
+      "The little",
+      "Little",
+      "The few",
+      "A little"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'money' Uncountable। কোনো কিছুর 'অল্প যা কিছু অবশিষ্ট বা নির্দিষ্ট আছে তার সবটুকু' বোঝাতে 'the little' (+ uncountable) এবং 'the few' (+ countable plural) বসে।"
+  },
+  {
+    "id": "en02_078",
+    "q": "_____ books she owns are all rare first editions.",
+    "options": [
+      "Few",
+      "The few",
+      "The little",
+      "A few"
+    ],
+    "ans": 1,
+    "exp": "Quantifier Rule ('the few'): 'books' Countable Plural এবং 'তার কাছে অল্প যে কয়টি বই আছে তার সবগুলোই' নির্দিষ্টভাবে নির্দেশ করছে। তাই নির্দিষ্ট সবটুকু বোঝাতে 'The few' সঠিক ('The little' Uncountable-এ বসে)।"
+  },
+  {
+    "id": "en02_079",
+    "q": "Which quantifier is preferred in positive informal/modern English statements like \"She has _____ friends in Dhaka\"?",
+    "options": [
+      "much",
+      "many",
+      "a lot of",
+      "a great deal of"
+    ],
+    "ans": 2,
+    "exp": "Modern English Note: প্রশ্ন ও নেতিবাচক বাক্যে 'much/many' বেশি ব্যবহৃত হয়, কিন্তু আধুনিক ইতিবাচক বাক্যে 'a lot of / lots of' ('many'-র চেয়ে) বেশি স্বাভাবিক; আর 'a great deal of' শুধু Uncountable-এর সাথে বসে।"
+  },
+  {
+    "id": "en02_080",
+    "q": "_____ patience is required to teach young children.",
+    "options": [
+      "Several",
+      "A large number of",
+      "A great many",
+      "A great deal of"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'patience' Uncountable Noun। Uncountable-এর সাথে 'a great deal of / a large amount of' বসে; Countable Plural-এর সাথে 'a great many / a large number of / several' বসে।"
+  },
+  {
+    "id": "en02_081",
+    "q": "_____ applicants have already passed the initial screening.",
+    "options": [
+      "A large number of",
+      "Much",
+      "A large amount of",
+      "A great deal of"
+    ],
+    "ans": 0,
+    "exp": "Quantifier Rule ('a large number of'): 'applicants' হলো Plural Countable Noun; তাই এর আগে 'a large number of' বসবে। বিপরীতে 'much, a large amount of, a great deal of' কেবল Uncountable Noun-এর সাথে বসে।"
+  },
+  {
+    "id": "en02_082",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Many a students have failed this tricky test.",
+      "Many a student has failed this tricky test.",
+      "Many a students has failed this tricky test.",
+      "Many a student have failed this tricky test."
+    ],
+    "ans": 1,
+    "exp": "Rule ('Many a'): 'Many a / Many an' অর্থ বহুবচন ('অনেক ছাত্র') হলেও ব্যাকরণগতভাবে সর্বদা Singular Countable Noun ('student') ও Singular Verb ('has failed') গ্রহণ করে ('Many a student has...')।"
+  },
+  {
+    "id": "en02_083",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Least people attended the workshop this year.",
+      "A lesser people attended the workshop this year.",
+      "Fewer people attended the workshop this year.",
+      "Less people attended the workshop this year."
+    ],
+    "ans": 2,
+    "exp": "Old vs Modern Note: 'people' Countable Plural হওয়ায় প্রমিত/পরীক্ষার ইংরেজিতে 'fewer' সঠিক। (কথ্য ইংরেজিতে 'less' শোনা গেলেও পরীক্ষায় Plural Countable-এর সাথে 'fewer' নিতে হবে।)"
+  },
+  {
+    "id": "en02_084",
+    "q": "In which situation is 'less than' standard even before a plural noun?",
+    "options": [
+      "Less than five books",
+      "Less than five chairs",
+      "Less than five students",
+      "Less than five kilometers"
+    ],
+    "ans": 3,
+    "exp": "Modern Standard Exception: দূরত্ব, সময়, টাকা বা ওজনের মোট পরিমাণকে একটি একক (single amount/unit) হিসেবে বোঝালে 'less than' সম্পূর্ণ শুদ্ধ — যেমন: 'less than five kilometers', 'less than ten dollars', 'less than two hours'।"
+  },
+  {
+    "id": "en02_085",
+    "q": "Would you like _____ tea while you wait?",
+    "options": [
+      "some",
+      "a few",
+      "many",
+      "any"
+    ],
+    "ans": 0,
+    "exp": "Determiner Rule ('some' in Offers): সাধারণত প্রশ্নবোধক বাক্যে 'any' বসে; কিন্তু কোনো কিছু প্রস্তাব করা (offer: 'Would you like some tea?') বা ভদ্র অনুরোধে 'হ্যাঁ' উত্তর আশা করলে 'some' বসে।"
+  },
+  {
+    "id": "en02_086",
+    "q": "Could I borrow _____ sheets of paper for a moment?",
+    "options": [
+      "any amount of",
+      "some",
+      "a little",
+      "much"
+    ],
+    "ans": 1,
+    "exp": "Determiner Rule ('some' in Requests): 'Could I borrow...?' একটি ভদ্র অনুরোধ (polite request) এবং 'sheets of paper' Plural Countable Noun; তাই এখানে 'some' প্রমিত ('much/a little' Uncountable-এ বসে)।"
+  },
+  {
+    "id": "en02_087",
+    "q": "What does 'any' mean in the affirmative sentence \"Any citizen can file a petition\"?",
+    "options": [
+      "More than half",
+      "Only a few specific ones",
+      "It does not matter which one",
+      "None at all"
+    ],
+    "ans": 2,
+    "exp": "Affirmative 'any': নেতিবাচক/প্রশ্নবোধক বাক্যে 'any' পরিমাণ বোঝালেও Affirmative বাক্যে 'any + singular noun' ('Any citizen') অর্থ দেয় 'যেকোনো একজন / যে কেউ' (it does not matter which one)।"
+  },
+  {
+    "id": "en02_088",
+    "q": "What does 'some' mean in \"Some stranger knocked on the door after midnight\"?",
+    "options": [
+      "Not a single person",
+      "Every known neighbor",
+      "A large crowd",
+      "An unknown or unspecified person"
+    ],
+    "ans": 3,
+    "exp": "'Some' + Singular Countable Noun: 'some' যখন অজানা বা অনির্দিষ্ট কোনো একটি Singular Countable Noun-এর আগে বসে ('Some stranger knocked'), তখন তার অর্থ হয় 'কোনো এক অজানা ব্যক্তি বা বস্তু'।"
+  },
+  {
+    "id": "en02_089",
+    "q": "_____ of the two routes is safe during the monsoon.",
+    "options": [
+      "Neither",
+      "No",
+      "Not any",
+      "None"
+    ],
+    "ans": 0,
+    "exp": "Distributive Rule ('Neither' vs 'None'): ঠিক দুইটির ('of the two routes') মধ্যে একটিও না বোঝাতে 'Neither' বসে এবং প্রমিত ইংরেজিতে Singular Verb ('is') নেয়। দুইয়ের অধিক হলে 'None' বসত।"
+  },
+  {
+    "id": "en02_090",
+    "q": "_____ of the five proposals met the budget deadline.",
+    "options": [
+      "Either",
+      "None",
+      "Both",
+      "Neither"
+    ],
+    "ans": 1,
+    "exp": "Distributive Rule ('None'): এখানে 'five proposals' (দুইয়ের অধিক) রয়েছে; তাই 'কোনোটিই না' বোঝাতে 'None' সঠিক। ('Neither' ও 'Either' কেবল ঠিক দুইটির ক্ষেত্রেই ব্যবহৃত হয়।)"
+  },
+  {
+    "id": "en02_091",
+    "q": "You can take _____ side of the argument as long as you give evidence.",
+    "options": [
+      "both",
+      "all",
+      "either",
+      "neither"
+    ],
+    "ans": 2,
+    "exp": "Distributive Rule ('Either'): দুটি বিকল্পের যেকোনো একটি বোঝাতে 'either + singular noun' ('either side') বসে। ('both' বা 'all' বসালে পরের Noun Plural 'sides' হতে হতো, আর 'neither' অর্থ উল্টে দিত।)"
+  },
+  {
+    "id": "en02_092",
+    "q": "She visits her grandparents _____ other weekend.",
+    "options": [
+      "both",
+      "either",
+      "each",
+      "every"
+    ],
+    "ans": 3,
+    "exp": "Interval Rule ('Every' vs 'Each'): নির্দিষ্ট সময়-ব্যবধান বা পুনরাবৃত্তি বোঝাতে ('every other weekend', 'every two hours', 'every four years') সর্বদা 'every' বসে — 'each other weekend' অশুদ্ধ!"
+  },
+  {
+    "id": "en02_093",
+    "q": "Almost _____ seat in the auditorium was occupied.",
+    "options": [
+      "every",
+      "either",
+      "neither",
+      "each"
+    ],
+    "ans": 0,
+    "exp": "Collocation Rule ('Almost every'): 'almost, nearly, practically, not'-এর পর সর্বদা 'every' বসে ('almost every seat', 'nearly every day'); কখনোই 'almost each' বা 'almost either' বসে না।"
+  },
+  {
+    "id": "en02_094",
+    "q": "Which sentence uses 'each' accurately?",
+    "options": [
+      "Every player are given a medal.",
+      "Each of the players received a medal.",
+      "Each players received a medal.",
+      "Every of the players received a medal."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Each of the + plural noun' শুদ্ধ, কিন্তু 'every of' ভুল (বলতে হবে 'every one of the')। এছাড়া 'each' দুই বা ততোধিক—উভয়ের ক্ষেত্রেই ব্যবহৃত হতে পারে।"
+  },
+  {
+    "id": "en02_095",
+    "q": "I don't like this blue shirt; please show me _____ one.",
+    "options": [
+      "the others",
+      "other",
+      "another",
+      "others"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Another' vs 'Other'): 'another' (= an + other = আরও একটি/অন্য একটি) Singular Countable Noun বা 'one'-এর আগে বসে ('another one')। 'other' সাধারণত Plural বা Uncountable-এর আগে এবং 'others' একা বসে।"
+  },
+  {
+    "id": "en02_096",
+    "q": "Some people prefer coffee, while _____ enjoy herbal tea.",
+    "options": [
+      "other",
+      "the other",
+      "another",
+      "others"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Others' as Pronoun): এখানে 'people' পুনরাবৃত্তি না করে উহ্য রাখা হয়েছে; তাই Noun ছাড়া একা বসতে পারে এমন Pronoun 'others' (= অন্যান্যরা) সঠিক। Determiner 'other'-এর পর Noun বসানো বাধ্যতামূলক।"
+  },
+  {
+    "id": "en02_097",
+    "q": "He has two sisters: one is a doctor, and _____ is an architect.",
+    "options": [
+      "the other",
+      "others",
+      "other",
+      "another"
+    ],
+    "ans": 0,
+    "exp": "Rule ('The other'): মোট দুটি নির্দিষ্ট ব্যক্তি বা বস্তুর ('two sisters') একটি ('one') উল্লেখ করার পর অবশিষ্ট নির্দিষ্ট দ্বিতীয়টিকে বোঝাতে 'the other' বসে ('one ... the other')।"
+  },
+  {
+    "id": "en02_098",
+    "q": "Five students arrived on time; _____ were stuck in traffic.",
+    "options": [
+      "other",
+      "the others",
+      "others one",
+      "another"
+    ],
+    "ans": 1,
+    "exp": "Rule ('The others'): একটি নির্দিষ্ট দলের প্রথম অংশ ('Five students') উল্লেখের পর বাকি নির্দিষ্ট সব সদস্যকে একত্রে বোঝাতে Pronoun হিসেবে 'the others' বসে ('others' অনির্দিষ্ট বাকিদের বোঝায়)।"
+  },
+  {
+    "id": "en02_099",
+    "q": "Do you have _____ questions before we adjourn?",
+    "options": [
+      "the others",
+      "another",
+      "any other",
+      "others"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Any other + Plural'): প্রশ্নবোধক বাক্যে Plural Countable Noun ('questions')-এর আগে 'আর কোনো' বোঝাতে 'any other' ('any other questions') সঠিক। 'another' Singular এবং 'others' একা বসে।"
+  },
+  {
+    "id": "en02_100",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "We have not no milk left.",
+      "We have none milk left in the fridge.",
+      "We have no any milk left.",
+      "We have no milk left in the fridge."
+    ],
+    "ans": 3,
+    "exp": "Rule ('No' vs 'None'): 'no' হলো Determiner যা সরাসরি Noun-এর আগে বসে ('no milk'); আর 'none' হলো Pronoun যা Noun ছাড়া একা বসে ('None is left')। 'not no' এবং 'no any' Double/Faulty negation।"
+  },
+  {
+    "id": "en02_101",
+    "q": "_____ his parents attended the graduation ceremony.",
+    "options": [
+      "Both",
+      "Each",
+      "Much",
+      "Every"
+    ],
+    "ans": 0,
+    "exp": "Predeterminer ('Both'): Plural Noun Phrase 'his parents' (দুজন) এর আগে সরাসরি Predeterminer হিসেবে 'Both' ('Both his parents' বা 'Both of his parents') বসে। 'Each/Every' Singular এবং 'Much' Uncountable নেয়।"
+  },
+  {
+    "id": "en02_102",
+    "q": "Choose the right predeterminer order.",
+    "options": [
+      "Bright all the students",
+      "All the bright students",
+      "The bright all students",
+      "The all bright students"
+    ],
+    "ans": 1,
+    "exp": "Determiner Word Order: Predeterminer ('all, both, half') সর্বদা Central Determiner ('the, my, these, those')-এর আগে বসে। তাই 'All the bright students' একমাত্র শুদ্ধ ক্রম ('The all bright students' ভুল)।"
+  },
+  {
+    "id": "en02_103",
+    "q": "Select the correct word order using 'such'.",
+    "options": [
+      "Such brilliant an idea",
+      "Brilliant such an idea",
+      "Such a brilliant idea",
+      "A such brilliant idea"
+    ],
+    "ans": 2,
+    "exp": "Predeterminer Word Order ('Such'): 'such' একটি Predeterminer; Singular Countable Noun-এর ক্ষেত্রে এর সঠিক ক্রম হলো 'such + a/an + adjective + noun' ('such a brilliant idea' — 'a such' বা 'such brilliant an' ভুল)।"
+  },
+  {
+    "id": "en02_104",
+    "q": "Choose the grammatically correct word order using 'half'.",
+    "options": [
+      "The half journey",
+      "A half of journey",
+      "Half an journey",
+      "Half the journey"
+    ],
+    "ans": 3,
+    "exp": "Predeterminer Word Order ('Half'): 'half' Predeterminer হিসেবে 'the / a / an / my'-এর আগে বসে ('half the journey', 'half an hour', 'half my salary')। 'the half journey' অশুদ্ধ ক্রম।"
+  },
+  {
+    "id": "en02_105",
+    "q": "In the sentence \"They took a five-mile walk before breakfast,\" why is 'mile' singular?",
+    "options": [
+      "Because it forms a hyphenated premodifying unit before a noun",
+      "Because 'five' is always singular",
+      "Because it describes past time",
+      "Because 'mile' is uncountable"
+    ],
+    "ans": 0,
+    "exp": "Rule: সংখ্যা + Noun হাইফেনযুক্ত হয়ে অন্য Noun-কে modify করলে ('a five-mile walk', 'a ten-year-old boy', 'a three-day trip') ভেতরের Noun-টি Singular থাকে।"
+  },
+  {
+    "id": "en02_106",
+    "q": "Choose the correct possessive expression for a period of time.",
+    "options": [
+      "Two weeks notice's",
+      "Two weeks' notice",
+      "Two week's notice",
+      "Two week notice'"
+    ],
+    "ans": 1,
+    "exp": "Possessive of Time Period: বহুবচন সময় বা দূরত্ববাচক Noun ('two weeks, three hours, ten miles') '-s' দিয়ে শেষ হলে Possessive করতে কেবল শেষে Apostrophe (') বসে: \"two weeks' notice\"।"
+  },
+  {
+    "id": "en02_107",
+    "q": "_____ of the employees received a bonus this quarter.",
+    "options": [
+      "Most of",
+      "Almost",
+      "Most",
+      "Mostly"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'of the + plural noun'-এর আগে 'Most' বসে ('Most of the employees'); 'Almost' Adverb হওয়ায় 'Almost all of the employees' লিখতে হয়, 'Almost of' ভুল।"
+  },
+  {
+    "id": "en02_108",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Almost birds can fly, but penguins cannot.",
+      "Most of birds can fly, but penguins cannot.",
+      "The most of birds can fly.",
+      "Most birds can fly, but penguins cannot."
+    ],
+    "ans": 3,
+    "exp": "Rule: সাধারণ অর্থে (কোনো determiner ছাড়া) 'Most + plural noun' বসে ('Most birds')। নির্দিষ্ট দল বোঝালে 'Most of + determiner + noun' ('Most of the birds here') বসে।"
+  },
+  {
+    "id": "en02_109",
+    "q": "There is hardly _____ difference between the two drafts.",
+    "options": [
+      "any",
+      "many",
+      "no",
+      "some"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Hardly, scarcely, barely, seldom' নিজেরাই নেতিবাচক অর্থ দেয়; তাই এদের সাথে 'any' বসে ('no' বসালে Double Negative ভুল হয়) এবং 'difference' এখানে Uncountable।"
+  },
+  {
+    "id": "en02_110",
+    "q": "_____ student's ID card must be scanned at the gate.",
+    "options": [
+      "Several",
+      "Every",
+      "All",
+      "Both"
+    ],
+    "ans": 1,
+    "exp": "Singular Determiner ('Every'): 'student's ID card' এখানে Singular Countable Noun হওয়ায় 'Every' সঠিক। বিপরীতে 'All, Both, Several' কেবল Plural Countable Noun-এর আগে বসে।"
+  },
+  {
+    "id": "en02_111",
+    "q": "In the sentence \"Whose bicycle is parked outside?\" the word 'whose' acts as a —",
+    "options": [
+      "Possessive pronoun",
+      "Relative pronoun",
+      "Interrogative determiner",
+      "Indefinite pronoun"
+    ],
+    "ans": 2,
+    "exp": "Interrogative Determiner ('whose'): এখানে 'whose' Noun 'bicycle'-এর ঠিক আগে বসে মালিকানা নিয়ে প্রশ্ন করছে। তাই আধুনিক ব্যাকরণে এটি Interrogative Determiner (এবং প্রথাগত ব্যাকরণে Interrogative Adjective)।"
+  },
+  {
+    "id": "en02_112",
+    "q": "I have _____ reason to doubt her sincerity.",
+    "options": [
+      "not",
+      "neither",
+      "none",
+      "no"
+    ],
+    "ans": 3,
+    "exp": "Determiner ('no'): Noun ('reason')-এর ঠিক আগে বসে 'কোনো ... নেই' বোঝাতে Determiner 'no' ('no reason') সঠিক। 'none' একা বসে, 'neither' দুটির ক্ষেত্রে বসে, আর 'not'-এর পর 'any/a' লাগত।"
+  },
+  {
+    "id": "en02_113",
+    "q": "Which sentence uses 'both' with 'not' in standard negative meaning?",
+    "options": [
+      "Neither candidate won the majority.",
+      "Both of candidate lost.",
+      "All two candidates lost.",
+      "Both candidates did not win."
+    ],
+    "ans": 0,
+    "exp": "Modern Clarity Rule: 'Both ... not' প্রায়ই দ্ব্যর্থবোধক (partial negation) হতে পারে ('দুজনের একজন জেতেনি নাকি দুজনই হেরেছে?')। তাই দুজনের কেউই নয় বোঝাতে 'Neither candidate won' সবচেয়ে স্পষ্ট ও শুদ্ধ।"
+  },
+  {
+    "id": "en02_114",
+    "q": "_____ hundred protesters gathered outside the town hall.",
+    "options": [
+      "A little",
+      "Several",
+      "Much",
+      "Every"
+    ],
+    "ans": 1,
+    "exp": "'Hundred' যখন সংখ্যাবাচক Plural ভাব প্রকাশ করে ('several hundred, a few thousand'), তখন 's' ছাড়াই 'Several hundred' ব্যবহৃত হয়। (অনির্দিষ্ট বহুত্ব বোঝাতে 'hundreds of' হয়।)"
+  },
+  {
+    "id": "en02_115",
+    "q": "_____ spectators watched the final match live.",
+    "options": [
+      "Thousand of",
+      "Two thousands of",
+      "Thousands of",
+      "Two thousands"
+    ],
+    "ans": 2,
+    "exp": "Rule: নির্দিষ্ট সংখ্যার পর 'hundred/thousand/million'-এ '-s' বসে না ('two thousand spectators'); কিন্তু অনির্দিষ্ট বিশাল সংখ্যা বোঝাতে '-s + of' বসে ('thousands of spectators')।"
+  },
+  {
+    "id": "en02_116",
+    "q": "She earns _____ money as a consultant than before.",
+    "options": [
+      "many",
+      "a few",
+      "several",
+      "more"
+    ],
+    "ans": 3,
+    "exp": "Comparative Determiner ('more'): বাক্যে 'than' (Comparative) এবং Uncountable Noun 'money' থাকায় 'much'-এর Comparative রূপ 'more' ('more money') একমাত্র সঠিক। 'many, a few, several' Countable-এ বসে।"
+  },
+  {
+    "id": "en02_117",
+    "q": "There are _____ fewer errors in this revised manuscript.",
+    "options": [
+      "far",
+      "many",
+      "few",
+      "little"
+    ],
+    "ans": 0,
+    "exp": "Modifying Comparative ('far fewer'): Comparative Determiner 'fewer'-কে জোরালো করতে Degree Adverb 'far / much / considerably' বসে ('far fewer errors')। কখনোই 'many fewer' বা 'few fewer' বসে না।"
+  },
+  {
+    "id": "en02_118",
+    "q": "He bought _____ pair of scissors and _____ pair of trousers.",
+    "options": [
+      "much, much",
+      "a, a",
+      "two, two",
+      "many, many"
+    ],
+    "ans": 1,
+    "exp": "Pair Nouns ('a pair of'): 'scissors, trousers, jeans, glasses, pliers' দুটি অংশ নিয়ে গঠিত বলে সর্বদা Plural ('pair nouns'); এদের একক সংখ্যা গণনা করতে 'a pair of' ('a pair of scissors and a pair of trousers') বসে।"
+  },
+  {
+    "id": "en02_119",
+    "q": "Which sentence uses 'a number of' vs 'the number of' correctly as a quantifier phrase?",
+    "options": [
+      "The number of book is rising fast.",
+      "A number of books is missing from the shelf.",
+      "A number of books are missing from the shelf.",
+      "The number of books are rising fast."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'A number of' = 'several / many' (Plural Verb নেয়); কিন্তু 'The number of' = 'সংখ্যাটা' (Singular Verb নেয়)। উভয়ের পরেই Plural Noun ('books') বসে।"
+  },
+  {
+    "id": "en02_120",
+    "q": "They spent _____ of their savings repairing the roof.",
+    "options": [
+      "many",
+      "several",
+      "a few",
+      "much"
+    ],
+    "ans": 3,
+    "exp": "'Savings' দেখতে plural হলেও 'much of' বা 'most of'-এর সাথে এখানে সঞ্চিত অর্থের পরিমাণ বোঝাচ্ছে; তবে লক্ষ্য করুন: 'savings' গ্রামার পরীক্ষায় প্রায়ই Plural Noun হিসেবে verb ('are') নিলেও পরিমাণ বোঝাতে 'a lot of / much of' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en02_121",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "There is plenty of room and plenty of seats.",
+      "Plenty of chair are broken.",
+      "There is plenty of seats available.",
+      "There are plenty of room left."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Plenty of' Countable Plural ও Uncountable—দুটির সাথেই বসে। 'room' (জায়গা = Uncountable) Singular verb 'is' নেয়, আর 'seats' (Countable Plural) Plural verb নেয়।"
+  },
+  {
+    "id": "en02_122",
+    "q": "He showed _____ courage in the face of defeat.",
+    "options": [
+      "a great many",
+      "great",
+      "several",
+      "many"
+    ],
+    "ans": 1,
+    "exp": "Uncountable Abstract Noun ('courage'): 'courage' (সাহস) হলো Abstract Uncountable Noun; তাই এর আগে গুণবাচক Adjective 'great' ('great courage') বা 'much' বসে — 'many, several, a great many' কেবল Countable Plural-এ বসে।"
+  },
+  {
+    "id": "en02_123",
+    "q": "We need _____ extra day to finalize the audit.",
+    "options": [
+      "another more",
+      "more one",
+      "one more",
+      "other more"
+    ],
+    "ans": 2,
+    "exp": "Redundancy Trap ('one more' vs 'another'): 'another' শব্দের অর্থই 'one more' (= আরও একটি); তাই 'another more' মারাত্মক Redundancy ভুল! শুদ্ধ রূপ হলো 'one more extra day' অথবা 'another day'।"
+  },
+  {
+    "id": "en02_124",
+    "q": "In the sentence \"Every citizen and every resident has equal rights under law,\" which determiner rule applies?",
+    "options": [
+      "Repeating 'every' requires a plural verb",
+      "Repeating 'every' turns the noun uncountable",
+      "Repeating 'every' is ungrammatical",
+      "Repeating 'every' with 'and' still takes a singular verb"
+    ],
+    "ans": 3,
+    "exp": "Distributive Agreement ('Every ... and every ...'): 'Each' বা 'Every' দিয়ে দুটি Singular Noun 'and' দ্বারা যুক্ত হলেও ('Every citizen and every resident') তারা আলাদা আলাদাভাবে প্রতিটি একককে বোঝায় বলে Verb সর্বদা Singular ('has') হয়।"
+  },
+  {
+    "id": "en02_125",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Is there enough flour to bake the cake?",
+      "Is there flour enough to bake a cake?",
+      "Are there enough flours to bake the cake?",
+      "Do we have an enough flour?"
+    ],
+    "ans": 0,
+    "exp": "Rule: Determiner হিসেবে 'enough' সবসময় Noun-এর আগে বসে ('enough flour', 'enough chairs')। (পুরোনো কাব্যিক ইংরেজিতে কখনো পরে বসলেও আধুনিক ইংরেজিতে Noun-এর আগে বসানোই মানক।)"
+  }
+]

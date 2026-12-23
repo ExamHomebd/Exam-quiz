@@ -1,0 +1,1394 @@
+[
+  {
+    "id": "en11_001",
+    "q": "The aroma of freshly roasted coffee beans _____ the entire café.",
+    "options": [
+      "fills",
+      "are filling",
+      "fill",
+      "have filled"
+    ],
+    "ans": 0,
+    "exp": "Rule (Head-Noun Agreement): Verb সবসময় প্রকৃত Subject (Head Noun)-এর সাথে মেলে, Preposition ('of')-এর পরের Noun-এর সাথে নয়। এখানে Head Noun 'The aroma' (Singular) হওয়ায় Singular Verb 'fills' সঠিক ('coffee beans' দেখে 'fill' বসালে ভুল হবে)।"
+  },
+  {
+    "id": "en11_002",
+    "q": "One of the newly recruited engineers _____ fluent in German.",
+    "options": [
+      "have been",
+      "is",
+      "are",
+      "were"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'One of the + Plural Noun' কাঠামোতে প্রকৃত Subject হলো 'One' (Singular); তাই Noun-টি Plural ('engineers') হলেও Verb সর্বদা Singular ('is') হয়। 'are/were/have been' সবই ভুল।"
+  },
+  {
+    "id": "en11_003",
+    "q": "A box of antique porcelain plates _____ discovered in the attic.",
+    "options": [
+      "have been",
+      "were",
+      "was",
+      "are"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'A box of + Plural Noun'-এ মূল Subject হলো 'A box' (একটি বাক্স — Singular); 'of antique porcelain plates' কেবল Prepositional Modifier। তাই Singular Verb 'was' সঠিক।"
+  },
+  {
+    "id": "en11_004",
+    "q": "The list of eligible scholarship candidates _____ posted on the noticeboard.",
+    "options": [
+      "have been",
+      "are",
+      "were",
+      "has been"
+    ],
+    "ans": 3,
+    "exp": "Rule: এখানে প্রকৃত Subject হলো 'The list' (একটি তালিকা — Singular), 'candidates' নয়। তাই Singular Verb 'has been' বসবে; বহুবচন 'have been/are/were' ভুল।"
+  },
+  {
+    "id": "en11_005",
+    "q": "The impact of rising sea levels on coastal farmlands _____ alarming.",
+    "options": [
+      "is",
+      "have been",
+      "were",
+      "are"
+    ],
+    "ans": 0,
+    "exp": "Rule: একাধিক Prepositional Phrase ('of rising sea levels', 'on coastal farmlands') থাকলেও প্রকৃত Subject হলো 'The impact' (Singular)। তাই Singular Verb 'is' সঠিক।"
+  },
+  {
+    "id": "en11_006",
+    "q": "Only one of the five ferries currently _____ across the narrow channel.",
+    "options": [
+      "are operating",
+      "operates",
+      "have operated",
+      "operate"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Only one of the + Plural Noun'-এ মূল Subject 'one' (Singular); তাই Present Simple-এ '-s' যুক্ত Singular Verb 'operates' বসবে ('ferries' দেখে 'operate' বসালে ভুল হবে)।"
+  },
+  {
+    "id": "en11_007",
+    "q": "The colors of the autumn tapestry _____ remarkably vivid even after a century.",
+    "options": [
+      "is remaining",
+      "remains",
+      "remain",
+      "has remained"
+    ],
+    "ans": 2,
+    "exp": "Rule: এখানে Preposition 'of'-এর আগে থাকা Head Noun হলো 'The colors' (Plural), 'tapestry' নয়। তাই Plural Verb 'remain' সঠিক ('remains' Singular হওয়ায় ভুল)।"
+  },
+  {
+    "id": "en11_008",
+    "q": "That batch of handwoven Jamdani sarees _____ already been exported.",
+    "options": [
+      "are",
+      "were",
+      "have",
+      "has"
+    ],
+    "ans": 3,
+    "exp": "Rule: মূল Subject হলো 'That batch' (Singular Collective/Unit Noun), 'sarees' নয়। তাই Singular Auxiliary 'has' বসবে ('have' বা 'are' বসালে Subject-Verb অমিল হবে)।"
+  },
+  {
+    "id": "en11_009",
+    "q": "Each of the regional branch offices _____ an independent backup server.",
+    "options": [
+      "maintains",
+      "maintain",
+      "have maintained",
+      "are maintaining"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Each of the + Plural Noun' কাঠামোতে Subject 'Each' সর্বদা Singular; তাই 'branch offices' Plural হলেও ৩য় পুরুষ একবচন হিসেবে Singular Verb 'maintains' বসে।"
+  },
+  {
+    "id": "en11_010",
+    "q": "Either of the two proposed routes _____ faster than the old highway.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "have been"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Either of' এবং 'Neither of'-এর পর Plural Noun ('two proposed routes') থাকলেও প্রমিত ও পরীক্ষার ইংরেজিতে Verb সর্বদা Singular ('is') হয়। (আধুনিক কথ্য ইংরেজিতে কখনো 'are' শোনা গেলেও পরীক্ষায় Singular সঠিক।)"
+  },
+  {
+    "id": "en11_011",
+    "q": "Neither of the two laboratory balances _____ calibrated properly this morning.",
+    "options": [
+      "are",
+      "were",
+      "was",
+      "have been"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Neither of + Plural Noun' প্রমিত লিখিত ও পরীক্ষার ইংরেজিতে Singular Verb ('was') গ্রহণ করে ('neither' = দুটির একটিও নয়)। 'balances' দেখে 'were' বসালে পরীক্ষায় ভুল ধরা হয়।"
+  },
+  {
+    "id": "en11_012",
+    "q": "The captain, as well as the entire crew, _____ praised for the swift evacuation.",
+    "options": [
+      "have been",
+      "are",
+      "were",
+      "was"
+    ],
+    "ans": 3,
+    "exp": "Rule (Additive Phrases): 'as well as, along with, together with, accompanied by, in addition to, besides, including, with' দিয়ে দুটি Noun যুক্ত হলে Verb সর্বদা প্রথম Subject ('The captain' — Singular) অনুযায়ী হয়।"
+  },
+  {
+    "id": "en11_013",
+    "q": "The prime minister, together with three cabinet advisers, _____ arriving at noon.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have been"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'together with' একটি Prepositional Phrase তৈরি করে, 'and'-এর মতো Compound Subject নয়। তাই প্রথম Subject 'The prime minister' (Singular) অনুযায়ী 'is' বসবে।"
+  },
+  {
+    "id": "en11_014",
+    "q": "The textbooks, along with the answer key, _____ stored in locker four.",
+    "options": [
+      "was",
+      "are",
+      "is",
+      "has been"
+    ],
+    "ans": 1,
+    "exp": "Rule: এখানে 'along with'-এর আগে থাকা প্রথম Subject 'The textbooks' Plural! তাই পরের অংশ 'answer key' Singular হওয়া সত্ত্বেও প্রথম Subject অনুযায়ী Plural Verb 'are' বসবে।"
+  },
+  {
+    "id": "en11_015",
+    "q": "My cousin, not her colleagues, _____ responsible for drafting the charter.",
+    "options": [
+      "are",
+      "have been",
+      "is",
+      "were"
+    ],
+    "ans": 2,
+    "exp": "Rule (Positive-Negative Subject): যখন একটি ইতিবাচক Subject ('My cousin') এবং একটি নেতিবাচক অংশ ('not her colleagues') থাকে, তখন Verb সর্বদা ইতিবাচক Subject অনুযায়ী হয় ('is')।"
+  },
+  {
+    "id": "en11_016",
+    "q": "Not the interns but the senior auditor _____ signed off on the ledger.",
+    "options": [
+      "are",
+      "have",
+      "were",
+      "has"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Not A but B' কাঠামোতে ইতিবাচক অংশ ('the senior auditor' — Singular) অনুযায়ী Verb ('has') বসে। 'interns' নেতিবাচক অংশে থাকায় তা Verb নির্ধারণ করে না।"
+  },
+  {
+    "id": "en11_017",
+    "q": "The director, no less than the staff members, _____ eager for flexible hours.",
+    "options": [
+      "is",
+      "were",
+      "are",
+      "have been"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'no less than' এবং 'rather than' দ্বারা যুক্ত অংশও প্রথম Subject ('The director' — Singular)-কেই মূল Subject হিসেবে রাখে; তাই 'staff members' সত্ত্বেও 'is' সঠিক।"
+  },
+  {
+    "id": "en11_018",
+    "q": "Everything except the final two appendices _____ ready for printing.",
+    "options": [
+      "were",
+      "is",
+      "are",
+      "have been"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'except / besides / but'-এর আগে থাকা মূল Subject হলো 'Everything' (Indefinite Singular Pronoun); তাই 'appendices' Plural হলেও Singular Verb 'is' বসবে।"
+  },
+  {
+    "id": "en11_019",
+    "q": "The number of solar streetlights along the highway _____ doubled since 2023.",
+    "options": [
+      "are",
+      "have",
+      "has",
+      "were"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'The number of + Plural Noun' = 'সংখ্যাটা' (একটি একক সংখ্যা), তাই সর্বদা Singular Verb ('has') বসে। বিপরীতে 'A number of' (= অনেকগুলো) হলে Plural Verb ('have') বসত।"
+  },
+  {
+    "id": "en11_020",
+    "q": "A large number of migratory cranes _____ arrived in the haor wetlands.",
+    "options": [
+      "is",
+      "was",
+      "has",
+      "have"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'A number of / A large number of + Plural Noun' (= অনেকগুলো / বেশ কিছু) সর্বদা Plural Verb ('have') গ্রহণ করে। ('The number of' হলে 'has' বসত।)"
+  },
+  {
+    "id": "en11_021",
+    "q": "Neither the principal nor the vice-principals _____ attending the symposium.",
+    "options": [
+      "are",
+      "is",
+      "has been",
+      "was"
+    ],
+    "ans": 0,
+    "exp": "Rule (Proximity Rule): 'Neither...nor', 'Either...or', এবং 'Not only...but also' দিয়ে দুটি Subject যুক্ত হলে Verb সর্বদা নিকটবর্তী Subject ('the vice-principals' — Plural) অনুযায়ী বসে।"
+  },
+  {
+    "id": "en11_022",
+    "q": "Neither the vice-principals nor the principal _____ informed about the change.",
+    "options": [
+      "were",
+      "was",
+      "are",
+      "have been"
+    ],
+    "ans": 1,
+    "exp": "Rule (Proximity Rule): এখানে Verb-এর সবচেয়ে কাছের Subject হলো 'the principal' (Singular); তাই Singular Verb 'was' সঠিক। (টিপস: আধুনিক স্টাইলে Plural অংশটি পরে রাখলে বাক্য বেশি স্বাভাবিক শোনায়।)"
+  },
+  {
+    "id": "en11_023",
+    "q": "Either Tariq or his younger sisters _____ going to host the reunion.",
+    "options": [
+      "is",
+      "was",
+      "are",
+      "has been"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Either...or'-এ নিকটবর্তী Subject 'his younger sisters' (Plural) হওয়ায় Plural Verb 'are' বসবে। যদি 'his younger sister' (Singular) হতো, তবে 'is' বসত।"
+  },
+  {
+    "id": "en11_024",
+    "q": "Not only the heavy fog but also two fallen trees _____ blocking the bypass.",
+    "options": [
+      "has been",
+      "is",
+      "was",
+      "are"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Not only...but also'-এ নিকটবর্তী Subject 'two fallen trees' (Plural) অনুযায়ী Plural Verb 'are' বসে। ('the heavy fog' দূরবর্তী বলে Verb নির্ধারণ করবে না।)"
+  },
+  {
+    "id": "en11_025",
+    "q": "Either you or he _____ to lock the laboratory before leaving.",
+    "options": [
+      "has",
+      "are",
+      "have",
+      "were"
+    ],
+    "ans": 0,
+    "exp": "Rule (Person Proximity): 'Either you or he'-এ নিকটবর্তী Subject ৩য় পুরুষ একবচন 'he'; তাই 'has' সঠিক ('you' দেখে 'have' বসালে Proximity Rule ভঙ্গ হবে)।"
+  },
+  {
+    "id": "en11_026",
+    "q": "Neither he nor I _____ willing to compromise on safety standards.",
+    "options": [
+      "were",
+      "am",
+      "is",
+      "are"
+    ],
+    "ans": 1,
+    "exp": "Rule (Person Proximity): 'Neither...nor' কাঠামোতে Verb তার সবচেয়ে কাছের Subject 'I'-এর সাথে মিলবে; তাই ১ম পুরুষ একবচন 'am' সঠিক ('Neither he nor I am...')।"
+  },
+  {
+    "id": "en11_027",
+    "q": "Slow and steady _____ the race.",
+    "options": [
+      "are winning",
+      "win",
+      "wins",
+      "have won"
+    ],
+    "ans": 2,
+    "exp": "Rule (Single Idea Compound): 'and' দিয়ে যুক্ত দুটি শব্দ মিলে যখন একটি অবিভাজ্য ভাব বা প্রবাদ বোঝায় ('Slow and steady', 'Bread and butter', 'Crown and glory', 'Hammer and sickle'), তখন Singular Verb ('wins') বসে।"
+  },
+  {
+    "id": "en11_028",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Rice and pulse is sold at separate counters in this market.",
+      "Oil and water does not mix easily.",
+      "Time and money is two distinct resources.",
+      "Rice and pulse are sold at separate counters in this market."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'and' দিয়ে যুক্ত দুটি বস্তু যখন একক খাবার বা ধারণা না হয়ে আলাদা আলাদা জিনিস হিসেবে ব্যবহৃত হয় ('sold at separate counters'), তখন Plural Verb ('are') বসে। ('Rice and curry is my favorite dish' = একক খাবার, তাই 'is'!)"
+  },
+  {
+    "id": "en11_029",
+    "q": "The founder and chief editor of the weekly _____ retired at seventy.",
+    "options": [
+      "has",
+      "are",
+      "have",
+      "were"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'and' দিয়ে যুক্ত দুটি পদবির আগে কেবল একবার 'The' বসলে একই ব্যক্তি দুটি পদে আছেন বোঝায়; তাই Singular Verb ('has') বসে। দুটির আগেই 'The' থাকলে 'have' বসত।"
+  },
+  {
+    "id": "en11_030",
+    "q": "The founder and the chief editor _____ signed the joint manifesto.",
+    "options": [
+      "was",
+      "have",
+      "has",
+      "is"
+    ],
+    "ans": 1,
+    "exp": "Rule: দুটি পদবির আগেই আলাদাভাবে 'the' (বা 'my') বসলে দুজন ভিন্ন ব্যক্তিকে বোঝায় ('joint manifesto' থেকেও স্পষ্ট); তাই Plural Verb ('have') বসে।"
+  },
+  {
+    "id": "en11_031",
+    "q": "Every nurse and every paramedic in the ward _____ completed triage training.",
+    "options": [
+      "were",
+      "have",
+      "has",
+      "are"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'and' দিয়ে যুক্ত দুটি Singular Noun-এর আগে 'Each' বা 'Every' (একবার বা দুবার) বসলে Subject-টি সর্বদা Singular হয় এবং Singular Verb ('has') নেয়।"
+  },
+  {
+    "id": "en11_032",
+    "q": "Each desk and chair in the seminar hall _____ inspected before the exam.",
+    "options": [
+      "are",
+      "have been",
+      "were",
+      "was"
+    ],
+    "ans": 3,
+    "exp": "Rule: শুরুতে 'Each' থাকায় 'desk and chair' একত্রে Singular হিসেবে বিবেচিত হবে এবং Singular Verb ('was') নেবে। 'and' দেখে Plural বসালে ভুল হবে।"
+  },
+  {
+    "id": "en11_033",
+    "q": "The students each _____ a separate laboratory locker.",
+    "options": [
+      "have",
+      "has",
+      "is having",
+      "was having"
+    ],
+    "ans": 0,
+    "exp": "Important Exception! 'Each of the students' = Singular ('has'); কিন্তু Plural Subject-এর পরে 'each' বসলে ('The students each / We each / They each') Verb সর্বদা Plural ('have') হয়!"
+  },
+  {
+    "id": "en11_034",
+    "q": "Many a promising athlete _____ sidelined by preventable knee injuries.",
+    "options": [
+      "have been",
+      "is",
+      "are",
+      "were"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Many a / Many an + Singular Countable Noun + Singular Verb' ('Many a promising athlete is...'). এর অর্থ 'বহু ক্রীড়াবিদ', কিন্তু গঠনগতভাবে একবচন।"
+  },
+  {
+    "id": "en11_035",
+    "q": "A great many tourists _____ visited Sajek Valley since the new road opened.",
+    "options": [
+      "was",
+      "has",
+      "have",
+      "is"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Many a' = Singular Verb; কিন্তু 'A great many / A good many + Plural Noun' = Plural Verb ('have')! পরীক্ষায় এ দুটি একসাথে দিয়ে বিভ্রান্ত করা হয়।"
+  },
+  {
+    "id": "en11_036",
+    "q": "More than one historic manuscript _____ lost during the fire.",
+    "options": [
+      "are",
+      "were",
+      "have been",
+      "was"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'More than one + Singular Noun' অর্থ বহুবচন মনে হলেও গঠনগতভাবে সর্বদা Singular Verb ('was') নেয়। (এখানে Noun 'manuscript' নিজেও Singular।)"
+  },
+  {
+    "id": "en11_037",
+    "q": "More than three historic manuscripts _____ recovered from the basement.",
+    "options": [
+      "were",
+      "was",
+      "is",
+      "has been"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'More than two / three / several + Plural Noun' সর্বদা Plural Verb ('were') গ্রহণ করে ('manuscripts' Plural এবং 'More than one'-এর ব্যতিক্রম এখানে প্রযোজ্য নয়)।"
+  },
+  {
+    "id": "en11_038",
+    "q": "More books than one _____ missing from the reference shelf.",
+    "options": [
+      "was",
+      "are",
+      "is",
+      "has been"
+    ],
+    "ans": 1,
+    "exp": "Special Exception! 'More than one book is...' (Singular), কিন্তু 'More + Plural Noun + than one' ('More books than one') কাঠামোতে মূল Noun ('books') Plural হওয়ায় Plural Verb ('are') বসে!"
+  },
+  {
+    "id": "en11_039",
+    "q": "No teacher and no student _____ permitted inside the server room.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have been"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'No + Singular Noun + and + No + Singular Noun' সর্বদা Singular Verb ('is') নেয়। 'Each/Every/No'-এর ক্ষেত্রে 'and' থাকা সত্ত্বেও Verb Singular হয়।"
+  },
+  {
+    "id": "en11_040",
+    "q": "Both the syllabus and the reading list _____ uploaded to the portal.",
+    "options": [
+      "was",
+      "has been",
+      "is",
+      "have been"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Both A and B' সর্বদা Plural Subject গঠন করে (দুটি ভিন্ন জিনিসকে একসাথে নির্দেশ করে); তাই সর্বদা Plural Verb ('have been') বসবে এবং 'has been' বা 'is' অশুদ্ধ।"
+  },
+  {
+    "id": "en11_041",
+    "q": "What they say and what they do _____ rarely consistent.",
+    "options": [
+      "are",
+      "is",
+      "has been",
+      "was"
+    ],
+    "ans": 0,
+    "exp": "Rule: একটি Noun Clause ('What they say') Subject হলে Singular Verb ('is') বসে; কিন্তু 'and' দিয়ে দুটি আলাদা Noun Clause যুক্ত হলে Plural Verb ('are') বসে।"
+  },
+  {
+    "id": "en11_042",
+    "q": "Swimming and cycling _____ excellent low-impact exercises.",
+    "options": [
+      "is",
+      "are",
+      "has been",
+      "was"
+    ],
+    "ans": 1,
+    "exp": "Rule: একটি Gerund Subject হলে Singular ('Swimming is...'), কিন্তু 'and' দিয়ে দুটি ভিন্ন Gerund ('Swimming and cycling') যুক্ত হলে Plural Verb ('are') বসে।"
+  },
+  {
+    "id": "en11_043",
+    "q": "The parliamentary committee _____ unanimous in recommending the amendment.",
+    "options": [
+      "have been",
+      "are",
+      "is",
+      "were"
+    ],
+    "ans": 2,
+    "exp": "Rule: Collective Noun ('committee, jury, family, team, audience, staff') যখন একমত ('unanimous') হয়ে একক সত্তা হিসেবে কাজ করে, তখন Singular Verb ('is') বসে।"
+  },
+  {
+    "id": "en11_044",
+    "q": "The parliamentary committee _____ still arguing among themselves over clause four.",
+    "options": [
+      "has been",
+      "is",
+      "was",
+      "are"
+    ],
+    "ans": 3,
+    "exp": "Rule (UK / Noun of Multitude): Collective Noun-এর সদস্যরা যখন বিভক্ত হয়ে আলাদা আলাদা আচরণ করে ('arguing among themselves'), তখন Plural Verb ('are') বসে। (আমেরিকান ইংরেজিতে প্রায়ই 'committee members are...' লিখে স্পষ্ট করা হয়।)"
+  },
+  {
+    "id": "en11_045",
+    "q": "In modern British versus American English, how does the sentence \"The government _____ announced a new tax cut\" behave?",
+    "options": [
+      "Both 'has' and 'have' are used in UK; 'has' is standard in US",
+      "'Government' is uncountable and takes no verb",
+      "'Have' is required in US; 'has' is banned in UK",
+      "Only 'were' is correct in both"
+    ],
+    "ans": 0,
+    "exp": "Modern UK vs US Rule: আমেরিকান ইংরেজিতে 'government, team, staff, company' প্রায় সর্বদাই Singular Verb ('has') নেয়। ব্রিটিশ ইংরেজিতে দল/প্রতিষ্ঠান হিসেবে 'has' এবং এর সদস্যদের সমষ্টি হিসেবে 'have'—উভয়ই প্রচলিত ('The government have decided')।"
+  },
+  {
+    "id": "en11_046",
+    "q": "The orchestra _____ taking their seats on the stage one by one.",
+    "options": [
+      "has been",
+      "are",
+      "is",
+      "was"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'their seats' ও 'one by one' দেখে স্পষ্ট যে সদস্যরা ব্যক্তিগতভাবে আলাদা কাজ করছে; তাই Plural Verb ('are') বসবে। একক দল হিসেবে বাজানো বোঝালে 'is' বসত।"
+  },
+  {
+    "id": "en11_047",
+    "q": "The jury _____ finally reached a verdict after twelve hours.",
+    "options": [
+      "are",
+      "were",
+      "has",
+      "have"
+    ],
+    "ans": 2,
+    "exp": "Rule: একটি একক রায় ('a verdict') দেওয়ায় 'The jury' একক সত্তা হিসেবে কাজ করেছে; তাই Singular Verb ('has') সঠিক। (বিভক্ত মতামত হলে 'have/are' বসত।)"
+  },
+  {
+    "id": "en11_048",
+    "q": "Three-quarters of the island _____ covered by dense mangrove forest.",
+    "options": [
+      "are",
+      "have been",
+      "were",
+      "is"
+    ],
+    "ans": 3,
+    "exp": "Rule (Fractions & Percentages): ভগ্নাংশ বা শতকরা ('half of, two-thirds of, 60% of') এরপর Noun-টি Singular বা Uncountable ('the island') হলে Singular Verb ('is') বসে।"
+  },
+  {
+    "id": "en11_049",
+    "q": "Nearly forty percent of the coastal villagers _____ on fishing for their livelihood.",
+    "options": [
+      "rely",
+      "has relied",
+      "relies",
+      "is relying"
+    ],
+    "ans": 0,
+    "exp": "Rule: শতকরার পর Plural Countable Noun ('the coastal villagers') থাকায় Plural Verb ('rely') বসবে ('percent' দেখে Singular বসালে ভুল হবে)।"
+  },
+  {
+    "id": "en11_050",
+    "q": "None of the harvested wheat _____ spoiled during transit.",
+    "options": [
+      "have been",
+      "was",
+      "are",
+      "were"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'None of + Uncountable Noun ('wheat')' সর্বদা Singular Verb ('was') গ্রহণ করে। Uncountable Noun-এ কখনোই Plural Verb ('were/are') বসে না।"
+  },
+  {
+    "id": "en11_051",
+    "q": "In modern standard English (Oxford & Cambridge), which statement about \"None of the applicants _____ qualified\" is accurate?",
+    "options": [
+      "'None' can never be followed by 'of'",
+      "Only 'was' is allowed regardless of tense",
+      "Both 'is' and 'are' are acceptable; 'are' is more natural in modern usage, while 'is' is strictly formal",
+      "Only 'is' is allowed in all modern dictionaries"
+    ],
+    "ans": 2,
+    "exp": "Updated Modern Rule: পুরোনো অনেক গাইডে বলা হতো 'None = not one', তাই শুধু Singular বসে। কিন্তু আধুনিক Oxford ও Cambridge ব্যাকরণ অনুযায়ী 'None of + Plural Noun'-এর পর Plural Verb ('are') সম্পূর্ণ শুদ্ধ ও বহুল প্রচলিত, আর 'is' অধিক আনুষ্ঠানিক।"
+  },
+  {
+    "id": "en11_052",
+    "q": "All of the confidential equipment _____ tested before the expedition.",
+    "options": [
+      "were",
+      "have been",
+      "are",
+      "was"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'All / Some / Most / Any / Plenty of'-এর পর Uncountable Noun ('equipment') থাকলে Singular Verb ('was') বসে; Plural Countable Noun থাকলে Plural Verb বসে।"
+  },
+  {
+    "id": "en11_053",
+    "q": "All of the laboratory microscopes _____ recalibrated every January.",
+    "options": [
+      "are",
+      "is",
+      "was",
+      "has been"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'All of + Plural Countable Noun ('microscopes')' = Plural Verb ('are')। মনে রাখতে হবে, 'All'-এর পরের Noun-টি Countable না Uncountable, তা দেখেই Verb নির্ধারিত হয়।"
+  },
+  {
+    "id": "en11_054",
+    "q": "Ten kilometers _____ far too long to walk in the midday heat.",
+    "options": [
+      "were",
+      "is",
+      "are",
+      "have been"
+    ],
+    "ans": 1,
+    "exp": "Rule: দূরত্ব ('Ten kilometers'), সময় ('Three hours'), ওজন ('Five kilos') বা অর্থ ('Fifty dollars') যখন একটি একক সমষ্টি বোঝায়, তখন Singular Verb ('is') বসে।"
+  },
+  {
+    "id": "en11_055",
+    "q": "Ten silver coins _____ scattered across the antique floor.",
+    "options": [
+      "was",
+      "is",
+      "were",
+      "has been"
+    ],
+    "ans": 2,
+    "exp": "Exception Rule: একক অর্থমূল্য বোঝালে Singular ('Ten dollars is enough'); কিন্তু আলাদা আলাদা মুদ্রা বা নোট ('Ten silver coins scattered') বোঝালে Plural Verb ('were') বসে!"
+  },
+  {
+    "id": "en11_056",
+    "q": "Statistics _____ a mandatory core course for economics undergraduates.",
+    "options": [
+      "were",
+      "have been",
+      "are",
+      "is"
+    ],
+    "ans": 3,
+    "exp": "Rule: একাডেমিক বিষয় হিসেবে 'Statistics, Mathematics, Economics, Physics, Ethics, Linguistics' দেখতে Plural হলেও সর্বদা Singular Verb ('is') নেয়।"
+  },
+  {
+    "id": "en11_057",
+    "q": "The latest employment statistics _____ an encouraging rise in exports.",
+    "options": [
+      "show",
+      "is showing",
+      "shows",
+      "has shown"
+    ],
+    "ans": 0,
+    "exp": "Crucial Nuance! 'Statistics' যখন পাঠ্যবিষয় নয় বরং 'পরিসংখ্যানগত উপাত্ত/সংখ্যা' (numerical figures) বোঝায়, তখন তা Plural Verb ('show') গ্রহণ করে! একইভাবে: 'The economics of the project are sound'।"
+  },
+  {
+    "id": "en11_058",
+    "q": "Her politics _____ far more radical than her parents' views.",
+    "options": [
+      "has been",
+      "are",
+      "was",
+      "is"
+    ],
+    "ans": 1,
+    "exp": "Rule: বিষয় হিসেবে 'Politics is complex' (Singular); কিন্তু কোনো ব্যক্তির রাজনৈতিক মতাদর্শ ('Her/His politics') বোঝাতে তা Plural হিসেবে বিবেচিত হয় এবং Plural Verb ('are') নেয়।"
+  },
+  {
+    "id": "en11_059",
+    "q": "Rickets _____ caused primarily by a severe deficiency of vitamin D.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have been"
+    ],
+    "ans": 2,
+    "exp": "Rule: রোগের নাম ('Rickets, Measles, Mumps, Shingles, Diabetes') শেষে '-s' থাকা সত্ত্বেও একটি একক রোগ হিসেবে সর্বদা Singular Verb ('is') গ্রহণ করে।"
+  },
+  {
+    "id": "en11_060",
+    "q": "Darts _____ played in nearly every traditional village pub in England.",
+    "options": [
+      "have been",
+      "were",
+      "are",
+      "is"
+    ],
+    "ans": 3,
+    "exp": "Rule: খেলার নাম ('Darts, Billiards, Dominoes, Bowls, Draughts') শেষে '-s' থাকলেও একক খেলা হিসেবে সর্বদা Singular Verb ('is') নেয়; 'are/were' অশুদ্ধ।"
+  },
+  {
+    "id": "en11_061",
+    "q": "The United Arab Emirates _____ invested heavily in renewable desalination.",
+    "options": [
+      "has",
+      "are",
+      "have",
+      "were"
+    ],
+    "ans": 0,
+    "exp": "Rule: দেশের নাম দেখতে বহুবচন হলেও ('The United States, The Netherlands, The Philippines, The UAE') একটি সার্বভৌম রাষ্ট্র হিসেবে সর্বদা Singular Verb ('has') নেয়।"
+  },
+  {
+    "id": "en11_062",
+    "q": "'The Canterbury Tales' _____ a vivid panorama of medieval English society.",
+    "options": [
+      "are offering",
+      "offers",
+      "offer",
+      "have offered"
+    ],
+    "ans": 1,
+    "exp": "Rule: গ্রন্থ, নাটক, সংবাদপত্র বা চলচ্চিত্রের নাম ('The Canterbury Tales, Great Expectations, The Arabian Nights, The New York Times') দেখতে Plural হলেও Singular Verb ('offers') নেয়।"
+  },
+  {
+    "id": "en11_063",
+    "q": "These binoculars _____ a crystal-clear view of the distant estuary.",
+    "options": [
+      "is providing",
+      "provides",
+      "provide",
+      "has provided"
+    ],
+    "ans": 2,
+    "exp": "Rule (Pair Nouns): 'binoculars, scissors, trousers, jeans, spectacles, tweezers, pliers' সর্বদা Plural Verb ('provide') নেয়। তবে আগে 'A pair of' থাকলে Singular Verb ('A pair of binoculars provides...') বসত।"
+  },
+  {
+    "id": "en11_064",
+    "q": "That pair of leather gloves _____ been sitting on the radiator all night.",
+    "options": [
+      "were",
+      "are",
+      "have",
+      "has"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'pair' (Singular) এখানে প্রকৃত Subject হওয়ায় 'That pair of leather gloves' Singular Verb ('has') গ্রহণ করে। ('My leather gloves have...' হলে Plural হতো।)"
+  },
+  {
+    "id": "en11_065",
+    "q": "Vermin _____ destroyed nearly half of the stored grain in the silo.",
+    "options": [
+      "have",
+      "was",
+      "is",
+      "has"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Vermin, cattle, poultry, gentry, clergy, police, folk, people' দেখতে একবচন মনে হলেও সর্বদা Plural Verb ('have') নেয়। 'Vermin has' ব্যাকরণগতভাবে ভুল।"
+  },
+  {
+    "id": "en11_066",
+    "q": "The local clergy _____ divided over whether to modernize the liturgy.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "has been"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Clergy' (যাজকসম্প্রদায়) একটি Plural-only Collective Noun (এর কোনো singular রূপ নেই); তাই এর সাথে সর্বদা Plural Verb ('are') বসে ('is' বা 'was' ভুল)।"
+  },
+  {
+    "id": "en11_067",
+    "q": "Where _____ my luggage and travel documents?",
+    "options": [
+      "is",
+      "has been",
+      "are",
+      "was"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'luggage' একা হলে Singular ('Where is my luggage?'); কিন্তু 'and' দিয়ে দুটি ভিন্ন জিনিস ('my luggage and travel documents') যুক্ত হওয়ায় Compound Subject Plural হয়ে 'are' নেবে।"
+  },
+  {
+    "id": "en11_068",
+    "q": "All the office furniture _____ replaced after the renovation.",
+    "options": [
+      "are",
+      "have been",
+      "were",
+      "was"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Furniture, luggage, baggage, scenery, machinery, equipment, information, advice, news' সর্বদা Uncountable; তাই 'All' থাকলেও Singular Verb ('was') বসে।"
+  },
+  {
+    "id": "en11_069",
+    "q": "The police _____ currently searching the riverfront for the missing boat.",
+    "options": [
+      "are",
+      "is",
+      "was",
+      "has been"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'The police' (সমগ্র বাহিনী/পুলিশ সদস্যবৃন্দ) সর্বদা Plural Verb ('are') নেয়; 'The police is' ভুল। একজন পুলিশ সদস্য বোঝাতে 'a police officer is...' বলতে হয়।"
+  },
+  {
+    "id": "en11_070",
+    "q": "The premises of the abandoned mill _____ now patrolled around the clock.",
+    "options": [
+      "was",
+      "are",
+      "is",
+      "has been"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Premises' (ভবন ও প্রাঙ্গণ), 'surroundings', 'outskirts', 'belongings', 'goods', 'earnings', 'savings' — এগুলো Plurale Tantum হিসেবে সর্বদা Plural Verb ('are') নেয়।"
+  },
+  {
+    "id": "en11_071",
+    "q": "The elderly _____ entitled to priority seating on public transit.",
+    "options": [
+      "was",
+      "has been",
+      "are",
+      "is"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'The + Adjective' ('the elderly, the poor, the rich, the blind, the unemployed, the injured') দিয়ে সেই শ্রেণির সমস্ত মানুষকে বোঝায় এবং সর্বদা Plural Verb ('are') নেয়।"
+  },
+  {
+    "id": "en11_072",
+    "q": "The French _____ renowned worldwide for their pastry craftsmanship.",
+    "options": [
+      "is",
+      "has been",
+      "was",
+      "are"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'The + nationality adjective' ('The French, The British, The Japanese, The Dutch') সমগ্র জাতিকে বোঝায় এবং Plural Verb ('are') নেয়। (কিন্তু ভাষা হিসেবে 'French is widely spoken' — Singular!)"
+  },
+  {
+    "id": "en11_073",
+    "q": "Dr. Sen is one of the few cardiologists who _____ pioneered this technique.",
+    "options": [
+      "have",
+      "is",
+      "has",
+      "was"
+    ],
+    "ans": 0,
+    "exp": "Rule ('One of the + Plural Noun + who'): এখানে Relative Pronoun 'who'-এর Antecedent হলো 'cardiologists' (Plural — সেই কতিপয় হৃদরোগ বিশেষজ্ঞদের একজন যারা পদ্ধতিটি উদ্ভাবন করেছেন)। তাই Plural Verb ('have') বসবে!"
+  },
+  {
+    "id": "en11_074",
+    "q": "Dr. Sen is the only one of the cardiologists who _____ mastered this procedure.",
+    "options": [
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "ans": 1,
+    "exp": "Exam Classic Exception! 'the only one of the + Plural Noun + who' কাঠামোতে 'only' থাকায় 'who'-এর Antecedent হয় 'the only one' (Singular); তাই এখানে Singular Verb ('has') বসবে!"
+  },
+  {
+    "id": "en11_075",
+    "q": "It is I who _____ responsible for verifying the morning dispatch.",
+    "options": [
+      "is",
+      "are",
+      "am",
+      "were"
+    ],
+    "ans": 2,
+    "exp": "Rule (Cleft Sentence Agreement): 'It is + Pronoun + who' কাঠামোতে 'who'-এর পরের Verb-টি তার পূর্ববর্তী Antecedent ('I')-এর Person ও Number অনুযায়ী হয় — তাই 'who am' সঠিক ('who is' ভুল)।"
+  },
+  {
+    "id": "en11_076",
+    "q": "It is you who _____ to sign the clearance certificate first.",
+    "options": [
+      "was",
+      "is",
+      "has",
+      "have"
+    ],
+    "ans": 3,
+    "exp": "Rule: Relative Pronoun 'who'-এর Antecedent হলো 'you'; তাই 'you'-এর সাথে সামঞ্জস্য রেখে 'have' বসবে ('who have') — ৩য় পুরুষ ভেবে 'has' বসালে ভুল হবে।"
+  },
+  {
+    "id": "en11_077",
+    "q": "There _____ a sharp decline in river traffic during the dense winter fog.",
+    "options": [
+      "was",
+      "were",
+      "have been",
+      "are"
+    ],
+    "ans": 0,
+    "exp": "Rule (Existential 'There'): 'There' প্রকৃত Subject নয়; Verb-এর পরে থাকা Real Subject ('a sharp decline' — Singular) অনুযায়ী Singular Verb ('was') বসে।"
+  },
+  {
+    "id": "en11_078",
+    "q": "There _____ several unresolved discrepancies in the quarterly statement.",
+    "options": [
+      "has remained",
+      "remain",
+      "remains",
+      "is remaining"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'There'-এর পর আসল Subject হলো 'several unresolved discrepancies' (Plural); তাই Plural Verb ('remain') বসবে ('remains' Singular হওয়ায় ভুল)।"
+  },
+  {
+    "id": "en11_079",
+    "q": "Beneath the crumbling stone steps _____ a sealed copper chest.",
+    "options": [
+      "have lain",
+      "lie",
+      "lies",
+      "are lying"
+    ],
+    "ans": 2,
+    "exp": "Rule (Locative Inversion): বাক্যের শুরুতে Place Adverbial ('Beneath the crumbling stone steps') থাকলে Verb আগে এবং Subject ('a sealed copper chest' — Singular) পরে বসে। তাই Singular Verb 'lies' সঠিক।"
+  },
+  {
+    "id": "en11_080",
+    "q": "Among the confiscated items _____ three antique brass compasses.",
+    "options": [
+      "has been",
+      "is",
+      "was",
+      "were"
+    ],
+    "ans": 3,
+    "exp": "Rule (Inversion): Prepositional Phrase ('Among the confiscated items') কখনো Subject হয় না; Verb-এর পরে থাকা প্রকৃত Subject 'three antique brass compasses' (Plural) অনুযায়ী Plural Verb ('were') বসবে।"
+  },
+  {
+    "id": "en11_081",
+    "q": "Along the eastern ridge _____ rows of centuries-old mahogany trees.",
+    "options": [
+      "stand",
+      "has stood",
+      "is standing",
+      "stands"
+    ],
+    "ans": 0,
+    "exp": "Rule: Locative Inversion-এ প্রকৃত Subject হলো 'rows of centuries-old mahogany trees' (Head Noun 'rows' — Plural); তাই Plural Verb ('stand') সঠিক ('ridge' দেখে 'stands' বসালে ভুল হবে)।"
+  },
+  {
+    "id": "en11_082",
+    "q": "What worries the coastal farmers most _____ unpredictable salinity levels.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "have been"
+    ],
+    "ans": 1,
+    "exp": "Rule (Clause as Subject): একটি Wh-Clause ('What worries the coastal farmers most') যখন Subject হয়, তখন প্রমিত পরীক্ষায় Singular Verb ('is') বসে। (Note: আধুনিক ইংরেজিতে পরের Complement 'levels' Plural হওয়ায় কখনো 'are'-ও শোনা যায়, তবে 'What... is' প্রমিত মানদণ্ডে প্রথম পছন্দ।)"
+  },
+  {
+    "id": "en11_083",
+    "q": "That all the witnesses gave identical statements _____ the detective suspicious.",
+    "options": [
+      "make",
+      "are making",
+      "makes",
+      "have made"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'That'-যুক্ত Noun Clause ('That all the witnesses gave identical statements') সম্পূর্ণ একটি ঘটনাকে বোঝায়; তাই এটি Singular Subject হিসেবে Singular Verb ('makes') নেয়।"
+  },
+  {
+    "id": "en11_084",
+    "q": "Whether the bridge opens in May or June _____ on monsoon rainfall.",
+    "options": [
+      "have depended",
+      "depend",
+      "are depending",
+      "depends"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Whether...'-যুক্ত Noun Clause Subject হলে দুটি বিকল্প থাকলেও পুরো Clause-টি একটি প্রশ্ন/বিষয় বোঝায়; তাই সর্বদা Singular Verb ('depends') নেয়।"
+  },
+  {
+    "id": "en11_085",
+    "q": "Reading peer-reviewed journals regularly _____ critical reasoning.",
+    "options": [
+      "sharpens",
+      "are sharpening",
+      "sharpen",
+      "have sharpened"
+    ],
+    "ans": 0,
+    "exp": "Rule: Gerund Phrase ('Reading peer-reviewed journals regularly') বাক্যের Subject হলে ভেতরে Plural Noun ('journals') থাকলেও Verb সর্বদা Singular ('sharpens') হয়!"
+  },
+  {
+    "id": "en11_086",
+    "q": "To balance economic growth with ecological preservation _____ long-term vision.",
+    "options": [
+      "require",
+      "requires",
+      "are requiring",
+      "have required"
+    ],
+    "ans": 1,
+    "exp": "Rule: Infinitive Phrase ('To balance...') Subject হিসেবে বসলে সর্বদা Singular Verb ('requires') গ্রহণ করে — ভেতরের একাধিক Noun দেখে Plural বসানো ভুল।"
+  },
+  {
+    "id": "en11_087",
+    "q": "Two-fifths of the budget _____ allocated to rural clinics this year.",
+    "options": [
+      "are",
+      "have been",
+      "has been",
+      "were"
+    ],
+    "ans": 2,
+    "exp": "Rule: ভগ্নাংশ ('Two-fifths of')-এর পর Singular Noun ('the budget') থাকায় Singular Verb ('has been') বসবে। যদি Plural Countable Noun থাকত, তবে 'have been' বসত।"
+  },
+  {
+    "id": "en11_088",
+    "q": "Half of the mango orchards in Chapainawabganj _____ already in full bloom.",
+    "options": [
+      "was",
+      "has been",
+      "is",
+      "are"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Half of'-এর পর Plural Countable Noun ('the mango orchards') থাকায় Plural Verb ('are') সঠিক। Singular বা Uncountable Noun থাকলে 'is' বসত।"
+  },
+  {
+    "id": "en11_089",
+    "q": "The majority of the coastal population _____ dependent on agriculture.",
+    "options": [
+      "is",
+      "have been",
+      "were",
+      "are"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'The majority of + Singular/Uncountable Noun ('population')' = Singular Verb ('is')। (আর 'The majority of voters are...' — Plural Noun থাকলে Plural Verb বসে।)"
+  },
+  {
+    "id": "en11_090",
+    "q": "A majority of the delegates _____ voted in favor of the charter.",
+    "options": [
+      "is",
+      "have",
+      "was",
+      "has"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'A majority of + Plural Countable Noun ('the delegates')' = Plural Verb ('have')। (তবে 'A majority' একাই সংখ্যাগরিষ্ঠতা অর্থে বসলে Singular 'has/is' নিতে পারে।)"
+  },
+  {
+    "id": "en11_091",
+    "q": "More than half of the milk in the pitcher _____ turned sour.",
+    "options": [
+      "are",
+      "have",
+      "has",
+      "were"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'More than half of + Uncountable Noun ('the milk')' = Singular Verb ('has')। 'of'-এর পরের Noun-টি Uncountable হওয়ায় Verb অবশ্যই Singular হবে।"
+  },
+  {
+    "id": "en11_092",
+    "q": "Four times seven _____ twenty-eight.",
+    "options": [
+      "equal",
+      "have equaled",
+      "are equaling",
+      "equals"
+    ],
+    "ans": 3,
+    "exp": "Rule (Arithmetic Operations): গাণিতিক হিসাব ('Two and two makes/is four', 'Four times seven equals twenty-eight', 'Ten minus three is seven') সাধারণত Singular Verb নেয়। (যোগ-গুণে আধুনিক ইংরেজিতে 'make'ও দেখা যায়, তবে 'equals / is' সবচেয়ে মানক।)"
+  },
+  {
+    "id": "en11_093",
+    "q": "Every single one of the antique manuscripts _____ carefully digitized.",
+    "options": [
+      "was",
+      "are",
+      "were",
+      "have been"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Every single one of + Plural Noun' কাঠামোতে মূল Subject 'one' (Singular); তাই 'manuscripts' Plural হওয়া সত্ত্বেও Singular Verb ('was') বসে।"
+  },
+  {
+    "id": "en11_094",
+    "q": "Nobody in the entire department, not even the senior fellows, _____ the passcode.",
+    "options": [
+      "are knowing",
+      "knows",
+      "have known",
+      "know"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Nobody' (Singular Indefinite Pronoun) হলো মূল Subject; কমার ভেতরের 'not even the senior fellows' কেবল অতিরিক্ত ব্যাখ্যা। তাই Singular Verb 'knows' সঠিক।"
+  },
+  {
+    "id": "en11_095",
+    "q": "Something in the basement vents _____ making a faint rattling noise.",
+    "options": [
+      "have been",
+      "are",
+      "is",
+      "were"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Something, anything, everything, nothing' সর্বদা Singular Indefinite Pronoun; 'vents' দেখে বিভ্রান্ত হওয়া যাবে না — Singular Verb 'is' সঠিক।"
+  },
+  {
+    "id": "en11_096",
+    "q": "Several of the newly planted saplings _____ survived the sudden drought.",
+    "options": [
+      "has",
+      "is",
+      "was",
+      "have"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Several, few, both, many, others' সর্বদা Plural Indefinite Pronoun; তাই এদের সাথে সর্বদা Plural Verb ('have') বসে ('has/is/was' সবই ভুল)।"
+  },
+  {
+    "id": "en11_097",
+    "q": "Few in the village _____ ever seen snow fall in person.",
+    "options": [
+      "have",
+      "has",
+      "is",
+      "was"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Few' (Countable Plural Pronoun) সর্বদা Plural Verb ('have') নেয়। বিপরীতে 'Little' (Uncountable) হলে Singular Verb ('Little has been done') বসত।"
+  },
+  {
+    "id": "en11_098",
+    "q": "Little _____ known about the ancient trade routes of this delta.",
+    "options": [
+      "were",
+      "is",
+      "are",
+      "have been"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Little' এবং 'Much' Uncountable Indefinite Pronoun; তাই এদের সাথে সর্বদা Singular Verb ('is') বসে ('trade routes' দেখে 'are' বসালে ভুল হবে)।"
+  },
+  {
+    "id": "en11_099",
+    "q": "The public _____ urged to conserve freshwater during the dry spell.",
+    "options": [
+      "have being",
+      "were been",
+      "is",
+      "be"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'The public' একটি Collective Noun — আমেরিকান ইংরেজিতে সাধারণত Singular ('is'), আর ব্রিটিশ ইংরেজিতে কখনো Plural ('are') বসে। এখানে প্রদত্ত অপশনগুলোর মধ্যে 'is' একমাত্র ব্যাকরণগতভাবে শুদ্ধ।"
+  },
+  {
+    "id": "en11_100",
+    "q": "This species of freshwater dolphin _____ critically endangered.",
+    "options": [
+      "are",
+      "were",
+      "have been",
+      "is"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'species' (প্রজাতি)-এর Singular ও Plural রূপ একই। এখানে 'This' (Singular Determiner) থাকায় 'This species' একবচন এবং Verb হবে 'is' ('are/were' ভুল)।"
+  },
+  {
+    "id": "en11_101",
+    "q": "Several rare species of orchid _____ naturally in the Chittagong Hill Tracts.",
+    "options": [
+      "grow",
+      "grows",
+      "has grown",
+      "is growing"
+    ],
+    "ans": 0,
+    "exp": "Rule: এখানে 'Several' (Plural Determiner) থাকায় 'species' বহুবচন ('অনেকগুলো প্রজাতি'); তাই 'orchid' দেখে 'grows' না বসিয়ে Plural Verb ('grow') বসাতে হবে।"
+  },
+  {
+    "id": "en11_102",
+    "q": "A series of seismic tremors _____ rattled the northern border this month.",
+    "options": [
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'A series of + Plural Noun' (= একটি ধারাবাহিক ক্রম) সর্বদা Singular Verb ('has') নেয়। কিন্তু 'Two series of experiments have...' হলে Plural হয়।"
+  },
+  {
+    "id": "en11_103",
+    "q": "The criteria for the merit fellowship _____ revised every two years.",
+    "options": [
+      "was",
+      "is",
+      "are",
+      "has been"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'criteria' হলো গ্রিক 'criterion'-এর Plural রূপ; তাই প্রমিত একাডেমিক ও পরীক্ষার ইংরেজিতে 'criteria' সর্বদা Plural Verb ('are') নেয় ('criterion is')।"
+  },
+  {
+    "id": "en11_104",
+    "q": "That unusual atmospheric phenomenon _____ documented by meteorologists in 2019.",
+    "options": [
+      "have been",
+      "are",
+      "were",
+      "was"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'phenomenon' হলো Singular (Plural: 'phenomena') এবং আগে 'That' আছে; তাই Singular Verb ('was') সঠিক ('were' বসত যদি 'Those phenomena' থাকত)।"
+  },
+  {
+    "id": "en11_105",
+    "q": "The alumni of the engineering faculty _____ hosting a charity dinner tonight.",
+    "options": [
+      "are",
+      "was",
+      "has been",
+      "is"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'alumni' হলো 'alumnus'-এর Plural রূপ ('প্রাক্তন শিক্ষার্থীবৃন্দ'); তাই Plural Verb ('are') সঠিক। (একজন প্রাক্তন শিক্ষার্থী = 'An alumnus is...')।"
+  },
+  {
+    "id": "en11_106",
+    "q": "These bacteria _____ resistant to most first-generation antibiotics.",
+    "options": [
+      "was",
+      "are",
+      "has been",
+      "is"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'bacteria' হলো 'bacterium'-এর Plural এবং আগে 'These' আছে; তাই প্রমিত বৈজ্ঞানিক ইংরেজিতে Plural Verb ('are') বাধ্যতামূলক ('is/was' অশুদ্ধ)।"
+  },
+  {
+    "id": "en11_107",
+    "q": "The headquarters of the maritime authority _____ located near the main harbor.",
+    "options": [
+      "am",
+      "were been",
+      "is",
+      "have being"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Headquarters' (সদর দপ্তর) একটি ভবন/কেন্দ্র হিসেবে Singular Verb ('is') অথবা একাধিক শাখা/সদস্য অর্থে Plural Verb ('are') নিতে পারে। এখানে 'is' একমাত্র ব্যাকরণগতভাবে সঠিক।"
+  },
+  {
+    "id": "en11_108",
+    "q": "The whereabouts of the missing cargo vessel _____ still unknown.",
+    "options": [
+      "being",
+      "has",
+      "been",
+      "are"
+    ],
+    "ans": 3,
+    "exp": "Modern Rule: 'Whereabouts' (হদিস/অবস্থান) আধুনিক Oxford ও Cambridge ব্যাকরণে Plural ('are') ও Singular ('is')—উভয় Verb-ই গ্রহণ করে। এখানে 'are' একমাত্র শুদ্ধ Verb অপশন।"
+  },
+  {
+    "id": "en11_109",
+    "q": "One-third of the laboratory glassware _____ cracked during the tremor.",
+    "options": [
+      "was",
+      "were",
+      "are",
+      "have been"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'glassware' একটি Uncountable Mass Noun ('hardware, software, silverware'-এর মতো); তাই ভগ্নাংশ 'One-third of' থাকা সত্ত্বেও Singular Verb ('was') বসবে।"
+  },
+  {
+    "id": "en11_110",
+    "q": "Not a single word of the witness's testimony _____ altered in the transcript.",
+    "options": [
+      "were",
+      "was",
+      "have been",
+      "are"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Not a single + Singular Noun ('word')' সর্বদা Singular Verb ('was') নেয়। 'testimony' Singular হলেও মূল Subject হলো 'Not a single word'।"
+  },
+  {
+    "id": "en11_111",
+    "q": "Such _____ the consequences of ignoring early climate warnings.",
+    "options": [
+      "was",
+      "has been",
+      "are",
+      "is"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Such' Subject হিসেবে বসলে তার পরের Predicate Noun ('the consequences' — Plural) অনুযায়ী Verb বসে ('Such are the consequences'; কিন্তু 'Such is life' — Singular)।"
+  },
+  {
+    "id": "en11_112",
+    "q": "What makes this dictionary valuable _____ its detailed usage notes.",
+    "options": [
+      "were being",
+      "have been",
+      "was being",
+      "is"
+    ],
+    "ans": 3,
+    "exp": "Rule: এখানে Subject হলো Noun Clause 'What makes this dictionary valuable' (Singular); তাই প্রমিত নিয়মে Singular Verb 'is' বসে। (লক্ষণীয়: আধুনিক ইংরেজিতে কখনো Plural Complement 'notes' দেখে 'are'-ও ব্যবহৃত হয়, তবে প্রদত্ত অপশনগুলোতে 'is' একমাত্র সঠিক।)"
+  },
+  {
+    "id": "en11_113",
+    "q": "A total of forty-two researchers _____ contributed to the monsoon atlas.",
+    "options": [
+      "have",
+      "has",
+      "is",
+      "was"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'A total of + Plural Noun' ('A number of'-এর মতো) Plural Verb ('have') নেয়; কিন্তু 'The total of + Plural Noun' Singular Verb ('is') নেয় ('The total of expenses is high')।"
+  },
+  {
+    "id": "en11_114",
+    "q": "The total of our monthly utility expenses _____ risen sharply this summer.",
+    "options": [
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'The total of' (= মোট যোগফল) একটি একক সংখ্যা নির্দেশ করে; তাই 'expenses' Plural হলেও Singular Verb ('has') সঠিক এবং 'have/are/were' অশুদ্ধ।"
+  },
+  {
+    "id": "en11_115",
+    "q": "Every citizen, regardless of income or background, _____ the right to clean water.",
+    "options": [
+      "were having",
+      "have",
+      "has",
+      "are having"
+    ],
+    "ans": 2,
+    "exp": "Rule: মূল Subject হলো 'Every citizen' (Singular); কমার মধ্যবর্তী 'regardless of income or background' Verb-এর Number বদলায় না। তাই 'has' সঠিক ('are having' Stative হওয়ায় ভুল)।"
+  },
+  {
+    "id": "en11_116",
+    "q": "His chief concern right now _____ the rising fuel costs for his delivery fleet.",
+    "options": [
+      "were",
+      "are",
+      "have been",
+      "is"
+    ],
+    "ans": 3,
+    "exp": "Rule (Subject vs Complement Trap!): Verb সর্বদা Subject ('His chief concern' — Singular) অনুযায়ী বসে, Predicate Complement ('the rising fuel costs' — Plural) অনুযায়ী নয়! তাই 'is' সঠিক।"
+  }
+]

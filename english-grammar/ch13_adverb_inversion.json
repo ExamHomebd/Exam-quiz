@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en13_001",
+    "q": "In \"The surveyor checked the foundation extraordinarily carefully,\" what does the adverb 'extraordinarily' modify?",
+    "options": [
+      "Another adverb",
+      "A common noun",
+      "A transitive verb",
+      "A predicate adjective"
+    ],
+    "ans": 0,
+    "exp": "Rule: Adverb কেবল Verb-কে নয়, বরং Adjective, আরেকটি Adverb এবং পুরো Sentence-কেও modify করতে পারে। এখানে 'extraordinarily' অপর Adverb 'carefully'-এর মাত্রা (degree) বোঝাচ্ছে।"
+  },
+  {
+    "id": "en13_002",
+    "q": "In \"Fortunately, nobody was injured when the scaffolding collapsed,\" how is 'Fortunately' classified?",
+    "options": [
+      "Adverb of manner",
+      "Sentence adverb",
+      "Adverb of place",
+      "Adverb of frequency"
+    ],
+    "ans": 1,
+    "exp": "Rule (Sentence/Comment Adverb): 'Fortunately, frankly, hopefully, surprisingly, honestly, clearly' যখন পুরো বাক্যটির ওপর বক্তার মন্তব্য বা দৃষ্টিভঙ্গি প্রকাশ করে (এবং সাধারণত কমা দিয়ে আলাদা থাকে), তখন তাকে Sentence Adverb (বা Disjunct) বলে।"
+  },
+  {
+    "id": "en13_003",
+    "q": "In modern standard English, how is the sentence adverb 'hopefully' in \"Hopefully, the ferry will dock on time\" regarded?",
+    "options": [
+      "Strictly banned in all dictionaries and journalism",
+      "Equivalent to 'full of hope' modifying the ferry",
+      "Widely accepted as standard in modern Oxford, Cambridge, and AP style guides",
+      "Grammatically valid only when placed after a noun"
+    ],
+    "ans": 2,
+    "exp": "Updated Modern Rule: অতীতে কিছু রক্ষণশীল ব্যাকরণবিদ 'Hopefully, ...' (= It is hoped that...) নিয়ে আপত্তি তুললেও আধুনিক Oxford, Cambridge, Merriam-Webster ও AP স্টাইলে 'fortunately/sadly'-এর মতো Sentence Adverb হিসেবে 'Hopefully,' সম্পূর্ণ মানক ও স্বীকৃত।"
+  },
+  {
+    "id": "en13_004",
+    "q": "He had _____ finished his sentence when the siren wailed.",
+    "options": [
+      "hard",
+      "hardness",
+      "hardly not",
+      "hardly"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Hard' vs 'Hardly'): 'hard' = কঠোরভাবে/পরিশ্রম করে ('work hard', 'rain hard'); কিন্তু 'hardly' = প্রায় না / কদাচিৎ ('almost not')। 'hardly' নিজেই নেতিবাচক হওয়ায় এর সাথে 'not' বসে না।"
+  },
+  {
+    "id": "en13_005",
+    "q": "The farmers worked _____ throughout November to harvest the aman paddy.",
+    "options": [
+      "hard",
+      "hardest of",
+      "hardly",
+      "hardily"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'কঠোর পরিশ্রম করা' বোঝাতে Adverb হলো 'hard' ('worked hard')। 'worked hardly' লিখলে অর্থ হয়ে যাবে 'প্রায় কাজই করেনি'! আর 'hardily' মানে সাহসের সাথে, যা এখানে অসঙ্গত।"
+  },
+  {
+    "id": "en13_006",
+    "q": "Have you heard from your former advisor _____?",
+    "options": [
+      "latterly",
+      "lately",
+      "later",
+      "late"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Late' vs 'Lately'): 'late' = দেরিতে ('arrived late'); কিন্তু 'lately' = সম্প্রতি ('recently') — যা সাধারণত Present Perfect Tense ('Have you heard ... lately?')-এর সাথে বসে।"
+  },
+  {
+    "id": "en13_007",
+    "q": "Because of dense fog on the Jamuna, the night coach arrived forty minutes _____.",
+    "options": [
+      "latter",
+      "lately",
+      "late",
+      "lateness"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'দেরিতে পৌঁছানো' বোঝাতে Adverb হিসেবে 'late' ('arrived late') বসে; 'lately' মানে 'সম্প্রতি', যা এখানে অর্থহীন এবং 'lateness' হলো Noun।"
+  },
+  {
+    "id": "en13_008",
+    "q": "The restoration project took _____ four years to complete.",
+    "options": [
+      "nearer",
+      "nearness",
+      "near",
+      "nearly"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Near' vs 'Nearly'): 'near' = কাছে/নিকটে (দূরত্ব); কিন্তু 'nearly' = প্রায় ('almost' — 'nearly four years', 'nearly impossible')। এখানে 'প্রায় চার বছর' বোঝানোয় 'nearly' সঠিক।"
+  },
+  {
+    "id": "en13_009",
+    "q": "The visiting surgeon is _____ respected across South Asia.",
+    "options": [
+      "highly",
+      "height",
+      "high",
+      "higher"
+    ],
+    "ans": 0,
+    "exp": "Rule ('High' vs 'Highly'): ভৌত উচ্চতা ('flew high', 'jumped high') বোঝাতে 'high'; কিন্তু রূপক মাত্রা বা গভীর প্রশংসা ('highly respected, highly recommended, highly toxic') বোঝাতে 'highly' বসে।"
+  },
+  {
+    "id": "en13_010",
+    "q": "The kite soared _____ above the mustard fields in the afternoon breeze.",
+    "options": [
+      "highly",
+      "high",
+      "heighten",
+      "highness"
+    ],
+    "ans": 1,
+    "exp": "Rule: আকাশে ভৌত উচ্চতায় ওড়া বা ওঠা বোঝাতে Adverb হিসেবে 'high' ('soared high', 'climbed high') বসে; রূপক মাত্রা বোঝানো 'highly' এখানে অপ্রমিত এবং 'heighten' হলো Verb।"
+  },
+  {
+    "id": "en13_011",
+    "q": "Children under five may travel _____ on the commuter rail.",
+    "options": [
+      "freely",
+      "freedom",
+      "free",
+      "freed"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Free' vs 'Freely'): 'বিনামূল্যে' (without paying) অর্থে Adverb হিসেবে 'free' ('travel free', 'admitted free') বসে; আর 'freely' মানে 'অবাধে/নিঃসংকোচে' ('speak freely', 'move freely')।"
+  },
+  {
+    "id": "en13_012",
+    "q": "The whistleblowers were assured they could speak _____ before the inquiry panel.",
+    "options": [
+      "free",
+      "freer",
+      "freeness",
+      "freely"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'নিঃসংকোচে / বাধাহীনভাবে কথা বলা' অর্থে Adverb 'freely' ('speak freely') সঠিক; 'speak free' বললে বিনামূল্যে কথা বলা বোঝাত, যা এখানে অর্থগতভাবে অসঙ্গত।"
+  },
+  {
+    "id": "en13_013",
+    "q": "The conference attendees were _____ marine ecologists and policy analysts.",
+    "options": [
+      "mostly",
+      "utmost",
+      "most",
+      "almost"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Most' vs 'Mostly'): 'mostly' = প্রধানত/অধিকাংশ ক্ষেত্রে ('mainly / for the most part'); 'most' = সর্বাধিক বা অধিকাংশ (Determiner/Superlative Adverb)। এখানে 'were mostly...' সঠিক।"
+  },
+  {
+    "id": "en13_014",
+    "q": "The keynote lecture will resume _____ after a ten-minute tea break.",
+    "options": [
+      "shortness",
+      "shortly",
+      "shorten",
+      "short"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Short' vs 'Shortly'): 'shortly' = শীঘ্রই/অল্প সময়ের মধ্যে ('soon'); আর 'short' Adverb হিসেবে 'হঠাৎ থেমে যাওয়া বা কম পড়া' অর্থে বসে ('stopped short', 'fell short of expectations')।"
+  },
+  {
+    "id": "en13_015",
+    "q": "The rescue diver swam _____ beneath the sunken barge to inspect the hull.",
+    "options": [
+      "depth",
+      "deeply",
+      "deep",
+      "deepen"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Deep' vs 'Deeply'): ভৌত গভীরতা ('dig deep', 'swim deep', 'dive deep') বোঝাতে 'deep'; আর মানসিক/আবেগীয় গভীরতা ('deeply moved, deeply sorry, deeply concerned') বোঝাতে 'deeply' বসে।"
+  },
+  {
+    "id": "en13_016",
+    "q": "The entire town was _____ moved by the volunteers' selfless courage.",
+    "options": [
+      "depth",
+      "deepest",
+      "deep",
+      "deeply"
+    ],
+    "ans": 3,
+    "exp": "Rule: আবেগ বা অনুভূতির তীব্রতা ('moved, saddened, grateful, regretful') বোঝাতে Adverb 'deeply' বসে; ভৌত গভীরতা বোঝানো 'deep' এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en13_017",
+    "q": "This express train runs _____ from Dhaka to Cox's Bazar without stopping.",
+    "options": [
+      "direct",
+      "directed",
+      "direction",
+      "directionally"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Direct' vs 'Directly'): 'direct' Adverb হিসেবে 'সরাসরি / বিরতিহীনভাবে' (ভ্রমণ বা যোগাযোগে: 'fly direct', 'order direct') বসে; আর 'directly' মানে 'অবিলম্বে / সরাসরিভাবে' (যেমন: 'came directly to the point')।"
+  },
+  {
+    "id": "en13_018",
+    "q": "Which sentence uses 'fast' correctly as an adverb?",
+    "options": [
+      "The express ferry moved fastly despite the strong current.",
+      "The express ferry moved fast despite the strong current.",
+      "The express ferry moved more fastly than expected.",
+      "The express ferry moved fastness across the bay."
+    ],
+    "ans": 1,
+    "exp": "Rule (Zero-Suffix Adverbs): 'fast' শব্দটি Adjective ও Adverb—উভয় রূপেই অপরিবর্তিত থাকে ('a fast train' = Adj; 'runs fast' = Adv)। ইংরেজিতে 'fastly' বলে কোনো প্রমিত শব্দ নেই!"
+  },
+  {
+    "id": "en13_019",
+    "q": "Which word ending in '-ly' is strictly an ADJECTIVE and NOT an adverb?",
+    "options": [
+      "Quickly",
+      "Carefully",
+      "Friendly",
+      "Quietly"
+    ],
+    "ans": 2,
+    "exp": "Classic Exam Trap! 'Noun + ly' হলে সেটি Adjective হয়, Adverb নয়! যেমন: 'friendly, lovely, lonely, lively, cowardly, fatherly, motherly, miserly, scholarly, deadly, silly'। এদের Adverb বানাতে হলে 'in a friendly way / in a cowardly manner' লিখতে হয়!"
+  },
+  {
+    "id": "en13_020",
+    "q": "Choose the grammatically correct adverbial expression for 'cowardly'.",
+    "options": [
+      "The deserter behaved cowardly.",
+      "The deserter behaved cowardlily.",
+      "The deserter behaved coward.",
+      "The deserter behaved in a cowardly manner."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'cowardly' হলো Adjective ('a cowardly act'), Adverb নয়। তাই Verb 'behaved'-কে modify করতে 'in a cowardly manner / way' ব্যবহার করতে হয় ('cowardlily' বা 'behaved cowardly' প্রমিত পরীক্ষায় ভুল)।"
+  },
+  {
+    "id": "en13_021",
+    "q": "The host greeted every newcomer _____.",
+    "options": [
+      "in a friendly way",
+      "friend",
+      "friendly",
+      "friendlily"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'friendly' Adjective হওয়ায় Verb 'greeted'-এর পরে সরাসরি 'friendly' বসবে না; সঠিক Adverbial Phrase হলো 'in a friendly way / manner'। 'friendlily' অপ্রচলিত।"
+  },
+  {
+    "id": "en13_022",
+    "q": "The mountain trail was _____ steep near the summit.",
+    "options": [
+      "prettiness",
+      "pretty",
+      "prettily",
+      "prettier"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Pretty' vs 'Prettily'): 'pretty' যখন Adjective/Adverb-এর আগে বসে তখন তা Adverb of Degree (= 'বেশ / fairly / quite': 'pretty steep, pretty good'); কিন্তু 'prettily' মানে 'সুন্দরভাবে' ('smiled prettily')।"
+  },
+  {
+    "id": "en13_023",
+    "q": "The startled owl opened its eyes _____ in the flashlight beam.",
+    "options": [
+      "width",
+      "widely",
+      "wide",
+      "widen"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Wide' vs 'Widely'): ভৌতভাবে সম্পূর্ণ খোলা ('wide open, wide awake, far and wide') বোঝাতে 'wide'; আর 'ব্যাপকভাবে / নানা স্থানে' ('widely read, widely traveled, widely believed') বোঝাতে 'widely' বসে।"
+  },
+  {
+    "id": "en13_024",
+    "q": "Rabindranath's essays are _____ translated across Europe and East Asia.",
+    "options": [
+      "widen",
+      "wide",
+      "width",
+      "widely"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'ব্যাপকভাবে / বহু জায়গায়' অর্থে 'widely' ('widely translated, widely recognized') বসে; ভৌত প্রশস্ততা বোঝানো 'wide' এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en13_025",
+    "q": "The witness _____ refused to answer the unauthorized question.",
+    "options": [
+      "flatly",
+      "flatten",
+      "flatness",
+      "flat"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'flatly' = সরাসরি/স্পষ্টভাবে/সাফ ('flatly refused, flatly denied'); আর 'flat' = সমতলভাবে বা সুর কেটে যাওয়া ('lie flat, sing flat, fell flat')।"
+  },
+  {
+    "id": "en13_026",
+    "q": "Although she felt ill yesterday, she is doing remarkably _____ today.",
+    "options": [
+      "goodly",
+      "well",
+      "wellness",
+      "good"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Good' vs 'Well'): 'good' হলো Adjective ('a good meal'); 'well' হলো Adverb of Manner ('doing well, speaks well') এবং স্বাস্থ্যের ক্ষেত্রে Predicative Adjective ('I feel well' = সুস্থ)।"
+  },
+  {
+    "id": "en13_027",
+    "q": "In \"He spoke loud enough for the back row to hear,\" why is 'loud' acceptable in modern English?",
+    "options": [
+      "'Loud' is modifying 'row'",
+      "'Enough' converts any noun into a verb",
+      "'Loud' is an accepted flat adverb alongside 'loudly' in idioms and informal speech",
+      "'Loudly' is obsolete in modern grammar"
+    ],
+    "ans": 2,
+    "exp": "Modern Grammar Note (Flat Adverbs): 'loud, slow, quick, cheap, tight, right, wrong' ইত্যাদি শব্দকে আধুনিক ব্যাকরণে Flat Adverbs বলে — বিশেষত 'speak loud / talk loud / drive slow / hold tight / buy cheap'-এ এগুলো প্রমিত ও স্বাভাবিক (যদিও আনুষ্ঠানিক লেখায় 'loudly/slowly' বেশি ব্যবহৃত হয়)।"
+  },
+  {
+    "id": "en13_028",
+    "q": "The committee was _____ praised for rejecting the unsafe bid.",
+    "options": [
+      "rightness",
+      "righteous",
+      "right",
+      "rightly"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'rightly' = ন্যায্যভাবে/যথার্থভাবে ('rightly praised, rightly or wrongly'); আর 'right' Adverb হিসেবে 'ঠিক/সরাসরি' ('right here, turn right, right now') বোঝায়।"
+  },
+  {
+    "id": "en13_029",
+    "q": "The manuscript was _____ damaged by dampness, though most pages remain legible.",
+    "options": [
+      "somewhat",
+      "some",
+      "any",
+      "muchly"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'somewhat' (= কিছুটা / to some extent) একটি প্রমিত Adverb of Degree যা Adjective বা Past Participle ('somewhat damaged, somewhat surprised')-কে modify করে।"
+  },
+  {
+    "id": "en13_030",
+    "q": "In \"The bus stopped just outside the museum,\" what part of speech is 'just'?",
+    "options": [
+      "Conjunction joining two clauses",
+      "Adverb modifying the prepositional phrase",
+      "Preposition of place",
+      "Adjective modifying 'museum'"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'just, right, nearly, almost' ইত্যাদি Adverb একটি সম্পূর্ণ Prepositional Phrase ('outside the museum')-কেও modify করতে পারে ('just outside', 'right behind')।"
+  },
+  {
+    "id": "en13_031",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "She sang at the town hall beautifully last evening.",
+      "She sang last evening at the town hall beautifully.",
+      "She sang beautifully at the town hall last evening.",
+      "She beautifully sang last evening at the town hall."
+    ],
+    "ans": 2,
+    "exp": "Rule (M-P-T Order): বাক্যের শেষে একাধিক Adverb থাকলে স্বাভাবিক প্রমিত ক্রম হলো Manner ('beautifully') → Place ('at the town hall') → Time ('last evening')।"
+  },
+  {
+    "id": "en13_032",
+    "q": "The courier _____.",
+    "options": [
+      "went hurriedly to the harbor at dawn only",
+      "went at dawn hurriedly to the harbor",
+      "hurriedly at dawn went to the harbor",
+      "went to the harbor hurriedly at dawn"
+    ],
+    "ans": 3,
+    "exp": "Important MPT Exception! 'go, come, arrive, walk, drive, run, fly'-এর মতো গতির ক্রিয়া (Verbs of Movement) থাকলে Place ('to the harbor') প্রায়ই Manner ('hurriedly')-এর আগে বসে (P-M-T: 'went to the harbor hurriedly at dawn')।"
+  },
+  {
+    "id": "en13_033",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The ferry is rarely delayed during winter mornings.",
+      "The ferry is delayed rarely during winter mornings.",
+      "Rarely the ferry is delayed during winter mornings.",
+      "The ferry rarely is delayed during winter mornings."
+    ],
+    "ans": 0,
+    "exp": "Rule (Mid-Position of Frequency Adverbs): 'always, never, often, rarely, seldom, usually, sometimes' মূল Verb-এর আগে ('She rarely misses'), কিন্তু 'be' Verb ('am/is/are/was/were')-এর পরে বসে ('The ferry is rarely delayed')!"
+  },
+  {
+    "id": "en13_034",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Seldom he misses his morning rowing session.",
+      "He seldom misses his morning rowing session.",
+      "He misses seldom his morning rowing session.",
+      "He misses his morning rowing session seldom."
+    ],
+    "ans": 1,
+    "exp": "Rule: Auxiliary ছাড়া একক মূল Verb ('misses') থাকলে Frequency Adverb ('seldom, always, often, never') তার ঠিক আগে বসে ('He seldom misses')। 'Seldom' শুরুতে নিলে Inversion ('Seldom does he miss') লাগত।"
+  },
+  {
+    "id": "en13_035",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "This bridge never has been closed for repairs.",
+      "This bridge has been closed never for repairs.",
+      "This bridge has never been closed for repairs.",
+      "This bridge has been never closed for repairs."
+    ],
+    "ans": 2,
+    "exp": "Rule: একাধিক Auxiliary ('has been', 'would have been', 'will be') থাকলে Mid-position Adverb ('never, always, probably, already') সর্বদা প্রথম Auxiliary ('has')-এর ঠিক পরে বসে ('has never been closed')।"
+  },
+  {
+    "id": "en13_036",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "She speaks fluently Japanese.",
+      "She speaks Japanese very fluent.",
+      "Fluently speaks she Japanese.",
+      "She speaks Japanese fluently."
+    ],
+    "ans": 3,
+    "exp": "Golden Exam Rule! ইংরেজিতে Transitive Verb ('speaks') এবং তার Direct Object ('Japanese')-এর মাঝখানে কখনোই Adverb of Manner ('fluently') বসানো যায় না! ('speaks fluently Japanese' মারাত্মক ভুল — সঠিক: 'speaks Japanese fluently')।"
+  },
+  {
+    "id": "en13_037",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The intern carefully reviewed every quarterly invoice.",
+      "Carefully the intern every quarterly invoice reviewed.",
+      "The intern reviewed carefully every quarterly invoice.",
+      "The intern reviewed every quarterly invoice careful."
+    ],
+    "ans": 0,
+    "exp": "Rule: Verb ('reviewed') ও Object ('every quarterly invoice')-এর মাঝে Adverb বসালে ভুল হয়; তবে Object অনেক বড় হলে অথবা সাধারণভাবে Verb-এর আগে ('carefully reviewed') বা একদম শেষে ('...invoice carefully') বসানো সম্পূর্ণ শুদ্ধ।"
+  },
+  {
+    "id": "en13_038",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Still they haven't finalized yet clause five.",
+      "They are still revising the charter, and they haven't finalized clause five yet.",
+      "They still are revising the charter, and they yet haven't finalized clause five.",
+      "They are revising yet the charter, and still haven't finalized it."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'still' = mid-position ('are still revising' — 'be'-এর পরে এবং মূল Verb-এর আগে); 'yet' (নেতিবাচক/প্রশ্নবোধকে) = বাক্যের শেষে ('haven't finalized ... yet')।"
+  },
+  {
+    "id": "en13_039",
+    "q": "Choose the correct placement of the focusing adverb 'only' to mean 'not more than two hours'.",
+    "options": [
+      "The electrician only worked for two hours yesterday at no pay.",
+      "Only the electrician worked for two hours yesterday.",
+      "The electrician worked for only two hours yesterday.",
+      "The electrician worked for two hours only yesterday."
+    ],
+    "ans": 2,
+    "exp": "Rule (Focusing Adverb 'Only'): প্রমিত ও পরীক্ষার ইংরেজিতে 'only' ঠিক যে শব্দ বা অংশটিকে সীমাবদ্ধ করছে, তার অব্যবহিত আগে বসে। 'only two hours' = মাত্র দুই ঘণ্টা; 'Only the electrician' = কেবল ইলেকট্রিশিয়ান (অন্য কেউ নয়); 'only yesterday' = মাত্র গতকালই!"
+  },
+  {
+    "id": "en13_040",
+    "q": "What does \"Only Farhana reviewed the draft\" mean compared with \"Farhana reviewed only the draft\"?",
+    "options": [
+      "First: she reviewed nothing else; second: nobody else helped",
+      "Second is grammatically ungrammatical",
+      "Both sentences carry the exact same emphasis",
+      "First: nobody else reviewed it; second: she reviewed nothing other than the draft"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Only' স্থান বদলালে বাক্যের অর্থ সম্পূর্ণ বদলে যায়! Subject-এর আগে বসলে ('Only Farhana') কাজটির কর্তাকে সীমাবদ্ধ করে; Object-এর আগে বসলে ('only the draft') কাজটির বিষয়বস্তুকে সীমাবদ্ধ করে।"
+  },
+  {
+    "id": "en13_041",
+    "q": "The coastal road was _____ muddy after the downpour.",
+    "options": [
+      "rather",
+      "very much",
+      "too much",
+      "fairly"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Fairly' vs 'Rather'): 'fairly' মূলত ইতিবাচক বা নিরপেক্ষ গুণে ('fairly good, fairly warm') বসে; আর 'rather' নেতিবাচক বা অপ্রত্যাশিত মাত্রা বোঝাতে ('rather muddy, rather cold, rather expensive') এবং Comparative-এর আগে ('rather better') বসে!"
+  },
+  {
+    "id": "en13_042",
+    "q": "Which adverb of degree can modify a COMPARATIVE adjective like 'longer'?",
+    "options": [
+      "Quite",
+      "Rather",
+      "Very",
+      "Fairly"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'rather' Comparative-এর আগে বসতে পারে ('rather longer, rather better'); কিন্তু 'fairly', 'very', এবং 'quite' (ব্যতিক্রম শুধু 'quite better' = সুস্থ অর্থে) সাধারণত Comparative-এর আগে বসে না।"
+  },
+  {
+    "id": "en13_043",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "It was a lengthy rather detour.",
+      "It was detour rather a lengthy.",
+      "It was rather a lengthy detour.",
+      "It was rather lengthy a detour."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'rather' ও 'quite' Article-এর আগে বসতে পারে ('rather a lengthy detour', 'quite a surprise'), এবং 'rather'-এর ক্ষেত্রে 'a rather lengthy detour'-ও আধুনিক ইংরেজিতে সম্পূর্ণ শুদ্ধ। কিন্তু 'fairly' কেবল 'a fairly lengthy detour' রূপে বসে ('fairly a' ভুল!)।"
+  },
+  {
+    "id": "en13_044",
+    "q": "The committee was _____ impressed by the student's prototype.",
+    "options": [
+      "too many",
+      "little",
+      "many",
+      "very"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Very' vs 'Much' with Participles): প্রথাগত নিয়মে মানসিক অবস্থা বোঝানো কিছু Past Participle ('tired, pleased, surprised, interested, impressed, satisfied, worried') Adjective হয়ে গেছে বলে তাদের আগে 'very' বা 'very much' বসে। কিন্তু ক্রিয়ামূলক Passive Participle ('much admired, much criticized')-এ 'much' বসে।"
+  },
+  {
+    "id": "en13_045",
+    "q": "Her debut novel was _____ praised by literary critics across Dhaka.",
+    "options": [
+      "much",
+      "many",
+      "very",
+      "veryly"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'praised, criticized, discussed, improved, respected'-এর মতো স্পষ্ট ক্রিয়াধর্মী Passive Past Participle-এর আগে প্রমিত ইংরেজিতে 'much' বা 'widely / highly' বসে — শুধু 'very praised' লেখা অশুদ্ধ!"
+  },
+  {
+    "id": "en13_046",
+    "q": "The documentary on the Sundarbans was _____ captivating.",
+    "options": [
+      "many",
+      "very",
+      "muchly",
+      "much"
+    ],
+    "ans": 1,
+    "exp": "Rule: Present Participle Adjective ('interesting, exciting, captivating, tiring, boring')-এর আগে সর্বদা 'very' বসে, 'much' নয় ('much interesting' বা 'much captivating' ভুল!)।"
+  },
+  {
+    "id": "en13_047",
+    "q": "This coffee is _____ hot for me to drink right now.",
+    "options": [
+      "very",
+      "so much",
+      "too",
+      "quite"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'very' কেবল উচ্চ মাত্রা বোঝায় (ইতিবাচক বা নিরপেক্ষ); কিন্তু 'too' অতিরিক্ত বা নেতিবাচক মাত্রা বোঝায় যা কোনো কাজ অসম্ভব করে তোলে এবং 'too + adj + (for sb) + to + V1' কাঠামো তৈরি করে! ('very hot to drink' ভুল।)"
+  },
+  {
+    "id": "en13_048",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The mango orchard looked too lush and pleasant after the showers.",
+      "I am too happy to hear about your promotion.",
+      "She is too kind and generous to every neighbor.",
+      "The mango orchard looked very lush after the spring showers."
+    ],
+    "ans": 3,
+    "exp": "Exam Trap! 'too' সাধারণত নেতিবাচক অতিরিক্ততা ('too heavy to lift', 'too cold') বোঝায়; তাই ইতিবাচক প্রশংসায় 'very happy / very lush / very kind' বলতে হয় ('I am too happy' অপ্রমিত; তবে 'only too happy / all too happy' একটি স্বতন্ত্র বাগধারা, যার অর্থ 'অত্যন্ত আনন্দিত')।"
+  },
+  {
+    "id": "en13_049",
+    "q": "What does the idiom \"I would be only too glad to assist you\" actually mean?",
+    "options": [
+      "I would be extremely glad to assist you",
+      "I am reluctantly forced to assist you",
+      "I am too busy to assist you",
+      "I refuse to assist you"
+    ],
+    "ans": 0,
+    "exp": "Idiom Exception: সাধারণত 'too' নেতিবাচক হলেও 'only too + glad/happy/willing/pleased' একটি ইতিবাচক প্রমিত Idiom, যার অর্থ 'অত্যন্ত আনন্দিত/আগ্রহী' (very willing)।"
+  },
+  {
+    "id": "en13_050",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The delegation arrived in 2024 at 9:30 AM on Tuesday.",
+      "The delegation arrived at 9:30 AM on Tuesday.",
+      "The delegation arrived on Tuesday at 9:30 AM yesterday morning.",
+      "The delegation arrived on Tuesday at 9:30 AM in April."
+    ],
+    "ans": 1,
+    "exp": "Rule (Specific-to-General Order): একই বাক্যে একাধিক Place বা Time Adverb থাকলে ছোট/নির্দিষ্ট একক আগে এবং বড়/বিস্তৃত একক পরে বসে ('at 9:30 AM on Tuesday in April 2025'; 'in a quiet village in Sylhet')।"
+  },
+  {
+    "id": "en13_051",
+    "q": "My grandparents live _____.",
+    "options": [
+      "in northern Bangladesh in a small town near Dinajpur",
+      "near Dinajpur in northern Bangladesh in a small town",
+      "in a small town near Dinajpur in northern Bangladesh",
+      "in northern Bangladesh near Dinajpur in a small town"
+    ],
+    "ans": 2,
+    "exp": "Rule: স্থানবাচক Adverb-এর ক্রম সর্বদা ছোট বা নির্দিষ্ট স্থান থেকে বড় স্থানের দিকে যায়: 'in a small town' → 'near Dinajpur' → 'in northern Bangladesh'।"
+  },
+  {
+    "id": "en13_052",
+    "q": "She wasn't feeling well; _____, she still delivered the morning keynote.",
+    "options": [
+      "similarly",
+      "moreover",
+      "therefore",
+      "nevertheless"
+    ],
+    "ans": 3,
+    "exp": "Rule (Conjunctive Adverbs): বৈপরীত্য বা সত্ত্বেও অর্থ প্রকাশ করতে 'however, nevertheless, nonetheless' বসে (আগে সেমিকোলন বা ফুলস্টপ এবং পরে কমা থাকে)। 'therefore' ফলাফল এবং 'moreover' সংযোজন বোঝায়।"
+  },
+  {
+    "id": "en13_053",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The ferry was delayed by fog; however, all passengers arrived safely.",
+      "The ferry was delayed by fog, however, all passengers arrived safely.",
+      "The ferry was delayed by fog however all passengers arrived safely.",
+      "The ferry was delayed by fog; however all passengers arrived safely."
+    ],
+    "ans": 0,
+    "exp": "Crucial Punctuation Rule! 'however, therefore, moreover, consequently, nevertheless' হলো Conjunctive Adverb, Coordinating Conjunction ('but/and') নয়! দুটি Independent Clause যুক্ত করলে এদের আগে অবশ্যই সেমিকোলন (;) বা ফুলস্টপ এবং পরে কমা (,) বসাতে হয় — শুধু কমা দিলে Comma Splice ভুল হয়।"
+  },
+  {
+    "id": "en13_054",
+    "q": "The laboratory ran out of liquid nitrogen; _____, the cryo-test was postponed.",
+    "options": [
+      "otherwise",
+      "consequently",
+      "nonetheless",
+      "however"
+    ],
+    "ans": 1,
+    "exp": "Rule: কারণ-ফলাফল (cause and effect) বোঝাতে Conjunctive Adverb 'consequently / therefore / thus / hence' বসে; বিপরীতে 'however/nonetheless' বৈপরীত্য বোঝায়।"
+  },
+  {
+    "id": "en13_055",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Our coastal village experiences hailstorms hardly ever.",
+      "Our coastal village experiences hardly ever hailstorms.",
+      "Our coastal village hardly ever experiences hailstorms.",
+      "Hardly ever our coastal village experiences hailstorms."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'hardly ever' একটি Frequency Adverb Phrase; এটি মূল Verb ('experiences')-এর আগে বসে। (বাক্যের শুরুতে নিলে Inversion বাধ্যতামূলক: 'Hardly ever does our coastal village experience...')।"
+  },
+  {
+    "id": "en13_056",
+    "q": "He has not visited Cox's Bazar since 2018, and I haven't _____.",
+    "options": [
+      "neither",
+      "also",
+      "too",
+      "either"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Too/Also' vs 'Either'): ইতিবাচক বাক্যে 'ও' অর্থে 'too/also' বসে ('I have too'); কিন্তু নেতিবাচক বাক্যের শেষে সর্বদা 'either' বসে ('I haven't either')! 'haven't neither' Double Negative ভুল।"
+  },
+  {
+    "id": "en13_057",
+    "q": "My cousin enjoys classical sitar, and I do _____.",
+    "options": [
+      "too",
+      "either",
+      "nor",
+      "neither"
+    ],
+    "ans": 0,
+    "exp": "Rule: ইতিবাচক (Affirmative) বাক্যের শেষে 'আমিও' অর্থে 'too' ('and I do too' বা 'and so do I') বসে; 'either' কেবল নেতিবাচক বাক্যের শেষে বসে।"
+  },
+  {
+    "id": "en13_058",
+    "q": "The manuscript is _____ complete; only the index remains to be verified.",
+    "options": [
+      "mostly",
+      "almost",
+      "most",
+      "near"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'almost' (= প্রায় — Adverb) Absolute Adjective 'complete'-এর আগে সম্পূর্ণ শুদ্ধ ('almost complete', 'almost impossible')। 'most complete' বা 'near complete' অশুদ্ধ।"
+  },
+  {
+    "id": "en13_059",
+    "q": "Is the old bookshop on Nilkhet Road _____ open?",
+    "options": [
+      "already",
+      "yet",
+      "still",
+      "anymore"
+    ],
+    "ans": 2,
+    "exp": "Rule: কোনো অবস্থা পূর্বের মতোই এখনো বিদ্যমান কি না জানতে 'still' ('still open') বসে। 'yet' (= এখনো পর্যন্ত ঘটেছে কি না) সাধারণত শেষে বসে ('Has it opened yet?')।"
+  },
+  {
+    "id": "en13_060",
+    "q": "That ferry route does not operate _____.",
+    "options": [
+      "still",
+      "already",
+      "no longer",
+      "anymore"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Anymore' vs 'No longer'): নেতিবাচক Verb ('does not operate')-এর শেষে 'anymore / any longer' বসে। 'no longer' নিজেই নেতিবাচক বলে 'does not' ছাড়া mid-position-এ বসে ('That ferry route no longer operates')।"
+  },
+  {
+    "id": "en13_061",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The old jute mill no longer manufactures burlap sacks.",
+      "The old jute mill manufactures no longer burlap sacks.",
+      "The old jute mill does not no longer manufacture burlap sacks.",
+      "No longer the old jute mill manufactures burlap sacks."
+    ],
+    "ans": 0,
+    "exp": "Rule: 'no longer' মূল Verb ('manufactures')-এর আগে বসে এবং 'not'-এর সাথে বসে না। (শুরুতে বসালে Inversion লাগবে: 'No longer does the old jute mill manufacture...')।"
+  },
+  {
+    "id": "en13_062",
+    "q": "In \"The boat drifted slowly downstream,\" what kind of adverb is 'downstream'?",
+    "options": [
+      "Sentence adverb",
+      "Adverb of direction and place",
+      "Adverb of degree",
+      "Adverb of frequency"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'downstream, upstream, indoors, outdoors, abroad, homeward, upstairs' — এগুলো Adverb of Place/Direction; এদের আগে কোনো Preposition ('to/in') বসে না ('drifted downstream', 'went abroad')।"
+  },
+  {
+    "id": "en13_063",
+    "q": "Never before _____ such an intense monsoon surge in May.",
+    "options": [
+      "we recorded",
+      "we have recorded",
+      "have we recorded",
+      "did we recorded"
+    ],
+    "ans": 2,
+    "exp": "Rule (Negative Inversion): 'Never, never before, rarely, seldom, little, barely, hardly, scarcely, nowhere' বাক্যের শুরুতে জোর দেওয়ার জন্য বসলে Auxiliary Verb Subject-এর আগে চলে আসে (Inversion: 'Never before + have + we + recorded')।"
+  },
+  {
+    "id": "en13_064",
+    "q": "Rarely _____ a single manuscript alter an entire field of history.",
+    "options": [
+      "is",
+      "do",
+      "has",
+      "does"
+    ],
+    "ans": 3,
+    "exp": "Rule: মূল Verb হলো Base Form 'alter' এবং Subject 'a single manuscript' (Singular Present); তাই Inversion-এ Auxiliary 'does' ('Rarely does a single manuscript alter...') বসবে ('has'-এর পর 'altered' V3 থাকত)।"
+  },
+  {
+    "id": "en13_065",
+    "q": "Little _____ that the abandoned ledger held the key to the audit.",
+    "options": [
+      "did the investigators suspect",
+      "did the investigators suspected",
+      "the investigators suspected",
+      "suspected the investigators"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Little' (নেতিবাচক অর্থে = মোটেও না) বাক্যের শুরুতে বসলে Past Simple-এ 'Little + did + Subject + V1' ('Little did the investigators suspect') হয়। 'did'-এর পর অবশ্যই V1 'suspect' বসবে, 'suspected' নয়।"
+  },
+  {
+    "id": "en13_066",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Under no circumstances confidential records should be shared.",
+      "Under no circumstances should confidential records be shared.",
+      "Under no circumstances do confidential records be shared.",
+      "Under no circumstances should be shared confidential records."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Under no circumstances, In no way, On no account, At no time, By no means' বাক্যের শুরুতে বসলে Modal/Auxiliary Verb Subject-এর আগে বসে ('Under no circumstances should confidential records be shared')।"
+  },
+  {
+    "id": "en13_067",
+    "q": "On no account _____ the emergency exit be locked during working hours.",
+    "options": [
+      "has",
+      "is",
+      "must",
+      "does"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'On no account' (= কোনো অবস্থাতেই নয়) শুরুতে থাকায় Inversion হবে এবং পরে Base Form 'be locked' থাকায় Modal Auxiliary 'must' ('must the emergency exit be locked') একমাত্র সঠিক উত্তর।"
+  },
+  {
+    "id": "en13_068",
+    "q": "Only after reviewing every receipt _____ the discrepancy.",
+    "options": [
+      "did the accountant spotted",
+      "the accountant spotted",
+      "spotted the accountant",
+      "did the accountant spot"
+    ],
+    "ans": 3,
+    "exp": "Crucial Inversion Trap! 'Only after / Only when / Only by / Only if / Only then' বাক্যের শুরুতে থাকলে প্রথম Clause-এ নয়, বরং পরের MAIN Clause-এ Inversion হয় ('Only after reviewing..., did the accountant spot...')!"
+  },
+  {
+    "id": "en13_069",
+    "q": "Only when the floodwaters receded _____ the full extent of the damage.",
+    "options": [
+      "could the engineers assess",
+      "the engineers could assess",
+      "the engineers assessed",
+      "could assess the engineers"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'Only when + Subordinate Clause (স্বাভাবিক ক্রম: the floodwaters receded)' + Main Clause-এ Inversion ('could the engineers assess')! Subordinate Clause-এ Inversion করা ভুল।"
+  },
+  {
+    "id": "en13_070",
+    "q": "Only by investing in river dredging _____ prevent annual erosion.",
+    "options": [
+      "the region will",
+      "can the region",
+      "the region can",
+      "does the region can"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Only by + V-ing' বাক্যের শুরুতে বসলে Main Clause-এ Inversion বাধ্যতামূলক ('can the region prevent')। 'does the region can' দুটি Auxiliary একসাথে বসায় অশুদ্ধ।"
+  },
+  {
+    "id": "en13_071",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Not until midnight the ferry finally reached the terminal.",
+      "Not until did midnight the ferry reach the terminal.",
+      "Not until midnight did the ferry finally reach the terminal.",
+      "Not until midnight did the ferry finally reached the terminal."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Not until + time/clause' শুরুতে বসলে Main Clause-এ Inversion হয় ('did the ferry finally reach')। 'did'-এর পর অবশ্যই V1 ('reach') বসবে, 'reached' নয়।"
+  },
+  {
+    "id": "en13_072",
+    "q": "Not a single word _____ during the entire three-hour tribunal.",
+    "options": [
+      "the accused uttered",
+      "uttered the accused",
+      "did the accused uttered",
+      "did the accused utter"
+    ],
+    "ans": 3,
+    "exp": "Rule: নেতিবাচক Object Phrase 'Not a single word' জোর দেওয়ার জন্য শুরুতে আনায় Inversion হবে: 'Not a single word + did + Subject + V1' ('did the accused utter')।"
+  },
+  {
+    "id": "en13_073",
+    "q": "So dense _____ that all river launches had to drop anchor.",
+    "options": [
+      "was the fog",
+      "the fog was",
+      "were the fog",
+      "did the fog be"
+    ],
+    "ans": 0,
+    "exp": "Rule ('So + Adj/Adv ... that' Inversion): 'So + Adjective/Adverb' বাক্যের শুরুতে বসলে Verb Subject-এর আগে আসে ('So dense was the fog that...')। 'fog' Uncountable Singular হওয়ায় 'was' সঠিক।"
+  },
+  {
+    "id": "en13_074",
+    "q": "Such _____ the force of the cyclone that century-old banyans were uprooted.",
+    "options": [
+      "had",
+      "was",
+      "were",
+      "did"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Such + be + Subject + that...' কাঠামোতে Verb Subject ('the force' — Singular) অনুযায়ী বসে ('Such was the force... that...')। Plural হলে 'Such were the forces...' হতো।"
+  },
+  {
+    "id": "en13_075",
+    "q": "So rapidly _____ that the bridge engineers had to revise the flood model.",
+    "options": [
+      "did the river rose",
+      "the river rose",
+      "did the river rise",
+      "rose the river did"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'So + Adverb ('rapidly')' শুরুতে বসলে Inversion হয়: 'So rapidly + did + Subject + V1' ('did the river rise')। 'did the river rose' ভুল কারণ 'did'-এর পর V1 বসে।"
+  },
+  {
+    "id": "en13_076",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Nowhere else in the world does the Royal Bengal Tiger inhabits mangrove swamps.",
+      "Nowhere else in the world the Royal Bengal Tiger inhabits mangrove swamps on this scale.",
+      "Nowhere else in the world is the Royal Bengal Tiger inhabit mangrove swamps.",
+      "Nowhere else in the world does the Royal Bengal Tiger inhabit mangrove swamps on this scale."
+    ],
+    "ans": 3,
+    "exp": "Rule: নেতিবাচক স্থানবাচক Adverb 'Nowhere' শুরুতে বসলে Inversion হয়: 'Nowhere ... + does + Subject + V1 ('inhabit')' — 'does'-এর পর '-s' যুক্ত 'inhabits' ভুল।"
+  },
+  {
+    "id": "en13_077",
+    "q": "She has never visited Rangamati, and _____ have her parents.",
+    "options": [
+      "neither",
+      "so",
+      "either",
+      "too"
+    ],
+    "ans": 0,
+    "exp": "Rule (Negative Agreement Inversion): নেতিবাচক বিবৃতির সাথে একমত হতে 'neither / nor + Auxiliary + Subject' ('and neither have her parents') বসে। ইতিবাচক হলে 'so' বসত ('and so have her parents')।"
+  },
+  {
+    "id": "en13_078",
+    "q": "The northern districts received heavy rain, and _____ the coastal belt.",
+    "options": [
+      "so was",
+      "so did",
+      "so had",
+      "neither did"
+    ],
+    "ans": 1,
+    "exp": "Rule (Affirmative Agreement Inversion): আগের বাক্যটি Past Simple ('received') ও ইতিবাচক হওয়ায় একমত প্রকাশে 'so + did + Subject' ('and so did the coastal belt') বসবে।"
+  },
+  {
+    "id": "en13_079",
+    "q": "My brother is fluent in Arabic, and _____ his colleague from Sylhet.",
+    "options": [
+      "is so",
+      "so does",
+      "so is",
+      "neither is"
+    ],
+    "ans": 2,
+    "exp": "Rule: আগের Clause-এ Verb হলো 'is' ('be' Verb); তাই পরের Inversion-এও একই Auxiliary 'is' পুনরাবৃত্ত হবে ('and so is his colleague') — 'so does' ভুল এবং 'is so' ক্রমটি অশুদ্ধ।"
+  },
+  {
+    "id": "en13_080",
+    "q": "I didn't enjoy the noisy concert, _____ my cousin.",
+    "options": [
+      "neither didn't",
+      "so did",
+      "nor didn't",
+      "nor did"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'nor / neither' নিজেই নেতিবাচক; তাই এদের পর ইতিবাচক Auxiliary বসে ('nor did my cousin')। 'nor didn't' বা 'neither didn't' Double Negative ভুল।"
+  },
+  {
+    "id": "en13_081",
+    "q": "No longer _____ the old wooden ferry cross the river after sunset.",
+    "options": [
+      "does",
+      "is",
+      "has",
+      "did to"
+    ],
+    "ans": 0,
+    "exp": "Rule: নেতিবাচক সময়বাচক Adverb 'No longer' (= আর নয়) বাক্যের শুরুতে জোর দেওয়ার জন্য বসলে Inversion হয় — 'No longer + does/did + Subject + V1'। এখানে 'the old wooden ferry' (Singular) এবং Base Verb 'cross' থাকায় Auxiliary 'does' বসবে ('is/has' অসঙ্গত)।"
+  },
+  {
+    "id": "en13_082",
+    "q": "Hardly _____ the office when an urgent dispatch arrived from Chattogram.",
+    "options": [
+      "she had left",
+      "had she left",
+      "she left",
+      "did she left"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Hardly / Scarcely' শুরুতে বসলে Inversion হয়: 'Hardly + had + Subject + V3 + when...' ('had she left')। 'did she left' ভুল কারণ 'did'-এর পর V1 বসে।"
+  },
+  {
+    "id": "en13_083",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Here comes the ferry, and there goes it!",
+      "Comes here the ferry, and goes there it!",
+      "Here comes the ferry, and there it goes!",
+      "Here the ferry comes, and there goes it!"
+    ],
+    "ans": 2,
+    "exp": "Classic Inversion Distinction! 'Here / There'-এর পর Subject যদি Noun ('the ferry') হয়, তবে Inversion হয় ('Here comes the ferry'); কিন্তু Subject যদি Personal Pronoun ('it, he, she, they') হয়, তবে কখনোই Inversion হয় না ('There it goes!' — 'There goes it!' ভুল!)।"
+  },
+  {
+    "id": "en13_084",
+    "q": "Into the courtyard _____.",
+    "options": [
+      "marched they",
+      "did march they",
+      "the brass band did march",
+      "marched the brass band"
+    ],
+    "ans": 3,
+    "exp": "Rule: Prepositional Phrase of Place/Direction ('Into the courtyard') শুরুতে বসলে পূর্ণ Verb Subject-এর আগে আসে যদি Subject-টি Noun হয় ('marched the brass band')। কিন্তু Pronoun হলে Inversion হয় না ('Into the courtyard they marched', 'marched they' ভুল!)।"
+  },
+  {
+    "id": "en13_085",
+    "q": "Out of the thicket _____ before the hikers could react.",
+    "options": [
+      "it darted",
+      "did it darted",
+      "darted it",
+      "darted he quickly"
+    ],
+    "ans": 0,
+    "exp": "Rule: Subject হলো Pronoun 'it'; তাই Place/Direction Adverbial ('Out of the thicket') শুরুতে থাকলেও Inversion হবে না — স্বাভাবিক ক্রম 'it darted' সঠিক ('darted it' ভুল!)।"
+  },
+  {
+    "id": "en13_086",
+    "q": "Only once in thirty years _____ the northern plains experienced such freezing winds.",
+    "options": [
+      "was",
+      "have",
+      "did",
+      "has"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Only once' শুরুতে থাকায় Inversion হবে; Subject 'the northern plains' Plural এবং মূল Verb 'experienced' (V3) হওয়ায় Auxiliary 'have' ('have the northern plains experienced') সঠিক।"
+  },
+  {
+    "id": "en13_087",
+    "q": "Not only _____ the scholarship, but he also topped the viva board.",
+    "options": [
+      "did he won",
+      "he won",
+      "did he win",
+      "was he win"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Not only' শুরুতে থাকায় প্রথম Clause-এ Inversion ('did he win') বাধ্যতামূলক। দ্বিতীয় অংশে ('but he also topped') স্বাভাবিক ক্রম থাকে এবং 'did'-এর পর V1 ('win') বসে।"
+  },
+  {
+    "id": "en13_088",
+    "q": "Little _____ how deeply her brief letter encouraged the young volunteers.",
+    "options": [
+      "is she realize",
+      "she realizes",
+      "does she realizes",
+      "does she realize"
+    ],
+    "ans": 3,
+    "exp": "Rule: Present Simple-এ 'Little' শুরুতে বসলে Inversion হয় 'Little + does + Subject + V1' ('does she realize')। 'does'-এর পর '-s' যোগ করা ('realizes') ভুল।"
+  },
+  {
+    "id": "en13_089",
+    "q": "At no time during the trial _____ any evidence of negligence.",
+    "options": [
+      "did the prosecution produce",
+      "did the prosecution produced",
+      "the prosecution produced",
+      "produced the prosecution"
+    ],
+    "ans": 0,
+    "exp": "Rule: নেতিবাচক Adverbial Phrase 'At no time' শুরুতে থাকায় Inversion ('did the prosecution produce') বাধ্যতামূলক। 'did'-এর পর অবশ্যই V1 ('produce') বসবে।"
+  },
+  {
+    "id": "en13_090",
+    "q": "Not since 1988 _____ the floodwater reached the upper steps of the library.",
+    "options": [
+      "was",
+      "has",
+      "did",
+      "have"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'Not since 1988' শুরুতে বসায় Inversion হবে; 'the floodwater' (Uncountable Singular) + 'reached' (V3) → Present Perfect Auxiliary 'has' ('has the floodwater reached') সঠিক।"
+  },
+  {
+    "id": "en13_091",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "In no way does this amendment restricts freedom of the press.",
+      "In no way is this amendment restrict freedom of the press.",
+      "In no way does this amendment restrict freedom of the press.",
+      "In no way this amendment restricts freedom of the press."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'In no way' শুরুতে থাকায় Inversion হয়: 'In no way + does + Subject ('this amendment') + V1 ('restrict')'। 'does'-এর পর '-s' বা 'is + restrict' অশুদ্ধ।"
+  },
+  {
+    "id": "en13_092",
+    "q": "Seldom, if ever, _____ such calm leadership during a maritime emergency.",
+    "options": [
+      "one encounters",
+      "does one encounters",
+      "is one encounter",
+      "does one encounter"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Seldom, if ever,' শুরুতে থাকায় Inversion হবে: 'does + Subject ('one') + V1 ('encounter')'। 'if ever' কেবল জোর বাড়ানো মধ্যবর্তী অংশ।"
+  },
+  {
+    "id": "en13_093",
+    "q": "_____ you to reconsider the proposal, please contact our Dhaka office.",
+    "options": [
+      "Were",
+      "Had",
+      "Did",
+      "Was"
+    ],
+    "ans": 0,
+    "exp": "Rule (Inverted 2nd Conditional): 'If you were to reconsider...' → 'If' বাদ দিয়ে 'Were you to reconsider...'। 'Had' হলে V3 ('reconsidered') থাকত, 'to reconsider' নয়।"
+  },
+  {
+    "id": "en13_094",
+    "q": "_____ the committee known about the conflict of interest, it would have paused the tender.",
+    "options": [
+      "Did",
+      "Had",
+      "Should",
+      "Were"
+    ],
+    "ans": 1,
+    "exp": "Rule (Inverted 3rd Conditional): 'known' (V3) এবং পরের অংশে 'would have paused' থাকায় 'If the committee had known' সংক্ষিপ্ত হয়ে 'Had the committee known' হবে।"
+  },
+  {
+    "id": "en13_095",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Barely had the ferry cast off than the storm signal rose to level six.",
+      "Barely did the ferry cast off than the storm signal rose.",
+      "Barely had the ferry cast off when the storm signal rose to level six.",
+      "Barely the ferry had cast off when the storm signal rose to level six."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Barely / Hardly / Scarcely + had + Subject + V3 + when + Past Simple'। লক্ষ্য করুন: 'Barely'-এর সাথে 'when' বসে, 'than' নয়।"
+  },
+  {
+    "id": "en13_096",
+    "q": "Only in rare circumstances _____ the board waive the residency requirement.",
+    "options": [
+      "the board will",
+      "it will",
+      "does willing",
+      "will"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'Only in rare circumstances' শুরুতে থাকায় Modal 'will' Subject 'the board'-এর আগে বসবে ('will the board waive')। 'it will' বসালে ডাবল Subject ভুল হবে।"
+  },
+  {
+    "id": "en13_097",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "He cannot read Sanskrit. Neither can his younger sister.",
+      "He cannot read Sanskrit. Neither cannot his younger sister.",
+      "He cannot read Sanskrit. Neither his younger sister can.",
+      "He cannot read Sanskrit. So can his younger sister."
+    ],
+    "ans": 0,
+    "exp": "Rule: স্বাধীন দ্বিতীয় বাক্যের শুরুতে 'Neither + Auxiliary/Modal + Subject' ('Neither can his younger sister') বসে এবং 'cannot' নয় বরং ইতিবাচক 'can' বসে।"
+  },
+  {
+    "id": "en13_098",
+    "q": "The novice typist was typing _____ slowly to finish before the bell.",
+    "options": [
+      "enough",
+      "too",
+      "very",
+      "fairly"
+    ],
+    "ans": 1,
+    "exp": "Rule: বাক্যের শেষে 'to finish before the bell' থাকায় 'too + Adverb + to + V1' ('too slowly to finish') নেতিবাচক ফলাফল নির্দেশ করছে; 'very ... to finish' অশুদ্ধ।"
+  },
+  {
+    "id": "en13_099",
+    "q": "The courier arrived _____ to catch the last ferry to Bhola.",
+    "options": [
+      "very enough early",
+      "enough early",
+      "early enough",
+      "too early for"
+    ],
+    "ans": 2,
+    "exp": "Rule: Adverb 'early'-এর পরে 'enough' বসে ('early enough to catch')। 'enough' কখনোই Adjective বা Adverb-এর আগে বসে না ('enough early' মারাত্মক ভুল)।"
+  },
+  {
+    "id": "en13_100",
+    "q": "The new bridge is _____ identical in design to the Jamuna crossing.",
+    "options": [
+      "too",
+      "much",
+      "very",
+      "virtually"
+    ],
+    "ans": 3,
+    "exp": "Rule: Absolute/Non-gradable Adjective ('identical, impossible, empty, exhausted')-এর আগে 'very' বসে না; বসে 'virtually, almost, completely, absolutely, utterly' ('virtually identical')।"
+  },
+  {
+    "id": "en13_101",
+    "q": "After the twelve-hour trek, the climbers were _____ exhausted.",
+    "options": [
+      "utterly",
+      "fairly",
+      "very",
+      "a bit"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'exhausted, freezing, starving, furious, tiny, enormous' হলো Extreme/Strong Adjectives — এদের আগে প্রমিত ইংরেজিতে 'very' নয়, বরং 'utterly, completely, absolutely, totally, really' বসে ('utterly exhausted')!"
+  },
+  {
+    "id": "en13_102",
+    "q": "After the afternoon walk, the children were _____ tired.",
+    "options": [
+      "completely of",
+      "very",
+      "absolutely",
+      "utterly"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'tired' হলো সাধারণ Gradable Adjective; তাই এর আগে 'very / quite / rather' ('very tired') বসে। 'absolutely tired' অপ্রমিত (কারণ 'absolutely' বসে Extreme Adjective 'exhausted'-এর আগে)।"
+  },
+  {
+    "id": "en13_103",
+    "q": "The village clinic is _____ well equipped for a remote island outpost.",
+    "options": [
+      "surprising",
+      "surprise",
+      "surprisingly",
+      "surprised"
+    ],
+    "ans": 2,
+    "exp": "Rule: Adverb 'well' (অথবা Adjective Phrase 'well equipped')-কে modify করতে আরেকটি Adverb ('surprisingly') বসবে; Adjective 'surprising' বা Noun 'surprise' এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en13_104",
+    "q": "She treats every client _____ regardless of account size.",
+    "options": [
+      "equality",
+      "equal",
+      "equaling",
+      "equally"
+    ],
+    "ans": 3,
+    "exp": "Rule: Action Verb 'treats'-কে modify করতে Adverb of Manner 'equally' বসে ('treats every client equally')। 'equal' Adjective হওয়ায় Verb-কে modify করতে পারে না।"
+  },
+  {
+    "id": "en13_105",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "We left the spare keys right there on the counter.",
+      "There are three ferry terminals along this bank.",
+      "There seems to be a minor leak in the valve.",
+      "There was a sudden lull before the storm."
+    ],
+    "ans": 0,
+    "exp": "Rule: প্রথম বাক্যে 'there' একটি নির্দিষ্ট স্থান নির্দেশ করছে (Adverb of Place: 'right there')। বাকি তিনটি বাক্যে 'There' কেবল অস্তিত্ব বোঝানো Introductory/Existential Pronoun।"
+  },
+  {
+    "id": "en13_106",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Since the hotel was full, we looked to elsewhere for lodging.",
+      "Since the hotel was full, we looked elsewhere for lodging.",
+      "Since the hotel was full, we looked at elsewhere for lodging.",
+      "Since the hotel was full, we looked in elsewhere for lodging."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'elsewhere, somewhere, anywhere, nowhere, abroad, home, upstairs, downstairs' নিজেই Adverb of Place; তাই এদের আগে 'to / in / at' Preposition বসে না!"
+  },
+  {
+    "id": "en13_107",
+    "q": "She went _____ for her postgraduate fellowship in renewable energy.",
+    "options": [
+      "to abroad",
+      "at abroad",
+      "abroad",
+      "in abroad"
+    ],
+    "ans": 2,
+    "exp": "Exam Classic Trap! 'abroad' (= বিদেশে) একটি Adverb of Place, Noun নয়; তাই এর আগে কখনোই 'to' বা 'in' বসে না ('went abroad', 'lived abroad' — 'went to abroad' মারাত্মক ভুল!)।"
+  },
+  {
+    "id": "en13_108",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Exhausted from the shift, the nurses headed to home at dawn.",
+      "Exhausted from the shift, the nurses went in home at dawn.",
+      "Exhausted from the shift, the nurses arrived at home to.",
+      "Exhausted from the shift, the nurses headed home at dawn."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'go, come, get, head, return, reach, arrive'-এর পর 'home' কোনো Determiner ছাড়া বসলে তা Adverb হয় এবং এর আগে 'to' বসে না ('headed home')। (তবে Possessive/Article থাকলে 'to' বসে: 'headed to her home')।"
+  },
+  {
+    "id": "en13_109",
+    "q": "By no means _____ the inquiry over; three witnesses are still to testify.",
+    "options": [
+      "is",
+      "has",
+      "it is",
+      "does"
+    ],
+    "ans": 0,
+    "exp": "Rule: নেতিবাচক Adverbial 'By no means' (= কোনোভাবেই নয়) বাক্যের শুরুতে বসায় Inversion হবে: 'By no means + is + Subject ('the inquiry') + over'। 'it is' বসালে ডাবল Subject ভুল হবে।"
+  },
+  {
+    "id": "en13_110",
+    "q": "Not only _____ the flood barrier hold, but the drainage pumps also cleared the roads.",
+    "options": [
+      "were",
+      "did",
+      "has",
+      "was"
+    ],
+    "ans": 1,
+    "exp": "Rule: মূল Verb 'hold' (Base Form) এবং পরের অংশ Past Simple ('cleared') থাকায় Inversion-এ Past Auxiliary 'did' ('Not only did the flood barrier hold') বসবে ('was/has' অসঙ্গত)।"
+  },
+  {
+    "id": "en13_111",
+    "q": "Only then _____ how close they had come to missing the last launch.",
+    "options": [
+      "realized they",
+      "they realized",
+      "did they realize",
+      "did they realized"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'Only then' (= কেবল তখনই) বাক্যের শুরুতে বসলে Main Clause-এ Inversion বাধ্যতামূলক: 'Only then + did + Subject + V1' ('did they realize')।"
+  },
+  {
+    "id": "en13_112",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Scarcely I could believe how fast the saplings had grown.",
+      "I could believe scarcely how fast the saplings had grown.",
+      "I scarcely could believe how fast the saplings had grown.",
+      "I could scarcely believe how fast the saplings had grown."
+    ],
+    "ans": 3,
+    "exp": "Rule: 'scarcely / hardly' বাক্যের মাঝখানে বসলে Modal Auxiliary ('could')-এর ঠিক পরে বসে এবং কোনো Inversion হয় না ('I could scarcely believe')। শুরুতে নিলে Inversion লাগবে ('Scarcely could I believe')।"
+  }
+]

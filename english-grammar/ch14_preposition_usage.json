@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en14_001",
+    "q": "The astronomy seminar starts promptly _____ 7:30 AM _____ Tuesday _____ November.",
+    "options": [
+      "at, on, in",
+      "on, at, in",
+      "at, in, on",
+      "in, on, at"
+    ],
+    "ans": 0,
+    "exp": "Rule (Time Hierarchy): সুনির্দিষ্ট ঘড়ির সময় ('7:30 AM')-এর আগে 'at', নির্দিষ্ট দিন বা তারিখ ('Tuesday, 15 May')-এর আগে 'on', এবং মাস, বছর, ঋতু বা শতাব্দী ('November, 2026, winter')-এর আগে 'in' বসে। তাই 'at, on, in' একমাত্র সঠিক ক্রম।"
+  },
+  {
+    "id": "en14_002",
+    "q": "We held the farewell dinner _____ Friday evening.",
+    "options": [
+      "by",
+      "on",
+      "at",
+      "in"
+    ],
+    "ans": 1,
+    "exp": "Rule: সাধারণত 'in the morning / in the evening' হয়; কিন্তু সকাল, বিকেল বা সন্ধ্যার আগে কোনো বার বা তারিখের নাম ('Friday evening, the morning of 21 February, a rainy afternoon') যুক্ত থাকলে 'in' বদলে 'on' বসে!"
+  },
+  {
+    "id": "en14_003",
+    "q": "The security guard patrolled the warehouse _____ night, while the clerks worked _____ the night of the storm.",
+    "options": [
+      "by, at",
+      "on, by",
+      "at, in",
+      "in, at"
+    ],
+    "ans": 2,
+    "exp": "Rule ('At night' vs 'In the night'): সাধারণভাবে রাত বোঝাতে 'at night' বসে (Article ছাড়া)। কিন্তু কোনো নির্দিষ্ট এক রাতের মাঝখানে ঘটা ঘটনা বোঝাতে 'in the night' বা 'during the night' ব্যবহৃত হয় ('in the night of the storm')।"
+  },
+  {
+    "id": "en14_004",
+    "q": "In modern British versus American English, how is the phrase \"_____ the weekend\" standardly expressed?",
+    "options": [
+      "'On the weekend' in UK only; 'in the weekend' in US",
+      "'By the weekend' for regular weekend habits",
+      "'In the weekend' in both UK and US",
+      "'At the weekend' in UK English; 'on the weekend' in US English"
+    ],
+    "ans": 3,
+    "exp": "Modern UK vs US Rule: ব্রিটিশ ইংরেজিতে সাপ্তাহিক ছুটির দিন বোঝাতে 'at the weekend' (বা 'at weekends') এবং আমেরিকান ইংরেজিতে 'on the weekend' (বা 'on weekends') প্রমিত। 'in the weekend' উভয় ধারাতেই ভুল।"
+  },
+  {
+    "id": "en14_005",
+    "q": "The express train departed strictly _____ at 6:00 AM sharp.",
+    "options": [
+      "on time",
+      "at time",
+      "within time",
+      "in time"
+    ],
+    "ans": 0,
+    "exp": "Rule ('On time' vs 'In time'): 'on time' = ঠিক নির্ধারিত সময়ে, এক মিনিটও আগে বা পরে নয় (punctual / according to schedule)। বিপরীতে 'in time' = যথেষ্ট সময় হাতে রেখে বা দেরি হওয়ার আগেই (early enough / before it is too late)।"
+  },
+  {
+    "id": "en14_006",
+    "q": "The paramedics arrived just _____ to stabilize the injured cyclist.",
+    "options": [
+      "by time",
+      "in time",
+      "on time",
+      "at time"
+    ],
+    "ans": 1,
+    "exp": "Rule: কোনো জরুরি কাজ করার জন্য দেরি হওয়ার আগেই ('to stabilize the cyclist') পৌঁছানো বোঝাতে 'in time' ('just in time to + V1') বসে। এখানে কোনো নির্ধারিত সময়সূচি নেই বলে 'on time' অসঙ্গত।"
+  },
+  {
+    "id": "en14_007",
+    "q": "Please submit your expense vouchers _____ Friday afternoon.",
+    "options": [
+      "until",
+      "till",
+      "by",
+      "since"
+    ],
+    "ans": 2,
+    "exp": "Rule ('By' vs 'Until'): কোনো কাজ শেষ করার সর্বোচ্চ সময়সীমা বা ডেডলাইন ('not later than') বোঝাতে 'by' বসে ('submit by Friday')। বিপরীতে কোনো কাজ বা অবস্থা একটি নির্দিষ্ট সময় পর্যন্ত একটানা চলবে বোঝাতে 'until / till' বসে ('stay until Friday')।"
+  },
+  {
+    "id": "en14_008",
+    "q": "The museum gallery will remain open _____ 8:00 PM tonight.",
+    "options": [
+      "since",
+      "within",
+      "by",
+      "until"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'remain open' একটি চলমান অবস্থা যা রাত ৮টা পর্যন্ত অব্যাহত থাকবে; তাই 'until' (বা 'till') সঠিক। 'by 8:00 PM' বললে অর্থ হয়ে যেত 'রাত ৮টার মধ্যে খোলা থাকবে', যা ব্যাকরণগতভাবে ভুল।"
+  },
+  {
+    "id": "en14_009",
+    "q": "The ferry will dock _____ twenty minutes, and the refund will arrive _____ seven working days.",
+    "options": [
+      "in, within",
+      "by, for",
+      "on, in",
+      "within, at"
+    ],
+    "ans": 0,
+    "exp": "Rule ('In' vs 'Within'): 'in twenty minutes' = এখন থেকে ঠিক ২০ মিনিট পর (end of the period); আর 'within seven working days' = ৭ কর্মদিবসের ভেতরেই যেকোনো সময় (before the limit expires — inside the period)।"
+  },
+  {
+    "id": "en14_010",
+    "q": "Several spectators fell asleep _____ the three-hour documentary, though it ran _____ only one evening.",
+    "options": [
+      "since, for",
+      "during, for",
+      "during, since",
+      "for, during"
+    ],
+    "ans": 1,
+    "exp": "Rule ('During' vs 'For'): 'during' কোনো ঘটনা বা নির্দিষ্ট সময়পর্বের নাম ('during the lecture, during winter, during the war')-এর আগে বসে 'কখন' বোঝায়; আর 'for' সংখ্যাত্মক সময়ব্যাপ্তি ('for three hours, for one evening')-এর আগে বসে 'কতক্ষণ' বোঝায়।"
+  },
+  {
+    "id": "en14_011",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "We exchange gifts at Christmas Day, though relatives visit in Christmas.",
+      "We exchange gifts on Christmas, though relatives visit at Christmas Day.",
+      "We exchange gifts on Christmas Day, though relatives visit at Christmas.",
+      "We exchange gifts in Christmas Day, though relatives visit on Christmas."
+    ],
+    "ans": 2,
+    "exp": "Rule: উৎসবের পুরো মৌসুম বা সময়কাল বোঝাতে 'at' ('at Eid, at Christmas, at Easter'); কিন্তু উৎসবের নামের সাথে 'Day' বা 'Eve' যুক্ত থাকলে দিন বোঝানোয় 'on' ('on Christmas Day, on Eid Day, on New Year's Eve') বসে!"
+  },
+  {
+    "id": "en14_012",
+    "q": "The courier promised to deliver the parcel _____ two o'clock, not a minute later.",
+    "options": [
+      "for",
+      "since",
+      "from",
+      "by"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'not a minute later' স্পষ্টত সর্বোচ্চ সময়সীমা (deadline) নির্দেশ করছে; তাই 'by two o'clock' (= ২টার মধ্যে) একমাত্র সঠিক Preposition। 'from' শুরুর সময় এবং 'for' ব্যাপ্তি বোঝায়।"
+  },
+  {
+    "id": "en14_013",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "The council will convene next Monday to review the zoning map.",
+      "The council will convene on next Monday to review the zoning map.",
+      "The council will convene at next Monday to review the zoning map.",
+      "The council will convene in next Monday to review the zoning map."
+    ],
+    "ans": 0,
+    "exp": "Golden Zero-Preposition Rule! 'next, last, this, that, every, all' যখন সময়বাচক শব্দের ('Monday, week, month, year, morning') আগে বসে, তখন তার পূর্বে কোনো 'at / on / in' বসে না! ('on next Monday' বা 'in last year' মারাত্মক ভুল।)"
+  },
+  {
+    "id": "en14_014",
+    "q": "_____ the semester, we held a showcase; _____, every student passed.",
+    "options": [
+      "In the end of, at the end",
+      "At the end of, in the end",
+      "At the end, in the end of",
+      "By the end, on the end"
+    ],
+    "ans": 1,
+    "exp": "Rule ('At the end of' vs 'In the end'): কোনো সময়, বই বা রাস্তার শেষ প্রান্ত বোঝাতে 'at the end of + Noun' ('at the end of the semester'); আর 'অবশেষে / পরিশেষে' (finally / eventually) অর্থে Noun ছাড়াই 'in the end' বসে।"
+  },
+  {
+    "id": "en14_015",
+    "q": "The bridge construction lasted _____ March 2019 _____ June 2022.",
+    "options": [
+      "between, to",
+      "since, to",
+      "from, to",
+      "from, and"
+    ],
+    "ans": 2,
+    "exp": "Rule (Range Correlatives): সময় বা স্থানের ব্যাপ্তি বোঝাতে 'from ... to / until' এবং 'between ... and' জোড়া ব্যবহৃত হয়! 'between ... to' বা 'from ... and' মিশিয়ে ফেলা মারাত্মক পরীক্ষা-ভুল।"
+  },
+  {
+    "id": "en14_016",
+    "q": "The clinic accepts walk-in patients _____ 9:00 AM _____ 1:00 PM.",
+    "options": [
+      "between, to",
+      "from, and",
+      "among, and",
+      "between, and"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'between'-এর সাথে সর্বদা 'and' বসে ('between 9:00 AM and 1:00 PM'), কখনো 'to' নয়। যদি 'from' থাকত, তবে 'from 9:00 AM to 1:00 PM' সঠিক হতো।"
+  },
+  {
+    "id": "en14_017",
+    "q": "She returned from Kyoto _____ three weeks, and she will fly back _____ ten days.",
+    "options": [
+      "after, in",
+      "since, for",
+      "within, since",
+      "in, after"
+    ],
+    "ans": 0,
+    "exp": "Rule: অতীতের কোনো নির্দিষ্ট সময়-ব্যাপ্তি পার হয়ে ঘটা কাজে 'after + period' ('returned after three weeks'); আর বর্তমান থেকে ভবিষ্যতের সময় বোঝাতে 'in + period' ('will fly back in ten days' — ভবিষ্যতে 'after ten days' অপ্রমিত, যদি না কোনো নির্দিষ্ট ঘটনার উল্লেখ থাকে: 'after ten days of training')।"
+  },
+  {
+    "id": "en14_018",
+    "q": "She has been curating archival maps _____ over a decade.",
+    "options": [
+      "since",
+      "for",
+      "from",
+      "during"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'over a decade' হলো মোট সময়-ব্যাপ্তি (period of time), শুরুর নির্দিষ্ট বিন্দু নয়; তাই Present Perfect Continuous-এর সাথে 'for' বসবে। নির্দিষ্ট সাল ('2014') থাকলে 'since' বসত।"
+  },
+  {
+    "id": "en14_019",
+    "q": "We finished harvesting the crop two weeks _____ schedule.",
+    "options": [
+      "in front of",
+      "before of",
+      "ahead of",
+      "beyond of"
+    ],
+    "ans": 2,
+    "exp": "Rule: সময়সূচির আগেই কাজ শেষ হওয়া বোঝাতে Fixed Prepositional Phrase 'ahead of schedule' বসে; আর দেরি হলে 'behind schedule' এবং ঠিক সময়ে হলে 'on schedule' বসে।"
+  },
+  {
+    "id": "en14_020",
+    "q": "The vintage clock chimes loudly _____ the hour every single day.",
+    "options": [
+      "in",
+      "from",
+      "by",
+      "on"
+    ],
+    "ans": 3,
+    "exp": "Idiom Rule: ঘড়ির কাঁটা ঠিক ঘণ্টায় ঘণ্টায় (১টা, ২টা, ৩টা...) বাজা বোঝাতে 'on the hour' ব্যবহৃত হয়। ('in the hour' বা 'by the hour' ভিন্ন অর্থ দেয়; 'paid by the hour' = ঘণ্টাপ্রতি মজুরি।)"
+  },
+  {
+    "id": "en14_021",
+    "q": "Freelance proofreaders at this press are paid _____ the hour.",
+    "options": [
+      "by",
+      "on",
+      "in",
+      "with"
+    ],
+    "ans": 0,
+    "exp": "Rule (Rate & Measurement): একক বা হার অনুযায়ী বিক্রি বা মজুরি বোঝাতে 'by + the + unit' বসে ('paid by the hour', 'sold by the kilo / by the dozen / by the meter')। এখানে 'on' বা 'in' অশুদ্ধ।"
+  },
+  {
+    "id": "en14_022",
+    "q": "_____ dawn, the mist lifted from the river valley, revealing the distant hills.",
+    "options": [
+      "On",
+      "At",
+      "In",
+      "During"
+    ],
+    "ans": 1,
+    "exp": "Rule: দিনের সুনির্দিষ্ট ক্ষণ ('at dawn, at sunrise, at noon, at dusk, at sunset, at midnight')-এর আগে সর্বদা 'at' বসে (Article ছাড়া)। কিন্তু 'in the morning / in the afternoon'-এ 'in the' বসে।"
+  },
+  {
+    "id": "en14_023",
+    "q": "He completed the entire marathon _____ under three hours.",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "by"
+    ],
+    "ans": 2,
+    "exp": "Rule: কোনো কাজ সম্পন্ন করতে মোট কত সময় লাগল তা বোঝাতে 'in' বসে ('completed the marathon in under three hours', 'learned to swim in two weeks')। 'at' বা 'on' এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en14_024",
+    "q": "The observatory was built _____ the late nineteenth century.",
+    "options": [
+      "at",
+      "on",
+      "by",
+      "in"
+    ],
+    "ans": 3,
+    "exp": "Rule: দশক, শতাব্দী বা ঐতিহাসিক যুগের ('in the 1990s, in the nineteenth century, in the Middle Ages') আগে সর্বদা 'in' বসে; 'on' বা 'at' এখানে অশুদ্ধ।"
+  },
+  {
+    "id": "en14_025",
+    "q": "The treaty remained in force _____ the end of the war.",
+    "options": [
+      "until",
+      "within",
+      "on",
+      "by"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'remained in force' (বলবৎ ছিল) একটি অব্যাহত অবস্থা বোঝায়; তাই যুদ্ধ শেষ হওয়া পর্যন্ত সময়কাল নির্দেশ করতে 'until' সঠিক ('by' কেবল এককালীন সমাপ্তির সীমা বোঝায়)।"
+  },
+  {
+    "id": "en14_026",
+    "q": "_____ the meantime, please keep all laboratory instruments sealed.",
+    "options": [
+      "On",
+      "In",
+      "By",
+      "At"
+    ],
+    "ans": 1,
+    "exp": "Rule: 'ইতিমধ্যে / এই ফাঁকে' বোঝাতে প্রমিত Prepositional Idiom হলো 'In the meantime' (বা এক শব্দে Adverb 'Meanwhile')। 'At the meantime' বা 'On the meantime' অশুদ্ধ।"
+  },
+  {
+    "id": "en14_027",
+    "q": "We have not received a single shipment _____ last Thursday.",
+    "options": [
+      "for",
+      "from",
+      "since",
+      "by"
+    ],
+    "ans": 2,
+    "exp": "Rule: Present Perfect ('have not received')-এর সাথে অতীতের একটি নির্দিষ্ট শুরুর বিন্দু ('last Thursday') যুক্ত করতে 'since' বসে। ('from last Thursday' সাধারণত ভবিষ্যৎ বা Past Simple-এ 'from ... to' রূপে বসে।)"
+  },
+  {
+    "id": "en14_028",
+    "q": "No one is allowed to leave the examination hall _____ the first thirty minutes.",
+    "options": [
+      "until of",
+      "for",
+      "since",
+      "during"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'the first thirty minutes' (নির্দিষ্ট সময়-পর্বের ভেতরে) বোঝাতে 'during' বসে। 'for' সাধারণত 'কতক্ষণ ধরে' বোঝাতে বসে, নিষেধাজ্ঞার সময়পর্বে 'during' সবচেয়ে নিখুঁত।"
+  },
+  {
+    "id": "en14_029",
+    "q": "My cousin lives _____ a quiet lane _____ Dhanmondi _____ Dhaka.",
+    "options": [
+      "on, in, in",
+      "at, on, on",
+      "in, at, at",
+      "by, at, in"
+    ],
+    "ans": 0,
+    "exp": "Rule (Place Hierarchy): সড়ক বা লেনের ওপর ('on Green Road, on a quiet lane' — ব্রিটিশ ইংরেজিতে 'in a lane'-ও চলে), আর পাড়া/মহল্লা বা বড় শহরের ক্ষেত্রে 'in' ('in Dhanmondi, in Dhaka') বসে; তবে ঠিকানা/বাড়ি নম্বর থাকলে 'at' ('at 42 Green Road') বসে।"
+  },
+  {
+    "id": "en14_030",
+    "q": "The craft workshop is situated _____ 18 Elephant Road.",
+    "options": [
+      "in",
+      "at",
+      "by",
+      "on"
+    ],
+    "ans": 1,
+    "exp": "Rule: শুধু রাস্তার নাম থাকলে 'on' ('on Elephant Road'), কিন্তু রাস্তার নামের আগে নির্দিষ্ট বাড়ি/হোল্ডিং নম্বর ('18 Elephant Road') থাকলে সুনির্দিষ্ট বিন্দু বোঝানোয় 'at' বসে!"
+  },
+  {
+    "id": "en14_031",
+    "q": "The delegation arrived _____ Dhaka early Tuesday and arrived _____ the conference hall by nine.",
+    "options": [
+      "in, to",
+      "to, at",
+      "in, at",
+      "at, in"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Arrive in' vs 'Arrive at'): 'arrive'-এর পর কখনোই 'to' বসে না! বড় স্থান (দেশ, শহর, জেলা: 'arrive in Dhaka / in Japan') হলে 'in', এবং ছোট বা নির্দিষ্ট স্থান (স্টেশন, এয়ারপোর্ট, ভবন, গ্রাম: 'arrive at the hall / at the station') হলে 'at' বসে।"
+  },
+  {
+    "id": "en14_032",
+    "q": "The children were swimming _____ the pond when a frog jumped _____ the water.",
+    "options": [
+      "in, in to",
+      "on, into",
+      "into, in",
+      "in, into"
+    ],
+    "ans": 3,
+    "exp": "Rule ('In' vs 'Into'): স্থির অবস্থান বা কোনো সীমার ভেতরে থাকা/চলাচল = 'in' ('swimming in the pond'); কিন্তু বাইরে থেকে ভেতরে প্রবেশের গতি (motion from outside to inside) = 'into' ('jumped into the water')।"
+  },
+  {
+    "id": "en14_033",
+    "q": "The porcelain cup rested _____ the shelf until the cat leaped _____ the counter.",
+    "options": [
+      "on, onto",
+      "in, onto",
+      "at, on",
+      "onto, on"
+    ],
+    "ans": 0,
+    "exp": "Rule ('On' vs 'Onto'): তলের ওপর স্থির অবস্থান = 'on' ('rested on the shelf'); আর নিচ বা অন্য স্থান থেকে কোনো তলের ওপর গমন (movement onto a surface) = 'onto' ('leaped onto the counter')।"
+  },
+  {
+    "id": "en14_034",
+    "q": "The wooden footbridge stretches _____ the narrow canal, while a hawk circles high _____ the treetops.",
+    "options": [
+      "on, over",
+      "over, above",
+      "above, over",
+      "upon, under"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Over' vs 'Above'): কোনো কিছুর এক প্রান্ত থেকে অন্য প্রান্ত অতিক্রম করা বা ঢেকে রাখা ('bridge over the canal', 'blanket over the bed') = 'over'; আর সরাসরি স্পর্শ বা আচ্ছাদন ছাড়া কেবল উচ্চতর স্তরে থাকা ('high above the treetops', 'above sea level') = 'above'।"
+  },
+  {
+    "id": "en14_035",
+    "q": "The mountain lodge sits 2,400 meters _____ sea level.",
+    "options": [
+      "on",
+      "over",
+      "above",
+      "upon"
+    ],
+    "ans": 2,
+    "exp": "Rule: মাপকাঠি, তাপমাত্রা, সমুদ্রপৃষ্ঠ বা গড়ের চেয়ে বেশি/কম বোঝাতে 'above' ও 'below' বসে ('above sea level', 'below zero', 'above average') — 'over sea level' বা 'under zero' প্রমিত নয়।"
+  },
+  {
+    "id": "en14_036",
+    "q": "He hid the spare key _____ the doormat, and his signature appeared _____ the dotted line.",
+    "options": [
+      "underneath of, below",
+      "beneath of, under",
+      "below, under",
+      "under, below"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Under' vs 'Below'): কোনো বস্তুর ঠিক নিচে ঢাকা পড়ে থাকা = 'under' ('under the doormat, under the bed'); আর একই পৃষ্ঠা বা স্কেলের নিম্নতর স্তরে থাকা = 'below' ('below the dotted line, below freezing')।"
+  },
+  {
+    "id": "en14_037",
+    "q": "A maritime boundary treaty was signed _____ Bangladesh, India, and Myanmar.",
+    "options": [
+      "between",
+      "amidst of",
+      "within",
+      "among"
+    ],
+    "ans": 0,
+    "exp": "Crucial Modern Rule! পুরোনো গাইডে বলা হতো 'between = ২ জন, among = ৩+ জন'। কিন্তু আধুনিক Oxford ও Cambridge ব্যাকরণ অনুযায়ী, ৩ বা ততোধিক দেশ/ব্যক্তির নাম আলাদাভাবে নির্দিষ্ট করে উল্লেখ থাকলে এবং পারস্পরিক (reciprocal) সম্পর্ক বোঝালে 'between' সম্পূর্ণ সঠিক ('treaty between Bangladesh, India, and Myanmar')!"
+  },
+  {
+    "id": "en14_038",
+    "q": "The relief volunteers distributed dry rations _____ the flood-affected villagers.",
+    "options": [
+      "along",
+      "among",
+      "between",
+      "across"
+    ],
+    "ans": 1,
+    "exp": "Rule: যখন তিন বা ততোধিক ব্যক্তি/বস্তুকে আলাদা নাম ধরে নয় বরং সমষ্টিগত গোষ্ঠী ('the villagers, the crowd') হিসেবে বোঝানো হয়, তখন 'among' (বা Uncountable-এর ক্ষেত্রে 'amid / amidst': 'amid chaos') বসে।"
+  },
+  {
+    "id": "en14_039",
+    "q": "The scholar accepted the lifetime medal _____ thunderous applause.",
+    "options": [
+      "between",
+      "among",
+      "amid",
+      "across"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Amid' vs 'Among'): Countable Plural Noun ('among the trees, among friends') = 'among'; কিন্তু Uncountable/Abstract Noun ('amid applause, amid rumors, amid heavy rain, amid chaos') = 'amid / amidst'।"
+  },
+  {
+    "id": "en14_040",
+    "q": "We rowed _____ the calm lake and then hiked _____ the dense bamboo forest.",
+    "options": [
+      "along, across",
+      "through, across",
+      "over, along",
+      "across, through"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Across' vs 'Through'): খোলা সমতল বা পানির উপরিভাগ (2D surface) অতিক্রম করা = 'across' ('across the lake/road/bridge'); আর চারপাশ ঘেরা কোনো স্থান (3D volume: 'forest, tunnel, crowd, window') ভেদ করে যাওয়া = 'through'।"
+  },
+  {
+    "id": "en14_041",
+    "q": "They jogged _____ the riverside promenade every morning before sunrise.",
+    "options": [
+      "along",
+      "across",
+      "through",
+      "between"
+    ],
+    "ans": 0,
+    "exp": "Rule: কোনো লম্বা রেখা, রাস্তা বা নদীর তীর বরাবর পাশাপাশি চলা বোঝাতে 'along' ('along the road, along the river') বসে; আর এক পার থেকে অন্য পারে আড়াআড়ি যাওয়া বোঝালে 'across' বসে।"
+  },
+  {
+    "id": "en14_042",
+    "q": "Sit _____ me on the front bench; _____, I have two spare notebooks to share.",
+    "options": [
+      "besides, besides",
+      "beside, besides",
+      "beside, beside",
+      "besides, beside"
+    ],
+    "ans": 1,
+    "exp": "Exam Classic Trap! 'beside' (s ছাড়া) = পাশে ('next to': 'sit beside me'); কিন্তু 'besides' (s সহ) = তাছাড়া / ব্যতীত ('in addition to': 'Besides English, she speaks Arabic')।"
+  },
+  {
+    "id": "en14_043",
+    "q": "Our bookshop is located directly _____ the central library, just across the avenue.",
+    "options": [
+      "in front of",
+      "before of",
+      "opposite",
+      "beside to"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Opposite' vs 'In front of'): রাস্তার ওপারে মুখোমুখি অবস্থানে থাকলে 'opposite' (বা 'across from') বসে; আর একই পাশে সামনে থাকলে বা সারির আগে থাকলে 'in front of' ('parked in front of the gate') বসে।"
+  },
+  {
+    "id": "en14_044",
+    "q": "Place the lamp _____ the corner of the study, and wait for the cab _____ the corner of the street.",
+    "options": [
+      "by, within",
+      "at, in",
+      "on, into",
+      "in, at"
+    ],
+    "ans": 3,
+    "exp": "Rule: ঘরের বা আবদ্ধ স্থানের ভেতরের কোণ = 'in the corner of the room'; আর খোলা রাস্তার মোড় বা বাইরের কোণ = 'at / on the corner of the street'। তাই 'in, at' একমাত্র সঠিক জোড়া।"
+  },
+  {
+    "id": "en14_045",
+    "q": "Three green parakeets were perched _____ the mango tree, and ripe fruit hung _____ its branches.",
+    "options": [
+      "in, on",
+      "on, in",
+      "over, in",
+      "at, on"
+    ],
+    "ans": 0,
+    "exp": "Rule: গাছের ডালপালার ভেতরে/আড়ালে পাখি বা মানুষ বসে থাকলে 'in a tree' ('birds in the tree'); কিন্তু গাছের ডালে পাতা বা ফল লেগে থাকা বোঝালে 'on a branch / on a tree' বসে।"
+  },
+  {
+    "id": "en14_046",
+    "q": "The mahogany door was carved _____ a veteran artisan _____ a curved chisel.",
+    "options": [
+      "with, by",
+      "by, with",
+      "by, through",
+      "from, with"
+    ],
+    "ans": 1,
+    "exp": "Rule ('By' vs 'With'): কাজের কর্তা বা ব্যক্তি (Agent) = 'by' ('carved by an artisan'); আর যে যন্ত্র বা হাতিয়ার দিয়ে কাজটি করা হয় (Instrument) = 'with' ('with a chisel', 'cut with a knife', 'write with a pen')।"
+  },
+  {
+    "id": "en14_047",
+    "q": "Please fill out the official customs declaration _____ black ink.",
+    "options": [
+      "from",
+      "by",
+      "in",
+      "with"
+    ],
+    "ans": 2,
+    "exp": "Classic Exam Exception! যন্ত্র বোঝালে 'with a pen / with a pencil'; কিন্তু উপাদান বা মাধ্যম (material/medium) বোঝালে 'in ink / in pencil / in chalk / in capital letters' বসে ('write in black ink')!"
+  },
+  {
+    "id": "en14_048",
+    "q": "She usually commutes _____ metro, but today she came _____ her uncle's car and walked the final block _____ foot.",
+    "options": [
+      "on, in, by",
+      "in, by, on",
+      "by, on, by",
+      "by, in, on"
+    ],
+    "ans": 3,
+    "exp": "Rule (Transport): Determiner ছাড়া সাধারণ মাধ্যম = 'by bus / by train / by metro / by air' এবং 'on foot'। কিন্তু Article/Possessive থাকলে ছোট গাড়ির ('car, taxi') ভেতরে 'in' ('in her uncle's car') এবং বড় যানবাহনে ('bus, train, ship, plane, bike') 'on' ('on the train') বসে!"
+  },
+  {
+    "id": "en14_049",
+    "q": "We met an old schoolmate _____ the 7:00 AM train to Sylhet.",
+    "options": [
+      "on",
+      "at",
+      "by",
+      "with"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'train'-এর আগে Article + Modifier ('the 7:00 AM') থাকায় 'by' বসবে না! বড় গণপরিবহন ('bus, train, plane, ferry')-এর সাথে Determiner থাকলে 'on' ('on the 7:00 AM train') বসে।"
+  },
+  {
+    "id": "en14_050",
+    "q": "This handloom basket is made _____ cane, whereas fine paper is made _____ wood pulp.",
+    "options": [
+      "from, of",
+      "of, from",
+      "out, from",
+      "with, by"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Made of' vs 'Made from'): মূল উপাদানের ভৌত রূপ অপরিবর্তিত থাকলে (দেখেই চেনা যায়: কাঠের টেবিল, বেতের ঝুড়ি) = 'made of'; কিন্তু রাসায়নিক বা মৌলিক রূপান্তর ঘটলে (কাঠের মণ্ড থেকে কাগজ, দুধ থেকে পনির) = 'made from'।"
+  },
+  {
+    "id": "en14_051",
+    "q": "These surgical blades are made _____ Germany _____ precision robotics.",
+    "options": [
+      "of, from",
+      "at, by",
+      "in, by",
+      "from, with"
+    ],
+    "ans": 2,
+    "exp": "Rule: উৎপাদনের দেশ বা স্থান বোঝাতে 'made in' ('made in Germany / made in Bangladesh'), আর প্রস্তুতকারক ব্যক্তি, প্রতিষ্ঠান বা পদ্ধতি বোঝাতে 'made by' ('made by robotics') বসে।"
+  },
+  {
+    "id": "en14_052",
+    "q": "The weary rickshaw puller rested _____ the shade of a banyan tree.",
+    "options": [
+      "under",
+      "at",
+      "on",
+      "in"
+    ],
+    "ans": 3,
+    "exp": "Classic Exam Trap! গাছের নিচে বোঝাতে 'under a tree', কিন্তু ছায়ার ভেতরে থাকা বোঝাতে ইংরেজিতে সর্বদা 'in the shade' বসে ('under the shade' বহুল প্রচলিত ভুল!)।"
+  },
+  {
+    "id": "en14_053",
+    "q": "Sylhet lies _____ the northeast of Bangladesh, while Meghalaya lies _____ the north of Bangladesh.",
+    "options": [
+      "in, to",
+      "to, in",
+      "on, in",
+      "at, to"
+    ],
+    "ans": 0,
+    "exp": "Geographic Preposition Rule! দেশের/অঞ্চলের সীমানার ভেতরে হলে 'in' ('Sylhet is in the northeast of Bangladesh'); সীমানার বাইরে আলাদা অঞ্চলে হলে 'to' ('Meghalaya is to the north of Bangladesh'); আর ঠিক সীমান্তরেখার ওপরে হলে 'on' ('on the border') বসে!"
+  },
+  {
+    "id": "en14_054",
+    "q": "The ancient port city of Chittagong stands _____ the Karnaphuli River.",
+    "options": [
+      "at",
+      "on",
+      "into",
+      "in"
+    ],
+    "ans": 1,
+    "exp": "Rule: কোনো শহর, গ্রাম বা স্থাপনা নদীর তীরে বা সমুদ্রতীরে অবস্থিত বোঝাতে 'on' বসে ('London is on the Thames', 'Chittagong stands on the Karnaphuli')। ('in the river' মানে পানির ভেতরে ডুবে থাকা!)"
+  },
+  {
+    "id": "en14_055",
+    "q": "The retired judge sat comfortably _____ his leather armchair while his grandson perched _____ a wooden stool.",
+    "options": [
+      "on, in",
+      "into, upon",
+      "in, on",
+      "at, on"
+    ],
+    "ans": 2,
+    "exp": "Rule: হাতলওয়ালা গভীর চেয়ার বা আর্মচেয়ারে বসা = 'in an armchair'; আর হাতলবিহীন সাধারণ চেয়ার, টুল বা বেঞ্চে বসা = 'on a stool / on a bench / on a chair'।"
+  },
+  {
+    "id": "en14_056",
+    "q": "How do 'in the street' and 'on the street' differ in British and American English?",
+    "options": [
+      "'On the street' is banned in American English",
+      "'In the street' means only underground tunnels",
+      "'At the street' is standard in both UK and US",
+      "'In the street' is common in UK; 'on the street' is standard in US and means homeless in both"
+    ],
+    "ans": 3,
+    "exp": "Modern UK vs US Rule: রাস্তায় খেলা বা হাঁটা বোঝাতে ব্রিটিশ ইংরেজিতে 'in the street' এবং আমেরিকান ইংরেজিতে 'on the street' বেশি প্রচলিত। তবে ঠিকানা বা 'গৃহহীন' ('living on the streets') বোঝাতে উভয় জায়গাতেই 'on' বসে।"
+  },
+  {
+    "id": "en14_057",
+    "q": "The fishing trawler sailed _____ the lighthouse, though it never actually reached the jetty.",
+    "options": [
+      "toward",
+      "upon",
+      "into",
+      "to"
+    ],
+    "ans": 0,
+    "exp": "Rule ('To' vs 'Toward/Towards'): 'to' নির্দিষ্ট গন্তব্যে পৌঁছানো বোঝায় ('sailed to the port'); কিন্তু 'toward' (US) / 'towards' (UK) কেবল সেই অভিমুখে যাত্রা বোঝায়, গন্তব্যে পৌঁছানো নিশ্চিত করে না।"
+  },
+  {
+    "id": "en14_058",
+    "q": "The stray dog crept _____ the narrow gap in the bamboo fence.",
+    "options": [
+      "along",
+      "through",
+      "across",
+      "over"
+    ],
+    "ans": 1,
+    "exp": "Rule: কোনো সংকীর্ণ ফাঁক, সুড়ঙ্গ বা ছিদ্রের এক পাশ থেকে অন্য পাশে প্রবেশ করে বের হওয়া বোঝাতে 'through' বসে; বিপরীতে 'across' খোলা তলের ওপর দিয়ে যাওয়া বোঝায়।"
+  },
+  {
+    "id": "en14_059",
+    "q": "Write your registration code clearly _____ the top of the answer sheet.",
+    "options": [
+      "in",
+      "into",
+      "at",
+      "from"
+    ],
+    "ans": 2,
+    "exp": "Rule: পৃষ্ঠা, সিঁড়ি বা তালিকার একদম শীর্ষ বা নিচের প্রান্ত বোঝাতে 'at the top of / at the bottom of' বসে। (কিন্তু তালিকার/বইয়ের ভেতরে বোঝাতে 'in the middle of' বা পৃষ্ঠার ওপর বোঝাতে 'on page 5' বসে।)"
+  },
+  {
+    "id": "en14_060",
+    "q": "Please sign your full name _____ page twelve of the contract.",
+    "options": [
+      "by",
+      "in",
+      "at",
+      "on"
+    ],
+    "ans": 3,
+    "exp": "Rule: বই বা নথির নির্দিষ্ট পৃষ্ঠার ওপর কিছু লেখা বা থাকা বোঝাতে 'on' ('on page 12') বসে। কিন্তু বই বা অধ্যায়ের ভেতরে বোঝাতে 'in' ('in Chapter 4, in the newspaper') বসে।"
+  },
+  {
+    "id": "en14_061",
+    "q": "Everyone looks cheerful _____ this photograph hanging _____ the corridor wall.",
+    "options": [
+      "in, on",
+      "at, on",
+      "on, in",
+      "in, at"
+    ],
+    "ans": 0,
+    "exp": "Rule: ছবি, আয়না, পত্রিকা বা বইয়ের বিষয়বস্তুর ভেতরে দেখা গেলে 'in' ('in the photograph, in the mirror, in the newspaper'); কিন্তু দেয়াল, পর্দা বা তলের উপরিভাগে লাগানো থাকলে 'on' ('on the wall, on the screen') বসে।"
+  },
+  {
+    "id": "en14_062",
+    "q": "The ferry terminal was visible _____ the distance despite the morning haze.",
+    "options": [
+      "by",
+      "in",
+      "on",
+      "at"
+    ],
+    "ans": 1,
+    "exp": "Rule: Fixed Spatial Collocation — 'in the distance' (দূরে/দূর দিগন্তে), কিন্তু নির্দিষ্ট মাপ থাকলে 'at a distance of two miles' (দুই মাইল দূরে)। তাই এখানে 'in' সঠিক।"
+  },
+  {
+    "id": "en14_063",
+    "q": "The security guard stood _____ a distance of twenty yards from the vault.",
+    "options": [
+      "on",
+      "to",
+      "at",
+      "in"
+    ],
+    "ans": 2,
+    "exp": "Rule: নির্দিষ্ট দূরত্বের পরিমাপ উল্লেখ থাকলে 'at a distance of + measurement' ('at a distance of twenty yards') বসে; মাপ ছাড়া সাধারণভাবে 'in the distance' হয়।"
+  },
+  {
+    "id": "en14_064",
+    "q": "He leaned his bicycle gently _____ the brick garden wall.",
+    "options": [
+      "onto",
+      "over",
+      "across",
+      "against"
+    ],
+    "ans": 3,
+    "exp": "Rule: কোনো কিছুর সাথে হেলান দিয়ে বা ঠেস দিয়ে রাখা বোঝাতে 'against' ('lean against the wall') বসে। একইভাবে প্রতিকূলতার বিরুদ্ধে বোঝাতেও 'against' ('swim against the current') বসে।"
+  },
+  {
+    "id": "en14_065",
+    "q": "The expedition trekked _____ the mountain ridge until they saw the valley below.",
+    "options": [
+      "beyond",
+      "among",
+      "between",
+      "within"
+    ],
+    "ans": 0,
+    "exp": "Rule: কোনো সীমা, পর্বত বা নাগালের ওপারে/অতিক্রম করে যাওয়া বোঝাতে 'beyond' ('beyond the ridge, beyond repair, beyond doubt') বসে। 'within' মানে সীমার ভেতরে।"
+  },
+  {
+    "id": "en14_066",
+    "q": "A loose tile fell _____ the steep roof during the gale.",
+    "options": [
+      "from of",
+      "off",
+      "out",
+      "of"
+    ],
+    "ans": 1,
+    "exp": "Rule: কোনো তল থেকে বিচ্ছিন্ন হয়ে পড়ে যাওয়া বা সরে যাওয়া বোঝাতে 'off' ('fell off the roof, get off the bus, take off your coat') বসে; 'of' মালিকানা বা সম্পর্ক বোঝায়।"
+  },
+  {
+    "id": "en14_067",
+    "q": "The rescue helicopter hovered directly _____ the stranded trawler.",
+    "options": [
+      "in",
+      "between",
+      "over",
+      "into"
+    ],
+    "ans": 2,
+    "exp": "Rule: ঠিক মাথার ওপরে উল্লম্বভাবে ঝুলে থাকা বা ঘুরপাক খাওয়া বোঝাতে 'over' (বা 'directly above') বসে; এখানে প্রদত্ত অপশনগুলোতে 'over' একমাত্র সঠিক উত্তর।"
+  },
+  {
+    "id": "en14_068",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Smoke billowed outside into the basement vent.",
+      "Smoke billowed out from of the basement vent.",
+      "Smoke billowed off of the basement vent in standard UK writing.",
+      "Smoke billowed out of the basement vent as soon as the circuit shorted."
+    ],
+    "ans": 3,
+    "exp": "Rule: ভেতর থেকে বাইরে বেরিয়ে আসা বোঝাতে 'out of' ('walked out of the room', 'billowed out of the vent') প্রমিত। 'off of' আমেরিকান কথ্য ভাষায় শোনা গেলেও প্রমিত ও পরীক্ষার ইংরেজিতে পরিহার্য।"
+  },
+  {
+    "id": "en14_069",
+    "q": "What is the modern standard grammar consensus regarding ending a sentence with a preposition, as in \"That is the book I was looking for\"?",
+    "options": [
+      "It is completely natural and grammatically acceptable in modern standard English",
+      "It is allowed only in imperative commands",
+      "Prepositions must always be converted into adverbs at the end",
+      "It is a fatal grammatical error in all modern style guides"
+    ],
+    "ans": 0,
+    "exp": "Updated Modern Rule: উনিশ শতকের ল্যাটিন-প্রভাবিত পুরোনো নিষেধাজ্ঞা আধুনিক Oxford, Cambridge, Chicago ও Fowler's ব্যাকরণে বাতিল হয়েছে। 'What are you looking at?', 'She is easy to work with'-এর মতো Preposition Stranding সম্পূর্ণ স্বাভাবিক ও শুদ্ধ; কেবল অতি-আনুষ্ঠানিক লেখায় 'for which I was looking' ব্যবহৃত হতে পারে।"
+  },
+  {
+    "id": "en14_070",
+    "q": "Which verb requires NO preposition after it when used transitively in standard English?",
+    "options": [
+      "Listen",
+      "Enter",
+      "Arrive",
+      "Wait"
+    ],
+    "ans": 1,
+    "exp": "Exam Classic Rule! 'enter (a room/hall), discuss, order, resemble, emphasize, stress, reach, approach, marry, resign (a post), comprise, await, investigate'—এগুলোর পর সাধারণ অর্থে কোনো Preposition বসে না ('entered the room' — 'entered into the room' ভুল!)।"
+  },
+  {
+    "id": "en14_071",
+    "q": "When IS 'enter into' actually correct in standard English?",
+    "options": [
+      "When typing a password into a phone",
+      "When walking physically through a classroom door",
+      "When meaning to begin a formal agreement, contract, or discussion",
+      "Never under any circumstances"
+    ],
+    "ans": 2,
+    "exp": "Crucial Nuance! ভৌতভাবে কোনো কক্ষে প্রবেশ = 'enter the room' (কোনো Preposition নয়); কিন্তু কোনো চুক্তি, আলোচনা বা সম্পর্কে জড়ানো বোঝাতে 'enter into' ('enter into an agreement / a partnership / a debate') সম্পূর্ণ শুদ্ধ!"
+  },
+  {
+    "id": "en14_072",
+    "q": "Which sentence contains an unnecessary preposition?",
+    "options": [
+      "The committee thoroughly investigated the procurement leak.",
+      "The committee conducted an investigation into the procurement leak.",
+      "The committee looked into the procurement leak.",
+      "The committee thoroughly investigated into the procurement leak."
+    ],
+    "ans": 3,
+    "exp": "Exam Favorite Trap! Verb 'investigate' সরাসরি Object নেয় ('investigated the leak' — 'into' বসে না)। তবে Noun 'investigation'-এর পর 'into' বসে ('an investigation into...') এবং Phrasal Verb 'look into' শুদ্ধ!"
+  },
+  {
+    "id": "en14_073",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "We ordered three printers yesterday, and we placed an order for extra toner.",
+      "We ordered about three printers yesterday.",
+      "We ordered of three printers yesterday.",
+      "We ordered for three printers yesterday, and we placed an order extra toner."
+    ],
+    "ans": 0,
+    "exp": "Rule: Verb 'order' সরাসরি Object নেয় ('ordered three printers' — 'for' বসে না); কিন্তু Noun 'order'-এর পর 'for' বসে ('an order for extra toner')।"
+  },
+  {
+    "id": "en14_074",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "In spite the torrential rain, the outdoor book fair remained crowded.",
+      "Despite the torrential rain, the outdoor book fair remained crowded.",
+      "Despite that it rained heavily, the book fair remained crowded.",
+      "Despite of the torrential rain, the outdoor book fair remained crowded."
+    ],
+    "ans": 1,
+    "exp": "Golden Exam Rule! 'despite' = 'in spite of'। কখনোই 'despite of' লেখা যাবে না এবং 'in spite'-এর সাথে 'of' বাদ দেওয়া যাবে না! আর Clause বসাতে চাইলে 'despite the fact that...' বা 'although' লিখতে হয়।"
+  },
+  {
+    "id": "en14_075",
+    "q": "He worked _____ an interpreter at the UN summit, and he speaks French _____ a native.",
+    "options": [
+      "like, as",
+      "like, like",
+      "as, like",
+      "as, as"
+    ],
+    "ans": 2,
+    "exp": "Rule ('As' vs 'Like'): প্রকৃত পদবি, পেশা বা ভূমিকা বোঝাতে 'as' ('worked as an interpreter', 'used as a shelter'); আর কেবল সাদৃশ্য বা তুলনা বোঝাতে Preposition 'like' ('speaks like a native', 'swims like a fish') বসে!"
+  },
+  {
+    "id": "en14_076",
+    "q": "Compare \"As your mentor, I advise patience\" vs \"Like your mentor, I advise patience.\" What is the difference?",
+    "options": [
+      "First: I am not your mentor; second: I am your mentor",
+      "The first sentence is ungrammatical",
+      "Both sentences mean the exact same thing",
+      "First: I AM your mentor; second: I am someone else who agrees with your mentor"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'As your mentor' = আমি তোমার মেন্টর হিসেবে বলছি (বাস্তব ভূমিকা)। 'Like your mentor' = তোমার মেন্টরের মতো আমিও বলছি (আমি মেন্টর নই, অন্য কেউ)।"
+  },
+  {
+    "id": "en14_077",
+    "q": "The flight was diverted _____ severe crosswinds.",
+    "options": [
+      "because of",
+      "since",
+      "although",
+      "because"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'because, since, as' হলো Conjunction (এরপর Subject + Verb যুক্ত পূর্ণ Clause বসে); আর 'because of, due to, owing to, on account of' হলো Prepositional Phrase (এরপর Noun/Noun Phrase 'severe crosswinds' বসে)।"
+  },
+  {
+    "id": "en14_078",
+    "q": "The power outage was _____ a fallen transformer.",
+    "options": [
+      "because",
+      "due to",
+      "owing to of",
+      "for to"
+    ],
+    "ans": 1,
+    "exp": "Old vs Modern Note: প্রথাগত পরীক্ষায় 'due to' Adjective হিসেবে 'be' Verb-এর পরে ('The delay was due to fog') এবং 'owing to' Adverbial হিসেবে শুরুতে বা অন্য Verb-এর পরে ('Owing to fog, the train stopped') বসে। আধুনিক ইংরেজিতে 'due to' শুরুতেও ব্যাপক ব্যবহৃত, তবে 'be + due to' সর্বত্র মানক।"
+  },
+  {
+    "id": "en14_079",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "Regarding to your revised invoice, payment will be processed on Thursday.",
+      "Considering of your revised invoice, payment will be processed.",
+      "Regarding your revised invoice, payment will be processed on Thursday.",
+      "Concerning about your revised invoice, payment will be processed."
+    ],
+    "ans": 2,
+    "exp": "Rule: 'regarding, concerning, considering, barring, pending, respecting' নিজেরাই সম্পূর্ণ Preposition; তাই এদের পর কখনোই অতিরিক্ত 'to / about / of' বসে না ('regarding to' ভুল!)।"
+  },
+  {
+    "id": "en14_080",
+    "q": "Everyone attended the farewell banquet _____ the two interns stuck in Sylhet.",
+    "options": [
+      "toward",
+      "besides",
+      "along",
+      "but"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'but' যখন Preposition হিসেবে বসে তখন এর অর্থ হয় 'ব্যতীত / ছাড়া' ('except': 'everyone but him')। বিপরীতে 'besides' মানে 'ছাড়াও / অতিরিক্ত হিসেবে' ('in addition to')।"
+  },
+  {
+    "id": "en14_081",
+    "q": "_____ English and Bangla, she can read classical Persian poetry.",
+    "options": [
+      "Besides",
+      "Beside",
+      "Without",
+      "Except"
+    ],
+    "ans": 0,
+    "exp": "Rule: ইংরেজি ও বাংলার 'পাশাপাশি / অতিরিক্ত হিসেবে' (in addition to) ফার্সি পড়তে পারে বোঝাতে 'Besides' সঠিক। 'Except' বসালে বাদ দেওয়া বোঝাত, আর 'Beside' মানে 'পাশে'।"
+  },
+  {
+    "id": "en14_082",
+    "q": "Critics often compare his lyrical prose _____ flowing river water.",
+    "options": [
+      "upon",
+      "to",
+      "against",
+      "among"
+    ],
+    "ans": 1,
+    "exp": "Rule ('Compare to' vs 'Compare with'): দুটি ভিন্ন শ্রেণির বস্তুর মধ্যে কাব্যিক সাদৃশ্য বোঝাতে 'compare to' ('compare prose to river water', 'compare life to a stage'); আর একই শ্রেণির দুটি জিনিসের মিল-অমিল বিশ্লেষণ করতে 'compare with' ('compare Dhaka with Kolkata') বসে।"
+  },
+  {
+    "id": "en14_083",
+    "q": "Let us compare this year's rice yield _____ last year's harvest figures.",
+    "options": [
+      "into",
+      "onto",
+      "with",
+      "by"
+    ],
+    "ans": 2,
+    "exp": "Rule: একই জাতীয় দুটি উপাত্তের (এ বছরের ফলন বনাম গত বছরের ফলন) বিস্তারিত তুলনা বোঝাতে 'compare with' প্রমিত পরীক্ষায় প্রথম পছন্দ। (আধুনিক ইংরেজিতে 'compare to'-ও কখনো দেখা যায়, তবে এখানে 'with' একমাত্র সঠিক অপশন।)"
+  },
+  {
+    "id": "en14_084",
+    "q": "Thousands perished after the quake, though the old sailor died _____ pneumonia.",
+    "options": [
+      "from",
+      "with",
+      "by",
+      "of"
+    ],
+    "ans": 3,
+    "exp": "Classic Exam Distinction! রোগে মারা যাওয়া = 'die of' ('die of cholera, cancer, pneumonia, hunger'); অতিরিক্ত কাজ, আঘাত বা বিষক্রিয়া (পরোক্ষ কারণ) = 'die from' ('die from overwork, wounds, snakebite'); দেশের জন্য আত্মত্যাগ = 'die for'; আর দুর্ঘটনা/সহিংসতায় = 'die by' ('die by violence/poison')।"
+  },
+  {
+    "id": "en14_085",
+    "q": "Several marathon runners collapsed and one nearly died _____ severe dehydration.",
+    "options": [
+      "from",
+      "for",
+      "with",
+      "into"
+    ],
+    "ans": 0,
+    "exp": "Rule: কোনো রোগ নয় বরং বাহ্যিক বা পরোক্ষ কারণ (পানিশূন্যতা, ক্ষত, অতিরিক্ত পরিশ্রম) থেকে মৃত্যু বোঝাতে 'die from' ('died from dehydration / overwork / injuries') ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en14_086",
+    "q": "I agree _____ you on the diagnosis, and the board will agree _____ your proposed budget.",
+    "options": [
+      "on, with",
+      "with, to",
+      "with, by",
+      "to, with"
+    ],
+    "ans": 1,
+    "exp": "Rule: ব্যক্তির সাথে একমত = 'agree with' ('agree with you'); কোনো প্রস্তাব বা শর্তে রাজি হওয়া = 'agree to' ('agree to a proposal/plan'); আর আলোচনার পর কোনো নির্দিষ্ট বিষয়ে সর্বসম্মত হওয়া = 'agree on' ('agree on a date/price')।"
+  },
+  {
+    "id": "en14_087",
+    "q": "His grandfather used to deal _____ handloom silk, while his sister deals _____ maritime insurance claims.",
+    "options": [
+      "on, with",
+      "with, in",
+      "in, with",
+      "in, by"
+    ],
+    "ans": 2,
+    "exp": "Rule ('Deal in' vs 'Deal with'): কোনো পণ্যের ব্যবসা করা = 'deal in' ('deal in silk, rice, spices'); আর কোনো ব্যক্তি, সমস্যা বা দায়িত্ব সামলানো/আচরণ করা = 'deal with' ('deal with clients, deal with a crisis')।"
+  },
+  {
+    "id": "en14_088",
+    "q": "The coach was angry _____ the goalkeeper _____ missing the penalty.",
+    "options": [
+      "by, with",
+      "to, at",
+      "at, to",
+      "with, for"
+    ],
+    "ans": 3,
+    "exp": "Rule: ব্যক্তির ওপর রাগান্বিত = 'angry with' (UK/US উভয়েই মানক; US-এ 'mad at/angry at someone'-ও চলে); কোনো আচরণ বা ঘটনার ওপর রাগান্বিত = 'angry at/about something'; আর নির্দিষ্ট কারণের জন্য = 'for + V-ing' ('for missing')।"
+  },
+  {
+    "id": "en14_089",
+    "q": "The elderly craftsman is blind _____ one eye, yet he is never blind _____ his apprentices' mistakes.",
+    "options": [
+      "in, to",
+      "to, in",
+      "of, of",
+      "from, to"
+    ],
+    "ans": 0,
+    "exp": "Rule: চোখে অন্ধ (দৃষ্টিহীন) = 'blind in/of one eye' ('blind in the left eye' আধুনিক ইংরেজিতে সবচেয়ে প্রচলিত); আর কারো দোষ-ত্রুটি দেখেও না দেখা (উদাসীন) = 'blind to' ('blind to his son's faults')।"
+  },
+  {
+    "id": "en14_090",
+    "q": "True contentment consists _____ gratitude, whereas the committee consists _____ nine members.",
+    "options": [
+      "of, in",
+      "in, of",
+      "in, with",
+      "with, of"
+    ],
+    "ans": 1,
+    "exp": "Exam Classic Pair! 'consist of' = গঠিত হওয়া ('made up of': 'consists of nine members'); কিন্তু 'consist in' = নিহিত থাকা ('lies in': 'Happiness consists in contentment')!"
+  },
+  {
+    "id": "en14_091",
+    "q": "Nadia married _____ a marine engineer, and her cousin is married _____ an architect.",
+    "options": [
+      "with, to",
+      "to, with",
+      "no preposition, to",
+      "with, with"
+    ],
+    "ans": 2,
+    "exp": "Exam Classic Trap! Active Verb 'marry'-এর পর কখনোই 'with' বা 'to' বসে না ('Nadia married an engineer')! কিন্তু Passive বা Adjective 'married'-এর পর সর্বদা 'to' বসে ('is married to an architect' — 'married with' ভুল!)।"
+  },
+  {
+    "id": "en14_092",
+    "q": "We finally reached _____ the ferry terminal ten minutes before departure.",
+    "options": [
+      "to",
+      "at",
+      "in",
+      "no preposition"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'reach' একটি Transitive Verb — তাই এর পর কোনো Preposition ('at/to/in') বসে না ('reached the terminal')। কিন্তু 'arrive at the terminal' এবং 'get to the terminal' প্রমিত।"
+  },
+  {
+    "id": "en14_093",
+    "q": "The entire coastal district is eagerly awaiting _____ the cyclone warning update.",
+    "options": [
+      "no preposition",
+      "for",
+      "to",
+      "on"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'await' = 'wait for'। তাই 'await'-এর পর 'for' বসালে Redundancy ভুল হয় ('awaiting the update' সঠিক; 'waiting for the update' সঠিক; 'awaiting for' ভুল!)।"
+  },
+  {
+    "id": "en14_094",
+    "q": "The new agricultural syllabus comprises _____ twelve practical modules.",
+    "options": [
+      "in",
+      "no preposition",
+      "of",
+      "with"
+    ],
+    "ans": 1,
+    "exp": "Rule: Active Voice-এ 'comprise' = 'consist of' / 'be composed of'। তাই প্রমিত পরীক্ষায় 'comprises' সরাসরি Object নেয় ('comprises twelve modules' — 'comprises of' অপ্রমিত)।"
+  },
+  {
+    "id": "en14_095",
+    "q": "The draft lacks _____ clarity, though there is no lack _____ enthusiasm.",
+    "options": [
+      "of, of",
+      "of, in",
+      "no preposition, of",
+      "in, for"
+    ],
+    "ans": 2,
+    "exp": "Rule: Verb 'lack' সরাসরি Object নেয় ('lacks clarity' — 'of' বা 'in' বসে না); কিন্তু Noun 'lack'-এর পর 'of' বসে ('a lack of enthusiasm') এবং Adjective 'lacking'-এর পর 'in' বসে ('lacking in clarity')।"
+  },
+  {
+    "id": "en14_096",
+    "q": "We discussed _____ the monsoon budget during a long discussion _____ flood defenses.",
+    "options": [
+      "about, about",
+      "about, of",
+      "on, on",
+      "no preposition, about"
+    ],
+    "ans": 3,
+    "exp": "Rule: Verb 'discuss'-এর পর কখনোই 'about' বা 'on' বসে না ('discussed the budget'); কিন্তু Noun 'discussion'-এর পর 'about / on / of' বসে ('a discussion about flood defenses')।"
+  },
+  {
+    "id": "en14_097",
+    "q": "The foal strongly resembles _____ its dam, bearing an uncanny resemblance _____ her markings.",
+    "options": [
+      "no preposition, to",
+      "with, with",
+      "to, with",
+      "to, to"
+    ],
+    "ans": 0,
+    "exp": "Rule: Verb 'resemble'-এর পর কোনো Preposition বসে না ('resembles its dam'); কিন্তু Noun 'resemblance'-এর পর 'to' বসে ('a resemblance to her markings')।"
+  },
+  {
+    "id": "en14_098",
+    "q": "The dean emphasized _____ lab safety, placing special emphasis _____ eye protection.",
+    "options": [
+      "on, on",
+      "no preposition, on",
+      "on, to",
+      "upon, in"
+    ],
+    "ans": 1,
+    "exp": "Rule: Verb 'emphasize' ও 'stress' সরাসরি Object নেয় ('emphasized lab safety' — 'on' বসে না); কিন্তু Noun 'emphasis'-এর পর 'on / upon' বসে ('put emphasis on eye protection')।"
+  },
+  {
+    "id": "en14_099",
+    "q": "Instead _____ complaining, she focused _____ solving the wiring fault.",
+    "options": [
+      "from, at",
+      "of, to",
+      "of, on",
+      "to, in"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'instead of + V-ing' ('পরিবর্তে') এবং 'focus on + V-ing / Noun' ('মনোযোগ দেওয়া') — ইংরেজিতে Preposition-এর পর Verb এলে তা সর্বদা Gerund ('V-ing') হয়; তাই 'of, on' সঠিক।"
+  },
+  {
+    "id": "en14_100",
+    "q": "This ceramic glaze differs _____ the traditional formula, and I must respectfully differ _____ your estimate.",
+    "options": [
+      "with, from",
+      "to, with",
+      "from, against",
+      "from, with"
+    ],
+    "ans": 3,
+    "exp": "Rule ('Differ from' vs 'Differ with'): দুটি বস্তুর বৈশিষ্ট্য আলাদা হওয়া (ভিন্ন হওয়া) = 'differ from'; আর কোনো ব্যক্তির সাথে মতবিরোধ করা (disagree) = 'differ with (someone) on/about (something)'।"
+  },
+  {
+    "id": "en14_101",
+    "q": "The tearful traveler parted _____ her family at the pier, reluctant to part _____ her grandmother's locket.",
+    "options": [
+      "from, with",
+      "by, with",
+      "with, from",
+      "from, of"
+    ],
+    "ans": 0,
+    "exp": "Rule ('Part from' vs 'Part with'): কোনো ব্যক্তি থেকে বিদায় নেওয়া/বিচ্ছিন্ন হওয়া = 'part from (a person)'; আর কোনো প্রিয় বস্তু বা সম্পদ হাতছাড়া করা = 'part with (a thing)'।"
+  },
+  {
+    "id": "en14_102",
+    "q": "She deeply cares _____ climate justice, and she also cares _____ her bedridden grandfather.",
+    "options": [
+      "for, to",
+      "about, for",
+      "of, for",
+      "with, about"
+    ],
+    "ans": 1,
+    "exp": "Rule: কোনো বিষয় বা মানুষের প্রতি গুরুত্ব/উদ্বেগ অনুভব করা = 'care about'; আর কারো দেখাশোনা/সেবা করা (অথবা পছন্দ করা — বিশেষত নেতিবাচক/প্রশ্নবোধকে 'Would you care for tea?') = 'care for'।"
+  },
+  {
+    "id": "en14_103",
+    "q": "Every navigator is familiar _____ this lighthouse, and its beacon is familiar _____ local fishermen.",
+    "options": [
+      "with, for",
+      "by, to",
+      "with, to",
+      "to, with"
+    ],
+    "ans": 2,
+    "exp": "Rule: ব্যক্তি কোনো বিষয়ের সাথে পরিচিত = 'person + familiar with + thing' ('navigator is familiar with this lighthouse'); আর কোনো বস্তু/বিষয় ব্যক্তির কাছে পরিচিত = 'thing + familiar to + person' ('beacon is familiar to fishermen')!"
+  },
+  {
+    "id": "en14_104",
+    "q": "The stranded hikers were deeply grateful _____ the villagers _____ their warm hospitality.",
+    "options": [
+      "with, for",
+      "to, of",
+      "for, to",
+      "to, for"
+    ],
+    "ans": 3,
+    "exp": "Rule: ব্যক্তির প্রতি কৃতজ্ঞ = 'grateful / thankful / indebted to (a person)'; আর কোনো উপকার বা বস্তুর জন্য কৃতজ্ঞ = 'grateful for (something)'। তাই 'to, for' একমাত্র সঠিক।"
+  },
+  {
+    "id": "en14_105",
+    "q": "The contractor apologized _____ the residents _____ the unexpected water cutoff.",
+    "options": [
+      "to, for",
+      "at, about",
+      "with, for",
+      "for, to"
+    ],
+    "ans": 0,
+    "exp": "Rule: ব্যক্তির কাছে ক্ষমা চাওয়া = 'apologize to (someone)'; আর কোনো ভুল কাজ বা অসুবিধার জন্য ক্ষমা চাওয়া = 'apologize for (something / V-ing)'। তাই 'to, for' সঠিক।"
+  },
+  {
+    "id": "en14_106",
+    "q": "The fielder threw the ball gently _____ the wicketkeeper, whereas the angry monkey threw pebbles _____ the tourists.",
+    "options": [
+      "into, at",
+      "to, at",
+      "at, to",
+      "for, on"
+    ],
+    "ans": 1,
+    "exp": "Rule ('To' vs 'At' — Friendly vs Aggressive): ধরার জন্য বন্ধুত্বপূর্ণভাবে ছোড়া/ডাকা = 'throw to / shout to'; কিন্তু আঘাত করার বা রাগের উদ্দেশ্যে লক্ষ্য করে ছোড়া/চিৎকার করা = 'throw at / shout at'!"
+  },
+  {
+    "id": "en14_107",
+    "q": "The advisory panel is composed _____ seven senior hydrologists.",
+    "options": [
+      "with",
+      "by",
+      "of",
+      "from"
+    ],
+    "ans": 2,
+    "exp": "Rule: 'be composed of' (= গঠিত) সর্বদা 'of' গ্রহণ করে ('by' বা 'with' নয়)। একইভাবে 'be made up of' এবং 'consist of'। (তবে 'composed by' = সংগীত/কবিতা রচিত হওয়া।)"
+  },
+  {
+    "id": "en14_108",
+    "q": "Applicants must obtain clearance prior _____ entering the restricted archive.",
+    "options": [
+      "from",
+      "before",
+      "than",
+      "to"
+    ],
+    "ans": 3,
+    "exp": "Rule: 'prior to' (= পূর্বে / before) একটি Fixed Prepositional Phrase, যার পর Noun বা Gerund ('prior to entering') বসে। 'prior than' বা 'prior before' অশুদ্ধ।"
+  },
+  {
+    "id": "en14_109",
+    "q": "The ferry service was suspended owing _____ dense visibility across the estuary.",
+    "options": [
+      "to",
+      "by",
+      "for",
+      "of"
+    ],
+    "ans": 0,
+    "exp": "Rule: 'owing to' (= কারণে / because of) একটি স্থায়ী Compound Preposition যা সর্বদা 'to' নেয় এবং এরপর Noun Phrase ('dense visibility') বসে। 'owing for' বা 'owing of' ভুল।"
+  },
+  {
+    "id": "en14_110",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "She accepted the environmental award by behalf of the research team.",
+      "She accepted the environmental award on behalf of the entire research team.",
+      "She accepted the environmental award in behalf of the entire research team in UK English.",
+      "She accepted the environmental award at behalf of the research team."
+    ],
+    "ans": 1,
+    "exp": "Rule: 'কারো পক্ষ হয়ে / প্রতিনিধি হিসেবে' বোঝাতে ব্রিটিশ ও আমেরিকান প্রমিত ইংরেজিতে 'on behalf of' মানক। (আমেরিকান ইংরেজিতে 'in behalf of' কখনো 'কারো কল্যাণে/স্বার্থে' অর্থে ব্যবহৃত হলেও 'on behalf of' সর্বত্র প্রমিত।)"
+  },
+  {
+    "id": "en14_111",
+    "q": "Everything was arranged strictly _____ accordance with the municipal bylaws.",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "by"
+    ],
+    "ans": 2,
+    "exp": "Rule: Fixed Complex Preposition — 'in accordance with' (= অনুযায়ী/মেনে), 'in compliance with', 'in contrast to', 'in addition to', 'in favor of'। 'on accordance' বা 'by accordance' ভুল।"
+  },
+  {
+    "id": "en14_112",
+    "q": "The monument stands as a solemn tribute _____ the language martyrs of 1952.",
+    "options": [
+      "for",
+      "of",
+      "toward",
+      "to"
+    ],
+    "ans": 3,
+    "exp": "Rule: Noun 'tribute' (= শ্রদ্ধাঞ্জলি)-এর পর সর্বদা Preposition 'to' বসে ('a tribute to the martyrs', 'pay tribute to')। 'tribute for' বা 'tribute of' অপ্রমিত।"
+  }
+]
