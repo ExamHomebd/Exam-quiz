@@ -1,13 +1,12 @@
 {
-  "subject": "English Grammar, Vocabulary & Comprehension",
-  "total_chapters": 30,
-  "total_questions": 3441,
+  "subject": "English Grammar, Vocabulary & Literature",
   "chapters": [
     {
       "ch": 1,
       "title": "Parts of Speech & Same Word Identification",
       "file": "ch01_parts_of_speech.json",
       "count": 125,
+      "ready": true
     },
     {
       "ch": 2,
@@ -209,6 +208,20 @@
       "ch": 30,
       "title": "Translation, Literary Terms & Reading Comprehension",
       "file": "ch30_translation_literature_rc.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 31,
+      "title": "English Literature: Periods, Authors, Works & Quotes",
+      "file": "ch31_english_literature.json",
+      "count": 120,
+      "ready": true
+    },
+    {
+      "ch": 32,
+      "title": "Pinpoint Error Detection / Spot the Error",
+      "file": "ch32_error_detection.json",
       "count": 112,
       "ready": true
     }
