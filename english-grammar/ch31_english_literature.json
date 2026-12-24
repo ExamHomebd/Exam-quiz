@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "en31_001",
+    "q": "Which historical span is traditionally recognized as the Old English (Anglo-Saxon) Period?",
+    "options": [
+      "450–1066",
+      "1066–1500",
+      "1500–1660",
+      "1660–1798"
+    ],
+    "ans": 0,
+    "exp": "English Literary Periods: ৪৫০ খ্রিস্টাব্দে অ্যাংলো-স্যাক্সনদের ব্রিটেন আগমন থেকে ১০৬৬ সালে নর্মান বিজয় (Norman Conquest) পর্যন্ত সময়কালকে Old English বা Anglo-Saxon Period বলা হয়। এর শ্রেষ্ঠ নিদর্শন 'Beowulf'।"
+  },
+  {
+    "id": "en31_002",
+    "q": "What is the oldest surviving epic poem in Old English literature?",
+    "options": [
+      "The Canterbury Tales",
+      "Beowulf",
+      "Paradise Lost",
+      "The Faerie Queene"
+    ],
+    "ans": 1,
+    "exp": "Old English Epic ('Beowulf'): অজ্ঞাতনামা কবির রচিত ৩,১৮২ পঙ্‌ক্তির মহাকাব্য 'Beowulf' ইংরেজি সাহিত্যের প্রাচীনতম টিকে থাকা মহাকাব্য, যার কেন্দ্রীয় চরিত্র বীর বেওউলফ, রাজা হ্রোথগার ও দানব গ্রেন্ডেল।"
+  },
+  {
+    "id": "en31_003",
+    "q": "Which historical event in 1066 marked the end of the Old English Period and the beginning of the Middle English Period?",
+    "options": [
+      "The invention of the printing press",
+      "The signing of Magna Carta",
+      "The Norman Conquest of England",
+      "The accession of Queen Elizabeth I"
+    ],
+    "ans": 2,
+    "exp": "Middle English Milestone: ১০৬৬ সালে হেস্টিংসের যুদ্ধে (Battle of Hastings) নর্মান্ডির ডিউক উইলিয়ামের বিজয়ের মাধ্যমে ইংরেজি ভাষা ও সাহিত্যে ফরাসি প্রভাব শুরু হয় এবং Middle English Period (1066–1500)-এর সূচনা ঘটে।"
+  },
+  {
+    "id": "en31_004",
+    "q": "Who is universally hailed as the 'Father of English Literature' and the 'Father of English Poetry'?",
+    "options": [
+      "William Shakespeare",
+      "Edmund Spenser",
+      "John Milton",
+      "Geoffrey Chaucer"
+    ],
+    "ans": 3,
+    "exp": "Middle English Master: জিওফ্রে চসার (Geoffrey Chaucer, আনু. ১৩৪০–১৪০০)-কে ইংরেজি সাহিত্য ও ইংরেজি কবিতার জনক বলা হয়। তিনি লন্ডনের East Midland উপভাষাকে সাহিত্যের প্রমিত ভাষায় রূপ দেন।"
+  },
+  {
+    "id": "en31_005",
+    "q": "In Geoffrey Chaucer's 'The Canterbury Tales', where are the thirty pilgrims traveling?",
+    "options": [
+      "To the shrine of St. Thomas Becket in Canterbury",
+      "To Westminster Abbey in London",
+      "To the ancient stone circle at Stonehenge",
+      "To the university town of Oxford"
+    ],
+    "ans": 0,
+    "exp": "'The Canterbury Tales': চসারের এই অমর কাব্যে লন্ডনের Tabard Inn থেকে প্রায় ৩০ জন তীর্থযাত্রী ক্যান্টারবেরি ক্যাথেড্রালে সেন্ট টমাস বেকেটের সমাধি দর্শনে যাওয়ার পথে গল্প বলার প্রতিযোগিতায় অংশ নেন।"
+  },
+  {
+    "id": "en31_006",
+    "q": "Who wrote the famous Middle English dream-vision allegory 'Piers Plowman'?",
+    "options": [
+      "John Gower",
+      "William Langland",
+      "Sir Thomas Malory",
+      "John Wycliffe"
+    ],
+    "ans": 1,
+    "exp": "Middle English Literature: চতুর্দশ শতকের কবি উইলিয়াম ল্যাংল্যান্ড 'Piers Plowman' রচনা করেন, যেখানে সমাজ ও গির্জার দুর্নীতির বিরুদ্ধে তীক্ষ্ণ ব্যঙ্গ ও ধর্মীয় রূপক ফুটে উঠেছে।"
+  },
+  {
+    "id": "en31_007",
+    "q": "Who compiled the celebrated Arthurian prose romance 'Le Morte d'Arthur'?",
+    "options": [
+      "Geoffrey Chaucer",
+      "Thomas More",
+      "Sir Thomas Malory",
+      "Francis Bacon"
+    ],
+    "ans": 2,
+    "exp": "Late Middle English Prose: স্যার টমাস ম্যালোরি 'Le Morte d'Arthur' (১৪৮৫ সালে উইলিয়াম ক্যাক্সটন কর্তৃক মুদ্রিত) রচনা করেন, যা রাজা আর্থার ও নাইটস অব দ্য রাউন্ড টেবিলের কাহিনিকে অমর করে।"
+  },
+  {
+    "id": "en31_008",
+    "q": "Who introduced the printing press to England in 1476, revolutionizing English literature?",
+    "options": [
+      "Johannes Gutenberg",
+      "Thomas Wyatt",
+      "John Wycliffe",
+      "William Caxton"
+    ],
+    "ans": 3,
+    "exp": "Printing Milestone: ১৪৭৬ সালে উইলিয়াম ক্যাক্সটন (William Caxton) ইংল্যান্ডের ওয়েস্টমিনস্টারে প্রথম ছাপাখানা স্থাপন করেন এবং চসারের 'The Canterbury Tales' ও ম্যালোরির 'Le Morte d'Arthur' মুদ্রণ করেন।"
+  },
+  {
+    "id": "en31_009",
+    "q": "Which sub-period of the English Renaissance (1500–1660) is hailed as the 'Golden Age of English Literature'?",
+    "options": [
+      "The Elizabethan Age (1558–1603)",
+      "The Commonwealth Period (1649–1660)",
+      "The Caroline Age (1625–1649)",
+      "The Preparation Age (1500–1558)"
+    ],
+    "ans": 0,
+    "exp": "Renaissance Sub-periods: রানি প্রথম এলিজাবেথের শাসনকাল (১৫৫৮–১৬০৩) ইংরেজি সাহিত্যের স্বর্ণযুগ (Golden Age); এই যুগেই শেক্সপিয়ার, মার্লো, স্পেন্সার ও বেকনের মতো দিকপালদের আবির্ভাব ঘটে।"
+  },
+  {
+    "id": "en31_010",
+    "q": "The Jacobean Age (1603–1625) in English literature is named after which monarch?",
+    "options": [
+      "King Charles I",
+      "King James I",
+      "King Henry VIII",
+      "King Charles II"
+    ],
+    "ans": 1,
+    "exp": "Jacobean Period: ল্যাটিন শব্দ 'Jacobus' (অর্থ James) থেকে 'Jacobean' নামটি এসেছে। রাজা প্রথম জেমসের আমলে (১৬০৩–১৬২৫) শেক্সপিয়ারের মহান ট্র্যাজেডিগুলো, জন ডান এবং King James Bible (১৬১১) রচিত হয়।"
+  },
+  {
+    "id": "en31_011",
+    "q": "Why was the Restoration Period (1660–1700) given its name?",
+    "options": [
+      "The Roman Empire regained control of Britain",
+      "All medieval monasteries were rebuilt",
+      "The English monarchy was restored under King Charles II",
+      "Old English replaced French in parliament"
+    ],
+    "ans": 2,
+    "exp": "Restoration Period (1660–1700): অলিভার ক্রমওয়েলের পিউরিটান শাসনের অবসান ঘটিয়ে ১৬৬০ সালে রাজা দ্বিতীয় চার্লসের সিংহাসন পুনরুদ্ধারের মাধ্যমে এই যুগের সূচনা হয় এবং বন্ধ থাকা নাট্যশালাগুলো পুনরায় খুলে দেওয়া হয়।"
+  },
+  {
+    "id": "en31_012",
+    "q": "Which literary era is characterized by reason, satire, heroic couplets, and imitation of classical Greek and Roman writers?",
+    "options": [
+      "The Romantic Period",
+      "The Anglo-Saxon Period",
+      "The Postmodern Period",
+      "The Neoclassical (Augustan) Period"
+    ],
+    "ans": 3,
+    "exp": "Neoclassical Period (1660–1798): যুক্তিবাদ, শৃঙ্খলা, ব্যঙ্গরচনা (Satire) ও Heroic Couplet-এর আধিপত্য এই যুগের মূল বৈশিষ্ট্য; ড্রাইডেন, আলেকজান্ডার পোপ ও জনাথন সুইফট এই যুগের প্রধান লেখক।"
+  },
+  {
+    "id": "en31_013",
+    "q": "Which landmark publication in 1798 officially inaugurated the Romantic Period in English literature?",
+    "options": [
+      "Lyrical Ballads by William Wordsworth and S.T. Coleridge",
+      "Songs of Innocence by William Blake",
+      "The Prelude by William Wordsworth",
+      "Pride and Prejudice by Jane Austen"
+    ],
+    "ans": 0,
+    "exp": "Romantic Period Milestone (1798–1832): ১৭৯৮ সালে উইলিয়াম ওয়ার্ডসওয়ার্থ ও স্যামুয়েল টেলর কোলরিজের যৌথ কাব্যগ্রন্থ 'Lyrical Ballads' প্রকাশের মাধ্যমে ইংরেজি সাহিত্যে রোমান্টিক যুগের আনুষ্ঠানিক সূচনা হয়।"
+  },
+  {
+    "id": "en31_014",
+    "q": "Which period of English literature (1832–1901) reflects rapid industrialization, scientific doubt, and social reform?",
+    "options": [
+      "The Jacobean Period",
+      "The Victorian Period",
+      "The Augustan Period",
+      "The Elizabethan Period"
+    ],
+    "ans": 1,
+    "exp": "Victorian Period (1832–1901): রানি ভিক্টোরিয়ার শাসনামল ঘিরে আবর্তিত এই যুগে শিল্পবিপ্লব, ডারউইনের বিবর্তনবাদের ফলে সৃষ্ট ধর্মীয় সংশয় ('Victorian Compromise') ও সামাজিক সংস্কারের প্রতিফলন দেখা যায়।"
+  },
+  {
+    "id": "en31_015",
+    "q": "Who authored the influential Renaissance political treatise 'Utopia' (1516)?",
+    "options": [
+      "Sir Philip Sidney",
+      "Francis Bacon",
+      "Sir Thomas More",
+      "Niccolò Machiavelli"
+    ],
+    "ans": 2,
+    "exp": "Renaissance Humanism: স্যার টমাস মোর ১৫১৬ সালে ল্যাটিন ভাষায় 'Utopia' রচনা করেন, যেখানে একটি কাল্পনিক আদর্শ রাষ্ট্রের বর্ণনা দেওয়া হয়েছে। 'Utopia' শব্দের গ্রিক অর্থ 'nowhere' বা কোথাও নয়।"
+  },
+  {
+    "id": "en31_016",
+    "q": "Who is celebrated as 'The Poet's Poet' in English literature?",
+    "options": [
+      "John Keats",
+      "William Wordsworth",
+      "Christopher Marlowe",
+      "Edmund Spenser"
+    ],
+    "ans": 3,
+    "exp": "Literary Title ('The Poet's Poet'): চার্লস ল্যাম্ব এডমন্ড স্পেন্সারকে 'The Poet's Poet' উপাধি দেন; তাঁর বিখ্যাত রূপক মহাকাব্য 'The Faerie Queene' এবং তাঁর উদ্ভাবিত ৯-চরণের ছন্দকে Spenserian Stanza বলে।"
+  },
+  {
+    "id": "en31_017",
+    "q": "Which playwright is recognized as the 'Father of English Tragedy' and pioneer of blank verse in drama?",
+    "options": [
+      "Christopher Marlowe",
+      "Ben Jonson",
+      "William Shakespeare",
+      "Thomas Kyd"
+    ],
+    "ans": 0,
+    "exp": "Elizabethan Drama: ক্রিস্টোফার মার্লো (১৫৬৪–১৫৯৩)-কে ইংরেজি ট্র্যাজেডির জনক বলা হয়। তাঁর অমর সৃষ্টি 'Doctor Faustus', 'Tamburlaine the Great', 'The Jew of Malta' এবং 'Edward II'।"
+  },
+  {
+    "id": "en31_018",
+    "q": "Which famous dramatist was NOT a member of the 'University Wits'?",
+    "options": [
+      "Christopher Marlowe",
+      "William Shakespeare",
+      "Robert Greene",
+      "Thomas Nashe"
+    ],
+    "ans": 1,
+    "exp": "University Wits Trap! অক্সফোর্ড ও কেমব্রিজের শিক্ষিত নাট্যকারদের (Marlowe, Greene, Nashe, Lodge, Peele, Lyly এবং সহযোগী Kyd) 'University Wits' বলা হতো। উইলিয়াম শেক্সপিয়ার কখনো বিশ্ববিদ্যালয়ে পড়েননি!"
+  },
+  {
+    "id": "en31_019",
+    "q": "From which Christopher Marlowe play does the famous line \"Was this the face that launched a thousand ships\" come?",
+    "options": [
+      "The Jew of Malta",
+      "Edward II",
+      "Doctor Faustus",
+      "Tamburlaine the Great"
+    ],
+    "ans": 2,
+    "exp": "Famous Quote: মার্লোর 'Doctor Faustus' নাটকে মেফিস্টোফিলিস যখন ট্রয়ের হেলেনের আত্মাকে হাজির করে, তখন ফস্টাস মুগ্ধ হয়ে বিখ্যাত এই উক্তিটি করেন ('...and burnt the topless towers of Ilium')।"
+  },
+  {
+    "id": "en31_020",
+    "q": "Who wrote the pioneering Elizabethan revenge tragedy 'The Spanish Tragedy'?",
+    "options": [
+      "John Webster",
+      "Christopher Marlowe",
+      "Ben Jonson",
+      "Thomas Kyd"
+    ],
+    "ans": 3,
+    "exp": "Elizabethan Revenge Tragedy: টমাস কিড রচিত 'The Spanish Tragedy' ইংরেজি সাহিত্যের প্রথম জনপ্রিয় প্রতিশোধমূলক ট্র্যাজেডি, যা পরবর্তীকালে শেক্সপিয়ারের 'Hamlet' নাটককে গভীরভাবে প্রভাবিত করে।"
+  },
+  {
+    "id": "en31_021",
+    "q": "Who is hailed as the 'Father of the English Essay' and wrote \"Reading maketh a full man\"?",
+    "options": [
+      "Francis Bacon",
+      "Charles Lamb",
+      "Joseph Addison",
+      "Jonathan Swift"
+    ],
+    "ans": 0,
+    "exp": "Father of English Essay: ফ্রান্সিস বেকন তাঁর সংক্ষিপ্ত ও প্রজ্ঞাপূর্ণ প্রবন্ধের (যেমন 'Of Studies', 'Of Truth', 'Of Revenge') জন্য খ্যাত। 'Of Studies' প্রবন্ধেই রয়েছে \"Reading maketh a full man; conference a ready man; and writing an exact man\"।"
+  },
+  {
+    "id": "en31_022",
+    "q": "In which Francis Bacon essay does the famous aphorism \"Revenge is a kind of wild justice\" appear?",
+    "options": [
+      "Of Studies",
+      "Of Revenge",
+      "Of Truth",
+      "Of Friendship"
+    ],
+    "ans": 1,
+    "exp": "Francis Bacon's Essays: 'Of Revenge' প্রবন্ধের প্রথম বাক্যই হলো \"Revenge is a kind of wild justice\" (= প্রতিশোধ এক ধরনের বন্য বিচার), যা আইন দ্বারা দমন করা উচিত বলে বেকন মত দেন।"
+  },
+  {
+    "id": "en31_023",
+    "q": "How many sonnets did William Shakespeare compose, and what is the standard rhyme scheme of a Shakespearean sonnet?",
+    "options": [
+      "108 sonnets; ABBA ABBA CDE CDE",
+      "154 sonnets; ABBA ABBA CDCD EE",
+      "154 sonnets; ABAB CDCD EFEF GG",
+      "126 sonnets; AABB CCDD EEFF GG"
+    ],
+    "ans": 2,
+    "exp": "Shakespeare's Sonnets: শেক্সপিয়ার মোট ১৫৪টি সনেট (এবং ৩৭টি নাটক) রচনা করেন। তাঁর সনেটে তিনটি Quatrain ও একটি সমাপনী Rhyming Couplet থাকে, যার অন্ত্যমিল বিন্যাস ABAB CDCD EFEF GG।"
+  },
+  {
+    "id": "en31_024",
+    "q": "Which four plays are universally grouped together as William Shakespeare's 'Four Great Tragedies'?",
+    "options": [
+      "Hamlet, Julius Caesar, Romeo and Juliet, and The Tempest",
+      "Macbeth, Othello, The Merchant of Venice, and Twelfth Night",
+      "King Lear, Coriolanus, Antony and Cleopatra, and As You Like It",
+      "Hamlet, Othello, King Lear, and Macbeth"
+    ],
+    "ans": 3,
+    "exp": "Shakespeare's Four Great Tragedies: শেক্সপিয়ারের সাহিত্যজীবনের শিখরে (১৬০০–১৬০৬) রচিত চারটি মহা-ট্র্যাজেডি হলো 'Hamlet', 'Othello', 'King Lear' এবং 'Macbeth' — বিসিএস পরীক্ষার অন্যতম প্রিয় প্রশ্ন!"
+  },
+  {
+    "id": "en31_025",
+    "q": "Which Shakespearean play is traditionally regarded as his 'Swan Song' (final solo masterpiece)?",
+    "options": [
+      "The Tempest",
+      "Hamlet",
+      "Twelfth Night",
+      "A Midsummer Night's Dream"
+    ],
+    "ans": 0,
+    "exp": "Shakespeare's Swan Song: 'The Tempest' (১৬১১)-কে শেক্সপিয়ারের শেষ একক রচনা বা 'Swan Song' বলা হয়; জাদুকর প্রস্পেরোর জাদুদণ্ড ত্যাগের দৃশ্যটিকে শেক্সপিয়ারের নিজের মঞ্চবিদায় হিসেবে দেখা হয়।"
+  },
+  {
+    "id": "en31_026",
+    "q": "In Shakespeare's 'Hamlet', who utters the famous lines \"To be, or not to be, that is the question\" and \"Frailty, thy name is woman\"?",
+    "options": [
+      "King Claudius",
+      "Prince Hamlet",
+      "Polonius",
+      "Horatio"
+    ],
+    "ans": 1,
+    "exp": "Famous Quotes ('Hamlet'): ডেনমার্কের যুবরাজ হ্যামলেট তাঁর পিতৃহত্যার প্রতিশোধ ও জীবনের অস্তিত্ব সংকট নিয়ে বিখ্যাত স্বগতোক্তি \"To be, or not to be\" এবং মা গার্ট্রুডের পুনর্বিবাহে ক্ষুব্ধ হয়ে \"Frailty, thy name is woman\" উক্তি করেন।"
+  },
+  {
+    "id": "en31_027",
+    "q": "Who speaks the famous maxim \"Brevity is the soul of wit\" in Shakespeare's 'Hamlet'?",
+    "options": [
+      "Hamlet",
+      "Laertes",
+      "Polonius",
+      "Ophelia"
+    ],
+    "ans": 2,
+    "exp": "Character & Quote Trap! 'Hamlet' নাটকের বাচাল রাজামাত্য পোলোনিয়াস (Polonius) ব্যঙ্গাত্মকভাবে এই উক্তিটি করেন — \"Brevity is the soul of wit\" (= সংক্ষিপ্ততাই বুদ্ধিমত্তার প্রাণ)।"
+  },
+  {
+    "id": "en31_028",
+    "q": "In which Shakespearean tragedy do the characters Iago, Desdemona, and Cassio appear?",
+    "options": [
+      "King Lear",
+      "Macbeth",
+      "Julius Caesar",
+      "Othello"
+    ],
+    "ans": 3,
+    "exp": "Shakespeare's Characters ('Othello'): 'Othello' নাটকের কেন্দ্রীয় ট্র্যাজিক নায়ক মুর সেনাপতি ওথেলো, তাঁর নির্দোষ স্ত্রী ডেসডিমোনা, বিশ্বস্ত লেফটেন্যান্ট ক্যাসিও এবং কুখ্যাত ষড়যন্ত্রকারী খলনায়ক ইয়াগো (Iago)।"
+  },
+  {
+    "id": "en31_029",
+    "q": "Which Shakespearean character is the greedy Jewish moneylender in 'The Merchant of Venice'?",
+    "options": [
+      "Shylock",
+      "Antonio",
+      "Bassanio",
+      "Malvolio"
+    ],
+    "ans": 0,
+    "exp": "'The Merchant of Venice': এই জনপ্রিয় ট্র্যাজিকমেডিতে শাইলক (Shylock) এক পাউন্ড মাংসের শর্তে অ্যান্টোনিওকে ঋণ দেয়, আর বুদ্ধিমতী আইনজীবী সেজে পোর্শিয়া (Portia) অ্যান্টোনিওকে রক্ষা করেন।"
+  },
+  {
+    "id": "en31_030",
+    "q": "In which Shakespearean play does the famous quote \"All that glisters is not gold\" originally appear?",
+    "options": [
+      "As You Like It",
+      "The Merchant of Venice",
+      "Macbeth",
+      "Measure for Measure"
+    ],
+    "ans": 1,
+    "exp": "Famous Quote ('The Merchant of Venice'): পোর্শিয়ার স্বয়ংবর পরীক্ষায় মরক্কোর যুবরাজ সোনার কৌটা (gold casket) খোলার পর ভেতরের চিরকুটে লেখা থাকে — \"All that glisters is not gold\"।"
+  },
+  {
+    "id": "en31_031",
+    "q": "In which play does Jaques deliver the \"Seven Ages of Man\" speech beginning \"All the world's a stage\"?",
+    "options": [
+      "Twelfth Night",
+      "The Tempest",
+      "As You Like It",
+      "A Midsummer Night's Dream"
+    ],
+    "ans": 2,
+    "exp": "Famous Quote ('As You Like It'): আর্ডেন বনে বিষণ্ণ চরিত্র জ্যাক (Jaques) \"All the world's a stage\" ভাষণটি দেন। একই নাটকে ডিউক সিনিয়র বলেন \"Sweet are the uses of adversity\"।"
+  },
+  {
+    "id": "en31_032",
+    "q": "Which Shakespearean play opens with the line \"If music be the food of love, play on\"?",
+    "options": [
+      "Romeo and Juliet",
+      "Much Ado About Nothing",
+      "The Taming of the Shrew",
+      "Twelfth Night"
+    ],
+    "ans": 3,
+    "exp": "'Twelfth Night': ইলিরিয়ার ডিউক অরসিনোর এই উক্তি দিয়ে রোমান্টিক কমেডি 'Twelfth Night' শুরু হয়। একই নাটকে মালভোলিওর চিঠিতে আছে \"Some are born great, some achieve greatness, and some have greatness thrust upon 'em\"।"
+  },
+  {
+    "id": "en31_033",
+    "q": "From which Shakespearean tragedy does \"Cowards die many times before their deaths; The valiant never taste of death but once\" come?",
+    "options": [
+      "Julius Caesar",
+      "Macbeth",
+      "Hamlet",
+      "Othello"
+    ],
+    "ans": 0,
+    "exp": "'Julius Caesar': স্ত্রী ক্যালপুর্নিয়ার দুঃস্বপ্ন অগ্রাহ্য করে রোমান সিনেটে যাওয়ার আগে জুলিয়াস সিজার এই অমর সাহসী উক্তিটি করেন। একই নাটকের আরেকটি বিখ্যাত সংলাপ — \"Et tu, Brute?\"।"
+  },
+  {
+    "id": "en31_034",
+    "q": "In 'Macbeth', who delivers the nihilistic speech \"Life's but a walking shadow, a poor player\"?",
+    "options": [
+      "Banquo",
+      "Macbeth",
+      "Macduff",
+      "King Duncan"
+    ],
+    "ans": 1,
+    "exp": "'Macbeth': স্ত্রী লেডি ম্যাকবেথের মৃত্যুর সংবাদ শুনে হতাশ ও ভেঙে পড়া ম্যাকবেথ \"Tomorrow, and tomorrow, and tomorrow... Life's but a walking shadow\" বিখ্যাত স্বগতোক্তিটি করেন।"
+  },
+  {
+    "id": "en31_035",
+    "q": "Who is the devoted youngest daughter of King Lear who refuses to flatter her father with hollow words?",
+    "options": [
+      "Goneril",
+      "Regan",
+      "Cordelia",
+      "Miranda"
+    ],
+    "ans": 2,
+    "exp": "'King Lear': রাজা লিয়ারের তিন কন্যার মধ্যে বড় দুই কন্যা গনেরিল ও রিগান মিথ্যা স্তুতিবাক্য বলে রাজ্য হাতিয়ে নেয়, আর সত্যবাদী ও সৎ কনিষ্ঠা কন্যা কর্ডেলিয়া (Cordelia) বঞ্চিত হয়েও বাবার প্রতি অনুগত থাকে।"
+  },
+  {
+    "id": "en31_036",
+    "q": "Who is the enslaved monster-native of the island in Shakespeare's 'The Tempest'?",
+    "options": [
+      "Ariel",
+      "Prospero",
+      "Ferdinand",
+      "Caliban"
+    ],
+    "ans": 3,
+    "exp": "'The Tempest': প্রস্পেরোর নির্বাসিত দ্বীপে ক্যালিবান (Caliban) হলো ডাইনি সাইকোরাক্সের পুত্র ও বিদ্রোহী দাস, আর এরিয়েল (Ariel) হলো বাতাসের সূক্ষ্ম ও বাধ্য আত্মা।"
+  },
+  {
+    "id": "en31_037",
+    "q": "Who introduced the 'Comedy of Humours' and authored 'Volpone' and 'The Alchemist'?",
+    "options": [
+      "Ben Jonson",
+      "John Webster",
+      "William Congreve",
+      "Christopher Marlowe"
+    ],
+    "ans": 0,
+    "exp": "Jacobean Drama: শেক্সপিয়ারের সমসাময়িক ও বন্ধু বেন জনসন 'Comedy of Humours'-এর প্রবর্তক; তাঁর বিখ্যাত ব্যঙ্গাত্মক নাটকগুলো হলো 'Volpone', 'The Alchemist' এবং 'Every Man in His Humour'।"
+  },
+  {
+    "id": "en31_038",
+    "q": "Who wrote the dark Jacobean tragedy 'The Duchess of Malfi'?",
+    "options": [
+      "Ben Jonson",
+      "John Webster",
+      "Thomas Kyd",
+      "Christopher Marlowe"
+    ],
+    "ans": 1,
+    "exp": "Jacobean Tragedy: জন ওয়েবস্টার রচিত 'The Duchess of Malfi' (এবং 'The White Devil') জ্যাকোবিয়ান যুগের অন্যতম শ্রেষ্ঠ প্রতিশোধমূলক ট্র্যাজেডি, যেখানে ডাচেসের নির্মম পরিণতি চিত্রিত হয়েছে।"
+  },
+  {
+    "id": "en31_039",
+    "q": "Who is universally acclaimed as the 'Father of Metaphysical Poetry'?",
+    "options": [
+      "Andrew Marvell",
+      "George Herbert",
+      "John Donne",
+      "Henry Vaughan"
+    ],
+    "ans": 2,
+    "exp": "Metaphysical Poetry: জন ডান (John Donne, ১৫৭২–১৬৩১)-কে মেটাফিজিক্যাল কবিতার জনক ও 'Poet of Love' বলা হয়। তাঁর বিখ্যাত কবিতাগুলো হলো 'The Good-Morrow', 'The Canonization', 'The Flea' ও 'A Valediction: Forbidding Mourning'।"
+  },
+  {
+    "id": "en31_040",
+    "q": "Which opening line belongs to John Donne's celebrated metaphysical poem 'The Canonization'?",
+    "options": [
+      "\"Had we but world enough, and time\"",
+      "\"Go and catch a falling star\"",
+      "\"Death, be not proud\"",
+      "\"For God's sake hold your tongue, and let me love\""
+    ],
+    "ans": 3,
+    "exp": "John Donne's Famous Quote: 'The Canonization' কবিতার বিখ্যাত প্রথম পঙ্‌ক্তি হলো \"For God's sake hold your tongue, and let me love\" — যেখানে কবি জাগতিক সমালোচকদের থামিয়ে দিয়ে প্রেমের মহিমা ঘোষণা করেন।"
+  },
+  {
+    "id": "en31_041",
+    "q": "Who wrote the famous Carpe Diem metaphysical poem 'To His Coy Mistress'?",
+    "options": [
+      "Andrew Marvell",
+      "John Donne",
+      "Robert Herrick",
+      "Richard Lovelace"
+    ],
+    "ans": 0,
+    "exp": "Metaphysical Poetry: অ্যান্ড্রু মার্ভেলের বিখ্যাত কবিতা 'To His Coy Mistress' (\"Had we but world enough, and time\") 'Carpe Diem' (বর্তমান মুহূর্ত উপভোগ করো) দর্শনের শ্রেষ্ঠ নিদর্শন।"
+  },
+  {
+    "id": "en31_042",
+    "q": "In how many books is John Milton's great epic 'Paradise Lost' (1674 final edition) structured, and what is its stated purpose?",
+    "options": [
+      "10 books; to celebrate the restoration of Charles II",
+      "12 books; to justify the ways of God to men",
+      "24 books; to recount the fall of Troy",
+      "14 books; to defend the English monarchy"
+    ],
+    "ans": 1,
+    "exp": "'Paradise Lost': অন্ধ কবি জন মিলটনের 'Paradise Lost' (১৬৬৭ সালে ১০ খণ্ডে, ১৬৭৪-এর চূড়ান্ত সংস্করণে ১২ খণ্ডে) Blank Verse-এ রচিত, যার ঘোষিত উদ্দেশ্য হলো \"justify the ways of God to men\"।"
+  },
+  {
+    "id": "en31_043",
+    "q": "Which character in Milton's 'Paradise Lost' declares \"Better to reign in Hell than serve in Heaven\"?",
+    "options": [
+      "Adam",
+      "Beelzebub",
+      "Satan",
+      "Archangel Michael"
+    ],
+    "ans": 2,
+    "exp": "'Paradise Lost' Quote: স্বর্গ থেকে বিতাড়িত হয়ে নরকে পতিত হওয়ার পর শয়তান (Satan) অদম্য দম্ভ প্রকাশ করে প্রথম খণ্ডে ঘোষণা করে — \"Better to reign in Hell than serve in Heaven\"।"
+  },
+  {
+    "id": "en31_044",
+    "q": "John Milton's pastoral elegy 'Lycidas' was written to mourn the untimely death of —",
+    "options": [
+      "His fellow poet John Keats",
+      "His patron King Charles I",
+      "His blind daughter Mary",
+      "His Cambridge friend Edward King"
+    ],
+    "ans": 3,
+    "exp": "Famous Elegies: মিলটন তাঁর কেমব্রিজের সহপাঠী এডওয়ার্ড কিংয়ের সমুদ্রে ডুবে অকালমৃত্যুতে 'Lycidas' শোকগাথা রচনা করেন। (আর শেলি কিটসের মৃত্যুতে 'Adonais' ও টেনিসন হ্যালামের মৃত্যুতে 'In Memoriam' লেখেন।)"
+  },
+  {
+    "id": "en31_045",
+    "q": "What is the central theme of John Milton's famous prose tract 'Areopagitica' (1644)?",
+    "options": [
+      "Freedom of the press and opposition to censorship",
+      "The divine right of kings",
+      "Reformation of the Anglican Church liturgy",
+      "Colonial expansion in North America"
+    ],
+    "ans": 0,
+    "exp": "Milton's Prose: 'Areopagitica' ইংরেজি সাহিত্যে সংবাদপত্র ও মতপ্রকাশের স্বাধীনতার পক্ষে রচিত সর্বশ্রেষ্ঠ গদ্য-দলিল, যেখানে মিলটন গ্রন্থের পূর্ব-সেন্সরশিপের তীব্র বিরোধিতা করেন।"
+  },
+  {
+    "id": "en31_046",
+    "q": "Who was appointed England's first official Poet Laureate in 1668 and is called the 'Father of Modern English Criticism'?",
+    "options": [
+      "Alexander Pope",
+      "John Dryden",
+      "Samuel Johnson",
+      "Ben Jonson"
+    ],
+    "ans": 1,
+    "exp": "Restoration Master: ড. স্যামুয়েল জনসন জন ড্রাইডেনকে (John Dryden) 'Father of Modern English Criticism' আখ্যা দেন। তাঁর বিখ্যাত সৃষ্টি 'Absalom and Achitophel', 'All for Love' এবং 'Mac Flecknoe'।"
+  },
+  {
+    "id": "en31_047",
+    "q": "Who wrote the famous Christian prose allegory 'The Pilgrim's Progress' (1678)?",
+    "options": [
+      "John Milton",
+      "Daniel Defoe",
+      "John Bunyan",
+      "Jonathan Swift"
+    ],
+    "ans": 2,
+    "exp": "Restoration Prose Allegory: জন বানিয়ান কারাগারে বন্দী অবস্থায় 'The Pilgrim's Progress' রচনা করেন, যেখানে 'Christian' নামক তীর্থযাত্রীর স্বর্গনগরী (Celestial City) অভিমুখে আধ্যাত্মিক যাত্রা বর্ণিত হয়েছে।"
+  },
+  {
+    "id": "en31_048",
+    "q": "Who authored the celebrated Restoration Comedy of Manners 'The Way of the World'?",
+    "options": [
+      "Richard Brinsley Sheridan",
+      "Oliver Goldsmith",
+      "Ben Jonson",
+      "William Congreve"
+    ],
+    "ans": 3,
+    "exp": "Restoration Comedy: উইলিয়াম কনগ্রিভ (William Congreve)-এর 'The Way of the World' (১৭০০) হলো Comedy of Manners ধারার সর্বশ্রেষ্ঠ নাটক, যার প্রধান চরিত্র মিরাবেল ও মিলাম্যান্ট।"
+  },
+  {
+    "id": "en31_049",
+    "q": "Which satirical mock-epic by Alexander Pope centers on the theft of a lock of hair from Belinda?",
+    "options": [
+      "The Rape of the Lock",
+      "The Dunciad",
+      "Absalom and Achitophel",
+      "Mac Flecknoe"
+    ],
+    "ans": 0,
+    "exp": "Mock-Epic Masterpiece: আলেকজান্ডার পোপের 'The Rape of the Lock' (Heroic Couplet-এ রচিত) হলো ইংরেজি সাহিত্যের শ্রেষ্ঠ Mock-Epic, যেখানে ব্যারন কর্তৃক বেলিন্ডার এক গোছা চুল কাটাকে মহাকাব্যিক ভঙ্গিতে ব্যঙ্গ করা হয়েছে।"
+  },
+  {
+    "id": "en31_050",
+    "q": "In which Alexander Pope poem do both \"To err is human, to forgive divine\" and \"A little learning is a dangerous thing\" appear?",
+    "options": [
+      "An Essay on Man",
+      "An Essay on Criticism",
+      "The Rape of the Lock",
+      "Epistle to Dr. Arbuthnot"
+    ],
+    "ans": 1,
+    "exp": "Alexander Pope's Quotes: ১৭১১ সালে প্রকাশিত 'An Essay on Criticism' কাব্যগ্রন্থেই পোপের সর্বাধিক উদ্ধৃত দুটি প্রবাদবাক্য — \"To err is human, to forgive divine\" এবং \"A little learning is a dangerous thing\" রয়েছে।"
+  },
+  {
+    "id": "en31_051",
+    "q": "Which great satirist wrote 'Gulliver's Travels' and the biting Irish pamphlet 'A Modest Proposal'?",
+    "options": [
+      "Daniel Defoe",
+      "Henry Fielding",
+      "Jonathan Swift",
+      "Alexander Pope"
+    ],
+    "ans": 2,
+    "exp": "Augustan Satire: জনাথন সুইফট (১৬৬৭–১৭৪৫) ইংরেজি সাহিত্যের শ্রেষ্ঠ ব্যঙ্গরচয়িতা। তাঁর 'Gulliver's Travels'-এ লিলিপুট, ব্রবডিংন্যাগ, লাপুটা ও হুইনহিমদের (Houyhnhnms) চারটি ভ্রমণের মাধ্যমে মানবজাতির অহংকারকে ব্যঙ্গ করা হয়েছে।"
+  },
+  {
+    "id": "en31_052",
+    "q": "Who is widely regarded as the 'Father of the English Novel' for his masterpiece 'Tom Jones'?",
+    "options": [
+      "Daniel Defoe",
+      "Samuel Richardson",
+      "Laurence Sterne",
+      "Henry Fielding"
+    ],
+    "ans": 3,
+    "exp": "Rise of the English Novel: হেনরি ফিল্ডিং (১৭০৭–১৭৫৪)-কে ইংরেজি উপন্যাসের জনক বলা হয়। তাঁর অমর পিকারেস্ক উপন্যাস 'Tom Jones' (১৭৪৯) এবং 'Joseph Andrews' ইংরেজি কথাসাহিত্যকে পূর্ণাঙ্গ রূপ দেয়।"
+  },
+  {
+    "id": "en31_053",
+    "q": "Who wrote 'Robinson Crusoe' (1719), often cited as the first realistic English adventure novel?",
+    "options": [
+      "Daniel Defoe",
+      "Jonathan Swift",
+      "Henry Fielding",
+      "Tobias Smollett"
+    ],
+    "ans": 0,
+    "exp": "Early English Novel: ড্যানিয়েল ডিফোর 'Robinson Crusoe' (১৭১৯) নির্জন দ্বীপে ২৮ বছর বেঁচে থাকার বাস্তবধর্মী কাহিনি (সঙ্গী ফ্রাইডে); তাঁর আরেকটি বিখ্যাত উপন্যাস হলো 'Moll Flanders'।"
+  },
+  {
+    "id": "en31_054",
+    "q": "Who compiled the landmark 'A Dictionary of the English Language' in 1755?",
+    "options": [
+      "Noah Webster",
+      "Dr. Samuel Johnson",
+      "Joseph Addison",
+      "Oliver Goldsmith"
+    ],
+    "ans": 1,
+    "exp": "Age of Sensibility (Age of Johnson): ১৭৫৫ সালে ড. স্যামুয়েল জনসন প্রথম প্রামাণ্য ইংরেজি অভিধান প্রকাশ করেন। তাঁর অন্যান্য বিখ্যাত রচনা হলো 'Lives of the Poets' ও 'Rasselas', এবং তাঁর জীবনীকার ছিলেন জেমস বসওয়েল।"
+  },
+  {
+    "id": "en31_055",
+    "q": "Which poet composed 'Elegy Written in a Country Churchyard', containing \"Full many a flower is born to blush unseen\"?",
+    "options": [
+      "William Collins",
+      "Oliver Goldsmith",
+      "Thomas Gray",
+      "William Cowper"
+    ],
+    "ans": 2,
+    "exp": "Graveyard School of Poetry: টমাস গ্রে-র 'Elegy Written in a Country Churchyard' (১৭৫১) সাধারণ অখ্যাত গ্রামবাসীদের প্রতি শোকগাথা; এতে \"The paths of glory lead but to the grave\"-এর মতো বিখ্যাত চরণ রয়েছে।"
+  },
+  {
+    "id": "en31_056",
+    "q": "Who wrote the beloved novel 'The Vicar of Wakefield' and the comedy 'She Stoops to Conquer'?",
+    "options": [
+      "Richard Brinsley Sheridan",
+      "Samuel Richardson",
+      "Henry Fielding",
+      "Oliver Goldsmith"
+    ],
+    "ans": 3,
+    "exp": "18th-Century Literature: অলিভার গোল্ডস্মিথের বিখ্যাত উপন্যাস 'The Vicar of Wakefield', নাটক 'She Stoops to Conquer' এবং কবিতা 'The Deserted Village' বিসিএস ও চাকরির পরীক্ষায় বারবার আসে।"
+  },
+  {
+    "id": "en31_057",
+    "q": "Which visionary Romantic poet and engraver authored 'Songs of Innocence' and 'Songs of Experience'?",
+    "options": [
+      "William Blake",
+      "William Wordsworth",
+      "S.T. Coleridge",
+      "Robert Burns"
+    ],
+    "ans": 0,
+    "exp": "Precursor of Romanticism: উইলিয়াম ব্লেক (১৭৫৭–১৮২৭) একই সাথে কবি ও চিত্রশিল্পী ছিলেন। তাঁর 'The Lamb' (Songs of Innocence) এবং 'The Tyger' (Songs of Experience) বিপরীত মানবিক সত্তার প্রতীক।"
+  },
+  {
+    "id": "en31_058",
+    "q": "Who defined poetry as \"the spontaneous overflow of powerful feelings\" in the Preface to 'Lyrical Ballads'?",
+    "options": [
+      "Samuel Taylor Coleridge",
+      "William Wordsworth",
+      "Percy Bysshe Shelley",
+      "John Keats"
+    ],
+    "ans": 1,
+    "exp": "Wordsworth's Poetic Theory: ১৮০০ সালের 'Lyrical Ballads'-এর ভূমিকায় প্রকৃতির কবি উইলিয়াম ওয়ার্ডসওয়ার্থ কবিতাকে আবেগের স্বতঃস্ফূর্ত উৎসারণ (\"recollected in tranquillity\") হিসেবে সংজ্ঞায়িত করেন।"
+  },
+  {
+    "id": "en31_059",
+    "q": "Which Wordsworth poem contains the famous paradox \"The Child is father of the Man\"?",
+    "options": [
+      "Tintern Abbey",
+      "The Solitary Reaper",
+      "My Heart Leaps Up",
+      "I Wandered Lonely as a Cloud"
+    ],
+    "ans": 2,
+    "exp": "Wordsworth's Famous Quote: ১৮০২ সালে রচিত 'My Heart Leaps Up' (বা 'The Rainbow') কবিতায় ওয়ার্ডসওয়ার্থ শৈশবের প্রকৃতিপ্রেম যে প্রাপ্তবয়স্ক ব্যক্তিত্ব গড়ে তোলে তা বোঝাতে \"The Child is father of the Man\" লেখেন।"
+  },
+  {
+    "id": "en31_060",
+    "q": "What is the title of William Wordsworth's monumental autobiographical epic poem?",
+    "options": [
+      "The Excursion",
+      "Childe Harold's Pilgrimage",
+      "Endymion",
+      "The Prelude"
+    ],
+    "ans": 3,
+    "exp": "Wordsworth's Masterpiece: 'The Prelude' (উপশিরোনাম: 'Growth of a Poet's Mind') হলো ওয়ার্ডসওয়ার্থের আত্মজৈবনিক মহাকাব্য, যা তাঁর মৃত্যুর পর ১৮৫০ সালে প্রকাশিত হয়।"
+  },
+  {
+    "id": "en31_061",
+    "q": "In S.T. Coleridge's 'The Rime of the Ancient Mariner', what sin brings a curse upon the ship's crew?",
+    "options": [
+      "The Mariner shoots an innocent albatross",
+      "The captain steals treasure from a ghost ship",
+      "The crew destroys a coastal lighthouse",
+      "The Mariner refuses to pray during a storm"
+    ],
+    "ans": 0,
+    "exp": "Poet of Supernaturalism: কোলরিজের 'The Rime of the Ancient Mariner' ব্যালাডে বৃদ্ধ নাবিক অকারণে শুভলক্ষণবাহী অ্যালবাট্রস পাখিটি হত্যা করায় জাহাজে অভিশাপ নেমে আসে (\"Water, water, every where, Nor any drop to drink\")।"
+  },
+  {
+    "id": "en31_062",
+    "q": "Which unfinished dream-poem by S.T. Coleridge opens with \"In Xanadu did Kubla Khan / A stately pleasure-dome decree\"?",
+    "options": [
+      "Christabel",
+      "Kubla Khan",
+      "Dejection: An Ode",
+      "Frost at Midnight"
+    ],
+    "ans": 1,
+    "exp": "Coleridge's Masterpiece: আফিম-প্রভাবিত এক স্বপ্ন থেকে জেগে কোলরিজ 'Kubla Khan' রচনা শুরু করেন; এছাড়া তাঁর সাহিত্য-সমালোচনামূলক শ্রেষ্ঠ গ্রন্থ হলো 'Biographia Literaria' (যেখানে Primary ও Secondary Imagination আলোচিত)।"
+  },
+  {
+    "id": "en31_063",
+    "q": "Which Romantic poet is renowned as the 'Rebel Poet' of English literature and wrote 'Don Juan'?",
+    "options": [
+      "P.B. Shelley",
+      "John Keats",
+      "Lord Byron",
+      "William Blake"
+    ],
+    "ans": 2,
+    "exp": "Rebel Poet of English Literature: লর্ড বায়রন (George Gordon Byron)-কে ইংরেজি সাহিত্যের বিদ্রোহী কবি বলা হয় (যেমন বাংলায় কাজী নজরুল ইসলাম)। তাঁর শ্রেষ্ঠ ব্যঙ্গাত্মক মহাকাব্য 'Don Juan' ও কাব্য 'Childe Harold's Pilgrimage'।"
+  },
+  {
+    "id": "en31_064",
+    "q": "Who concluded 'Ode to the West Wind' with the immortal optimistic question \"If Winter comes, can Spring be far behind?\"",
+    "options": [
+      "John Keats",
+      "William Wordsworth",
+      "Lord Byron",
+      "Percy Bysshe Shelley"
+    ],
+    "ans": 3,
+    "exp": "Revolutionary Romantic Poet: পি. বি. শেলি (১৭৯২–১৮২২) 'Ode to the West Wind' কবিতায় পশ্চিমা বায়ুকে ধ্বংসকারী ও সংরক্ষক ('Destroyer and Preserver') হিসেবে আহ্বান করে আশাবাদী এই পঙ্‌ক্তিটি লেখেন।"
+  },
+  {
+    "id": "en31_065",
+    "q": "In which P.B. Shelley poem does the line \"Our sweetest songs are those that tell of saddest thought\" occur?",
+    "options": [
+      "To a Skylark",
+      "Ozymandias",
+      "Ode to the West Wind",
+      "Adonais"
+    ],
+    "ans": 0,
+    "exp": "Shelley's Famous Lyrics: 'To a Skylark' কবিতায় শেলি ভরতপাখির অবিমিশ্র আনন্দের সাথে মানুষের বেদনাবিধুর গানের তুলনা করে এই পঙ্‌ক্তিটি লেখেন। তাঁর আরেকটি বিখ্যাত কবিতা 'Ozymandias' ক্ষমতার ক্ষণস্থায়িত্বের প্রতীক।"
+  },
+  {
+    "id": "en31_066",
+    "q": "Who wrote the pastoral elegy 'Adonais' to mourn the premature death of John Keats?",
+    "options": [
+      "Lord Byron",
+      "P.B. Shelley",
+      "William Wordsworth",
+      "Alfred, Lord Tennyson"
+    ],
+    "ans": 1,
+    "exp": "Elegy on Keats: ১৮২১ সালে মাত্র ২৫ বছর বয়সে জন কিটস মারা গেলে তাঁর ঘনিষ্ঠ বন্ধু পি. বি. শেলি Spenserian Stanza-তে বিখ্যাত শোককাব্য 'Adonais' রচনা করেন।"
+  },
+  {
+    "id": "en31_067",
+    "q": "In 'A Defence of Poetry', who famously declared that \"Poets are the unacknowledged legislators of the world\"?",
+    "options": [
+      "William Wordsworth",
+      "S.T. Coleridge",
+      "P.B. Shelley",
+      "Matthew Arnold"
+    ],
+    "ans": 2,
+    "exp": "Romantic Criticism: শেলি তাঁর বিখ্যাত প্রবন্ধ 'A Defence of Poetry'-তে কবিদের সমাজ ও কল্পনার নীরব রূপকার হিসেবে আখ্যা দিয়ে বলেন — \"Poets are the unacknowledged legislators of the world\"।"
+  },
+  {
+    "id": "en31_068",
+    "q": "Which Romantic poet is celebrated as the 'Poet of Beauty' and the 'Poet of Sensuousness'?",
+    "options": [
+      "P.B. Shelley",
+      "William Wordsworth",
+      "Lord Byron",
+      "John Keats"
+    ],
+    "ans": 3,
+    "exp": "Poet of Beauty: জন কিটস (১৭৯৫–১৮২১)-কে সৌন্দর্যের কবি ও ইন্দ্রিয়গ্রাহ্যতার কবি বলা হয়। তাঁর অমর ওডগুলো হলো 'Ode to a Nightingale', 'Ode on a Grecian Urn', 'To Autumn', 'Ode on Melancholy' ও 'Ode to Psyche'।"
+  },
+  {
+    "id": "en31_069",
+    "q": "Which John Keats poem ends with the celebrated maxim \"Beauty is truth, truth beauty\"?",
+    "options": [
+      "Ode on a Grecian Urn",
+      "Ode to a Nightingale",
+      "Endymion",
+      "To Autumn"
+    ],
+    "ans": 0,
+    "exp": "Keats's Famous Quote: গ্রিক ভস্মাধারে খোদিত চিরন্তন শিল্পসৌন্দর্য দেখে কিটস 'Ode on a Grecian Urn'-এর সমাপ্তিতে লেখেন — \"Beauty is truth, truth beauty,—that is all / Ye know on earth, and all ye need to know\"।"
+  },
+  {
+    "id": "en31_070",
+    "q": "Which John Keats poem opens with the immortal line \"A thing of beauty is a joy for ever\"?",
+    "options": [
+      "Hyperion",
+      "Endymion",
+      "La Belle Dame sans Merci",
+      "To Autumn"
+    ],
+    "ans": 1,
+    "exp": "Keats's Quote: ১৮১৮ সালে প্রকাশিত 'Endymion' কাব্যের প্রথম পঙ্‌ক্তিই হলো \"A thing of beauty is a joy for ever\"। উল্লেখ্য, কিটস 'Negative Capability' তত্ত্বটিরও প্রবক্তা।"
+  },
+  {
+    "id": "en31_071",
+    "q": "Who is known as the great 'anti-romantic novelist of the Romantic Age' for novels like 'Pride and Prejudice' and 'Emma'?",
+    "options": [
+      "Charlotte Brontë",
+      "Mary Shelley",
+      "Jane Austen",
+      "George Eliot"
+    ],
+    "ans": 2,
+    "exp": "Novelist of Manners: রোমান্টিক যুগে (১৭৭৫–১৮১৭) বাস করেও জেন অস্টেন আবেগতাড়িত রোমান্টিকতার বদলে বাস্তববাদী সমাজচিত্র এঁকেছেন। তাঁর বিখ্যাত উপন্যাস 'Pride and Prejudice' (এলিজাবেথ বেনেট ও মি. ডার্সি), 'Emma' ও 'Sense and Sensibility'।"
+  },
+  {
+    "id": "en31_072",
+    "q": "Who authored the pioneering Gothic and early science-fiction novel 'Frankenstein' (1818)?",
+    "options": [
+      "Jane Austen",
+      "Emily Brontë",
+      "Ann Radcliffe",
+      "Mary Shelley"
+    ],
+    "ans": 3,
+    "exp": "Gothic & Sci-Fi Pioneer: কবি পি. বি. শেলির স্ত্রী মেরি শেলি মাত্র ১৮ বছর বয়সে 'Frankenstein; or, The Modern Prometheus' রচনা করেন, যেখানে বিজ্ঞানী ভিক্টর ফ্রাঙ্কেনস্টাইন এক জীবন্ত দানব সৃষ্টি করেন।"
+  },
+  {
+    "id": "en31_073",
+    "q": "Who wrote the beloved personal essays collected as 'Essays of Elia'?",
+    "options": [
+      "Charles Lamb",
+      "William Hazlitt",
+      "Francis Bacon",
+      "Thomas De Quincey"
+    ],
+    "ans": 0,
+    "exp": "Romantic Essayist: চার্লস ল্যাম্ব 'Elia' ছদ্মনামে তাঁর রসাত্মক ও স্মৃতিকাতর প্রবন্ধগুলো ('Dream Children', 'A Dissertation upon Roast Pig') লেখেন এবং বোন মেরি ল্যাম্বের সাথে 'Tales from Shakespeare' রচনা করেন।"
+  },
+  {
+    "id": "en31_074",
+    "q": "Who is known as the 'Father of the Historical Novel' in English literature for 'Waverley' and 'Ivanhoe'?",
+    "options": [
+      "Charles Dickens",
+      "Sir Walter Scott",
+      "Henry Fielding",
+      "William Makepeace Thackeray"
+    ],
+    "ans": 1,
+    "exp": "Historical Novel Pioneer: স্কটিশ লেখক স্যার ওয়াল্টার স্কট (১৭৭১–১৮৩২) 'Waverley', 'Ivanhoe' ও 'Kenilworth' উপন্যাসের মাধ্যমে ইংরেজি সাহিত্যে ঐতিহাসিক উপন্যাসের ধারা প্রবর্তন করেন।"
+  },
+  {
+    "id": "en31_075",
+    "q": "Who is hailed as the 'Representative Poet of the Victorian Age' and served as Poet Laureate from 1850 to 1892?",
+    "options": [
+      "Robert Browning",
+      "Matthew Arnold",
+      "Alfred, Lord Tennyson",
+      "Thomas Hardy"
+    ],
+    "ans": 2,
+    "exp": "Representative Victorian Poet: আলফ্রেড লর্ড টেনিসন ভিক্টোরীয় যুগের বিশ্বাস ও সংশয়ের শ্রেষ্ঠ প্রতিনিধি। ১৮৫০ সালে ওয়ার্ডসওয়ার্থের মৃত্যুর পর তিনি ব্রিটেনের Poet Laureate নিযুক্ত হন।"
+  },
+  {
+    "id": "en31_076",
+    "q": "Tennyson's great elegy 'In Memoriam A.H.H.' laments the death of his close friend —",
+    "options": [
+      "John Keats",
+      "Edward King",
+      "Arthur Hugh Clough",
+      "Arthur Henry Hallam"
+    ],
+    "ans": 3,
+    "exp": "Victorian Elegy: টেনিসন দীর্ঘ ১৭ বছর ধরে তাঁর প্রিয় বন্ধু আর্থার হেনরি হ্যালামের অকালমৃত্যুতে 'In Memoriam' (১৮৫০) রচনা করেন, যেখানে \"'Tis better to have loved and lost / Than never to have loved at all\" পঙ্‌ক্তিটি রয়েছে।"
+  },
+  {
+    "id": "en31_077",
+    "q": "Which Tennyson dramatic monologue concludes with the resolute line \"To strive, to seek, to find, and not to yield\"?",
+    "options": [
+      "Ulysses",
+      "The Lotos-Eaters",
+      "Locksley Hall",
+      "Tithonus"
+    ],
+    "ans": 0,
+    "exp": "Tennyson's 'Ulysses': বৃদ্ধ রাজা ইউলিসিস অলস জীবন ত্যাগ করে অজানার সন্ধানে নতুন সমুদ্রযাত্রার সংকল্প করে ভিক্টোরীয় অদম্য কর্মস্পৃহার প্রতীক এই বিখ্যাত চরণটি উচ্চারণ করেন।"
+  },
+  {
+    "id": "en31_078",
+    "q": "Who is universally celebrated as the greatest master of the 'Dramatic Monologue' in Victorian poetry?",
+    "options": [
+      "Matthew Arnold",
+      "Robert Browning",
+      "Dante Gabriel Rossetti",
+      "Gerard Manley Hopkins"
+    ],
+    "ans": 1,
+    "exp": "Master of Dramatic Monologue: রবার্ট ব্রাউনিং (১৮১২–১৮৮৯) মনস্তাত্ত্বিক Dramatic Monologue-এর সর্বশ্রেষ্ঠ শিল্পী; তাঁর অমর কবিতাগুলো হলো 'My Last Duchess', 'Andrea del Sarto', 'Fra Lippo Lippi' ও 'The Pied Piper of Hamelin'।"
+  },
+  {
+    "id": "en31_079",
+    "q": "Who wrote the melancholic Victorian poem 'Dover Beach' and the critical work 'Culture and Anarchy'?",
+    "options": [
+      "Robert Browning",
+      "Alfred, Lord Tennyson",
+      "Matthew Arnold",
+      "Oscar Wilde"
+    ],
+    "ans": 2,
+    "exp": "Elegiac Poet & Critic: ম্যাথিউ আর্নল্ডের 'Dover Beach' কবিতায় ভিক্টোরীয় যুগে ধর্মীয় বিশ্বাসের ভাটা ('Sea of Faith') চমৎকারভাবে ফুটে উঠেছে। তাঁর আরেকটি বিখ্যাত শোককাব্য হলো 'Thyrsis' (আর্থার হিউ ক্লাফের স্মরণে)।"
+  },
+  {
+    "id": "en31_080",
+    "q": "Which Victorian novelist is universally regarded as the greatest chronicler of London's poor and orphaned children?",
+    "options": [
+      "Thomas Hardy",
+      "George Eliot",
+      "Anthony Trollope",
+      "Charles Dickens"
+    ],
+    "ans": 3,
+    "exp": "Greatest Victorian Novelist: চার্লস ডিকেন্স (১৮১২–১৮৭০) তাঁর 'Oliver Twist', 'David Copperfield', 'Great Expectations', 'Hard Times', 'Bleak House' ও 'A Christmas Carol' উপন্যাসে শিল্পবিপ্লবের নিষ্ঠুরতা ও মানবিকতা তুলে ধরেছেন।"
+  },
+  {
+    "id": "en31_081",
+    "q": "Which Charles Dickens novel begins \"It was the best of times, it was the worst of times\" and is set in London and Paris?",
+    "options": [
+      "A Tale of Two Cities",
+      "Great Expectations",
+      "David Copperfield",
+      "Oliver Twist"
+    ],
+    "ans": 0,
+    "exp": "'A Tale of Two Cities': ফরাসি বিপ্লবের পটভূমিতে লন্ডন ও প্যারিস শহরকে ঘিরে রচিত ডিকেন্সের এই ঐতিহাসিক উপন্যাসের কেন্দ্রীয় চরিত্র ড. ম্যানেট, লুসি, চার্লস ডার্নে ও আত্মত্যাগী সিডনি কার্টন।"
+  },
+  {
+    "id": "en31_082",
+    "q": "In which Charles Dickens novel do the characters Pip, Estella, Miss Havisham, and Abel Magwitch appear?",
+    "options": [
+      "Oliver Twist",
+      "Great Expectations",
+      "David Copperfield",
+      "Bleak House"
+    ],
+    "ans": 1,
+    "exp": "'Great Expectations': চার্লস ডিকেন্সের বিখ্যাত Bildungsroman (মানসিক বিকাশের উপন্যাস) 'Great Expectations'-এ অনাথ বালক পিপের হঠাৎ সম্পদ লাভ, মিস হ্যাভিশামের প্রাসাদ এবং বন্দী ম্যাগউইচের রহস্য বর্ণিত হয়েছে।"
+  },
+  {
+    "id": "en31_083",
+    "q": "Who wrote the celebrated Victorian satirical masterpiece 'Vanity Fair' (subtitled 'A Novel without a Hero')?",
+    "options": [
+      "Charles Dickens",
+      "George Eliot",
+      "William Makepeace Thackeray",
+      "Thomas Hardy"
+    ],
+    "ans": 2,
+    "exp": "Victorian Satire: কলকাতায় জন্মগ্রহণকারী উইলিয়াম মেকপিস থ্যাকারের 'Vanity Fair' (১৮৪৭–৪৮)-এ উচ্চাকাঙ্ক্ষী ও চতুর চরিত্র বেকি শার্পের (Becky Sharp) মাধ্যমে অভিজাত সমাজের ভণ্ডামি ব্যঙ্গ করা হয়েছে।"
+  },
+  {
+    "id": "en31_084",
+    "q": "Who authored the classic Victorian novel 'Jane Eyre' featuring Mr. Rochester?",
+    "options": [
+      "Emily Brontë",
+      "Anne Brontë",
+      "Jane Austen",
+      "Charlotte Brontë"
+    ],
+    "ans": 3,
+    "exp": "The Brontë Sisters: শার্লট ব্রন্টি 'Currer Bell' ছদ্মনামে ১৮৪৭ সালে আত্মমর্যাদাশীল গভর্নেস জেন আয়ার ও মি. রচেস্টারের কাহিনি 'Jane Eyre' প্রকাশ করেন।"
+  },
+  {
+    "id": "en31_085",
+    "q": "Which single passionate novel by Emily Brontë centers on Heathcliff and Catherine Earnshaw on the Yorkshire moors?",
+    "options": [
+      "Wuthering Heights",
+      "Jane Eyre",
+      "The Tenant of Wildfell Hall",
+      "Middlemarch"
+    ],
+    "ans": 0,
+    "exp": "'Wuthering Heights': এমিলি ব্রন্টি 'Ellis Bell' ছদ্মনামে ১৮৪৭ সালে তাঁর একমাত্র উপন্যাস 'Wuthering Heights' প্রকাশ করেন, যা প্রতিশোধ, তীব্র প্রেম ও গথিক আবহের জন্য ইংরেজি সাহিত্যে অনন্য।"
+  },
+  {
+    "id": "en31_086",
+    "q": "What was the real name of the great Victorian novelist who wrote 'Silas Marner' and 'Middlemarch' under the pen name George Eliot?",
+    "options": [
+      "Mary Wollstonecraft",
+      "Mary Ann Evans",
+      "Emily Brontë",
+      "Elizabeth Barrett"
+    ],
+    "ans": 1,
+    "exp": "Famous Pen Name: ভিক্টোরীয় যুগে নারী লেখকদের রচনা গুরুত্বের সাথে বিবেচিত হওয়ার লক্ষ্যে মেরি অ্যান ইভান্স (Mary Ann Evans) পুরুষ ছদ্মনাম 'George Eliot' গ্রহণ করেন। তাঁর শ্রেষ্ঠ উপন্যাস 'Middlemarch', 'The Mill on the Floss' ও 'Silas Marner'।"
+  },
+  {
+    "id": "en31_087",
+    "q": "Which pessimistic Victorian novelist created the fictional region 'Wessex' in 'Tess of the d'Urbervilles' and 'The Return of the Native'?",
+    "options": [
+      "Charles Dickens",
+      "Joseph Conrad",
+      "Thomas Hardy",
+      "D.H. Lawrence"
+    ],
+    "ans": 2,
+    "exp": "Victorian Pessimist: টমাস হার্ডির (১৮৪০–১৯২৮) উপন্যাসগুলোতে মানুষের ওপর নিয়তির (Fate/Chance) নিষ্ঠুর নিয়ন্ত্রণ দেখা যায়। তাঁর বিখ্যাত সৃষ্টি 'Tess of the d'Urbervilles', 'Far from the Madding Crowd' ও 'The Mayor of Casterbridge'।"
+  },
+  {
+    "id": "en31_088",
+    "q": "Who was the leading figure of the Aesthetic Movement ('Art for Art's Sake') and wrote 'The Picture of Dorian Gray'?",
+    "options": [
+      "George Bernard Shaw",
+      "R.L. Stevenson",
+      "Matthew Arnold",
+      "Oscar Wilde"
+    ],
+    "ans": 3,
+    "exp": "Aesthetic Movement: আইরিশ লেখক অস্কার ওয়াইল্ডের একমাত্র উপন্যাস 'The Picture of Dorian Gray' এবং তাঁর কালজয়ী ব্যঙ্গাত্মক কমেডি নাটক হলো 'The Importance of Being Earnest'।"
+  },
+  {
+    "id": "en31_089",
+    "q": "Who wrote the adventure classic 'Treasure Island' and the psychological thriller 'Strange Case of Dr Jekyll and Mr Hyde'?",
+    "options": [
+      "Robert Louis Stevenson",
+      "Arthur Conan Doyle",
+      "H.G. Wells",
+      "Bram Stoker"
+    ],
+    "ans": 0,
+    "exp": "Late Victorian Fiction: স্কটিশ লেখক রবার্ট লুই স্টিভেনসন জলদস্যু রোমাঞ্চ 'Treasure Island' এবং মানুষের দ্বৈত সত্তা (ভালো বনাম মন্দ) নিয়ে 'Dr Jekyll and Mr Hyde' রচনা করে চিরস্মরণীয় হন।"
+  },
+  {
+    "id": "en31_090",
+    "q": "Who authored 'The Jungle Book', 'Kim', and the inspirational poem 'If—', becoming the first English-language Nobel laureate in 1907?",
+    "options": [
+      "W.B. Yeats",
+      "Rudyard Kipling",
+      "George Bernard Shaw",
+      "T.S. Eliot"
+    ],
+    "ans": 1,
+    "exp": "First English Nobel Laureate: ভারতে জন্মগ্রহণকারী রাডিয়ার্ড কিপলিং ১৯০৭ সালে ইংরেজি ভাষার প্রথম লেখক হিসেবে সাহিত্যে নোবেল পুরস্কার লাভ করেন; তাঁর বিখ্যাত রচনা 'The Jungle Book' (মোগলি), 'Kim' ও 'If—'।"
+  },
+  {
+    "id": "en31_091",
+    "q": "Who created the world-famous consulting detective Sherlock Holmes in 'A Study in Scarlet'?",
+    "options": [
+      "Edgar Allan Poe",
+      "Agatha Christie",
+      "Sir Arthur Conan Doyle",
+      "Wilkie Collins"
+    ],
+    "ans": 2,
+    "exp": "Detective Fiction: স্যার আর্থার কোনান ডয়েল ১৮৮৭ সালে 'A Study in Scarlet'-এ শার্লক হোমস ও ড. জন ওয়াটসন চরিত্র দুটি সৃষ্টি করেন। (তবে গোয়েন্দা গল্পের জনক বলা হয় এডগার অ্যালান পো-কে।)"
+  },
+  {
+    "id": "en31_092",
+    "q": "Who wrote the Victorian children's fantasy classics 'Alice's Adventures in Wonderland' and 'Through the Looking-Glass'?",
+    "options": [
+      "J.M. Barrie",
+      "Roald Dahl",
+      "C.S. Lewis",
+      "Lewis Carroll"
+    ],
+    "ans": 3,
+    "exp": "Victorian Fantasy: অক্সফোর্ডের গণিতবিদ চার্লস লুটউইজ ডজসন 'Lewis Carroll' ছদ্মনামে 'Alice's Adventures in Wonderland' (১৮৬৫) রচনা করেন, যা সাহিত্যিক যুক্তিহীনতা (literary nonsense)-এর অনন্য নিদর্শন।"
+  },
+  {
+    "id": "en31_093",
+    "q": "Who is celebrated as the 'Father of Modern English Drama' and won the Nobel Prize in Literature in 1925?",
+    "options": [
+      "George Bernard Shaw",
+      "Henrik Ibsen",
+      "Oscar Wilde",
+      "Samuel Beckett"
+    ],
+    "ans": 0,
+    "exp": "Modern English Drama: জর্জ বার্নার্ড শ (১৮৫৬–১৯৫০)-কে আধুনিক ইংরেজি নাটকের জনক বলা হয় (আর বিশ্ব আধুনিক নাটকের জনক হেনরিক ইবসেন)। শ-র বিখ্যাত নাটক 'Arms and the Man', 'Man and Superman', 'Pygmalion', 'Candida' ও 'Saint Joan'।"
+  },
+  {
+    "id": "en31_094",
+    "q": "Which Irish poet won the Nobel Prize in 1923, wrote 'The Second Coming' and 'Sailing to Byzantium', and penned the introduction to Tagore's 'Gitanjali'?",
+    "options": [
+      "Seamus Heaney",
+      "W.B. Yeats",
+      "James Joyce",
+      "T.S. Eliot"
+    ],
+    "ans": 1,
+    "exp": "Irish National Poet: উইলিয়াম বাটলার ইয়েটস (W.B. Yeats) ১৯২৩ সালে নোবেল পুরস্কার পান এবং ১৯১২ সালে রবীন্দ্রনাথ ঠাকুরের ইংরেজি 'Gitanjali'-র বিখ্যাত ভূমিকা লেখেন। তাঁর 'The Second Coming' ও 'Easter, 1916' কালজয়ী।"
+  },
+  {
+    "id": "en31_095",
+    "q": "Which landmark modernist poem by T.S. Eliot opens with the line \"April is the cruellest month\"?",
+    "options": [
+      "The Love Song of J. Alfred Prufrock",
+      "Four Quartets",
+      "The Waste Land",
+      "The Hollow Men"
+    ],
+    "ans": 2,
+    "exp": "High Modernism: ১৯২২ সালে প্রকাশিত টি. এস. এলিয়টের (১৯৪৮ নোবেলজয়ী) 'The Waste Land' প্রথম বিশ্বযুদ্ধোত্তর ইউরোপের আধ্যাত্মিক বন্ধ্যাত্বের প্রতীক; এর শুরুতেই আছে \"April is the cruellest month\"।"
+  },
+  {
+    "id": "en31_096",
+    "q": "Which modernist Irish novelist pioneered the 'Stream of Consciousness' technique in his epic novel 'Ulysses' (1922)?",
+    "options": [
+      "Joseph Conrad",
+      "D.H. Lawrence",
+      "E.M. Forster",
+      "James Joyce"
+    ],
+    "ans": 3,
+    "exp": "Stream of Consciousness: জেমস জয়েসের 'Ulysses' (১৯২২) ডাবলিন শহরে লিওপোল্ড ব্লুমের একটিমাত্র দিনের (১৬ জুন ১৯০৪) চেতনাপ্রবাহ নিয়ে রচিত। তাঁর অন্যান্য সৃষ্টি 'Dubliners' ও 'A Portrait of the Artist as a Young Man'।"
+  },
+  {
+    "id": "en31_097",
+    "q": "Who wrote the modernist novels 'Mrs Dalloway' and 'To the Lighthouse', plus the feminist essay 'A Room of One's Own'?",
+    "options": [
+      "Virginia Woolf",
+      "Doris Lessing",
+      "George Eliot",
+      "Sylvia Plath"
+    ],
+    "ans": 0,
+    "exp": "Modernist Fiction & Feminism: ভার্জিনিয়া উলফ (১৮৮২–১৯৪১) ব্লুমসবেরি গ্রুপের প্রাণকেন্দ্র ও চেতনাপ্রবাহ রীতির অন্যতম শ্রেষ্ঠ ঔপন্যাসিক; 'A Room of One's Own'-এ তিনি নারীর অর্থনৈতিক ও সৃজনশীল স্বাধীনতার কথা বলেন।"
+  },
+  {
+    "id": "en31_098",
+    "q": "Who authored the novella 'Heart of Darkness', featuring Marlow's voyage up the Congo River to find Mr. Kurtz?",
+    "options": [
+      "E.M. Forster",
+      "Joseph Conrad",
+      "Rudyard Kipling",
+      "Graham Greene"
+    ],
+    "ans": 1,
+    "exp": "Colonial Critique: পোলিশ বংশোদ্ভূত ইংরেজি লেখক জোসেফ কনরাডের 'Heart of Darkness' (১৮৯৯) ইউরোপীয় উপনিবেশবাদের নৃশংসতা উন্মোচন করে (কার্টজের শেষ কথা: \"The horror! The horror!\")। তাঁর আরেকটি বিখ্যাত উপন্যাস 'Lord Jim'।"
+  },
+  {
+    "id": "en31_099",
+    "q": "Which British novelist wrote 'A Passage to India', portraying colonial tensions through Dr. Aziz and Mrs. Moore?",
+    "options": [
+      "George Orwell",
+      "Rudyard Kipling",
+      "E.M. Forster",
+      "Somerset Maugham"
+    ],
+    "ans": 2,
+    "exp": "'A Passage to India': ই. এম. ফস্টারের ১৯২৪ সালের এই বিখ্যাত উপন্যাসে ব্রিটিশ-শাসিত ভারতের কাল্পনিক শহর চন্দ্রপুরে (Chandrapore) ড. আজিজ, ফিল্ডিং, মিসেস মুর ও অ্যাডেলা কোয়েস্টেডের সম্পর্কের টানাপোড়েন চিত্রিত হয়েছে।"
+  },
+  {
+    "id": "en31_100",
+    "q": "Which author wrote the dystopian classic 'Nineteen Eighty-Four' and the political allegory 'Animal Farm' under a famous pen name?",
+    "options": [
+      "Aldous Huxley",
+      "William Golding",
+      "H.G. Wells",
+      "George Orwell (Eric Arthur Blair)"
+    ],
+    "ans": 3,
+    "exp": "Political Satire & Dystopia: এরিক আর্থার ব্লেয়ার 'George Orwell' ছদ্মনামে 'Animal Farm' (\"All animals are equal, but some animals are more equal than others\"), '1984' (Big Brother) এবং 'Shooting an Elephant' রচনা করেন।"
+  },
+  {
+    "id": "en31_101",
+    "q": "Who wrote the allegorical survival novel 'Lord of the Flies' (1954) and received the Nobel Prize in 1983?",
+    "options": [
+      "William Golding",
+      "George Orwell",
+      "Graham Greene",
+      "D.H. Lawrence"
+    ],
+    "ans": 0,
+    "exp": "'Lord of the Flies': উইলিয়াম গোল্ডিংয়ের এই উপন্যাসে নির্জন দ্বীপে আটকে পড়া ব্রিটিশ স্কুলবালকদের (রাল্ফ, জ্যাক, পিগি, সাইমন) মাধ্যমে মানবসভ্যতার ভঙ্গুরতা ও অন্তর্নিহিত বর্বরতা ফুটিয়ে তোলা হয়েছে।"
+  },
+  {
+    "id": "en31_102",
+    "q": "Who wrote the quintessential Theatre of the Absurd play 'Waiting for Godot', featuring Vladimir and Estragon?",
+    "options": [
+      "Harold Pinter",
+      "Samuel Beckett",
+      "Eugene O'Neill",
+      "Arthur Miller"
+    ],
+    "ans": 1,
+    "exp": "Theatre of the Absurd: ১৯৬৯ সালে নোবেলজয়ী আইরিশ নাট্যকার স্যামুয়েল বেকেটের 'Waiting for Godot'-এ ভ্লাদিমির ও এস্ট্রাগন 'গডো' নামক অদেখা ব্যক্তির জন্য অন্তহীন অপেক্ষা করে, যা মানুষের অস্তিত্বগত শূন্যতার প্রতীক।"
+  },
+  {
+    "id": "en31_103",
+    "q": "Who wrote the deeply psychological modernist novel 'Sons and Lovers' (1913)?",
+    "options": [
+      "E.M. Forster",
+      "James Joyce",
+      "D.H. Lawrence",
+      "Aldous Huxley"
+    ],
+    "ans": 2,
+    "exp": "Modern Fiction: ডি. এইচ. লরেন্সের আত্মজৈবনিক উপন্যাস 'Sons and Lovers'-এ পল মোরেল ও তার মায়ের সম্পর্কের মনস্তাত্ত্বিক জটিলতা (Oedipus Complex) চিত্রিত হয়েছে। তাঁর অন্যান্য রচনা 'The Rainbow' ও 'Women in Love'।"
+  },
+  {
+    "id": "en31_104",
+    "q": "Which American Nobel laureate authored 'The Old Man and the Sea' (featuring the fisherman Santiago) and 'A Farewell to Arms'?",
+    "options": [
+      "William Faulkner",
+      "John Steinbeck",
+      "F. Scott Fitzgerald",
+      "Ernest Hemingway"
+    ],
+    "ans": 3,
+    "exp": "American Modernism: আর্নেস্ট হেমিংওয়ে (১৮৯৯–১৯৬১) ১৯৫৪ সালে সাহিত্যে নোবেল পুরস্কার লাভ করেন। তাঁর 'Iceberg Theory' শৈলীতে রচিত 'The Old Man and the Sea' (১৯৫২) পুলিৎজার পুরস্কারও অর্জন করে।"
+  },
+  {
+    "id": "en31_105",
+    "q": "Which American poet concluded 'Stopping by Woods on a Snowy Evening' with \"And miles to go before I sleep\"?",
+    "options": [
+      "Robert Frost",
+      "Walt Whitman",
+      "Emily Dickinson",
+      "Langston Hughes"
+    ],
+    "ans": 0,
+    "exp": "Robert Frost's Quotes: চারবার পুলিৎজারজয়ী মার্কিন কবি রবার্ট ফ্রস্টের বিখ্যাত কবিতাগুলো হলো 'Stopping by Woods on a Snowy Evening', 'The Road Not Taken' এবং 'Mending Wall' (\"Good fences make good neighbours\")।"
+  },
+  {
+    "id": "en31_106",
+    "q": "Which American poet composed the elegy 'O Captain! My Captain!' mourning the assassination of President Abraham Lincoln?",
+    "options": [
+      "Robert Frost",
+      "Walt Whitman",
+      "Edgar Allan Poe",
+      "Henry Wadsworth Longfellow"
+    ],
+    "ans": 1,
+    "exp": "Father of Free Verse: মার্কিন কবি ওয়াল্ট হুইটম্যান (কাব্যগ্রন্থ 'Leaves of Grass') ১৮৬৫ সালে প্রেসিডেন্ট আব্রাহাম লিংকনের হত্যাকাণ্ডে শোকাহত হয়ে 'O Captain! My Captain!' রচনা করেন।"
+  },
+  {
+    "id": "en31_107",
+    "q": "Who is celebrated as the 'Father of the Detective Story' and wrote the haunting narrative poem 'The Raven'?",
+    "options": [
+      "Sir Arthur Conan Doyle",
+      "Nathaniel Hawthorne",
+      "Edgar Allan Poe",
+      "Mark Twain"
+    ],
+    "ans": 2,
+    "exp": "American Gothic & Short Story: এডগার অ্যালান পো-কে আধুনিক গোয়েন্দা গল্পের জনক বলা হয় ('The Murders in the Rue Morgue')। তাঁর বিখ্যাত কবিতা 'The Raven' ও গল্প 'The Tell-Tale Heart' বিশ্বসাহিত্যে অমর।"
+  },
+  {
+    "id": "en31_108",
+    "q": "Under what famous pen name did William Sydney Porter write the ironical Christmas short story 'The Gift of the Magi'?",
+    "options": [
+      "Mark Twain",
+      "George Orwell",
+      "Saki",
+      "O. Henry"
+    ],
+    "ans": 3,
+    "exp": "Twist-Ending Master: উইলিয়াম সিডনি পোর্টার 'O. Henry' ছদ্মনামে চমকপ্রদ সমাপ্তিযুক্ত (twist ending) ছোটগল্প রচনার জন্য খ্যাত। 'The Gift of the Magi'-তে জিম ও ডেলার নিঃস্বার্থ ত্যাগের কাহিনি বর্ণিত হয়েছে।"
+  },
+  {
+    "id": "en31_109",
+    "q": "Who authored 'The Adventures of Huckleberry Finn' under the pen name Mark Twain?",
+    "options": [
+      "Samuel Langhorne Clemens",
+      "William Sydney Porter",
+      "Eric Arthur Blair",
+      "Charles Lutwidge Dodgson"
+    ],
+    "ans": 0,
+    "exp": "American Realism: স্যামুয়েল ল্যাংহর্ন ক্লেমেন্স 'Mark Twain' ছদ্মনামে 'The Adventures of Tom Sawyer' এবং 'The Adventures of Huckleberry Finn' (হাক ও জিমের মিসিসিপি যাত্রা) রচনা করেন।"
+  },
+  {
+    "id": "en31_110",
+    "q": "Who wrote the American tragic play 'Death of a Salesman' (featuring Willy Loman) and 'The Crucible'?",
+    "options": [
+      "Tennessee Williams",
+      "Arthur Miller",
+      "Eugene O'Neill",
+      "George Bernard Shaw"
+    ],
+    "ans": 1,
+    "exp": "Modern American Drama: আর্থার মিলারের 'Death of a Salesman' (১৯৪৯) উপার্জনক্ষমতা হারানো সাধারণ বিক্রয়কর্মী উইলি লোম্যানের মাধ্যমে 'American Dream'-এর মোহভঙ্গ তুলে ধরে।"
+  },
+  {
+    "id": "en31_111",
+    "q": "Who authored the classic American novel 'The Great Gatsby' (1925), capturing the glamour and hollowness of the Jazz Age?",
+    "options": [
+      "Ernest Hemingway",
+      "John Steinbeck",
+      "F. Scott Fitzgerald",
+      "Harper Lee"
+    ],
+    "ans": 2,
+    "exp": "Jazz Age Fiction: এফ. স্কট ফিটজেরাল্ডের 'The Great Gatsby'-তে নিক ক্যারাওয়ের দৃষ্টিতে রহস্যময় ধনকুবের জে গ্যাটসবি ও ডেইজি বুকাননের কাহিনির মাধ্যমে আমেরিকান ড্রিমের অন্তঃসারশূন্যতা ফুটে উঠেছে।"
+  },
+  {
+    "id": "en31_112",
+    "q": "In 1913, who became the first non-European to win the Nobel Prize in Literature for the English translation 'Gitanjali'?",
+    "options": [
+      "R.K. Narayan",
+      "Sarojini Naidu",
+      "Salman Rushdie",
+      "Rabindranath Tagore"
+    ],
+    "ans": 3,
+    "exp": "Global Literary Milestone: ১৯১৩ সালে রবীন্দ্রনাথ ঠাকুর তাঁর 'Gitanjali (Song Offerings)' কাব্যগ্রন্থের জন্য প্রথম অ-ইউরোপীয় এবং প্রথম এশীয় হিসেবে সাহিত্যে নোবেল পুরস্কার লাভ করেন।"
+  },
+  {
+    "id": "en31_113",
+    "q": "Who authored the Pulitzer-winning American novel 'To Kill a Mockingbird', centered on racial injustice and lawyer Atticus Finch?",
+    "options": [
+      "Harper Lee",
+      "Toni Morrison",
+      "John Steinbeck",
+      "William Faulkner"
+    ],
+    "ans": 0,
+    "exp": "American Classic: হার্পার লি রচিত 'To Kill a Mockingbird' (১৯৬০)-এ কিশোরী স্কাউটের চোখে আমেরিকার দক্ষিণাঞ্চলের বর্ণবৈষম্য এবং সৎ আইনজীবী অ্যাটিকাস ফিঞ্চের নৈতিক সাহস চিত্রিত হয়েছে।"
+  },
+  {
+    "id": "en31_114",
+    "q": "Which Indian English novelist created the fictional South Indian town of 'Malgudi' in 'Swami and Friends' and 'The Guide'?",
+    "options": [
+      "Mulk Raj Anand",
+      "R.K. Narayan",
+      "Salman Rushdie",
+      "Vikram Seth"
+    ],
+    "ans": 1,
+    "exp": "Indian English Literature: আর. কে. নারায়ণ তাঁর কাল্পনিক দক্ষিণ ভারতীয় শহর 'মালগুড়ি' ('Malgudi Days', 'The Guide', 'The Financial Expert')-র মাধ্যমে ভারতীয় ইংরেজি কথাসাহিত্যকে বিশ্বমানের মর্যাদা দেন।"
+  },
+  {
+    "id": "en31_115",
+    "q": "Who won the 1997 Booker Prize for her debut novel 'The God of Small Things', set in Kerala?",
+    "options": [
+      "Kiran Desai",
+      "Jhumpa Lahiri",
+      "Arundhati Roy",
+      "Anita Desai"
+    ],
+    "ans": 2,
+    "exp": "South Asian English Fiction: অরুন্ধতী রায় ১৯৯৭ সালে তাঁর প্রথম উপন্যাস 'The God of Small Things'-এর জন্য ম্যান বুকার পুরস্কার লাভ করেন; এর কেন্দ্রীয় চরিত্র যমজ ভাইবোন এস্থা ও রাহেল।"
+  },
+  {
+    "id": "en31_116",
+    "q": "Which Nigerian author wrote the landmark postcolonial novel 'Things Fall Apart', borrowing its title from W.B. Yeats?",
+    "options": [
+      "Wole Soyinka",
+      "Ngũgĩ wa Thiong'o",
+      "Ben Okri",
+      "Chinua Achebe"
+    ],
+    "ans": 3,
+    "exp": "Postcolonial Literature: নাইজেরীয় লেখক চিনুয়া আচেবে তাঁর অমর উপন্যাস 'Things Fall Apart' (১৯৫৮)-এর শিরোনামটি ইয়েটসের 'The Second Coming' কবিতা থেকে নেন; এর প্রধান চরিত্র ইগবো যোদ্ধা ওকোঙ্কো (Okonkwo)।"
+  },
+  {
+    "id": "en31_117",
+    "q": "Who pioneered 'Magical Realism' in the Nobel-winning Latin American masterpiece 'One Hundred Years of Solitude'?",
+    "options": [
+      "Gabriel García Márquez",
+      "Jorge Luis Borges",
+      "Pablo Neruda",
+      "Mario Vargas Llosa"
+    ],
+    "ans": 0,
+    "exp": "World Literature & Magical Realism: ১৯৮২ সালে নোবেলজয়ী কলম্বীয় লেখক গ্যাব্রিয়েল গার্সিয়া মার্কেজের 'One Hundred Years of Solitude' (মাকোন্দো শহরের বুয়েনদিয়া পরিবারের কাহিনি) জাদুবাস্তবতার শ্রেষ্ঠ নিদর্শন।"
+  },
+  {
+    "id": "en31_118",
+    "q": "Which Booker-winning novel by Salman Rushdie blends Indian independence with magical realism through Saleem Sinai?",
+    "options": [
+      "The Satanic Verses",
+      "Midnight's Children",
+      "A Suitable Boy",
+      "The White Tiger"
+    ],
+    "ans": 1,
+    "exp": "Postcolonial Masterpiece: ১৯৮১ সালে বুকারজয়ী সালমান রুশদির 'Midnight's Children' (এবং পরবর্তীকালে 'Booker of Bookers' বিজয়ী) ১৫ আগস্ট ১৯৪৭ মধ্যরাতে জন্ম নেওয়া সেলিম সিনাইয়ের কাহিনি তুলে ধরে।"
+  },
+  {
+    "id": "en31_119",
+    "q": "Which Bangladeshi-born British novelist authored 'A Golden Age', set during the 1971 Liberation War of Bangladesh?",
+    "options": [
+      "Monica Ali",
+      "Jhumpa Lahiri",
+      "Tahmima Anam",
+      "Bapsi Sidhwa"
+    ],
+    "ans": 2,
+    "exp": "Bangladeshi Literature in English: তাহমিমা আনামের 'A Golden Age' (২০০৭, কমনওয়েলথ রাইটার্স প্রাইজ বিজয়ী) বাংলাদেশের ১৯৭১ সালের মুক্তিযুদ্ধের পটভূমিতে রেহানা হকের সংগ্রামী কাহিনি নিয়ে রচিত (বেঙ্গল ট্রিলজির প্রথম বই)।"
+  },
+  {
+    "id": "en31_120",
+    "q": "Which Norwegian dramatist is known as the 'Father of Modern Realism in World Drama' for 'A Doll's House'?",
+    "options": [
+      "Anton Chekhov",
+      "George Bernard Shaw",
+      "August Strindberg",
+      "Henrik Ibsen"
+    ],
+    "ans": 3,
+    "exp": "World Drama Pioneer: নরওয়েজীয় নাট্যকার হেনরিক ইবসেনের 'A Doll's House' (১৮৭৯)-এ নায়িকা নোরার (Nora) প্রথাগত সংসার ত্যাগের সাহসী সিদ্ধান্ত আধুনিক বাস্তববাদী ও নারীবাদী নাটকের যুগান্তকারী মাইলফলক।"
+  }
+]

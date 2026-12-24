@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "en32_001",
+    "q": "(A) Each of the coastal districts / (B) have submitted its preliminary / (C) flood damage assessment / (D) to the relief ministry.",
+    "options": [
+      "(A) Each of the coastal districts",
+      "(B) have submitted its preliminary",
+      "(C) flood damage assessment",
+      "(D) to the relief ministry."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): 'Each of + Plural Noun ('coastal districts')' সর্বদা Singular Verb গ্রহণ করে। তাই 'have submitted'-এর পরিবর্তে 'has submitted' বসবে ('Each ... has submitted its assessment')।"
+  },
+  {
+    "id": "en32_002",
+    "q": "(A) Neither the senior architect / (B) nor his junior assistants / (C) was aware of the / (D) revised zoning blueprint.",
+    "options": [
+      "(A) Neither the senior architect",
+      "(B) nor his junior assistants",
+      "(C) was aware of the",
+      "(D) revised zoning blueprint."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): 'Neither ... nor' দিয়ে দুটি Subject যুক্ত হলে Verb নিকটবর্তী Subject অনুযায়ী হয়। এখানে নিকটবর্তী Subject 'his junior assistants' Plural হওয়ায় 'was aware'-এর বদলে 'were aware' হবে।"
+  },
+  {
+    "id": "en32_003",
+    "q": "(A) The number of applicants / (B) applying for banking fellowships / (C) have doubled sharply / (D) since last November.",
+    "options": [
+      "(A) The number of applicants",
+      "(B) applying for banking fellowships",
+      "(C) have doubled sharply",
+      "(D) since last November."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): 'The number of + Plural Noun' সর্বদা Singular Verb নেয় (কিন্তু 'A number of' Plural Verb নেয়)। তাই 'have doubled'-এর পরিবর্তে 'has doubled' সঠিক।"
+  },
+  {
+    "id": "en32_004",
+    "q": "(A) A number of rare terracotta / (B) artifacts from the sixth century / (C) was unearthed near the riverbank / (D) during the dry season.",
+    "options": [
+      "(A) A number of rare terracotta",
+      "(B) artifacts from the sixth century",
+      "(C) was unearthed near the riverbank",
+      "(D) during the dry season."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): 'A number of + Plural Noun ('artifacts')' বহুবচন ('অনেকগুলো') বোঝায় বলে সর্বদা Plural Verb গ্রহণ করে। তাই 'was unearthed'-এর বদলে 'were unearthed' বসবে।"
+  },
+  {
+    "id": "en32_005",
+    "q": "(A) The chief auditor, along with / (B) three external accountants, / (C) are reviewing the quarterly / (D) disbursement vouchers.",
+    "options": [
+      "(A) The chief auditor, along with",
+      "(B) three external accountants,",
+      "(C) are reviewing the quarterly",
+      "(D) disbursement vouchers."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): 'along with, together with, as well as, accompanied by' দিয়ে যুক্ত অংশ Verb নির্ধারণ করে না; মূল Subject 'The chief auditor' Singular হওয়ায় 'are reviewing'-এর বদলে 'is reviewing' হবে।"
+  },
+  {
+    "id": "en32_006",
+    "q": "(A) Ten kilometers are / (B) too long a distance / (C) for elderly commuters to walk / (D) under the midday sun.",
+    "options": [
+      "(A) Ten kilometers are",
+      "(B) too long a distance",
+      "(C) for elderly commuters to walk",
+      "(D) under the midday sun."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): দূরত্ব, সময়, ওজন বা অর্থের সমষ্টিগত পরিমাণ ('Ten kilometers') একটি একক মাত্রা বোঝালে Singular Verb নেয়। তাই 'Ten kilometers are'-এর পরিবর্তে 'Ten kilometers is' সঠিক।"
+  },
+  {
+    "id": "en32_007",
+    "q": "(A) One of the most / (B) influential Bengali poets / (C) who have shaped modern verse / (D) were born in Barishal.",
+    "options": [
+      "(A) One of the most",
+      "(B) influential Bengali poets",
+      "(C) who have shaped modern verse",
+      "(D) were born in Barishal."
+    ],
+    "ans": 3,
+    "exp": "Error in (D): 'who have shaped' অংশটি 'poets'-কে নির্দেশ করায় ঠিক আছে, কিন্তু প্রধান বাক্যের Subject হলো 'One' (Singular)! তাই 'were born'-এর পরিবর্তে 'was born' বসবে।"
+  },
+  {
+    "id": "en32_008",
+    "q": "(A) Many a seasoned sailor have / (B) underestimated the sudden / (C) tidal currents of the / (D) Meghna estuary in monsoon.",
+    "options": [
+      "(A) Many a seasoned sailor have",
+      "(B) underestimated the sudden",
+      "(C) tidal currents of the",
+      "(D) Meghna estuary in monsoon."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'Many a / Many an + Singular Noun' অর্থ বহুবচন হলেও ব্যাকরণগতভাবে সর্বদা Singular Verb নেয়। তাই 'have'-এর বদলে 'has' ('Many a seasoned sailor has') বসবে।"
+  },
+  {
+    "id": "en32_009",
+    "q": "(A) Not only the ferry captain / (B) but also the deckhands / (C) were praised for their bravery. / (D) No error",
+    "options": [
+      "(A) Not only the ferry captain",
+      "(B) but also the deckhands",
+      "(C) were praised for their bravery.",
+      "(D) No error"
+    ],
+    "ans": 3,
+    "exp": "No Error (D): 'Not only ... but also'-এর নিয়ম অনুযায়ী Verb নিকটবর্তী Subject ('the deckhands' — Plural) মেনে 'were praised' হয়েছে, এবং পুরো বাক্যে কোনো ব্যাকরণগত ত্রুটি নেই।"
+  },
+  {
+    "id": "en32_010",
+    "q": "(A) Bread and butter are / (B) the simplest breakfast served / (C) at the university hostel / (D) every weekday morning.",
+    "options": [
+      "(A) Bread and butter are",
+      "(B) the simplest breakfast served",
+      "(C) at the university hostel",
+      "(D) every weekday morning."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'Bread and butter' যখন একটি অবিচ্ছেদ্য একক খাবার (single dish) হিসেবে ব্যবহৃত হয়, তখন Singular Verb নেয়। তাই 'Bread and butter are'-এর পরিবর্তে 'Bread and butter is' হবে।"
+  },
+  {
+    "id": "en32_011",
+    "q": "(A) Statistics show that inflation / (B) slowed last quarter, yet / (C) statistics as a university subject / (D) remain challenging for novices.",
+    "options": [
+      "(A) Statistics show that inflation",
+      "(B) slowed last quarter, yet",
+      "(C) statistics as a university subject",
+      "(D) remain challenging for novices."
+    ],
+    "ans": 3,
+    "exp": "Error in (D): উপাত্ত অর্থে 'Statistics show' (Plural) শুদ্ধ; কিন্তু একাডেমিক বিষয় ('statistics as a university subject') সর্বদা Singular হওয়ায় 'remain'-এর বদলে 'remains' বসবে।"
+  },
+  {
+    "id": "en32_012",
+    "q": "(A) Every citizen and every / (B) foreign resident have / (C) an equal obligation to obey / (D) municipal traffic laws.",
+    "options": [
+      "(A) Every citizen and every",
+      "(B) foreign resident have",
+      "(C) an equal obligation to obey",
+      "(D) municipal traffic laws."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): 'Each' বা 'Every' দিয়ে দুটি Singular Noun 'and' দ্বারা যুক্ত হলেও Subject সর্বদা Singular হয়। তাই 'have'-এর পরিবর্তে 'has' বসবে ('Every citizen and every foreign resident has...')।"
+  },
+  {
+    "id": "en32_013",
+    "q": "(A) There has been / (B) several alarming discrepancies / (C) in the warehouse inventory / (D) over the past month.",
+    "options": [
+      "(A) There has been",
+      "(B) several alarming discrepancies",
+      "(C) in the warehouse inventory",
+      "(D) over the past month."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): Introductory 'There'-এর পরের Verb তার পরবর্তী প্রকৃত Subject অনুযায়ী হয়। এখানে 'several alarming discrepancies' Plural হওয়ায় 'There has been'-এর বদলে 'There have been' হবে।"
+  },
+  {
+    "id": "en32_014",
+    "q": "(A) Three-fourths of the orchard / (B) were submerged overnight / (C) after the earthen dike / (D) gave way during the storm.",
+    "options": [
+      "(A) Three-fourths of the orchard",
+      "(B) were submerged overnight",
+      "(C) after the earthen dike",
+      "(D) gave way during the storm."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): ভগ্নাংশ ('three-fourths of')-এর পরের Noun ('the orchard') Singular হলে Verb-ও Singular হয়। তাই 'were submerged'-এর পরিবর্তে 'was submerged' বসবে।"
+  },
+  {
+    "id": "en32_015",
+    "q": "(A) I have completed / (B) my postgraduate thesis / (C) in agricultural economics / (D) two years ago.",
+    "options": [
+      "(A) I have completed",
+      "(B) my postgraduate thesis",
+      "(C) in agricultural economics",
+      "(D) two years ago."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): নির্দিষ্ট অতীত সময় ('two years ago, yesterday, last week') থাকলে কখনো Present Perfect ('have completed') বসে না — সর্বদা Past Simple ('I completed') বসবে!"
+  },
+  {
+    "id": "en32_016",
+    "q": "(A) She is working / (B) as a senior agronomist / (C) at this research station / (D) since January 2021.",
+    "options": [
+      "(A) She is working",
+      "(B) as a senior agronomist",
+      "(C) at this research station",
+      "(D) since January 2021."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'since January 2021' অতীতে শুরু হয়ে এখনো চলমান কাজ নির্দেশ করছে; তাই Present Continuous ('is working') নয়, Present Perfect Continuous ('She has been working') হবে।"
+  },
+  {
+    "id": "en32_017",
+    "q": "(A) By the time the rescue / (B) helicopter reached the island, / (C) the tide already subsided / (D) by nearly two feet.",
+    "options": [
+      "(A) By the time the rescue",
+      "(B) helicopter reached the island,",
+      "(C) the tide already subsided",
+      "(D) by nearly two feet."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): 'By the time + Past Simple ('reached')' থাকলে পূর্বে সম্পন্ন কাজটির জন্য Past Perfect ('had + V3') বসে। তাই 'already subsided'-এর বদলে 'had already subsided' হবে।"
+  },
+  {
+    "id": "en32_018",
+    "q": "(A) No sooner had the / (B) panel announced the verdict / (C) when the crowded courtroom / (D) erupted into applause.",
+    "options": [
+      "(A) No sooner had the",
+      "(B) panel announced the verdict",
+      "(C) when the crowded courtroom",
+      "(D) erupted into applause."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): Correlative নিয়ম অনুযায়ী 'No sooner'-এর সাথে সর্বদা 'than' বসে, 'when' নয় ('Hardly / Scarcely'-এর সাথে 'when' বসে)। তাই 'when'-এর পরিবর্তে 'than' হবে।"
+  },
+  {
+    "id": "en32_019",
+    "q": "(A) Our physics professor / (B) reminded the entire class / (C) that sound traveled faster / (D) through water than through air.",
+    "options": [
+      "(A) Our physics professor",
+      "(B) reminded the entire class",
+      "(C) that sound traveled faster",
+      "(D) through water than through air."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): চিরন্তন বৈজ্ঞানিক সত্য (universal scientific truth) কখনো Sequence of Tenses-এ ব্যাকশিফট হয় না। তাই 'sound traveled'-এর পরিবর্তে Present Simple 'sound travels' বসবে।"
+  },
+  {
+    "id": "en32_020",
+    "q": "(A) We will not unlock / (B) the examination envelopes / (C) until the external observer / (D) will arrive at the hall.",
+    "options": [
+      "(A) We will not unlock",
+      "(B) the examination envelopes",
+      "(C) until the external observer",
+      "(D) will arrive at the hall."
+    ],
+    "ans": 3,
+    "exp": "Error in (D): Future Time Clause ('until, when, before, as soon as')-এ কখনোই 'will' বসে না; বরং Present Simple বসে। তাই 'will arrive'-এর বদলে 'arrives' হবে।"
+  },
+  {
+    "id": "en32_021",
+    "q": "(A) It is high time / (B) the municipal council / (C) dredges the silted canals / (D) before the monsoon begins.",
+    "options": [
+      "(A) It is high time",
+      "(B) the municipal council",
+      "(C) dredges the silted canals",
+      "(D) before the monsoon begins."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): 'It is time / It is high time + Subject'-এর পর Verb সর্বদা Past Simple (V2) হয়, যদিও অর্থ বর্তমান/ভবিষ্যৎ। তাই 'dredges'-এর পরিবর্তে 'dredged' বসবে।"
+  },
+  {
+    "id": "en32_022",
+    "q": "(A) Hardly had the ferry / (B) left the foggy pier / (C) than the warning siren / (D) echoed across the river.",
+    "options": [
+      "(A) Hardly had the ferry",
+      "(B) left the foggy pier",
+      "(C) than the warning siren",
+      "(D) echoed across the river."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): 'Hardly' ও 'Scarcely'-এর সাথে সর্বদা 'when' বসে, 'than' নয়! তাই 'than the warning siren'-এর পরিবর্তে 'when the warning siren' হবে।"
+  },
+  {
+    "id": "en32_023",
+    "q": "(A) Shakespeare has written / (B) thirty-seven timeless plays / (C) that continue to inspire / (D) dramatists across the globe.",
+    "options": [
+      "(A) Shakespeare has written",
+      "(B) thirty-seven timeless plays",
+      "(C) that continue to inspire",
+      "(D) dramatists across the globe."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): মৃত লেখক বা অতীতের সমাপ্ত অধ্যায় বোঝাতে কখনো Present Perfect ('has written') বসে না — সর্বদা Past Simple ('Shakespeare wrote') ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en32_024",
+    "q": "(A) She has been knowing / (B) the museum curator / (C) ever since they attended / (D) the symposium in Rajshahi.",
+    "options": [
+      "(A) She has been knowing",
+      "(B) the museum curator",
+      "(C) ever since they attended",
+      "(D) the symposium in Rajshahi."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'know' একটি Stative Verb যা কখনো Continuous Tense ('has been knowing') নেয় না! দীর্ঘ সময় ধরে চেনা বোঝাতে Present Perfect Simple ('She has known') বসবে।"
+  },
+  {
+    "id": "en32_025",
+    "q": "(A) By next October, / (B) the coastal engineers / (C) will have completed all three sluice gates. / (D) No error",
+    "options": [
+      "(A) By next October,",
+      "(B) the coastal engineers",
+      "(C) will have completed all three sluice gates.",
+      "(D) No error"
+    ],
+    "ans": 3,
+    "exp": "No Error (D): 'By + future time ('By next October')'-এর সাথে Future Perfect Tense ('will have completed') সম্পূর্ণ ব্যাকরণসম্মতভাবে ব্যবহৃত হয়েছে।"
+  },
+  {
+    "id": "en32_026",
+    "q": "(A) While the witness was / (B) describing the midnight robbery, / (C) the defense counsel suddenly / (D) interrupts him to verify the date.",
+    "options": [
+      "(A) While the witness was",
+      "(B) describing the midnight robbery,",
+      "(C) the defense counsel suddenly",
+      "(D) interrupts him to verify the date."
+    ],
+    "ans": 3,
+    "exp": "Error in (D): অতীতের চলমান কাজ ('was describing')-এর মাঝে হঠাৎ ঘটে যাওয়া ঘটনাটি Past Simple হবে ('interrupts' Tense shift ভুল)। সঠিক রূপ: 'interrupted him to verify the date'।"
+  },
+  {
+    "id": "en32_027",
+    "q": "(A) Strictly between you and I, / (B) the merger talks stalled / (C) over the valuation of / (D) the regional branches.",
+    "options": [
+      "(A) Strictly between you and I,",
+      "(B) the merger talks stalled",
+      "(C) over the valuation of",
+      "(D) the regional branches."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'between' একটি Preposition হওয়ায় এর পর সর্বদা Objective Case Pronoun বসে। তাই 'between you and I'-এর পরিবর্তে 'between you and me' সঠিক।"
+  },
+  {
+    "id": "en32_028",
+    "q": "(A) One must always keep / (B) his promises if one / (C) wishes to earn lasting / (D) respect in public life.",
+    "options": [
+      "(A) One must always keep",
+      "(B) his promises if one",
+      "(C) wishes to earn lasting",
+      "(D) respect in public life."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): বাক্যের Subject 'One' হলে তার Possessive রূপ সর্বদা 'one's' হয় ('his' বসালে Pronoun Shift ভুল হয়)। তাই 'his promises'-এর বদলে 'one's promises' বসবে।"
+  },
+  {
+    "id": "en32_029",
+    "q": "(A) The committee praised / (B) both Dr. Rahman and myself / (C) for compiling the archival / (D) census ahead of schedule.",
+    "options": [
+      "(A) The committee praised",
+      "(B) both Dr. Rahman and myself",
+      "(C) for compiling the archival",
+      "(D) census ahead of schedule."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): বাক্যের Subject 'I' না হলে কখনোই 'me'-এর পরিবর্তে 'myself' বসানো যায় না। এখানে Verb 'praised'-এর Object হিসেবে 'Dr. Rahman and me' সঠিক।"
+  },
+  {
+    "id": "en32_030",
+    "q": "(A) Each candidate must bring / (B) their own calculator and / (C) present it to the invigilator / (D) before entering the hall.",
+    "options": [
+      "(A) Each candidate must bring",
+      "(B) their own calculator and",
+      "(C) present it to the invigilator",
+      "(D) before entering the hall."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): প্রথাগত ব্যাংক ও বিসিএস পরীক্ষার নিয়মে Singular Subject 'Each candidate'-এর সাথে Singular Possessive 'his or her' বসে ('their own' অসঙ্গতি হিসেবে চিহ্নিত হয়)।"
+  },
+  {
+    "id": "en32_031",
+    "q": "(A) He is the journalist / (B) whom the editor believes / (C) uncovered the hidden offshore / (D) accounts last spring.",
+    "options": [
+      "(A) He is the journalist",
+      "(B) whom the editor believes",
+      "(C) uncovered the hidden offshore",
+      "(D) accounts last spring."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): অন্তর্বর্তী অংশ 'the editor believes' বাদ দিয়ে পড়ুন — 'the journalist ___ uncovered...'। এখানে 'uncovered' Verb-এর Subject প্রয়োজন; তাই 'whom'-এর বদলে 'who' বসবে!"
+  },
+  {
+    "id": "en32_032",
+    "q": "(A) Let he and his / (B) colleague inspect the faulty / (C) transformer before we restore / (D) power to the laboratory.",
+    "options": [
+      "(A) Let he and his",
+      "(B) colleague inspect the faulty",
+      "(C) transformer before we restore",
+      "(D) power to the laboratory."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'Let' একটি Transitive Verb হওয়ায় এর পর সর্বদা Objective Pronoun বসে। তাই 'Let he'-এর পরিবর্তে 'Let him' ('Let him and his colleague') সঠিক।"
+  },
+  {
+    "id": "en32_033",
+    "q": "(A) The two rival debaters / (B) congratulated one another / (C) warmly after the judges / (D) declared a tie.",
+    "options": [
+      "(A) The two rival debaters",
+      "(B) congratulated one another",
+      "(C) warmly after the judges",
+      "(D) declared a tie."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): প্রথাগত পরীক্ষার নিয়মে ঠিক দুজনের ('The two rival debaters') পারস্পরিক ক্রিয়ায় 'each other' এবং দুইয়ের অধিক হলে 'one another' বসে। তাই 'each other' সঠিক।"
+  },
+  {
+    "id": "en32_034",
+    "q": "(A) Everyone attended the / (B) farewell symposium except / (C) Farhana and he, / (D) who were abroad.",
+    "options": [
+      "(A) Everyone attended the",
+      "(B) farewell symposium except",
+      "(C) Farhana and he,",
+      "(D) who were abroad."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): 'except' একটি Preposition হওয়ায় এর পর সর্বদা Objective Case Pronoun বসে ('except him/her/me')। তাই 'Farhana and he'-এর পরিবর্তে 'Farhana and him' বসবে।"
+  },
+  {
+    "id": "en32_035",
+    "q": "(A) The board of trustees / (B) reached a unanimous verdict / (C) and announced their decision / (D) to the press immediately.",
+    "options": [
+      "(A) The board of trustees",
+      "(B) reached a unanimous verdict",
+      "(C) and announced their decision",
+      "(D) to the press immediately."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): 'reached a unanimous verdict' (সর্বসম্মত সিদ্ধান্ত) স্পষ্ট করছে যে বোর্ড একক সত্তা হিসেবে কাজ করেছে; তাই Plural 'their'-এর পরিবর্তে Singular 'its decision' হবে।"
+  },
+  {
+    "id": "en32_036",
+    "q": "(A) All what the coastal / (B) fishermen requested was / (C) a reliable storm-warning siren / (D) near the harbor jetty.",
+    "options": [
+      "(A) All what the coastal",
+      "(B) fishermen requested was",
+      "(C) a reliable storm-warning siren",
+      "(D) near the harbor jetty."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'All, only, everything, none'-এর পর কখনোই Relative Pronoun 'what' বসে না — সর্বদা 'that' বসে। তাই 'All what'-এর পরিবর্তে 'All that' সঠিক।"
+  },
+  {
+    "id": "en32_037",
+    "q": "(A) Us senior fellows must / (B) mentor the newly inducted / (C) researchers throughout their / (D) first academic term.",
+    "options": [
+      "(A) Us senior fellows must",
+      "(B) mentor the newly inducted",
+      "(C) researchers throughout their",
+      "(D) first academic term."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): Appositive Test — 'senior fellows' বাদ দিয়ে পড়লে হয় 'Us must mentor', যা ভুল! Subject স্থানে সর্বদা 'We + plural noun' ('We senior fellows') বসবে।"
+  },
+  {
+    "id": "en32_038",
+    "q": "(A) The stray puppy licked / (B) its injured paw carefully / (C) before curling up beside the warm hearth. / (D) No error",
+    "options": [
+      "(A) The stray puppy licked",
+      "(B) its injured paw carefully",
+      "(C) before curling up beside the warm hearth.",
+      "(D) No error"
+    ],
+    "ans": 3,
+    "exp": "No Error (D): এখানে 'its' (Apostrophe ছাড়া Possessive Determiner), Past Simple 'licked' এবং Preposition + Gerund 'before curling up'—সবগুলোই নিখুঁতভাবে ব্যবহৃত হয়েছে।"
+  },
+  {
+    "id": "en32_039",
+    "q": "(A) Walking across the misty / (B) botanical garden at dawn, / (C) a rare wild orchid / (D) caught the botanist's eye.",
+    "options": [
+      "(A) Walking across the misty",
+      "(B) botanical garden at dawn,",
+      "(C) a rare wild orchid",
+      "(D) caught the botanist's eye."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): Dangling Modifier! শুরুর Participle 'Walking across...' বোঝায় বাগানে হাঁটছিল Main Clause-এর Subject; কিন্তু 'a rare wild orchid' হাঁটতে পারে না! সঠিক: 'the botanist spotted a rare wild orchid'।"
+  },
+  {
+    "id": "en32_040",
+    "q": "(A) The new internship requires / (B) drafting legal briefs, / (C) analyzing market charts, / (D) and to conduct field surveys.",
+    "options": [
+      "(A) The new internship requires",
+      "(B) drafting legal briefs,",
+      "(C) analyzing market charts,",
+      "(D) and to conduct field surveys."
+    ],
+    "ans": 3,
+    "exp": "Error in (D): Parallelism Error! তালিকার প্রথম দুটি পদ Gerund ('drafting', 'analyzing'); তাই তৃতীয় পদও Infinitive ('to conduct') নয় বরং Gerund ('and conducting field surveys') হতে হবে।"
+  },
+  {
+    "id": "en32_041",
+    "q": "(A) Having lost his boarding pass, / (B) the airport security desk / (C) refused to let Tariq / (D) enter the departure lounge.",
+    "options": [
+      "(A) Having lost his boarding pass,",
+      "(B) the airport security desk",
+      "(C) refused to let Tariq",
+      "(D) enter the departure lounge."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): Dangling Modifier! 'Having lost his boarding pass' কাজটি করেছে 'Tariq', নিরাপত্তা ডেস্ক নয়! তাই Main Clause-এর Subject হতে হবে 'Tariq was refused entry by the airport security desk'।"
+  },
+  {
+    "id": "en32_042",
+    "q": "(A) She is not only admired / (B) for her clear lectures / (C) but also for her / (D) patient mentoring of juniors.",
+    "options": [
+      "(A) She is not only admired",
+      "(B) for her clear lectures",
+      "(C) but also for her",
+      "(D) patient mentoring of juniors."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): Correlative Parallelism! 'but also'-এর পরে Prepositional Phrase ('for her mentoring') থাকায় 'not only'-কেও 'for'-এর ঠিক আগে বসাতে হবে: 'She is admired not only for her clear lectures...'।"
+  },
+  {
+    "id": "en32_043",
+    "q": "(A) To improve your vocal clarity, / (B) daily breathing drills are / (C) just as important as / (D) reading difficult prose aloud.",
+    "options": [
+      "(A) To improve your vocal clarity,",
+      "(B) daily breathing drills are",
+      "(C) just as important as",
+      "(D) reading difficult prose aloud."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): Dangling Infinitive! 'To improve your vocal clarity' উদ্দেশ্যটির কর্তা হলো একজন ব্যক্তি ('you'), 'daily breathing drills' নয়! তাই 'you should practice daily breathing drills...' হবে।"
+  },
+  {
+    "id": "en32_044",
+    "q": "(A) The coastal bridge is / (B) both structurally resilient / (C) and it resists corrosion / (D) from brackish tidal spray.",
+    "options": [
+      "(A) The coastal bridge is",
+      "(B) both structurally resilient",
+      "(C) and it resists corrosion",
+      "(D) from brackish tidal spray."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): Faulty Parallelism with 'both ... and'! 'both'-এর পর Adjective Phrase ('structurally resilient') বসায় 'and'-এর পরেও সমান্তরাল Adjective Phrase ('and resistant to corrosion') বসবে।"
+  },
+  {
+    "id": "en32_045",
+    "q": "(A) Exhausted after twelve hours / (B) of continuous surgery, / (C) a quiet cup of tea / (D) was all Dr. Sen wanted.",
+    "options": [
+      "(A) Exhausted after twelve hours",
+      "(B) of continuous surgery,",
+      "(C) a quiet cup of tea",
+      "(D) was all Dr. Sen wanted."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): Dangling Participle! 'Exhausted after twelve hours...' ক্লান্ত হয়েছিল ড. সেন, চায়ের কাপ নয়! তাই Main Clause শুরু হবে 'Dr. Sen wanted nothing more than a quiet cup of tea'।"
+  },
+  {
+    "id": "en32_046",
+    "q": "(A) The curator preferred / (B) restoring medieval copperplates / (C) rather than to auction / (D) them to private collectors.",
+    "options": [
+      "(A) The curator preferred",
+      "(B) restoring medieval copperplates",
+      "(C) rather than to auction",
+      "(D) them to private collectors."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): Parallelism with 'prefer'! 'prefer + V-ing + to / rather than + V-ing' সমান্তরাল হতে হয়। তাই 'rather than to auction'-এর পরিবর্তে 'to auctioning / rather than auctioning' হবে।"
+  },
+  {
+    "id": "en32_047",
+    "q": "(A) While driving along the / (B) winding hill road to Bandarban, / (C) a sudden landslide blocked / (D) our jeep near the pass.",
+    "options": [
+      "(A) While driving along the",
+      "(B) winding hill road to Bandarban,",
+      "(C) a sudden landslide blocked",
+      "(D) our jeep near the pass."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): Dangling Modifier! 'While driving...' অংশে Subject উহ্য থাকায় অর্থ দাঁড়ায় ভূমিধস ('a sudden landslide') গাড়ি চালাচ্ছিল! সঠিক: 'we encountered a sudden landslide' অথবা 'While we were driving...'।"
+  },
+  {
+    "id": "en32_048",
+    "q": "(A) The revised manual explains / (B) how to calibrate sensors / (C) and how to log rainfall accurately. / (D) No error",
+    "options": [
+      "(A) The revised manual explains",
+      "(B) how to calibrate sensors",
+      "(C) and how to log rainfall accurately.",
+      "(D) No error"
+    ],
+    "ans": 3,
+    "exp": "No Error (D): 'how to calibrate sensors' এবং 'how to log rainfall' চমৎকার Parallelism বজায় রেখেছে এবং Subject-Verb Agreement ('manual explains') সম্পূর্ণ নির্ভুল।"
+  },
+  {
+    "id": "en32_049",
+    "q": "(A) He wanted neither / (B) the ceremonial title / (C) nor did he seek / (D) the generous monthly stipend.",
+    "options": [
+      "(A) He wanted neither",
+      "(B) the ceremonial title",
+      "(C) nor did he seek",
+      "(D) the generous monthly stipend."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): Parallelism with 'neither ... nor'! 'neither'-এর পর সরাসরি Noun Phrase ('the ceremonial title') থাকায় 'nor'-এর পরেও সরাসরি Noun Phrase ('nor the generous monthly stipend') বসবে।"
+  },
+  {
+    "id": "en32_050",
+    "q": "(A) Baked fresh in a clay oven, / (B) the hungry travelers devoured / (C) every single flatbread / (D) within five minutes.",
+    "options": [
+      "(A) Baked fresh in a clay oven,",
+      "(B) the hungry travelers devoured",
+      "(C) every single flatbread",
+      "(D) within five minutes."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): Misplaced/Dangling Modifier! 'Baked fresh in a clay oven' মাটির চুলায় সেঁকা হয়েছিল রুটি ('every single flatbread'), ক্ষুধার্ত ভ্রমণকারীরা নয়! তাই Main Subject হতে হবে 'every single flatbread was devoured...'।"
+  },
+  {
+    "id": "en32_051",
+    "q": "(A) Despite of the torrential / (B) monsoon downpour, hundreds / (C) of readers visited the / (D) outdoor book fair.",
+    "options": [
+      "(A) Despite of the torrential",
+      "(B) monsoon downpour, hundreds",
+      "(C) of readers visited the",
+      "(D) outdoor book fair."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'Despite' = 'In spite of'। তাই 'Despite'-এর পর কখনোই 'of' বসে না ('Despite the torrential monsoon downpour' অথবা 'In spite of the torrential...')।"
+  },
+  {
+    "id": "en32_052",
+    "q": "(A) The parliamentary committee / (B) thoroughly discussed about / (C) the coastal embankment budget / (D) during Tuesday's session.",
+    "options": [
+      "(A) The parliamentary committee",
+      "(B) thoroughly discussed about",
+      "(C) the coastal embankment budget",
+      "(D) during Tuesday's session."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): 'discuss' একটি Transitive Verb যা সরাসরি Object নেয় — এর পর কখনো 'about' বসে না! তাই 'discussed about'-এর পরিবর্তে শুধু 'discussed' হবে।"
+  },
+  {
+    "id": "en32_053",
+    "q": "(A) My elder cousin is / (B) married with a marine / (C) architect who works at / (D) the Chattogram dry dock.",
+    "options": [
+      "(A) My elder cousin is",
+      "(B) married with a marine",
+      "(C) architect who works at",
+      "(D) the Chattogram dry dock."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): Passive/Adjective 'married'-এর পর সর্বদা 'to' বসে, 'with' নয় ('is married to a marine architect')! আর Active Verb 'marry'-তে কোনো Preposition বসে না।"
+  },
+  {
+    "id": "en32_054",
+    "q": "(A) The detective quietly / (B) entered into the dark / (C) warehouse through a broken / (D) side shutter at midnight.",
+    "options": [
+      "(A) The detective quietly",
+      "(B) entered into the dark",
+      "(C) warehouse through a broken",
+      "(D) side shutter at midnight."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): কোনো ঘরে বা স্থানে ভৌতভাবে প্রবেশ অর্থে 'enter'-এর পর 'into' বসে না ('entered the dark warehouse')। ('enter into' কেবল চুক্তি বা আলোচনায় জড়ানো অর্থে বসে।)"
+  },
+  {
+    "id": "en32_055",
+    "q": "(A) This newly developed / (B) fiber-optic cable is / (C) far superior than the / (D) old copper transmission line.",
+    "options": [
+      "(A) This newly developed",
+      "(B) fiber-optic cable is",
+      "(C) far superior than the",
+      "(D) old copper transmission line."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): ল্যাটিন Comparative ('superior, inferior, senior, junior, prior, preferable')-এর পর কখনোই 'than' বসে না — সর্বদা 'to' বসে ('superior to')!"
+  },
+  {
+    "id": "en32_056",
+    "q": "(A) The forensic investigators / (B) have been investigating into / (C) the suspicious warehouse fire / (D) for nearly three weeks.",
+    "options": [
+      "(A) The forensic investigators",
+      "(B) have been investigating into",
+      "(C) the suspicious warehouse fire",
+      "(D) for nearly three weeks."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): Verb 'investigate' সরাসরি Object নেয় — এর পর 'into' বসানো ভুল ('investigating the suspicious warehouse fire')। (তবে Noun 'investigation into' ও Phrasal Verb 'look into' শুদ্ধ।)"
+  },
+  {
+    "id": "en32_057",
+    "q": "(A) The committee ordered for / (B) three high-capacity generators / (C) to keep the vaccine cold / (D) storage running continuously.",
+    "options": [
+      "(A) The committee ordered for",
+      "(B) three high-capacity generators",
+      "(C) to keep the vaccine cold",
+      "(D) storage running continuously."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): Transitive Verb 'order' সরাসরি Object নেয়; এর পর 'for' বসে না ('ordered three high-capacity generators')। (কিন্তু Noun 'order'-এর পর 'for' বসে: 'an order for generators'।)"
+  },
+  {
+    "id": "en32_058",
+    "q": "(A) Our rural health clinic / (B) consists of two physicians, / (C) four nurses, and a pharmacist. / (D) No error",
+    "options": [
+      "(A) Our rural health clinic",
+      "(B) consists of two physicians,",
+      "(C) four nurses, and a pharmacist.",
+      "(D) No error"
+    ],
+    "ans": 3,
+    "exp": "No Error (D): 'consists of' Active ও Simple Present-এ নির্ভুলভাবে ব্যবহৃত হয়েছে, এবং Singular Subject 'clinic' অনুযায়ী 'consists' সম্পূর্ণ সঠিক।"
+  },
+  {
+    "id": "en32_059",
+    "q": "(A) We finally reached at / (B) the Kamalapur railway terminal / (C) barely five minutes before / (D) the express train departed.",
+    "options": [
+      "(A) We finally reached at",
+      "(B) the Kamalapur railway terminal",
+      "(C) barely five minutes before",
+      "(D) the express train departed."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'reach' একটি Transitive Verb যা সরাসরি স্থানবাচক Object নেয় ('reached the terminal' — 'at/to' বসে না)। (কিন্তু 'arrived at the terminal' হলে 'at' শুদ্ধ হতো।)"
+  },
+  {
+    "id": "en32_060",
+    "q": "(A) The weary rickshaw puller / (B) rested quietly under the / (C) cool shade of an ancient / (D) banyan tree beside the pond.",
+    "options": [
+      "(A) The weary rickshaw puller",
+      "(B) rested quietly under the",
+      "(C) cool shade of an ancient",
+      "(D) banyan tree beside the pond."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): গাছের নিচে বোঝাতে 'under a tree', কিন্তু ছায়ার ভেতরে থাকা বোঝাতে ইংরেজিতে সর্বদা 'in the shade' বসে ('under the shade' বহুল প্রচলিত পরীক্ষা-ভুল)!"
+  },
+  {
+    "id": "en32_061",
+    "q": "(A) The delegation will convene / (B) on next Monday morning / (C) to finalize the regional / (D) river-dredging accord.",
+    "options": [
+      "(A) The delegation will convene",
+      "(B) on next Monday morning",
+      "(C) to finalize the regional",
+      "(D) river-dredging accord."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): সময়বাচক শব্দের আগে 'next, last, this, every' থাকলে তার পূর্বে কোনো 'on / in / at' বসে না! তাই 'on next Monday'-এর বদলে শুধু 'next Monday morning' বসবে।"
+  },
+  {
+    "id": "en32_062",
+    "q": "(A) The monument stands as / (B) a solemn national tribute / (C) honoring the brave martyrs / (D) for the 1952 language movement.",
+    "options": [
+      "(A) The monument stands as",
+      "(B) a solemn national tribute",
+      "(C) honoring the brave martyrs",
+      "(D) for the 1952 language movement."
+    ],
+    "ans": 3,
+    "exp": "Error in (D): 'martyrs' প্রসঙ্গে আন্দোলন বা ঘটনার সাথে সম্পর্ক বোঝাতে 'of' বসে ('martyrs of the 1952 language movement', অথবা 'a tribute to the martyrs') — 'for' এখানে অপ্রমিত।"
+  },
+  {
+    "id": "en32_063",
+    "q": "(A) If the pilot had / (B) noticed the fuel leak / (C) earlier, he would not / (D) make an emergency landing.",
+    "options": [
+      "(A) If the pilot had",
+      "(B) noticed the fuel leak",
+      "(C) earlier, he would not",
+      "(D) make an emergency landing."
+    ],
+    "ans": 3,
+    "exp": "Error in (D): 3rd Conditional ('If + Past Perfect')-এর Main Clause-এ 'would have + V3' বসে। তাই 'would not make'-এর পরিবর্তে 'would not have made' হবে।"
+  },
+  {
+    "id": "en32_064",
+    "q": "(A) Had I knew about / (B) the sudden ferry strike, / (C) I would have taken the / (D) overnight train to Khulna.",
+    "options": [
+      "(A) Had I knew about",
+      "(B) the sudden ferry strike,",
+      "(C) I would have taken the",
+      "(D) overnight train to Khulna."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): Inverted 3rd Conditional = 'Had + Subject + V3 (Past Participle)'। 'know'-এর V3 হলো 'known', 'knew' নয়! তাই 'Had I known about' সঠিক।"
+  },
+  {
+    "id": "en32_065",
+    "q": "(A) The tribunal insisted that / (B) the disputed land deed / (C) is verified independently / (D) before the final hearing.",
+    "options": [
+      "(A) The tribunal insisted that",
+      "(B) the disputed land deed",
+      "(C) is verified independently",
+      "(D) before the final hearing."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): Mandative Subjunctive! 'insist that + Subject + Base Form / be + V3' বসে। তাই 'is verified'-এর পরিবর্তে Passive Subjunctive 'be verified' হবে।"
+  },
+  {
+    "id": "en32_066",
+    "q": "(A) Scarcely the keynote speaker / (B) had begun his address / (C) when the main generator / (D) tripped across the campus.",
+    "options": [
+      "(A) Scarcely the keynote speaker",
+      "(B) had begun his address",
+      "(C) when the main generator",
+      "(D) tripped across the campus."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): Negative Adverb 'Scarcely' বাক্যের শুরুতে বসলে Subject-Auxiliary Inversion বাধ্যতামূলক! তাই 'Scarcely had the keynote speaker begun...' সঠিক ক্রম।"
+  },
+  {
+    "id": "en32_067",
+    "q": "(A) Never before the coastal / (B) observatory had recorded / (C) such extreme barometric drops / (D) in early November.",
+    "options": [
+      "(A) Never before the coastal",
+      "(B) observatory had recorded",
+      "(C) such extreme barometric drops",
+      "(D) in early November."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'Never before' দিয়ে বাক্য শুরু হলে Auxiliary Verb অবশ্যই Subject-এর আগে আসে (Inversion)। তাই 'Never before had the coastal observatory recorded...' বসবে।"
+  },
+  {
+    "id": "en32_068",
+    "q": "(A) The doctor strongly advised / (B) that the recovering patient / (C) does not consume caffeine / (D) for at least two weeks.",
+    "options": [
+      "(A) The doctor strongly advised",
+      "(B) that the recovering patient",
+      "(C) does not consume caffeine",
+      "(D) for at least two weeks."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): Negative Mandative Subjunctive-এ কখনো 'do/does/did' বসে না; সরাসরি 'not + Base Verb' বসে! তাই 'does not consume'-এর বদলে 'not consume' সঠিক।"
+  },
+  {
+    "id": "en32_069",
+    "q": "(A) Unless you do not / (B) submit the attested copies / (C) before Thursday afternoon, / (D) your dossier will be rejected.",
+    "options": [
+      "(A) Unless you do not",
+      "(B) submit the attested copies",
+      "(C) before Thursday afternoon,",
+      "(D) your dossier will be rejected."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'Unless' নিজেই নেতিবাচক (= 'if ... not'); তাই এর সাথে 'do not' বসালে Double Negative ভুল হয়। সঠিক: 'Unless you submit the attested copies'।"
+  },
+  {
+    "id": "en32_070",
+    "q": "(A) Seldom have meteorologists / (B) observed such rapid cooling / (C) across the northern plains in October. / (D) No error",
+    "options": [
+      "(A) Seldom have meteorologists",
+      "(B) observed such rapid cooling",
+      "(C) across the northern plains in October.",
+      "(D) No error"
+    ],
+    "ans": 3,
+    "exp": "No Error (D): শুরুতে 'Seldom' থাকায় সঠিক Inversion ('Seldom have meteorologists observed') ব্যবহৃত হয়েছে এবং পুরো বাক্যটি সম্পূর্ণ নির্ভুল।"
+  },
+  {
+    "id": "en32_071",
+    "q": "(A) He behaves as though / (B) he was the sole owner / (C) of the entire textile / (D) export consortium.",
+    "options": [
+      "(A) He behaves as though",
+      "(B) he was the sole owner",
+      "(C) of the entire textile",
+      "(D) export consortium."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): অবাস্তব তুলনায় ('as if / as though') প্রমিত ও পরীক্ষার ইংরেজিতে সব Subject-এর সাথে Past Subjunctive 'were' বসে। তাই 'he was'-এর বদলে 'he were' সঠিক।"
+  },
+  {
+    "id": "en32_072",
+    "q": "(A) Were the municipality to / (B) widen the drainage canal, / (C) the market would no longer flood. / (D) No error",
+    "options": [
+      "(A) Were the municipality to",
+      "(B) widen the drainage canal,",
+      "(C) the market would no longer flood.",
+      "(D) No error"
+    ],
+    "ans": 3,
+    "exp": "No Error (D): Inverted 2nd Conditional ('Were + Subject + to + V1 ..., Subject + would + V1') সম্পূর্ণ প্রমিত, আনুষ্ঠানিক এবং ব্যাকরণগতভাবে ত্রুটিমুক্ত।"
+  },
+  {
+    "id": "en32_073",
+    "q": "(A) The climate of Sylhet / (B) is considerably more humid / (C) throughout the summer / (D) than Rajshahi.",
+    "options": [
+      "(A) The climate of Sylhet",
+      "(B) is considerably more humid",
+      "(C) throughout the summer",
+      "(D) than Rajshahi."
+    ],
+    "ans": 3,
+    "exp": "Error in (D): Faulty Comparison! সিলেটের জলবায়ুর ('The climate') তুলনা রাজশাহী শহরের সাথে নয়, বরং রাজশাহীর জলবায়ুর ('than that of Rajshahi') সাথে হতে হবে।"
+  },
+  {
+    "id": "en32_074",
+    "q": "(A) Between the two coastal / (B) ferry routes, the northern / (C) channel is definitely / (D) the safest during monsoon.",
+    "options": [
+      "(A) Between the two coastal",
+      "(B) ferry routes, the northern",
+      "(C) channel is definitely",
+      "(D) the safest during monsoon."
+    ],
+    "ans": 3,
+    "exp": "Error in (D): ঠিক দুটির ('Between the two') মধ্যে তুলনা হলে Superlative ('the safest') নয়, বরং সর্বদা 'the + Comparative' ('the safer during monsoon') বসে!"
+  },
+  {
+    "id": "en32_075",
+    "q": "(A) The freshly brewed / (B) Sylhet tea smelled / (C) remarkably briskly in the / (D) cool December morning air.",
+    "options": [
+      "(A) The freshly brewed",
+      "(B) Sylhet tea smelled",
+      "(C) remarkably briskly in the",
+      "(D) cool December morning air."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): Linking Verb 'smelled'-এর পর Adverb ('briskly') নয় বরং Adjective ('brisk') বসে ('smelled remarkably brisk') — Linking Verb সর্বদা Adjective নেয়।"
+  },
+  {
+    "id": "en32_076",
+    "q": "(A) The Padma River is / (B) wider than any river / (C) flowing across the central / (D) plains of Bangladesh.",
+    "options": [
+      "(A) The Padma River is",
+      "(B) wider than any river",
+      "(C) flowing across the central",
+      "(D) plains of Bangladesh."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): একই শ্রেণি ও একই অঞ্চলের ('Bangladesh') ভেতর তুলনা করলে Comparative-এ অবশ্যই 'other' বসাতে হয় ('wider than any other river'), নইলে পদ্মা নিজেকেই ছাড়িয়ে গেছে বোঝায়!"
+  },
+  {
+    "id": "en32_077",
+    "q": "(A) This newly restored / (B) handloom motif is / (C) the most unique pattern / (D) in the entire national archive.",
+    "options": [
+      "(A) This newly restored",
+      "(B) handloom motif is",
+      "(C) the most unique pattern",
+      "(D) in the entire national archive."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): 'unique, perfect, unanimous, supreme, eternal' হলো Absolute (Non-gradable) Adjective — এদের আগে 'more/most' বসে না! সঠিক: 'a truly unique pattern'।"
+  },
+  {
+    "id": "en32_078",
+    "q": "(A) Today's river current / (B) is very stronger than / (C) what the hydrologists measured / (D) earlier this week.",
+    "options": [
+      "(A) Today's river current",
+      "(B) is very stronger than",
+      "(C) what the hydrologists measured",
+      "(D) earlier this week."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): Comparative Degree ('stronger')-কে জোরালো করতে কখনোই 'very' বসে না — বরং 'much / far / considerably' বসে ('much stronger')। 'very' কেবল Positive Degree-তে বসে।"
+  },
+  {
+    "id": "en32_079",
+    "q": "(A) She works hardly every / (B) evening to master advanced / (C) quantitative reasoning before / (D) the bank recruitment test.",
+    "options": [
+      "(A) She works hardly every",
+      "(B) evening to master advanced",
+      "(C) quantitative reasoning before",
+      "(D) the bank recruitment test."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'hard' (Adverb) = কঠোরভাবে/মন দিয়ে; কিন্তু 'hardly' = প্রায় না/কদাচিৎ! তাই 'works hardly'-এর পরিবর্তে 'works hard' ('She works hard every evening') হবে।"
+  },
+  {
+    "id": "en32_080",
+    "q": "(A) The seminar room was / (B) enough spacious to seat / (C) all three hundred delegates / (D) comfortably without crowding.",
+    "options": [
+      "(A) The seminar room was",
+      "(B) enough spacious to seat",
+      "(C) all three hundred delegates",
+      "(D) comfortably without crowding."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): Adverb হিসেবে 'enough' সর্বদা Adjective বা Adverb-এর পরে বসে, আগে নয়! তাই 'enough spacious'-এর পরিবর্তে 'spacious enough' ('spacious enough to seat') সঠিক।"
+  },
+  {
+    "id": "en32_081",
+    "q": "(A) The coral reefs of / (B) St. Martin's Island are / (C) far more fragile than / (D) that of deeper waters.",
+    "options": [
+      "(A) The coral reefs of",
+      "(B) St. Martin's Island are",
+      "(C) far more fragile than",
+      "(D) that of deeper waters."
+    ],
+    "ans": 3,
+    "exp": "Error in (D): তুলনার প্রথম অংশে 'The coral reefs' Plural Noun; তাই দ্বিতীয় অংশে Singular 'that of' নয়, Plural Demonstrative 'those of deeper waters' বসবে।"
+  },
+  {
+    "id": "en32_082",
+    "q": "(A) The revised freight schedule / (B) is far more reliable / (C) than the earlier timetable. / (D) No error",
+    "options": [
+      "(A) The revised freight schedule",
+      "(B) is far more reliable",
+      "(C) than the earlier timetable.",
+      "(D) No error"
+    ],
+    "ans": 3,
+    "exp": "No Error (D): 'far more reliable than' (Comparative intensifier + সমান্তরাল তুলনা 'schedule vs timetable') সম্পূর্ণ ব্যাকরণসম্মত ও ত্রুটিমুক্ত।"
+  },
+  {
+    "id": "en32_083",
+    "q": "(A) All graduating fellows / (B) look forward to receive / (C) their formal accreditation / (D) at next week's convocation.",
+    "options": [
+      "(A) All graduating fellows",
+      "(B) look forward to receive",
+      "(C) their formal accreditation",
+      "(D) at next week's convocation."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): 'look forward to'-এর শেষে থাকা 'to' হলো Preposition, Infinitive marker নয়! তাই এর পর সর্বদা Gerund ('V-ing' = 'look forward to receiving') বসে।"
+  },
+  {
+    "id": "en32_084",
+    "q": "(A) The factory manager / (B) got the licensed technician / (C) replace the overheated valve / (D) before the night shift began.",
+    "options": [
+      "(A) The factory manager",
+      "(B) got the licensed technician",
+      "(C) replace the overheated valve",
+      "(D) before the night shift began."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): Active Causative 'get + person (agent)' সর্বদা To-Infinitive ('to + V1') নেয়! ('have' হলে Bare Infinitive বসত।) তাই 'replace'-এর পরিবর্তে 'to replace' হবে।"
+  },
+  {
+    "id": "en32_085",
+    "q": "(A) The defense counsel / (B) suggested to postpone / (C) the cross-examination until / (D) the lab report arrived.",
+    "options": [
+      "(A) The defense counsel",
+      "(B) suggested to postpone",
+      "(C) the cross-examination until",
+      "(D) the lab report arrived."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): 'suggest'-এর পর কখনোই To-Infinitive ('suggested to postpone') বসে না! এর পর সরাসরি Gerund ('suggested postponing') অথবা 'that + S + V1' বসে।"
+  },
+  {
+    "id": "en32_086",
+    "q": "(A) The careless interns were / (B) instructed to stay late and / (C) were strictly made / (D) rewrite the entire ledger.",
+    "options": [
+      "(A) The careless interns were",
+      "(B) instructed to stay late and",
+      "(C) were strictly made",
+      "(D) rewrite the entire ledger."
+    ],
+    "ans": 3,
+    "exp": "Error in (D): Active-এ 'make' Bare Infinitive নিলেও Passive Voice-এ ('were made') অবশ্যই 'to' যুক্ত Full Infinitive বসে! তাই 'to rewrite the entire ledger' সঠিক।"
+  },
+  {
+    "id": "en32_087",
+    "q": "(A) The local museum established / (B) a digital wing with a / (C) view to preserve fragile / (D) nineteenth-century manuscripts.",
+    "options": [
+      "(A) The local museum established",
+      "(B) a digital wing with a",
+      "(C) view to preserve fragile",
+      "(D) nineteenth-century manuscripts."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): 'with a view to' ফ্রেজটিতে 'to' হলো Preposition; তাই এর পর Base Verb ('preserve') নয়, সর্বদা Gerund ('preserving fragile...') বসবে।"
+  },
+  {
+    "id": "en32_088",
+    "q": "(A) I could not help / (B) to laugh when the / (C) microphone emitted a loud / (D) squeak during the rehearsal.",
+    "options": [
+      "(A) I could not help",
+      "(B) to laugh when the",
+      "(C) microphone emitted a loud",
+      "(D) squeak during the rehearsal."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): 'cannot help / could not help'-এর পর সর্বদা Gerund ('V-ing') বসে ('could not help laughing')। ('cannot but' হলে Bare Infinitive 'laugh' বসত।)"
+  },
+  {
+    "id": "en32_089",
+    "q": "(A) We had the local tailor / (B) carefully measure the curtains / (C) and then had him / (D) to embroider the silk border.",
+    "options": [
+      "(A) We had the local tailor",
+      "(B) carefully measure the curtains",
+      "(C) and then had him",
+      "(D) to embroider the silk border."
+    ],
+    "ans": 3,
+    "exp": "Error in (D): Active Causative 'have + person (agent)' সর্বদা 'to' ছাড়া Bare Infinitive (V1) নেয়! তাই 'to embroider'-এর পরিবর্তে শুধু 'embroider the silk border' সঠিক।"
+  },
+  {
+    "id": "en32_090",
+    "q": "(A) That historical chronicle / (B) of medieval Bengal is / (C) definitely worth to read / (D) before the viva examination.",
+    "options": [
+      "(A) That historical chronicle",
+      "(B) of medieval Bengal is",
+      "(C) definitely worth to read",
+      "(D) before the viva examination."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): Adjective 'worth'-এর পর কখনোই To-Infinitive ('worth to read') বসে না — সর্বদা Active Gerund ('worth reading') বসে! ('worth being read'-ও ভুল।)"
+  },
+  {
+    "id": "en32_091",
+    "q": "(A) He finally got used / (B) to drive on narrow / (C) mountain switchbacks during / (D) his posting in Rangamati.",
+    "options": [
+      "(A) He finally got used",
+      "(B) to drive on narrow",
+      "(C) mountain switchbacks during",
+      "(D) his posting in Rangamati."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): অতীত অভ্যাসে 'used to + V1' বসলেও 'be/get used to' (= অভ্যস্ত হওয়া)-এর পর 'to' Preposition হওয়ায় সর্বদা Gerund ('to driving') বসে!"
+  },
+  {
+    "id": "en32_092",
+    "q": "(A) The chief engineer insisted / (B) on inspecting every welded / (C) joint personally before sunrise. / (D) No error",
+    "options": [
+      "(A) The chief engineer insisted",
+      "(B) on inspecting every welded",
+      "(C) joint personally before sunrise.",
+      "(D) No error"
+    ],
+    "ans": 3,
+    "exp": "No Error (D): 'insisted on + Gerund ('inspecting')' এবং Past Participle Adjective 'welded joint' সম্পূর্ণ নির্ভুলভাবে ও প্রমিতভাবে ব্যবহৃত হয়েছে।"
+  },
+  {
+    "id": "en32_093",
+    "q": "(A) The veteran mentor gave / (B) me two valuable advices / (C) before I appeared for / (D) the central bank interview.",
+    "options": [
+      "(A) The veteran mentor gave",
+      "(B) me two valuable advices",
+      "(C) before I appeared for",
+      "(D) the central bank interview."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): 'advice' সর্বদা Uncountable Noun — এর Plural ('advices') বা আগে 'an' বসে না। গণনা করতে হলে 'two pieces of valuable advice' লিখতে হয়।"
+  },
+  {
+    "id": "en32_094",
+    "q": "(A) Please return back / (B) all borrowed reference volumes / (C) to the archive desk / (D) before the winter recess.",
+    "options": [
+      "(A) Please return back",
+      "(B) all borrowed reference volumes",
+      "(C) to the archive desk",
+      "(D) before the winter recess."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): Redundancy Error! 'return' শব্দের অর্থই 'ফিরিয়ে দেওয়া' (give/come back); তাই এর সাথে 'back' বসালে বাহুল্যদোষ হয়। সঠিক: 'Please return all borrowed...'।"
+  },
+  {
+    "id": "en32_095",
+    "q": "(A) An European marine biologist / (B) delivered the opening lecture / (C) on mangrove restoration / (D) at Dhaka University.",
+    "options": [
+      "(A) An European marine biologist",
+      "(B) delivered the opening lecture",
+      "(C) on mangrove restoration",
+      "(D) at Dhaka University."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'European'-এর প্রথম ধ্বনি ব্যঞ্জনধ্বনি /j/ ('ইউ'); তাই 'An European' অশুদ্ধ — সঠিক রূপ হলো 'A European marine biologist' ('a' + consonant sound)।"
+  },
+  {
+    "id": "en32_096",
+    "q": "(A) The newly renovated / (B) research wing has / (C) imported many modern / (D) equipments from Germany.",
+    "options": [
+      "(A) The newly renovated",
+      "(B) research wing has",
+      "(C) imported many modern",
+      "(D) equipments from Germany."
+    ],
+    "ans": 3,
+    "exp": "Error in (D): 'equipment' সর্বদা Uncountable Noun; তাই এর Plural ('equipments') এবং আগে 'many' বসানো অশুদ্ধ (হবে 'much modern equipment' বা 'many items of equipment')।"
+  },
+  {
+    "id": "en32_097",
+    "q": "(A) The board asked him / (B) to repeat the financial / (C) projection again for / (D) the newly arrived trustees.",
+    "options": [
+      "(A) The board asked him",
+      "(B) to repeat the financial",
+      "(C) projection again for",
+      "(D) the newly arrived trustees."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): Redundancy Error! 'repeat' শব্দের অর্থই 'পুনরায় বলা' (say again); তাই এর সাথে 'again' বসানো বাহুল্যদোষ! সঠিক: 'to repeat the financial projection'।"
+  },
+  {
+    "id": "en32_098",
+    "q": "(A) Less students attended / (B) the optional Friday workshop / (C) because of the heavy / (D) morning traffic congestion.",
+    "options": [
+      "(A) Less students attended",
+      "(B) the optional Friday workshop",
+      "(C) because of the heavy",
+      "(D) morning traffic congestion."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): Countable Plural Noun ('students')-এর আগে প্রমিত ইংরেজিতে 'less' নয়, 'fewer' বসে ('Fewer students attended...')। 'less' কেবল Uncountable Noun-এ বসে।"
+  },
+  {
+    "id": "en32_099",
+    "q": "(A) What a terrible weather / (B) we have been enduring / (C) ever since the depression / (D) formed over the bay!",
+    "options": [
+      "(A) What a terrible weather",
+      "(B) we have been enduring",
+      "(C) ever since the depression",
+      "(D) formed over the bay!"
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'weather' Uncountable Noun হওয়ায় Exclamatory বাক্যে এর আগে কখনোই 'a' বসে না! সঠিক: 'What terrible weather we have been enduring...!'।"
+  },
+  {
+    "id": "en32_100",
+    "q": "(A) He lives on a / (B) quiet lane near Shahbagh / (C) and works as an archivist. / (D) No error",
+    "options": [
+      "(A) He lives on a",
+      "(B) quiet lane near Shahbagh",
+      "(C) and works as an archivist.",
+      "(D) No error"
+    ],
+    "ans": 3,
+    "exp": "No Error (D): 'lives on a quiet lane', 'works as an archivist' (পেশার আগে 'an' + vowel sound) এবং Present Simple Agreement—সবগুলোই সম্পূর্ণ শুদ্ধ।"
+  },
+  {
+    "id": "en32_101",
+    "q": "(A) Waiting nearly a hour / (B) outside the magistrate's chamber, / (C) the elderly witness refused / (D) to utter a single complaint.",
+    "options": [
+      "(A) Waiting nearly a hour",
+      "(B) outside the magistrate's chamber,",
+      "(C) the elderly witness refused",
+      "(D) to utter a single complaint."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'hour' শব্দের শুরুর 'h' অনুচ্চারিত (silent h), ফলে প্রথম ধ্বনি স্বরধ্বনি (/aʊər/)। তাই 'a hour'-এর পরিবর্তে 'an hour' ('Waiting nearly an hour') একমাত্র সঠিক।"
+  },
+  {
+    "id": "en32_102",
+    "q": "(A) The chief guest entered / (B) the packed auditorium promptly / (C) and delivered a concise keynote address. / (D) No error",
+    "options": [
+      "(A) The chief guest entered",
+      "(B) the packed auditorium promptly",
+      "(C) and delivered a concise keynote address.",
+      "(D) No error"
+    ],
+    "ans": 3,
+    "exp": "No Error (D): 'entered the packed auditorium' (কোনো 'into' ছাড়া), Adverb 'promptly', এবং Formal Collocation 'delivered a keynote address'—সম্পূর্ণ নির্ভুল।"
+  },
+  {
+    "id": "en32_103",
+    "q": "(A) Although the monsoon ferry / (B) was heavily delayed, but / (C) every passenger remained / (D) remarkably calm onboard.",
+    "options": [
+      "(A) Although the monsoon ferry",
+      "(B) was heavily delayed, but",
+      "(C) every passenger remained",
+      "(D) remarkably calm onboard."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): 'Although / Though' দিয়ে শুরু হওয়া Complex Sentence-এ কখনোই দ্বিতীয় Clause-এর শুরুতে 'but' বসে না (Double Conjunction ভুল)! শুধু কমা (,) বসবে।"
+  },
+  {
+    "id": "en32_104",
+    "q": "(A) The reason why the / (B) solar microgrid failed / (C) is because the main / (D) inverter overheated overnight.",
+    "options": [
+      "(A) The reason why the",
+      "(B) solar microgrid failed",
+      "(C) is because the main",
+      "(D) inverter overheated overnight."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): প্রমিত ও আইবিএ/ব্যাংক পরীক্ষার নিয়মে 'The reason ... is because' Redundancy ভুল! সঠিক কাঠামো হলো 'The reason ... is THAT the main inverter overheated'।"
+  },
+  {
+    "id": "en32_105",
+    "q": "(A) Both the senior auditor / (B) as well as his assistant / (C) signed the final compliance / (D) certificate before noon.",
+    "options": [
+      "(A) Both the senior auditor",
+      "(B) as well as his assistant",
+      "(C) signed the final compliance",
+      "(D) certificate before noon."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): Correlative Pair Error! 'Both'-এর সঙ্গী সর্বদা 'and', কখনো 'as well as' নয়! তাই 'Both the senior auditor and his assistant' বসবে।"
+  },
+  {
+    "id": "en32_106",
+    "q": "(A) The laboratory will remain / (B) open between 9:00 AM / (C) to 5:00 PM every / (D) weekday except Friday.",
+    "options": [
+      "(A) The laboratory will remain",
+      "(B) open between 9:00 AM",
+      "(C) to 5:00 PM every",
+      "(D) weekday except Friday."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): 'between'-এর সাথে সর্বদা 'and' বসে ('between 9:00 AM and 5:00 PM'), কখনো 'to' নয়! ('from 9:00 AM to 5:00 PM' হলে 'to' সঠিক হতো।)"
+  },
+  {
+    "id": "en32_107",
+    "q": "(A) Walk cautiously along the / (B) slippery mossy embankment / (C) lest you should not / (D) tumble into the canal.",
+    "options": [
+      "(A) Walk cautiously along the",
+      "(B) slippery mossy embankment",
+      "(C) lest you should not",
+      "(D) tumble into the canal."
+    ],
+    "ans": 2,
+    "exp": "Error in (C): 'lest' (= পাছে / যাতে না) নিজেই নেতিবাচক অর্থ বহন করে; তাই এর পর 'not' বসালে Double Negative ভুল হয়! সঠিক: 'lest you should tumble' (বা 'lest you tumble')।"
+  },
+  {
+    "id": "en32_108",
+    "q": "(A) Scarcely had we locked / (B) the warehouse shutters / (C) when the first gale struck. / (D) No error",
+    "options": [
+      "(A) Scarcely had we locked",
+      "(B) the warehouse shutters",
+      "(C) when the first gale struck.",
+      "(D) No error"
+    ],
+    "ans": 3,
+    "exp": "No Error (D): 'Scarcely + had + Subject + V3 + when + Past Simple' (Inversion ও Correlative 'when' উভয়ই ব্যাকরণসম্মত) — পুরো বাক্যে কোনো ত্রুটি নেই।"
+  },
+  {
+    "id": "en32_109",
+    "q": "(A) Beside English and Bengali, / (B) the young diplomat can / (C) translate classical Persian poetry / (D) with remarkable ease.",
+    "options": [
+      "(A) Beside English and Bengali,",
+      "(B) the young diplomat can",
+      "(C) translate classical Persian poetry",
+      "(D) with remarkable ease."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): 'beside' = পাশে ('next to'); কিন্তু 'তাছাড়া / পাশাপাশি' (in addition to) অর্থে 'besides' (s সহ) বসে! তাই 'Beside'-এর পরিবর্তে 'Besides English and Bengali' হবে।"
+  },
+  {
+    "id": "en32_110",
+    "q": "(A) The museum director was / (B) so exhausted after the / (C) long conference that she / (D) could hardly not finish her speech.",
+    "options": [
+      "(A) The museum director was",
+      "(B) so exhausted after the",
+      "(C) long conference that she",
+      "(D) could hardly not finish her speech."
+    ],
+    "ans": 3,
+    "exp": "Error in (D): 'hardly, scarcely, barely, seldom' নিজেরাই নেতিবাচক; তাই 'hardly not' মারাত্মক Double Negative ভুল! সঠিক: 'could hardly finish her speech'।"
+  },
+  {
+    "id": "en32_111",
+    "q": "(A) Neither the revised tariff / (B) or the port surcharge / (C) was disclosed to small / (D) exporters in advance.",
+    "options": [
+      "(A) Neither the revised tariff",
+      "(B) or the port surcharge",
+      "(C) was disclosed to small",
+      "(D) exporters in advance."
+    ],
+    "ans": 1,
+    "exp": "Error in (B): Correlative Pair Error! 'Neither'-এর সঙ্গী সর্বদা 'nor', কখনো 'or' নয়! তাই 'or the port surcharge'-এর বদলে 'nor the port surcharge' বসবে।"
+  },
+  {
+    "id": "en32_112",
+    "q": "(A) My grandfather lay the / (B) antique brass astrolabe / (C) carefully on the velvet / (D) cushion inside the cabinet.",
+    "options": [
+      "(A) My grandfather lay the",
+      "(B) antique brass astrolabe",
+      "(C) carefully on the velvet",
+      "(D) cushion inside the cabinet."
+    ],
+    "ans": 0,
+    "exp": "Error in (A): Object ('the antique brass astrolabe') থাকায় Transitive Verb 'lay' (রাখা)-এর Past Simple 'laid' বসবে ('lay' হলো Intransitive 'lie'-এর Past)! সঠিক: 'My grandfather laid the...'।"
+  }
+]
