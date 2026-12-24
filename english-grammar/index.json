@@ -225,5 +225,40 @@
       "count": 112,
       "ready": true
     }
+        {
+      "ch": 32,
+      "title": "Pinpoint Error Detection / Spot the Error",
+      "file": "ch32_error_detection.json",
+      "count": 112,
+      "ready": true
+    },
+    {
+      "ch": 33,
+      "title": "Double-Blank Sentence Completion & Cloze Test",
+      "file": "ch33_double_blank_cloze.json",
+      "count": 100,
+      "ready": true
+    },
+    {
+      "ch": 34,
+      "title": "Para-Jumbles & Sentence Rearrangement",
+      "file": "ch34_para_jumbles.json",
+      "count": 100,
+      "ready": true
+    },
+    {
+      "ch": 35,
+      "title": "Collocations & Odd One Out",
+      "file": "ch35_collocations_odd_one.json",
+      "count": 100,
+      "ready": true
+    },
+    {
+      "ch": 36,
+      "title": "Phonetics, Syllables, Silent Letters & Homophones",
+      "file": "ch36_phonetics_homophones.json",
+      "count": 100,
+      "ready": true
+    }
   ]
 }
