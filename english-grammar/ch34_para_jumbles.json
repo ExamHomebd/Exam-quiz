@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "en34_001",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: the coastal villagers\nQ: could breach the paddy fields\nR: before the monsoon floodwaters\nS: reinforced the earthen embankment",
+    "options": [
+      "PSRQ",
+      "PRSQ",
+      "SPRQ",
+      "RQPS"
+    ],
+    "ans": 0,
+    "exp": "Subject 'The coastal villagers' (P) → Verb + Object 'reinforced the earthen embankment' (S) → Conjunction + Subject 'before the monsoon floodwaters' (R) → Verb 'could breach the paddy fields' (Q)।"
+  },
+  {
+    "id": "en34_002",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: protects inland villages\nQ: the Sundarbans mangrove belt\nR: absorbs cyclone storm surges\nS: because its intricate root network",
+    "options": [
+      "SQPR",
+      "QPSR",
+      "PQSR",
+      "QRPS"
+    ],
+    "ans": 1,
+    "exp": "মূল Subject 'The Sundarbans mangrove belt' (Q) → Finite Verb 'protects inland villages' (P) → কারণবোধক Clause 'because its intricate root network' (S) → 'absorbs cyclone storm surges' (R)।"
+  },
+  {
+    "id": "en34_003",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: unearthed punch-marked silver coins\nQ: that had remained undiscovered\nR: archaeologists at Wari-Bateshwar\nS: for nearly two millennia",
+    "options": [
+      "RQPS",
+      "PRQS",
+      "RPQS",
+      "QRPS"
+    ],
+    "ans": 2,
+    "exp": "Subject 'Archaeologists at Wari-Bateshwar' (R) → Verb + Object 'unearthed punch-marked silver coins' (P) → Relative Clause 'that had remained undiscovered' (Q) → Time Phrase 'for nearly two millennia' (S)।"
+  },
+  {
+    "id": "en34_004",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: without stifling small exporters\nQ: its benchmark policy rate\nR: to curb runaway inflation\nS: the central bank raised",
+    "options": [
+      "SRQP",
+      "RSQP",
+      "QSRP",
+      "SQRP"
+    ],
+    "ans": 3,
+    "exp": "Subject + Verb 'The central bank raised' (S) → Object 'its benchmark policy rate' (Q) → Purpose 'to curb runaway inflation' (R) → Condition/Qualification 'without stifling small exporters' (P)।"
+  },
+  {
+    "id": "en34_005",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: although the elevated metro\nQ: feeder buses are still needed\nR: has slashed downtown travel times\nS: for first- and last-mile connectivity",
+    "options": [
+      "PRQS",
+      "PQRS",
+      "QPRS",
+      "RPQS"
+    ],
+    "ans": 0,
+    "exp": "Concession Clause 'Although the elevated metro' (P) + Verb 'has slashed downtown travel times' (R) → Main Clause 'feeder buses are still needed' (Q) + Purpose 'for first- and last-mile connectivity' (S)।"
+  },
+  {
+    "id": "en34_006",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: before approving the annual grant\nQ: the external auditor scrutinized\nR: for possible billing discrepancies\nS: every single disbursement voucher",
+    "options": [
+      "PQSR",
+      "QSRP",
+      "QSPR",
+      "SQRP"
+    ],
+    "ans": 1,
+    "exp": "Subject + Verb 'The external auditor scrutinized' (Q) → Object 'every single disbursement voucher' (S) → Purpose 'for possible billing discrepancies' (R) → Time Clause 'before approving the annual grant' (P)।"
+  },
+  {
+    "id": "en34_007",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: who read diverse nonfiction daily\nQ: far more naturally than peers\nR: students across all disciplines\nS: acquire nuanced academic vocabulary",
+    "options": [
+      "PRSQ",
+      "RQSP",
+      "RPSQ",
+      "RSQP"
+    ],
+    "ans": 2,
+    "exp": "Head Noun 'Students across all disciplines' (R) → Relative Clause 'who read diverse nonfiction daily' (P) → Main Verb + Object 'acquire nuanced academic vocabulary' (S) → Comparison 'far more naturally than peers' (Q)।"
+  },
+  {
+    "id": "en34_008",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: city officials significantly bolstered\nQ: in a searchable public portal\nR: taxpayer confidence in procurement\nS: by publishing every municipal tender",
+    "options": [
+      "PRQS",
+      "SPRQ",
+      "QSPR",
+      "SQPR"
+    ],
+    "ans": 3,
+    "exp": "Introductory Prepositional Phrase 'By publishing every municipal tender' (S) + Place 'in a searchable public portal' (Q) → Main Clause 'city officials significantly bolstered' (P) + Object 'taxpayer confidence in procurement' (R)।"
+  },
+  {
+    "id": "en34_009",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: planting native shade trees\nQ: along concrete city avenues\nR: but also filters airborne dust\nS: not only reduces urban heat",
+    "options": [
+      "PQSR",
+      "PSQR",
+      "QPSR",
+      "SQPR"
+    ],
+    "ans": 0,
+    "exp": "Gerund Subject 'Planting native shade trees' (P) + Place 'along concrete city avenues' (Q) → 'not only reduces urban heat' (S) → Correlative 'but also filters airborne dust' (R)।"
+  },
+  {
+    "id": "en34_010",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: had hardly left the pier\nQ: the overloaded river ferry\nR: struck from the northwest\nS: when a sudden squall",
+    "options": [
+      "PQSR",
+      "QPSR",
+      "QPRS",
+      "SQPR"
+    ],
+    "ans": 1,
+    "exp": "'Hardly ... when' কাঠামো! Subject 'The overloaded river ferry' (Q) → 'had hardly left the pier' (P) → 'when a sudden squall' (S) → Verb 'struck from the northwest' (R)।"
+  },
+  {
+    "id": "en34_011",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: that antibiotics remain completely powerless\nQ: against minor viral colds\nR: physicians repeatedly warn patients\nS: and only accelerate bacterial resistance",
+    "options": [
+      "PRQS",
+      "RQPS",
+      "RPQS",
+      "RPSQ"
+    ],
+    "ans": 2,
+    "exp": "Main Clause 'Physicians repeatedly warn patients' (R) → Noun Clause 'that antibiotics remain completely powerless' (P) → Complement 'against minor viral colds' (Q) → Parallel Verb 'and only accelerate bacterial resistance' (S)।"
+  },
+  {
+    "id": "en34_012",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: commands admiration from collectors\nQ: fine Dhakai Jamdani muslin\nR: on traditional wooden pit looms\nS: woven entirely by hand",
+    "options": [
+      "QSRP",
+      "RSQP",
+      "SQRP",
+      "SRQP"
+    ],
+    "ans": 3,
+    "exp": "Participial Modifier 'Woven entirely by hand' (S) + Place 'on traditional wooden pit looms' (R) → Modified Subject 'fine Dhakai Jamdani muslin' (Q) → Verb 'commands admiration from collectors' (P)।"
+  },
+  {
+    "id": "en34_013",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: the maritime museum digitized\nQ: so that overseas scholars\nR: forty fragile colonial charts\nS: could inspect them online",
+    "options": [
+      "PRQS",
+      "PQRS",
+      "RPQS",
+      "PSRQ"
+    ],
+    "ans": 0,
+    "exp": "Main Clause 'The maritime museum digitized' (P) + Object 'forty fragile colonial charts' (R) → Purpose Clause 'so that overseas scholars' (Q) + Verb 'could inspect them online' (S)।"
+  },
+  {
+    "id": "en34_014",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: across three southwestern districts\nQ: despite facing severe drought\nR: harvested a resilient yield\nS: farmers using salt-tolerant seeds",
+    "options": [
+      "SQRP",
+      "QSRP",
+      "QRSP",
+      "RQSP"
+    ],
+    "ans": 1,
+    "exp": "Concession Phrase 'Despite facing severe drought' (Q) → Subject 'farmers using salt-tolerant seeds' (S) → Verb + Object 'harvested a resilient yield' (R) → Place 'across three southwestern districts' (P)।"
+  },
+  {
+    "id": "en34_015",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: predictability of arrival time\nQ: matters far more to commuters\nR: according to a 2024 survey\nS: than mere physical speed",
+    "options": [
+      "PQSR",
+      "PRQS",
+      "RPQS",
+      "RQPS"
+    ],
+    "ans": 2,
+    "exp": "Introductory Attribution 'According to a 2024 survey' (R) → Subject 'predictability of arrival time' (P) → Verb 'matters far more to commuters' (Q) → Comparative 'than mere physical speed' (S)।"
+  },
+  {
+    "id": "en34_016",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: can be replicated reliably\nQ: to verify whether every step\nR: independent scientists attempt\nS: before accepting a bold claim",
+    "options": [
+      "RSQP",
+      "QRPS",
+      "SQRP",
+      "SRQP"
+    ],
+    "ans": 3,
+    "exp": "Time Phrase 'Before accepting a bold claim' (S) → Main Subject + Verb 'independent scientists attempt' (R) → Infinitive + Noun Clause 'to verify whether every step' (Q) → Passive Verb 'can be replicated reliably' (P)।"
+  },
+  {
+    "id": "en34_017",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: thousands of rural shopkeepers\nQ: through instant mobile transfers\nR: who once relied on cash\nS: now settle supplier invoices",
+    "options": [
+      "PRSQ",
+      "RPSQ",
+      "PSRQ",
+      "PSQR"
+    ],
+    "ans": 0,
+    "exp": "Subject 'Thousands of rural shopkeepers' (P) → Relative Clause 'who once relied on cash' (R) → Main Verb + Object 'now settle supplier invoices' (S) → Method 'through instant mobile transfers' (Q)।"
+  },
+  {
+    "id": "en34_018",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: capsized in the rising surf\nQ: had the rescue team arrived\nR: ten minutes later\nS: the stranded trawler would have",
+    "options": [
+      "RQSP",
+      "QRSP",
+      "SQRP",
+      "QSRP"
+    ],
+    "ans": 1,
+    "exp": "Inverted 3rd Conditional 'Had the rescue team arrived' (Q) + Adverb 'ten minutes later' (R) → Main Clause 'the stranded trawler would have' (S) + V3 'capsized in the rising surf' (P)।"
+  },
+  {
+    "id": "en34_019",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: when they encounter them\nQ: inside vivid narrative contexts\nR: rather than memorizing isolated lists\nS: learners retain new idioms longer",
+    "options": [
+      "SRPQ",
+      "PRSQ",
+      "RSPQ",
+      "RPSQ"
+    ],
+    "ans": 2,
+    "exp": "Contrastive Intro 'Rather than memorizing isolated lists' (R) → Main Clause 'learners retain new idioms longer' (S) → Time Clause 'when they encounter them' (P) + Place 'inside vivid narrative contexts' (Q)।"
+  },
+  {
+    "id": "en34_020",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: within thirty calendar days\nQ: all hazardous chemical drums\nR: be moved to sealed vaults\nS: the committee recommended that",
+    "options": [
+      "SPQR",
+      "QSRP",
+      "SQPR",
+      "SQRP"
+    ],
+    "ans": 3,
+    "exp": "Mandative Subjunctive 'The committee recommended that' (S) → Subject 'all hazardous chemical drums' (Q) → Subjunctive Passive 'be moved to sealed vaults' (R) → Deadline 'within thirty calendar days' (P)।"
+  },
+  {
+    "id": "en34_021",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: neither the port surcharge\nQ: had been disclosed beforehand\nR: nor the customs handling fee\nS: to the visiting textile buyers",
+    "options": [
+      "PRQS",
+      "PQRS",
+      "RPQS",
+      "PRSQ"
+    ],
+    "ans": 0,
+    "exp": "Correlative Subject 'Neither the port surcharge' (P) + 'nor the customs handling fee' (R) → Verb 'had been disclosed beforehand' (Q) → Recipient 'to the visiting textile buyers' (S)।"
+  },
+  {
+    "id": "en34_022",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: and leave oily trails behind\nQ: while solar-electric ferries glide\nR: older diesel launches rattle passengers\nS: silently across calm river crossings",
+    "options": [
+      "QRSP",
+      "QSRP",
+      "RQSP",
+      "SQRP"
+    ],
+    "ans": 1,
+    "exp": "Contrast Clause 'While solar-electric ferries glide' (Q) + Manner 'silently across calm river crossings' (S) → Main Clause 'older diesel launches rattle passengers' (R) + Parallel 'and leave oily trails behind' (P)।"
+  },
+  {
+    "id": "en34_023",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: astonished European physicists\nQ: whose pioneering radio receivers\nR: Jagadish Chandra Bose\nS: refused to patent his work",
+    "options": [
+      "QRPS",
+      "RSQP",
+      "RQPS",
+      "RPQS"
+    ],
+    "ans": 2,
+    "exp": "Subject 'Jagadish Chandra Bose' (R) → Relative Clause 'whose pioneering radio receivers' (Q) + Verb 'astonished European physicists' (P) → Main Verb 'refused to patent his work' (S)।"
+  },
+  {
+    "id": "en34_024",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: biologists found that\nQ: rarely survive past one season\nR: mangrove seedlings planted in dry silt\nS: without restoring natural tidal flow",
+    "options": [
+      "PSRQ",
+      "SRQP",
+      "PRSQ",
+      "SPRQ"
+    ],
+    "ans": 3,
+    "exp": "Prepositional Condition 'Without restoring natural tidal flow' (S) → Main Clause 'biologists found that' (P) → Embedded Subject 'mangrove seedlings planted in dry silt' (R) → Verb 'rarely survive past one season' (Q)।"
+  },
+  {
+    "id": "en34_025",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: because social media algorithms\nQ: sober fact-checked reporting\nR: often struggles to outpace viral rumors\nS: reward emotionally provocative posts",
+    "options": [
+      "PSQR",
+      "PQRS",
+      "QRPS",
+      "SPQR"
+    ],
+    "ans": 0,
+    "exp": "Reason Clause 'Because social media algorithms' (P) + Verb 'reward emotionally provocative posts' (S) → Main Clause 'sober fact-checked reporting' (Q) + Verb 'often struggles to outpace viral rumors' (R)।"
+  },
+  {
+    "id": "en34_026",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: at Hazrat Shahjalal Airport\nQ: as soon as the fog lifted\nR: cleared the runway for takeoff\nS: air traffic controllers",
+    "options": [
+      "QSRP",
+      "QSPR",
+      "SQPR",
+      "QRSP"
+    ],
+    "ans": 1,
+    "exp": "Time Clause 'As soon as the fog lifted' (Q) → Subject 'air traffic controllers' (S) + Place 'at Hazrat Shahjalal Airport' (P) → Verb 'cleared the runway for takeoff' (R)।"
+  },
+  {
+    "id": "en34_027",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: of modern paper currency\nQ: is not intrinsic metal value\nR: what underpins the purchasing power\nS: but public trust in the central bank",
+    "options": [
+      "RQPS",
+      "PRQS",
+      "RPQS",
+      "QRPS"
+    ],
+    "ans": 2,
+    "exp": "Noun Clause Subject 'What underpins the purchasing power' (R) + Modifier 'of modern paper currency' (P) → 'is not intrinsic metal value' (Q) → Contrast 'but public trust in the central bank' (S)।"
+  },
+  {
+    "id": "en34_028",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: signed the quarterly balance sheet\nQ: the chief compliance officer\nR: with complete confidence\nS: having verified every ledger entry",
+    "options": [
+      "QSPR",
+      "SPQR",
+      "SQRP",
+      "SQPR"
+    ],
+    "ans": 3,
+    "exp": "Perfect Participle 'Having verified every ledger entry' (S) → Subject 'the chief compliance officer' (Q) → Verb + Object 'signed the quarterly balance sheet' (P) → Manner 'with complete confidence' (R)।"
+  },
+  {
+    "id": "en34_029",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: unless coastal towns curb\nQ: seawater will steadily creep\nR: excessive groundwater pumping\nS: into freshwater tubewells",
+    "options": [
+      "PRQS",
+      "PQRS",
+      "RPQS",
+      "QPRS"
+    ],
+    "ans": 0,
+    "exp": "Conditional Clause 'Unless coastal towns curb' (P) + Object 'excessive groundwater pumping' (R) → Main Clause 'seawater will steadily creep' (Q) + Destination 'into freshwater tubewells' (S)।"
+  },
+  {
+    "id": "en34_030",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: grasp the central argument\nQ: the more clearly a speaker\nR: the more effortlessly listeners\nS: paces each complex clause",
+    "options": [
+      "QRSP",
+      "QSRP",
+      "RSQP",
+      "SQRP"
+    ],
+    "ans": 1,
+    "exp": "Double Comparative! প্রথম অংশ 'The more clearly a speaker' (Q) + Verb 'paces each complex clause' (S) → দ্বিতীয় অংশ 'the more effortlessly listeners' (R) + Verb 'grasp the central argument' (P)।"
+  },
+  {
+    "id": "en34_031",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: before the peak summer heat\nQ: that every district hospital\nR: the health ministry announced\nS: would receive solar backup units",
+    "options": [
+      "QRSP",
+      "RSQP",
+      "RQSP",
+      "RPQS"
+    ],
+    "ans": 2,
+    "exp": "Reporting Clause 'The health ministry announced' (R) → Noun Clause 'that every district hospital' (Q) → Verb 'would receive solar backup units' (S) → Time 'before the peak summer heat' (P)।"
+  },
+  {
+    "id": "en34_032",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: kept indoor rooms remarkably cool\nQ: high ceilings and shaded verandas\nR: long before electric air conditioning\nS: in traditional Bengali courtyard homes",
+    "options": [
+      "QSPR",
+      "SPQR",
+      "PQSR",
+      "SQPR"
+    ],
+    "ans": 3,
+    "exp": "Place Setting 'In traditional Bengali courtyard homes' (S) → Compound Subject 'high ceilings and shaded verandas' (Q) → Verb 'kept indoor rooms remarkably cool' (P) → Time 'long before electric air conditioning' (R)।"
+  },
+  {
+    "id": "en34_033",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: seldom have economists witnessed\nQ: without triggering a sharp\nR: such rapid export diversification\nS: rise in unemployment rates",
+    "options": [
+      "PRQS",
+      "PQRS",
+      "RPQS",
+      "PSRQ"
+    ],
+    "ans": 0,
+    "exp": "Negative Inversion 'Seldom have economists witnessed' (P) → Object 'such rapid export diversification' (R) → Prepositional Phrase 'without triggering a sharp' (Q) + Object 'rise in unemployment rates' (S)।"
+  },
+  {
+    "id": "en34_034",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: filled many historic city canals\nQ: rapid twentieth-century road expansion\nR: swiftly into the Buriganga River\nS: which once drained monsoon rains",
+    "options": [
+      "PQSR",
+      "QPSR",
+      "QSPR",
+      "QRPS"
+    ],
+    "ans": 1,
+    "exp": "Subject 'Rapid twentieth-century road expansion' (Q) → Verb + Object 'filled many historic city canals' (P) → Relative Clause 'which once drained monsoon rains' (S) + Destination 'swiftly into the Buriganga River' (R)।"
+  },
+  {
+    "id": "en34_035",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: on verified satellite rainfall data\nQ: to trigger automatic drought payouts\nR: micro-insurance cooperatives now rely\nS: without lengthy field inspections",
+    "options": [
+      "RQPS",
+      "QRPS",
+      "RPQS",
+      "PRQS"
+    ],
+    "ans": 2,
+    "exp": "Subject + Verb 'Micro-insurance cooperatives now rely' (R) → Prepositional Object 'on verified satellite rainfall data' (P) → Purpose 'to trigger automatic drought payouts' (Q) → Benefit 'without lengthy field inspections' (S)।"
+  },
+  {
+    "id": "en34_036",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: than the home supporters\nQ: blown the final whistle\nR: flooded the pitch in jubilation\nS: no sooner had the referee",
+    "options": [
+      "SPQR",
+      "QSPR",
+      "SRQP",
+      "SQPR"
+    ],
+    "ans": 3,
+    "exp": "'No sooner ... than' Inversion! 'No sooner had the referee' (S) + V3 'blown the final whistle' (Q) → 'than the home supporters' (P) + Past Simple 'flooded the pitch in jubilation' (R)।"
+  },
+  {
+    "id": "en34_037",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: although widening crowded highways\nQ: smoother lanes soon attract extra drivers\nR: promises instant traffic relief\nS: until congestion quickly returns",
+    "options": [
+      "PRQS",
+      "PQRS",
+      "QPRS",
+      "RPQS"
+    ],
+    "ans": 0,
+    "exp": "Concession Clause 'Although widening crowded highways' (P) + Verb 'promises instant traffic relief' (R) → Main Clause 'smoother lanes soon attract extra drivers' (Q) + Result 'until congestion quickly returns' (S)।"
+  },
+  {
+    "id": "en34_038",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: is not merely a luxury\nQ: economists calculate that\nR: wetland conservation across the delta\nS: but a cost-saving shield against floods",
+    "options": [
+      "QPRS",
+      "QRPS",
+      "RQPS",
+      "PRQS"
+    ],
+    "ans": 1,
+    "exp": "Reporting Clause 'Economists calculate that' (Q) → Subject 'wetland conservation across the delta' (R) → 'is not merely a luxury' (P) → Correlative 'but a cost-saving shield against floods' (S)।"
+  },
+  {
+    "id": "en34_039",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: behaves in a logical manner\nQ: whether an algebraic formula\nR: by testing extreme boundary values\nS: skilled problem-solvers quickly check",
+    "options": [
+      "SRQP",
+      "RQSP",
+      "RSQP",
+      "SQRP"
+    ],
+    "ans": 2,
+    "exp": "Method Intro 'By testing extreme boundary values' (R) → Main Clause 'skilled problem-solvers quickly check' (S) → Noun Clause 'whether an algebraic formula' (Q) + Verb 'behaves in a logical manner' (P)।"
+  },
+  {
+    "id": "en34_040",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: rather than discarding gravity\nQ: in the orbit of Uranus\nR: they mathematically predicted Neptune\nS: when astronomers spotted tiny wobbles",
+    "options": [
+      "SPQR",
+      "PSQR",
+      "QSPR",
+      "SQPR"
+    ],
+    "ans": 3,
+    "exp": "Time Clause 'When astronomers spotted tiny wobbles' (S) + Place 'in the orbit of Uranus' (Q) → Contrastive Phrase 'rather than discarding gravity' (P) → Main Clause 'they mathematically predicted Neptune' (R)।"
+  },
+  {
+    "id": "en34_041",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: every living language naturally borrows\nQ: just as Bengali adopted 'station'\nR: everyday words across trade routes\nS: and English absorbed 'bungalow'",
+    "options": [
+      "PRQS",
+      "PQRS",
+      "RPQS",
+      "PRSQ"
+    ],
+    "ans": 0,
+    "exp": "Main Clause 'Every living language naturally borrows' (P) + Object 'everyday words across trade routes' (R) → Comparison 'just as Bengali adopted station' (Q) + Parallel 'and English absorbed bungalow' (S)।"
+  },
+  {
+    "id": "en34_042",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: alters only one variable at a time\nQ: a rigorous laboratory experiment\nR: to isolate the true cause\nS: while leaving all other factors constant",
+    "options": [
+      "PQSR",
+      "QPSR",
+      "QSPR",
+      "QRPS"
+    ],
+    "ans": 1,
+    "exp": "Subject 'A rigorous laboratory experiment' (Q) → Verb + Object 'alters only one variable at a time' (P) → Condition 'while leaving all other factors constant' (S) → Purpose 'to isolate the true cause' (R)।"
+  },
+  {
+    "id": "en34_043",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: that nurtures quiet reflection\nQ: whereas loneliness is an unwanted ache\nR: solitude is a chosen stillness\nS: of painful social disconnection",
+    "options": [
+      "RQPS",
+      "PRQS",
+      "RPQS",
+      "QRPS"
+    ],
+    "ans": 2,
+    "exp": "First Clause 'Solitude is a chosen stillness' (R) + Relative Clause 'that nurtures quiet reflection' (P) → Contrast 'whereas loneliness is an unwanted ache' (Q) + Modifier 'of painful social disconnection' (S)।"
+  },
+  {
+    "id": "en34_044",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: leave part of every comb intact\nQ: can regenerate before next spring\nR: so that the wild bee colony\nS: traditional Sundarbans honey collectors",
+    "options": [
+      "SRPQ",
+      "PSRQ",
+      "RPSQ",
+      "SPRQ"
+    ],
+    "ans": 3,
+    "exp": "Subject 'Traditional Sundarbans honey collectors' (S) → Verb + Object 'leave part of every comb intact' (P) → Purpose Clause 'so that the wild bee colony' (R) + Verb 'can regenerate before next spring' (Q)।"
+  },
+  {
+    "id": "en34_045",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: automation may displace clerical tasks\nQ: yet historical productivity gains suggest\nR: new categories of skilled work will emerge\nS: provided education systems adapt swiftly",
+    "options": [
+      "PQRS",
+      "PSQR",
+      "QPRS",
+      "SQPR"
+    ],
+    "ans": 0,
+    "exp": "First Clause 'Automation may displace clerical tasks' (P) → Contrast 'yet historical productivity gains suggest' (Q) → Clause 'new categories of skilled work will emerge' (R) → Condition 'provided education systems adapt swiftly' (S)।"
+  },
+  {
+    "id": "en34_046",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: can study vocabulary without interruption\nQ: because offline dictionary databases\nR: students in remote rural upazilas\nS: require zero mobile data after download",
+    "options": [
+      "QRSP",
+      "QSRP",
+      "RQSP",
+      "SQRP"
+    ],
+    "ans": 1,
+    "exp": "Reason Clause 'Because offline dictionary databases' (Q) + Verb 'require zero mobile data after download' (S) → Main Clause 'students in remote rural upazilas' (R) + Verb 'can study vocabulary without interruption' (P)।"
+  },
+  {
+    "id": "en34_047",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: enchanted royal courts across Europe\nQ: whose sheer Phuti Karpas cotton\nR: seventeenth-century Dhaka muslin\nS: could pass through a signet ring",
+    "options": [
+      "QRSP",
+      "RSQP",
+      "RQSP",
+      "RPQS"
+    ],
+    "ans": 2,
+    "exp": "Subject 'Seventeenth-century Dhaka muslin' (R) → Relative Clause 'whose sheer Phuti Karpas cotton' (Q) + Verb 'could pass through a signet ring' (S) → Main Verb 'enchanted royal courts across Europe' (P)।"
+  },
+  {
+    "id": "en34_048",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: overlooks ecological sustainability\nQ: by gross domestic product\nR: and unpaid household caregiving\nS: measuring regional prosperity solely",
+    "options": [
+      "SPQR",
+      "QSPR",
+      "PSQR",
+      "SQPR"
+    ],
+    "ans": 3,
+    "exp": "Gerund Subject 'Measuring regional prosperity solely' (S) + Method 'by gross domestic product' (Q) → Verb + Object 'overlooks ecological sustainability' (P) + Parallel 'and unpaid household caregiving' (R)।"
+  },
+  {
+    "id": "en34_049",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: it was not until midnight\nQ: restored high-voltage power\nR: that the exhausted line technicians\nS: to the flood-hit coastal substation",
+    "options": [
+      "PRQS",
+      "PQRS",
+      "RPQS",
+      "PSRQ"
+    ],
+    "ans": 0,
+    "exp": "Cleft Sentence! 'It was not until midnight' (P) → 'that + Subject' ('that the exhausted line technicians' — R) → Verb 'restored high-voltage power' (Q) → Destination 'to the flood-hit coastal substation' (S)।"
+  },
+  {
+    "id": "en34_050",
+    "q": "Rearrange P, Q, R, S to form a coherent sentence:\nP: and polished academic prose\nQ: far from eroding formal grammar\nR: switch deftly between clipped texts\nS: sociolinguists observe that bilingual youths",
+    "options": [
+      "SQRP",
+      "QSRP",
+      "QRSP",
+      "RQSP"
+    ],
+    "ans": 1,
+    "exp": "Introductory Contrast 'Far from eroding formal grammar' (Q) → Reporting + Subject 'sociolinguists observe that bilingual youths' (S) → Verb 'switch deftly between clipped texts' (R) + Correlative 'and polished academic prose' (P)।"
+  },
+  {
+    "id": "en34_051",
+    "q": "Arrange the four sentences P, Q, R, S into a logical paragraph:\nP: During the late twentieth century, planners prioritized wide paved avenues for motorized traffic.\nQ: However, this rapid road expansion filled in many of the city's historic storm canals.\nR: For centuries, Dhaka relied on an intricate web of rivers and canals for both trade and drainage.\nS: Consequently, even moderate monsoon showers now trigger prolonged street waterlogging.",
+    "options": [
+      "RQPS",
+      "PRQS",
+      "RPQS",
+      "QRPS"
+    ],
+    "ans": 2,
+    "exp": "R ঐতিহাসিক পটভূমি দিয়ে শুরু ('For centuries...') → P বিশ শতকের শেষের পরিবর্তন ('During the late twentieth century...') → Q 'this rapid road expansion' দিয়ে P-কে যুক্ত করে বৈপরীত্য ('However...') → S চূড়ান্ত ফলাফল ('Consequently...')।"
+  },
+  {
+    "id": "en34_052",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: As a result, drought-hit households now receive relief funds within days.\nQ: To solve this problem, micro-finance cooperatives introduced weather-index insurance.\nR: Because these payouts rely on verified satellite data, they bypass months of slow manual inspections.\nS: Traditional crop insurance often failed small farmers due to high administrative costs.",
+    "options": [
+      "SRQP",
+      "QSRP",
+      "RSQP",
+      "SQRP"
+    ],
+    "ans": 3,
+    "exp": "S পুরোনো সমস্যা উপস্থাপন ('Traditional crop insurance often failed...') → Q সমাধান ('To solve this problem...') → R ব্যাখ্যা ('these payouts' Q-এর বিমা নির্দেশ করে) → P ফলাফল ('As a result...')।"
+  },
+  {
+    "id": "en34_053",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Previously, small street vendors lacked formal credit histories and could not obtain bank loans.\nQ: Commercial lenders can now use these verified records to offer affordable micro-loans.\nR: The widespread adoption of QR-code payments has begun changing that reality.\nS: Whenever a commuter pays by smartphone, the platform logs a permanent digital receipt.",
+    "options": [
+      "PRSQ",
+      "PSRQ",
+      "RPSQ",
+      "SPRQ"
+    ],
+    "ans": 0,
+    "exp": "P অতীতের সমস্যা ('Previously...') → R পরিবর্তন ('that reality' P-কে নির্দেশ করে) → S প্রক্রিয়ার বিবরণ ('Whenever a commuter pays...') → Q ইতিবাচক ফল ('these verified records' S-এর রসিদ নির্দেশ করে)।"
+  },
+  {
+    "id": "en34_054",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Instead, they calculated where an unseen outer planet must lie to cause that gravitational pull.\nQ: In the early nineteenth century, astronomers noticed puzzling wobbles in the orbit of Uranus.\nR: Sure enough, telescopes pointed to that exact coordinate discovered Neptune in 1846.\nS: Rather than abandoning Newton's law of gravitation, mathematicians treated the anomaly as a clue.",
+    "options": [
+      "QPSR",
+      "QSPR",
+      "SQPR",
+      "PQSR"
+    ],
+    "ans": 1,
+    "exp": "Q ঘটনার সূচনা ('puzzling wobbles in the orbit of Uranus') → S প্রতিক্রিয়া ('the anomaly' Q-কে নির্দেশ করে) → P পদক্ষেপ ('Instead, they calculated...') → R সফল আবিষ্কার ('that exact coordinate' P-কে নির্দেশ করে)।"
+  },
+  {
+    "id": "en34_055",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Restoration ecologists then advised reopening blocked tidal channels before planting anything new.\nQ: This early overconfidence vanished once heavy monsoon tides washed away nearly eighty percent of the saplings.\nR: Eager to restore degraded coasts, an agency planted thousands of mangrove seedlings directly in dry silt.\nS: Following this approach, survival rates climbed dramatically over the next three seasons.",
+    "options": [
+      "RPQS",
+      "QRPS",
+      "RQPS",
+      "PRQS"
+    ],
+    "ans": 2,
+    "exp": "R প্রাথমিক উদ্যোগ ('planted thousands of mangrove seedlings') → Q ব্যর্থতা ('This early overconfidence vanished...') → P নতুন পরামর্শ ('then advised reopening blocked tidal channels') → S সাফল্য ('Following this approach...')।"
+  },
+  {
+    "id": "en34_056",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Therefore, reading twenty minutes of varied prose daily outperforms hours of mechanical drilling.\nQ: Contextual reading, by contrast, reveals both subtle shades of meaning and natural collocations.\nR: Those who rely only on rote word lists often misuse formal terms in everyday speech.\nS: Building a durable vocabulary requires encountering words inside rich sentences.",
+    "options": [
+      "SQRP",
+      "RSQP",
+      "QSRP",
+      "SRQP"
+    ],
+    "ans": 3,
+    "exp": "S মূল বক্তব্য ('Building a durable vocabulary...') → R মুখস্থ পদ্ধতির ত্রুটি ('Those who rely only on rote...') → Q বৈপরীত্য ('Contextual reading, by contrast...') → P উপসংহার ('Therefore...')।"
+  },
+  {
+    "id": "en34_057",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Municipal engineers initially treated roadside trees as optional decorative greenery.\nQ: Today, urban climate plans classify shaded street corridors as essential cooling infrastructure.\nR: To test their practical impact, researchers planted dense native canopies along one commercial avenue.\nS: Yet this simple intervention lowered midday pavement temperatures by nearly seven degrees Celsius.",
+    "options": [
+      "PRSQ",
+      "PSRQ",
+      "RPSQ",
+      "SPRQ"
+    ],
+    "ans": 0,
+    "exp": "P প্রাথমিক ধারণা ('initially treated roadside trees as optional') → R পরীক্ষা ('To test their practical impact...') → S ফলাফল ('this simple intervention' R-এর বৃক্ষরোপণ নির্দেশ করে) → Q বর্তমান নীতি ('Today...')।"
+  },
+  {
+    "id": "en34_058",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: As soon as they leave the air-conditioned station, however, riders often face broken sidewalks.\nQ: Elevated urban rail delivers fast, punctual transit across congested metropolitan corridors.\nR: Consequently, planners stress that safe pedestrian walkways and feeder buses are vital to boost ridership.\nS: Such last-mile hurdles discourage many car owners from switching fully to public transit.",
+    "options": [
+      "QSPR",
+      "QPSR",
+      "PQSR",
+      "SQPR"
+    ],
+    "ans": 1,
+    "exp": "Q মেট্রোরেলের সুবিধা ('Elevated urban rail delivers...') → P সীমাবদ্ধতা ('however, riders often face broken sidewalks') → S এর প্রভাব ('Such last-mile hurdles' P-কে নির্দেশ করে) → R নীতিগত উপসংহার ('Consequently...')।"
+  },
+  {
+    "id": "en34_059",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Master weavers spun native cotton so finely that an entire sari could slip through a finger ring.\nQ: Over time, however, colonial tariffs and mechanized British mills devastated these artisanal workshops.\nR: In the seventeenth century, Bengal's Dhaka muslin was prized across European and Mughal courts.\nS: Recent textile archives have nonetheless sparked renewed interest in reviving native Phuti Karpas cotton.",
+    "options": [
+      "RQPS",
+      "PRQS",
+      "RPQS",
+      "QRPS"
+    ],
+    "ans": 2,
+    "exp": "R ঐতিহাসিক গৌরব ('seventeenth century, Dhaka muslin') → P এর সূক্ষ্মতার বিবরণ ('Master weavers spun...') → Q পতন ('Over time, however...') → S আধুনিক পুনরুজ্জীবন ('Recent textile archives...')।"
+  },
+  {
+    "id": "en34_060",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Traffic engineers call this paradoxical rebound 'induced demand.'\nQ: Within a few years, the wider road fills back up to its original bumper-to-bumper crawl.\nR: Soon, however, smoother asphalt encourages commuters to buy more cars and make extra trips.\nS: Expanding a congested highway from four lanes to six seems like an obvious cure for gridlock.",
+    "options": [
+      "SQRP",
+      "RSQP",
+      "QSRP",
+      "SRQP"
+    ],
+    "ans": 3,
+    "exp": "S আপাত সমাধান ('Expanding a congested highway...') → R বিপরীত প্রতিক্রিয়া ('Soon, however...') → Q পুনরায় যানজট ('Within a few years, the wider road fills back up...') → P পরিভাষা ('this paradoxical rebound' Q-কে নির্দেশ করে)।"
+  },
+  {
+    "id": "en34_061",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Many patients mistakenly demand antibiotics for ordinary viral colds and seasonal flu.\nQ: Public health campaigns therefore urge doctors to prescribe antibiotics strictly for confirmed bacterial infections.\nR: Though powerless against viruses, unnecessary doses wipe out harmless microbes while sparing resistant strains.\nS: Because the surviving bacteria pass this immunity to future generations, standard pills stop working.",
+    "options": [
+      "PRSQ",
+      "PSRQ",
+      "RPSQ",
+      "SPRQ"
+    ],
+    "ans": 0,
+    "exp": "P ভুল প্রবণতা ('demand antibiotics for ordinary viral colds') → R প্রক্রিয়া ('unnecessary doses ... sparing resistant strains') → S ফলাফল ('the surviving bacteria' R-এর resistant strains নির্দেশ করে) → Q সুপারিশ ('therefore urge...')।"
+  },
+  {
+    "id": "en34_062",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Once that compact database is downloaded, students can look up over a hundred thousand entries anywhere.\nQ: In remote rural sub-districts, mobile internet signals frequently drop during storms.\nR: Offline-first educational apps solve this obstacle by storing compressed dictionaries directly on the phone.\nS: Such zero-data access levels the playing field for exam candidates outside major cities.",
+    "options": [
+      "QPRS",
+      "QRPS",
+      "RQPS",
+      "PRQS"
+    ],
+    "ans": 1,
+    "exp": "Q সমস্যা ('mobile internet signals frequently drop') → R সমাধান ('solve this obstacle by storing compressed dictionaries') → P কার্যকারিতা ('that compact database' R-কে নির্দেশ করে) → S বৃহত্তর সুফল ('Such zero-data access...')।"
+  },
+  {
+    "id": "en34_063",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: By contrast, casual everyday anecdotes often bundle half a dozen shifting circumstances together.\nQ: Without checking whether other factors changed simultaneously, such observations remain inconclusive.\nR: A rigorous scientific experiment isolates one single variable while keeping every other condition constant.\nS: Only through this disciplined control can researchers establish genuine cause and effect.",
+    "options": [
+      "RQPS",
+      "PRQS",
+      "RPQS",
+      "QRPS"
+    ],
+    "ans": 2,
+    "exp": "R বৈজ্ঞানিক আদর্শ ('isolates one single variable') → P বৈপরীত্য ('By contrast, casual everyday anecdotes...') → Q ত্রুটি ('such observations' P-কে নির্দেশ করে) → S উপসংহার ('Only through this disciplined control' R-এর নিয়ন্ত্রণকে পুনর্ব্যক্ত করে)।"
+  },
+  {
+    "id": "en34_064",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: History shows that echo chambers filled with flattery almost always precede institutional collapse.\nQ: Weak managers, conversely, surround themselves with agreeable subordinates who echo every proposal.\nR: When no one dares challenge a flawed assumption, minor blind spots silently multiply.\nS: Strong leaders actively invite candid dissent from junior analysts before finalizing major budgets.",
+    "options": [
+      "SRQP",
+      "QSRP",
+      "RSQP",
+      "SQRP"
+    ],
+    "ans": 3,
+    "exp": "S শক্তিশালী নেতৃত্ব ('Strong leaders actively invite candid dissent') → Q বিপরীত ('Weak managers, conversely...') → R এর বিপদ ('When no one dares challenge...') → P ঐতিহাসিক উপসংহার ('History shows that echo chambers...')।"
+  },
+  {
+    "id": "en34_065",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: For years, conservation rules treated coastal villagers solely as potential trespassers.\nQ: Today, those same communities patrol forest edges and report illegal timber boats promptly.\nR: Excluded from forest benefits, local families had little incentive to help protect the trees.\nS: By pairing strict logging bans with fair honey-marketing cooperatives, park authorities changed that dynamic.",
+    "options": [
+      "PRSQ",
+      "PSRQ",
+      "RPSQ",
+      "SPRQ"
+    ],
+    "ans": 0,
+    "exp": "P অতীতের নীতি ('For years, conservation rules treated...') → R তার নেতিবাচক ফল ('Excluded from forest benefits...') → S নতুন উদ্যোগ ('changed that dynamic' R-কে নির্দেশ করে) → Q বর্তমান সাফল্য ('Today, those same communities...')।"
+  },
+  {
+    "id": "en34_066",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: As a consequence, sensational half-truths frequently travel much faster than verified journalism.\nQ: Digital news feeds are engineered primarily to maximize how long users stay glued to their screens.\nR: Readers must therefore cultivate disciplined skepticism before sharing any alarming headline.\nS: Because anger keeps viewers scrolling, algorithms routinely amplify posts that trigger outrage.",
+    "options": [
+      "QPSR",
+      "QSPR",
+      "SQPR",
+      "PQSR"
+    ],
+    "ans": 1,
+    "exp": "Q মূল কাঠামো ('Digital news feeds are engineered...') → S প্রক্রিয়া ('algorithms routinely amplify posts that trigger outrage') → P ফলাফল ('As a consequence, sensational half-truths...') → R পাঠকের করণীয় ('Readers must therefore...')।"
+  },
+  {
+    "id": "en34_067",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Together with shaded verandas, this clever layout kept interiors breezy even in humid May afternoons.\nQ: Thick mud or brick walls absorbed midday heat, while high ceilings allowed warm air to rise.\nR: Long before mechanical air conditioning, Bengali courtyard homes achieved natural thermal comfort.\nS: Modern green architects are now studying these passive techniques to cut urban cooling bills.",
+    "options": [
+      "RPQS",
+      "QRPS",
+      "RQPS",
+      "PRQS"
+    ],
+    "ans": 2,
+    "exp": "R মূল বিষয় ('Bengali courtyard homes achieved natural thermal comfort') → Q স্থাপত্য কৌশল ('Thick mud or brick walls...') → P সম্মিলিত প্রভাব ('Together with shaded verandas, this clever layout...') → S আধুনিক প্রয়োগ ('Modern green architects are now studying...')।"
+  },
+  {
+    "id": "en34_068",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Regulators subsequently mandated independent external audits for all listed suppliers.\nQ: Within forty-eight hours of that disclosure, the company's share price plunged by half.\nR: This quiet confidence vanished when a surprise audit exposed unrecorded warehouse loans.\nS: For three consecutive quarters, the textile exporter reported record profit margins.",
+    "options": [
+      "SQRP",
+      "RSQP",
+      "QSRP",
+      "SRQP"
+    ],
+    "ans": 3,
+    "exp": "S প্রাথমিক সাফল্য ('reported record profit margins') → R মোড় ঘোরানো ঘটনা ('a surprise audit exposed...') → Q তাৎক্ষণিক প্রতিক্রিয়া ('that disclosure' R-এর অডিট নির্দেশ করে) → P পরবর্তী নীতিগত পদক্ষেপ ('subsequently mandated...')।"
+  },
+  {
+    "id": "en34_069",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Many coastal municipalities depend heavily on deep tubewells for daily drinking water.\nQ: Once saline water infiltrates those wells, families must purchase costly bottled water.\nR: That drop in pressure draws salty seawater steadily inland beneath the soil.\nS: When groundwater is pumped faster than monsoon rain can refill the aquifer, underground pressure drops.",
+    "options": [
+      "PSRQ",
+      "PRSQ",
+      "SPRQ",
+      "RPSQ"
+    ],
+    "ans": 0,
+    "exp": "P প্রেক্ষাপট ('coastal municipalities depend heavily on deep tubewells') → S কারণ ('underground pressure drops') → R প্রক্রিয়া ('That drop in pressure draws salty seawater...') → Q চূড়ান্ত পরিণতি ('Once saline water infiltrates...')।"
+  },
+  {
+    "id": "en34_070",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Instead of locking up his invention for royalties, he published every blueprint openly.\nQ: In the 1890s, physicist Jagadish Chandra Bose demonstrated wireless radio waves in Kolkata.\nR: His selfless stance continues to inspire advocates of open-source scientific collaboration today.\nS: He firmly believed that fundamental discoveries belonged to all humanity rather than private monopolies.",
+    "options": [
+      "QPSR",
+      "QSPR",
+      "SQPR",
+      "PQSR"
+    ],
+    "ans": 1,
+    "exp": "Q ঐতিহাসিক পরিচয় ('Jagadish Chandra Bose demonstrated...') → S তাঁর বিশ্বাস ('He firmly believed...') → P তার বাস্তব প্রয়োগ ('Instead of locking up his invention...') → R বর্তমান উত্তরাধিকার ('His selfless stance continues...')।"
+  },
+  {
+    "id": "en34_071",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: As a result, panel members struggle to follow otherwise brilliant analytical points.\nQ: Rushed breathing tightens throat muscles and blurs final consonants during long sentences.\nR: Many nervous candidates speak far too quickly during competitive viva interviews.\nS: Practicing slow diaphragmatic breaths before answering immediately steadies both pitch and pacing.",
+    "options": [
+      "RPQS",
+      "QRPS",
+      "RQPS",
+      "PRQS"
+    ],
+    "ans": 2,
+    "exp": "R সমস্যা ('speak far too quickly during competitive viva') → Q শারীরিক কারণ ('Rushed breathing tightens throat muscles...') → P নেতিবাচক ফল ('As a result, panel members struggle...') → S সমাধান ('Practicing slow diaphragmatic breaths...')।"
+  },
+  {
+    "id": "en34_072",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Development economists therefore pair GDP with broader well-being indicators like health and literacy.\nQ: A country can thus post brisk GDP growth even while ordinary families feel more financially strained.\nR: Yet this single metric completely ignores unpaid household care, air quality, and income gaps.\nS: Policymakers frequently judge a nation's progress solely by its gross domestic product.",
+    "options": [
+      "SQRP",
+      "RSQP",
+      "QSRP",
+      "SRQP"
+    ],
+    "ans": 3,
+    "exp": "S প্রচলিত প্রথা ('solely by its gross domestic product') → R সীমাবদ্ধতা ('this single metric' GDP-কে নির্দেশ করে) → Q বাস্তব উদাহরণ/বৈপরীত্য ('A country can thus post...') → P সমাধান ('therefore pair GDP with broader well-being indicators')।"
+  },
+  {
+    "id": "en34_073",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Every spring, traditional honey collectors enter the Sundarbans under strict forest permits.\nQ: Modern conservation biologists now cite this practice as a model of sustainable harvesting.\nR: Rather than stripping an entire hive bare, experienced collectors carefully leave a portion intact.\nS: This unwritten custom allows the wild colony to rebuild honey stores before the next season.",
+    "options": [
+      "PRSQ",
+      "PSRQ",
+      "RPSQ",
+      "SPRQ"
+    ],
+    "ans": 0,
+    "exp": "P পটভূমি ('Every spring, traditional honey collectors...') → R প্রথার বিবরণ ('leave a portion intact') → S এর উপকারিতা ('This unwritten custom' R-কে নির্দেশ করে) → Q আধুনিক স্বীকৃতি ('Modern conservation biologists now cite...')।"
+  },
+  {
+    "id": "en34_074",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: However, gold coins were heavy to haul across continents and vulnerable to highway bandits.\nQ: For millennia, merchants settled long-distance trade using stamped gold and silver coins.\nR: Today, modern fiat banknotes carry that same principle forward, backed by central-bank credibility.\nS: Medieval bankers eventually solved this hazard by issuing lightweight paper receipts redeemable for bullion.",
+    "options": [
+      "QSPR",
+      "QPSR",
+      "PQSR",
+      "SQPR"
+    ],
+    "ans": 1,
+    "exp": "Q প্রাচীন ব্যবস্থা ('For millennia, ... gold and silver coins') → P অসুবিধা ('However, gold coins were heavy...') → S মধ্যযুগীয় সমাধান ('solved this hazard by issuing lightweight paper receipts') → R আধুনিক রূপ ('Today, modern fiat banknotes...')।"
+  },
+  {
+    "id": "en34_075",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Seeking a greener alternative, local shipyards recently piloted solar-electric catamarans.\nQ: When the first trial runs proved silent and cheaper to fuel, commuters welcomed them enthusiastically.\nR: Diesel ferries crossing busy river ports rattle passengers and coat the water in oily slicks.\nS: Maritime authorities now plan to expand the clean fleet to six additional crossings.",
+    "options": [
+      "RQPS",
+      "PRQS",
+      "RPQS",
+      "QRPS"
+    ],
+    "ans": 2,
+    "exp": "R পুরোনো সমস্যা ('Diesel ferries ... rattle passengers') → P নতুন বিকল্প ('piloted solar-electric catamarans') → Q পরীক্ষার ফল ('the first trial runs proved silent...') → S সম্প্রসারণ পরিকল্পনা ('now plan to expand the clean fleet')।"
+  },
+  {
+    "id": "en34_076",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Through these twin safeguards, science steadily corrects its own errors over time.\nQ: After publication, an even stricter test begins: replication by other research groups.\nR: If an independent lab cannot repeat those findings, the original claim is revised or withdrawn.\nS: Peer review acts as the first quality filter before a scientific paper reaches print.",
+    "options": [
+      "SRQP",
+      "QSRP",
+      "RSQP",
+      "SQRP"
+    ],
+    "ans": 3,
+    "exp": "S প্রথম ধাপ ('Peer review acts as the first quality filter') → Q দ্বিতীয় ধাপ ('After publication, an even stricter test begins: replication') → R তার প্রক্রিয়া ('repeat those findings') → P উপসংহার ('these twin safeguards' = Peer review + Replication)।"
+  },
+  {
+    "id": "en34_077",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: No living language evolves in complete isolation from neighboring cultures.\nQ: Rather than corrupting a tongue, such mutual exchange enriches its expressive range.\nR: Over centuries of maritime trade, English borrowed South Asian terms like 'jute,' 'veranda,' and 'bungalow.'\nS: Similarly, Bengali seamlessly absorbed practical English loanwords such as 'table,' 'chair,' and 'station.'",
+    "options": [
+      "PRSQ",
+      "PSRQ",
+      "RPSQ",
+      "SPRQ"
+    ],
+    "ans": 0,
+    "exp": "P সাধারণ নীতি ('No living language evolves in complete isolation') → R প্রথম উদাহরণ ('English borrowed South Asian terms...') → S সমান্তরাল দ্বিতীয় উদাহরণ ('Similarly, Bengali seamlessly absorbed...') → Q উপসংহার ('such mutual exchange enriches...')।"
+  },
+  {
+    "id": "en34_078",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Instead of panicking, top problem-solvers plug in extreme cases like zero or infinity.\nQ: Under exam time pressure, memorizing algebraic formulas mechanically often leads to sign errors.\nR: This simple sanity check takes ten seconds yet prevents costly calculation blunders.\nS: If the formula fails those boundary tests, they immediately know an error crept in.",
+    "options": [
+      "QSPR",
+      "QPSR",
+      "PQSR",
+      "SQPR"
+    ],
+    "ans": 1,
+    "exp": "Q সমস্যা ('memorizing algebraic formulas mechanically often leads to sign errors') → P কৌশল ('plug in extreme cases like zero or infinity') → S যাচাই ('fails those boundary tests' P-কে নির্দেশ করে) → R সুফল ('This simple sanity check...')।"
+  },
+  {
+    "id": "en34_079",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Most commuters willingly choose a reliable 35-minute train over a road ride varying from 25 to 70 minutes.\nQ: Yet surveys reveal that office workers value predictable arrival times even more than top speed.\nR: Transport debates often obsess exclusively over which vehicle achieves the highest maximum velocity.\nS: That preference explains why steady rail schedules consistently win loyal daily riders.",
+    "options": [
+      "RPQS",
+      "QRPS",
+      "RQPS",
+      "PRQS"
+    ],
+    "ans": 2,
+    "exp": "R প্রচলিত ধারণা ('obsess exclusively over ... maximum velocity') → Q জরিপের বিপরীত তথ্য ('Yet surveys reveal...') → P বাস্তব উদাহরণ ('reliable 35-minute train...') → S ব্যাখ্যা ('That preference explains...')।"
+  },
+  {
+    "id": "en34_080",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Far from forgetting grammar, modern students simply master multiple stylistic registers.\nQ: In linguistics, this nimble shift between casual slang and formal syntax is called 'code-switching.'\nR: Yet sociolinguists note that the very same youths write flawless formal prose in academic exams.\nS: Traditional grammarians often fret that abbreviated text messages are destroying written English.",
+    "options": [
+      "SQRP",
+      "RSQP",
+      "QSRP",
+      "SRQP"
+    ],
+    "ans": 3,
+    "exp": "S উদ্বেগ ('Traditional grammarians often fret...') → R পাল্টা প্রমাণ ('Yet sociolinguists note that the very same youths...') → Q পরিভাষা ('this nimble shift ... is called code-switching') → P উপসংহার ('Far from forgetting grammar...')।"
+  },
+  {
+    "id": "en34_081",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Older textbooks once assumed that ancient Bengal lacked early urban trading hubs.\nQ: Taken together, these artifacts push Bengal's known urban history back by several centuries.\nR: Archaeological digs at Wari-Bateshwar in Narsingdi have dramatically overturned that view.\nS: Excavations there have uncovered punch-marked silver coins, glass beads, and fortified ramparts.",
+    "options": [
+      "PRSQ",
+      "PSRQ",
+      "RPSQ",
+      "SPRQ"
+    ],
+    "ans": 0,
+    "exp": "P পুরোনো ধারণা ('Older textbooks once assumed...') → R খণ্ডন ('overturned that view' P-কে নির্দেশ করে) → S নিদর্শনের তালিকা ('Excavations there' Wari-Bateshwar-কে নির্দেশ করে) → Q ঐতিহাসিক তাৎপর্য ('these artifacts' S-কে নির্দেশ করে)।"
+  },
+  {
+    "id": "en34_082",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Cross-referencing every idiom and root required decades of painstaking manual verification.\nQ: In the nineteenth century, editors compiled Bengal's first bilingual dictionaries entirely on handwritten slips.\nR: Today, digital lexicons can search over a hundred thousand words in milliseconds.\nS: Nevertheless, modern lexicographers still rely on the careful idiomatic definitions pioneered by those early scholars.",
+    "options": [
+      "QRPS",
+      "QPRS",
+      "RQPS",
+      "PQRS"
+    ],
+    "ans": 1,
+    "exp": "Q ঐতিহাসিক সূচনা ('nineteenth century, handwritten slips') → P সেই কাজের কষ্টসাধ্য বর্ণনা ('painstaking manual verification') → R আধুনিক বৈপরীত্য ('Today, digital lexicons...') → S সেতুবন্ধন ('Nevertheless, modern lexicographers still rely on ... those early scholars')।"
+  },
+  {
+    "id": "en34_083",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Loneliness is an unwelcome emotional ache born from feeling disconnected from others.\nQ: Solitude, by contrast, is a chosen quietness that renews focus and creative insight.\nR: People frequently use the words 'loneliness' and 'solitude' as if they meant the same thing.\nS: Learning to seek brief daily solitude can therefore strengthen mental resilience without inviting isolation.",
+    "options": [
+      "RQPS",
+      "PRQS",
+      "RPQS",
+      "QRPS"
+    ],
+    "ans": 2,
+    "exp": "R ভূমিকা ('frequently use ... as if they meant the same thing') → P প্রথমটির সংজ্ঞা ('Loneliness is...') → Q দ্বিতীয়টির বৈপরীত্য ('Solitude, by contrast...') → S উপসংহার ('Learning to seek brief daily solitude...')।"
+  },
+  {
+    "id": "en34_084",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Empowering district officers within clear transparent rules delivers both speed and accountability.\nQ: Conversely, granting unchecked discretion without routine audits invites waste and favoritism.\nR: If an organization locks down every minor decision at headquarters, regional branches react too slowly.\nS: Effective public administration requires striking a balance between oversight and local autonomy.",
+    "options": [
+      "SQRP",
+      "RSQP",
+      "QSRP",
+      "SRQP"
+    ],
+    "ans": 3,
+    "exp": "S মূল নীতি ('balance between oversight and local autonomy') → R এক চরম ('locks down every minor decision') → Q বিপরীত চরম ('Conversely, granting unchecked discretion...') → P ভারসাম্যপূর্ণ সমাধান ('Empowering district officers within clear transparent rules...')।"
+  },
+  {
+    "id": "en34_085",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Rapid workplace automation naturally sparks anxiety among clerical and data-entry workers.\nQ: Whether society reaps those gains depends largely on how swiftly vocational training adapts.\nR: Just as desktop publishing displaced typesetters while creating graphic design careers, AI is reshaping skills.\nS: However, historical waves of mechanization show that rising productivity also births entirely new professions.",
+    "options": [
+      "PSRQ",
+      "PRSQ",
+      "SPRQ",
+      "RPSQ"
+    ],
+    "ans": 0,
+    "exp": "P উদ্বেগ ('sparks anxiety') → S ঐতিহাসিক পাল্টা যুক্তি ('However, historical waves... births entirely new professions') → R নির্দিষ্ট উদাহরণ ('Just as desktop publishing...') → Q শর্তাধীন উপসংহার ('those gains' S ও R-কে নির্দেশ করে)।"
+  },
+  {
+    "id": "en34_086",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Once the earthen dike broke at midnight, brackish water surged across three thousand acres of paddy.\nQ: For two days, cyclone warnings urged coastal unions to inspect weak riverbank embankments.\nR: Engineers later replaced the mud wall with concrete blocks anchored by deep mangrove roots.\nS: Although emergency shelters saved every human life, the salt ruined that season's harvest.",
+    "options": [
+      "QSPR",
+      "QPSR",
+      "PQSR",
+      "SQPR"
+    ],
+    "ans": 1,
+    "exp": "Q পূর্বাভাস ('For two days, cyclone warnings...') → P বিপর্যয় ('the earthen dike broke at midnight') → S ক্ষয়ক্ষতি ('saved every human life, ... ruined that season's harvest') → R স্থায়ী পুনর্গঠন ('Engineers later replaced...')।"
+  },
+  {
+    "id": "en34_087",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: That concise summary highlighted exact road-repair costs alongside clear neighborhood maps.\nQ: Instead of dumping all four hundred pages of raw data onto readers, the authors wrote a crisp two-page brief.\nR: Municipal audit reports frequently gather dust simply because citizens find them unreadable.\nS: Civic participation in budget hearings doubled during the very next fiscal quarter.",
+    "options": [
+      "RPQS",
+      "QRPS",
+      "RQPS",
+      "PRQS"
+    ],
+    "ans": 2,
+    "exp": "R সমস্যা ('frequently gather dust because ... unreadable') → Q সমাধান ('wrote a crisp two-page brief') → P বিবরণ ('That concise summary' Q-এর দুই পাতার সারসংক্ষেপ নির্দেশ করে) → S ফলাফল ('Civic participation ... doubled')।"
+  },
+  {
+    "id": "en34_088",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Strict community-led fishing limits now help safeguard both local fish stocks and visiting birds.\nQ: Birdwatchers and ecologists travel for hours across shallow boats to observe these seasonal guests.\nR: During winter, however, migratory flocks from Siberia transform the wetland into a vibrant sanctuary.\nS: Throughout the monsoon, Tanguar Haor resembles a vast inland sea dotted with submerged reed beds.",
+    "options": [
+      "SQRP",
+      "RSQP",
+      "QSRP",
+      "SRQP"
+    ],
+    "ans": 3,
+    "exp": "S বর্ষার চিত্র ('Throughout the monsoon, Tanguar Haor...') → R শীতের বৈপরীত্য ('During winter, however, migratory flocks...') → Q পর্যবেক্ষণ ('these seasonal guests' R-এর অতিথি পাখি নির্দেশ করে) → P সংরক্ষণ উদ্যোগ ('safeguard both local fish stocks and visiting birds')।"
+  },
+  {
+    "id": "en34_089",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Commercial banks fuel national growth by channeling household savings into productive factories.\nQ: Sound risk assessment therefore protects both individual savers and the wider economy.\nR: Left unchecked, rising non-performing loans force lenders to tighten credit even for honest businesses.\nS: Yet when a bank lends recklessly without checking collateral, bad debts quickly erode depositor trust.",
+    "options": [
+      "PSRQ",
+      "PRSQ",
+      "SPRQ",
+      "RPSQ"
+    ],
+    "ans": 0,
+    "exp": "P ব্যাংকের ইতিবাচক ভূমিকা ('fuel national growth') → S ঝুঁকি ('Yet when a bank lends recklessly... bad debts') → R ধারাবাহিক ক্ষতি ('rising non-performing loans' S-এর bad debts নির্দেশ করে) → Q উপসংহার ('Sound risk assessment therefore...')।"
+  },
+  {
+    "id": "en34_090",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Because solar panels generate surplus power at noon, excess electricity can charge community battery banks.\nQ: Remote river islands often remain unreachable by conventional high-voltage power grids.\nR: After sunset, those stored reserves illuminate village clinics, study rooms, and grain mills.\nS: Decentralized solar microgrids have emerged as an affordable lifeline for such off-grid chars.",
+    "options": [
+      "QPSR",
+      "QSPR",
+      "SQPR",
+      "PQSR"
+    ],
+    "ans": 1,
+    "exp": "Q সমস্যা ('Remote river islands often remain unreachable') → S সমাধান ('such off-grid chars' Q-কে নির্দেশ করে) → P দুপুরের শক্তি সঞ্চয় ('charge community battery banks') → R রাতের ব্যবহার ('After sunset, those stored reserves...')।"
+  },
+  {
+    "id": "en34_091",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Testing oneself forces the brain to retrieve rules from scratch, reinforcing neural pathways.\nQ: By contrast, passive rereading merely creates a comforting illusion of familiarity.\nR: Cognitive psychologists have repeatedly shown that active recall dramatically strengthens exam memory.\nS: Students who finish every chapter with a ten-minute self-quiz thus outperform passive readers.",
+    "options": [
+      "RQPS",
+      "PRQS",
+      "RPQS",
+      "QRPS"
+    ],
+    "ans": 2,
+    "exp": "R মূল গবেষণা ('active recall dramatically strengthens exam memory') → P কেন কাজ করে ('Testing oneself forces the brain...') → Q বৈপরীত্য ('By contrast, passive rereading...') → S ব্যবহারিক উপসংহার ('Students who finish every chapter with a ten-minute self-quiz...')।"
+  },
+  {
+    "id": "en34_092",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Today, UNESCO recognizes the medieval complex as a World Heritage landmark.\nQ: Built in the fifteenth century by Khan Jahan Ali, the monument has withstood nearly six centuries of humid delta weather.\nR: Yet its unassuming brick arches concealed a revolutionary curved roof designed to shed monsoon downpours.\nS: Travelers passing through Bagerhat are often stunned by the austere beauty of the Sixty Dome Mosque.",
+    "options": [
+      "SRQP",
+      "QSRP",
+      "RSQP",
+      "SQRP"
+    ],
+    "ans": 3,
+    "exp": "S ষাট গম্বুজ মসজিদের সূচনা ('Sixty Dome Mosque') → Q নির্মাণ ইতিহাস ('Built in the fifteenth century... the monument') → R স্থাপত্য কৌশল ('Yet its unassuming brick arches...') → P আধুনিক স্বীকৃতি ('Today, UNESCO recognizes...')।"
+  },
+  {
+    "id": "en34_093",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Strengthening trade resilience is a central priority for rapidly industrializing nations.\nQ: When exporters depend on a single commodity, a sudden global price dip can jolt the whole economy.\nR: Diversifying into pharmaceuticals, light engineering, and software services cushions against that shock.\nS: Policymakers therefore offer targeted tax incentives to emerging non-traditional export sectors.",
+    "options": [
+      "PQRS",
+      "QRPS",
+      "QPRS",
+      "PRQS"
+    ],
+    "ans": 0,
+    "exp": "P মূল বিষয় ('Strengthening trade resilience is a central priority') → Q ঝুঁকি ('depend on a single commodity ... jolt') → R সমাধান ('that shock' Q-কে নির্দেশ করে) → S নীতিগত পদক্ষেপ ('Policymakers therefore offer...')।"
+  },
+  {
+    "id": "en34_094",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Every missed vaccination leaves a gap through which contagious measles can resurface.\nQ: Childhood immunization programs have eliminated several deadly illnesses from entire continents.\nR: Maintaining high community coverage is thus essential even after a disease seems rare.\nS: Ironically, that very success sometimes lulls parents into assuming vaccines are no longer urgent.",
+    "options": [
+      "QPSR",
+      "QSPR",
+      "SQPR",
+      "PQSR"
+    ],
+    "ans": 1,
+    "exp": "Q সাফল্য ('eliminated several deadly illnesses') → S পরিহাস ('that very success' Q-কে নির্দেশ করে) → P বিপদ ('Every missed vaccination leaves a gap...') → R উপসংহার ('Maintaining high community coverage is thus essential...')।"
+  },
+  {
+    "id": "en34_095",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Too often, viral screenshots omit dates, context, or the author's real credentials.\nQ: When that single source is a biased rumor, the entire chain of shared posts becomes misinformation.\nR: Before forwarding an urgent news alert, responsible readers trace the claim back to its original source.\nS: Taking thirty seconds to verify a link can stop false panic from spreading across communities.",
+    "options": [
+      "RQPS",
+      "PRQS",
+      "RPQS",
+      "QRPS"
+    ],
+    "ans": 2,
+    "exp": "R দায়িত্বশীল পাঠকের নিয়ম ('trace the claim back to its original source') → P বাস্তব সমস্যা ('Too often, viral screenshots omit...') → Q ফলাফল ('When that single source is a biased rumor...') → S সমাধান/উপসংহার ('Taking thirty seconds to verify...')।"
+  },
+  {
+    "id": "en34_096",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Civil engineers across Bangladesh now plant vetiver belts alongside concrete slopes to halt erosion.\nQ: Beneath the surface, however, this humble plant grows a dense underground mesh over three meters deep.\nR: Their long roots anchor riverbanks firmly while filtering agricultural runoff before it enters streams.\nS: Native vetiver grass looks like an ordinary clump of wild green blades to casual passersby.",
+    "options": [
+      "SRQP",
+      "QSRP",
+      "RSQP",
+      "SQRP"
+    ],
+    "ans": 3,
+    "exp": "S বিন্না ঘাসের বাহ্যিক পরিচয় ('Native vetiver grass looks like...') → Q ভূগর্ভস্থ বৈশিষ্ট্য ('Beneath the surface, however, this humble plant...') → R শিকড়ের কাজ ('Their long roots' Q-এর underground mesh নির্দেশ করে) → P প্রকৌশল প্রয়োগ ('Civil engineers across Bangladesh now plant...')।"
+  },
+  {
+    "id": "en34_097",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Expanding school enrollment has been one of South Asia's proudest recent achievements.\nQ: Investing in continuous teacher mentoring therefore yields the highest return in real learning.\nR: Standardized assessments show that many fifth-graders still struggle with basic reading comprehension.\nS: Yet simply handing out free textbooks fails if classrooms remain overcrowded and teachers lack training.",
+    "options": [
+      "PSRQ",
+      "PRSQ",
+      "SPRQ",
+      "RPSQ"
+    ],
+    "ans": 0,
+    "exp": "P সাফল্য ('Expanding school enrollment') → S সীমাবদ্ধতা ('Yet simply handing out free textbooks fails...') → R প্রমাণ ('Standardized assessments show...') → Q উপসংহার ('Investing in continuous teacher mentoring therefore...')।"
+  },
+  {
+    "id": "en34_098",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Once the cooling fan clogged with dust, the laptop throttled its processor to prevent overheating.\nQ: Rafi initially blamed a software bug when his code editor slowed to a crawl.\nR: After a technician cleaned the vent and replaced the thermal paste, normal speed returned immediately.\nS: Running a hardware monitor, however, quickly revealed soaring internal CPU temperatures.",
+    "options": [
+      "QPSR",
+      "QSPR",
+      "SQPR",
+      "PQSR"
+    ],
+    "ans": 1,
+    "exp": "Q প্রাথমিক ভুল ধারণা ('blamed a software bug') → S প্রকৃত রোগ নির্ণয় ('however, quickly revealed soaring internal CPU temperatures') → P কারণ ব্যাখ্যা ('Once the cooling fan clogged...') → R সমাধান ('cleaned the vent... normal speed returned')।"
+  },
+  {
+    "id": "en34_099",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Clogged urban storm drains during heavy rain routinely reveal mountains of discarded wrappers.\nQ: Because glass jars can be sterilized and reused indefinitely, they generate far less landfill waste.\nR: Single-use plastic sachets are cheap to distribute but linger in drains and rivers for centuries.\nS: Local food cooperatives are therefore reviving deposit-return glass bottles for milk and spices.",
+    "options": [
+      "RQPS",
+      "PRQS",
+      "RPQS",
+      "QRPS"
+    ],
+    "ans": 2,
+    "exp": "R প্লাস্টিকের সমস্যা ('Single-use plastic sachets ... linger for centuries') → P বাস্তব প্রমাণ ('Clogged urban storm drains ... discarded wrappers') → Q বিকল্পের সুবিধা ('glass jars can be sterilized and reused') → S উদ্যোগ ('therefore reviving deposit-return glass bottles')।"
+  },
+  {
+    "id": "en34_100",
+    "q": "Arrange P, Q, R, S into a logical paragraph:\nP: Keeping a dedicated mistake notebook solves this blind spot efficiently.\nQ: As a result, they repeat the exact same preposition and tense traps on exam day.\nR: Reviewing those logged errors every Sunday turns fleeting mistakes into permanent grammar mastery.\nS: Many competitive exam aspirants take dozens of mock tests without ever analyzing their wrong answers.",
+    "options": [
+      "SQRP",
+      "SRQP",
+      "QSRP",
+      "SQPR"
+    ],
+    "ans": 3,
+    "exp": "S সমস্যা ('without ever analyzing their wrong answers') → Q নেতিবাচক ফল ('As a result, they repeat...') → P সমাধান ('Keeping a dedicated mistake notebook solves this blind spot') → R সুফল ('those logged errors' P-এর নোটবুক নির্দেশ করে)।"
+  }
+]

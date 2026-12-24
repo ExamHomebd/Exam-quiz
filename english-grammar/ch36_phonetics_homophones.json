@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "en36_001",
+    "q": "Which letter is SILENT in the words 'debt', 'doubt', and 'subtle'?",
+    "options": [
+      "b",
+      "t",
+      "d",
+      "u"
+    ],
+    "ans": 0,
+    "exp": "'t'-এর ঠিক আগে এবং 'm'-এর ঠিক পরে বসে ইংরেজিতে অনেক শব্দে 'b' অনুচ্চারিত থাকে — যেমন 'debt (/det/), doubt (/daʊt/), subtle (/ˈsʌt.əl/), thumb, comb, tomb, plumber'।"
+  },
+  {
+    "id": "en36_002",
+    "q": "Which letter is SILENT in 'pneumonia', 'psychology', and 'receipt'?",
+    "options": [
+      "n",
+      "p",
+      "s",
+      "t"
+    ],
+    "ans": 1,
+    "exp": "গ্রিক উৎসজাত 'pn-', 'ps-', 'pt-' দিয়ে শুরু হওয়া শব্দে ('pneumonia, psychology, psalm, pterodactyl') এবং 'receipt (/rɪˈsiːt/), cupboard, raspberry' শব্দে 'p' অনুচ্চারিত থাকে।"
+  },
+  {
+    "id": "en36_003",
+    "q": "Which letter is SILENT in the standard pronunciation of 'island', 'aisle', and 'debris'?",
+    "options": [
+      "l",
+      "d",
+      "s",
+      "n"
+    ],
+    "ans": 2,
+    "exp": "'island (/ˈaɪ.lənd/), aisle (/aɪl/), debris (/ˈdeb.riː/), viscount (/ˈvaɪ.kaʊnt/), corps (singular)' — এই শব্দগুলোতে 's' সম্পূর্ণ অনুচ্চারিত (silent) থাকে।"
+  },
+  {
+    "id": "en36_004",
+    "q": "Which letter is SILENT in 'plumber', 'crumb', and 'lamb'?",
+    "options": [
+      "m",
+      "l",
+      "r",
+      "b"
+    ],
+    "ans": 3,
+    "exp": "একই সিলেবলের শেষে 'm'-এর পর বসা 'b' সাধারণত অনুচ্চারিত থাকে — 'plumber (/ˈplʌm.ər/), crumb, lamb, climb, comb, bomb, thumb, numb, dumb'।"
+  },
+  {
+    "id": "en36_005",
+    "q": "Which letter is SILENT in 'castle', 'whistle', 'listen', and 'often' (traditional RP)?",
+    "options": [
+      "t",
+      "s",
+      "l",
+      "n"
+    ],
+    "ans": 0,
+    "exp": "'-stle' ও '-sten' যুক্ত শব্দে ('castle, whistle, wrestle, listen, fasten, soften') এবং ফরাসি ঋণশব্দে ('ballet, gourmet, mortgage, rapport') 't' অনুচ্চারিত থাকে।"
+  },
+  {
+    "id": "en36_006",
+    "q": "Which letter is SILENT in 'knight', 'knuckle', and 'knowledge'?",
+    "options": [
+      "n",
+      "k",
+      "g",
+      "w"
+    ],
+    "ans": 1,
+    "exp": "ইংরেজি শব্দের শুরুতে 'kn-' থাকলে প্রথম অক্ষর 'k' সর্বদা অনুচ্চারিত থাকে — যেমন 'knight (/naɪt/), knee, knife, knot, knock, know, knowledge, knuckle'।"
+  },
+  {
+    "id": "en36_007",
+    "q": "Which letter is SILENT in 'gnat', 'gnome', 'design', and 'foreign'?",
+    "options": [
+      "n",
+      "r",
+      "g",
+      "d"
+    ],
+    "ans": 2,
+    "exp": "শব্দের শুরুতে 'gn-' ('gnat, gnome, gnaw, gnarl') এবং শেষে '-gn' ('sign, design, align, foreign, campaign, reign, sovereign') থাকলে 'g' অনুচ্চারিত থাকে।"
+  },
+  {
+    "id": "en36_008",
+    "q": "Which letter is SILENT in 'wrinkle', 'wrestle', 'sword', and 'answer'?",
+    "options": [
+      "r",
+      "s",
+      "d",
+      "w"
+    ],
+    "ans": 3,
+    "exp": "শব্দের শুরুতে 'wr-' ('write, wrong, wrist, wrinkle, wrestle') এবং কিছু পরিচিত শব্দে ('sword /sɔːd/, answer /ˈɑːn.sər/, two, whole, whom') 'w' অনুচ্চারিত থাকে।"
+  },
+  {
+    "id": "en36_009",
+    "q": "Which letter is SILENT in 'autumn', 'column', 'condemn', and 'solemn'?",
+    "options": [
+      "n",
+      "m",
+      "l",
+      "u"
+    ],
+    "ans": 0,
+    "exp": "শব্দের শেষে '-mn' যুক্ত থাকলে শেষের 'n' অনুচ্চারিত থাকে ('autumn, column, solemn, hymn, damn, condemn') — তবে '-al/-ist' যোগ হলে ('autumnal, columnist') 'n' আবার উচ্চারিত হয়!"
+  },
+  {
+    "id": "en36_010",
+    "q": "Which letter is SILENT in 'salmon', 'almond' (UK), 'calf', and 'yolk'?",
+    "options": [
+      "m",
+      "l",
+      "k",
+      "f"
+    ],
+    "ans": 1,
+    "exp": "'a, o, u'-এর পরে 'f, k, m, d'-এর আগে বসা 'l' অনেক প্রচলিত ইংরেজি শব্দে অনুচ্চারিত — যেমন 'salmon (/ˈsæm.ən/), calf, half, walk, talk, chalk, yolk, palm, calm, should, would'।"
+  },
+  {
+    "id": "en36_011",
+    "q": "Which letter is SILENT in 'honest', 'heir', 'rhythm', and 'exhaust'?",
+    "options": [
+      "r",
+      "t",
+      "h",
+      "x"
+    ],
+    "ans": 2,
+    "exp": "'hour, honest, honor, heir, vehicle, exhaust, ghost, rhyme, rhythm, choir, echo, anchor' — এসব শব্দে 'h' অনুচ্চারিত থাকে ('an honest heir', 'an hour')।"
+  },
+  {
+    "id": "en36_012",
+    "q": "Which letter is SILENT in 'Wednesday', 'handkerchief', and 'handsome'?",
+    "options": [
+      "w",
+      "n",
+      "f",
+      "d"
+    ],
+    "ans": 3,
+    "exp": "'Wednesday (/ˈwenz.deɪ/), handkerchief (/ˈhæŋ.kə.tʃiːf/), handsome (/ˈhæn.səm/), sandwich (দ্রুত উচ্চারণে), edge, bridge' — এই শব্দগুলোতে 'd' অনুচ্চারিত থাকে।"
+  },
+  {
+    "id": "en36_013",
+    "q": "Which letter is SILENT in 'muscle', 'scissors', 'fascinate', and 'indict'?",
+    "options": [
+      "c",
+      "s",
+      "t",
+      "l"
+    ],
+    "ans": 0,
+    "exp": "'sc-' যুক্ত অনেক শব্দে ('muscle, scissors, scene, scent, science, fascinate') এবং আইনি শব্দ 'indict (/ɪnˈdaɪt/ = অভিযুক্ত করা)'-এ 'c' সম্পূর্ণ অনুচ্চারিত থাকে।"
+  },
+  {
+    "id": "en36_014",
+    "q": "Which letter is SILENT in 'guilt', 'guitar', 'biscuit', and 'tongue'?",
+    "options": [
+      "g",
+      "u",
+      "t",
+      "l"
+    ],
+    "ans": 1,
+    "exp": "'g'-এর পর vowel থাকলে শক্ত /g/ ধ্বনি ধরে রাখতে বসা 'u' অনুচ্চারিত থাকে — 'guard, guess, guest, guide, guilt, guitar, biscuit, build, tongue, colleague'।"
+  },
+  {
+    "id": "en36_015",
+    "q": "Which letter is SILENT at the end of 'rendezvous' and singular 'corps'?",
+    "options": [
+      "v",
+      "r",
+      "s",
+      "p"
+    ],
+    "ans": 2,
+    "exp": "ফরাসি ঋণশব্দ 'rendezvous (/ˈrɒn.deɪ.vuː/)'-এ 'z' ও শেষের 's' এবং একবচন 'corps (/kɔːr/)'-এ 'p' ও শেষের 's' অনুচ্চারিত থাকে।"
+  },
+  {
+    "id": "en36_016",
+    "q": "Which word contains a SILENT 't'?",
+    "options": [
+      "bullet",
+      "wallet",
+      "velvet",
+      "ballet"
+    ],
+    "ans": 3,
+    "exp": "ফরাসি উৎসজাত 'ballet (/ˈbæl.eɪ/), buffet, gourmet, bouquet, valet, beret, debut, rapport'-এর শেষের 't' অনুচ্চারিত থাকে। বিপরীতে 'bullet, wallet, velvet'-এ 't' স্পষ্ট উচ্চারিত হয়।"
+  },
+  {
+    "id": "en36_017",
+    "q": "Which word contains a SILENT 'b'?",
+    "options": [
+      "numb",
+      "umber",
+      "lumber",
+      "timber"
+    ],
+    "ans": 0,
+    "exp": "'numb (/nʌm/)' শব্দের শেষে 'm'-এর পর বসা 'b' অনুচ্চারিত। কিন্তু 'number, lumber, timber, umber'-এ 'b' পরবর্তী সিলেবলের শুরুতে থাকায় স্পষ্ট উচ্চারিত হয়!"
+  },
+  {
+    "id": "en36_018",
+    "q": "Which word does NOT have a silent 'h'?",
+    "options": [
+      "heir",
+      "humble",
+      "honest",
+      "hour"
+    ],
+    "ans": 1,
+    "exp": "'heir, honest, hour'-এ 'h' অনুচ্চারিত বলে এদের আগে 'an' বসে। কিন্তু আধুনিক প্রমিত ইংরেজিতে 'humble (/ˈhʌm.bəl/)' শব্দে 'h' স্পষ্ট উচ্চারিত হয় ('a humble request')!"
+  },
+  {
+    "id": "en36_019",
+    "q": "Which word contains a SILENT 'l'?",
+    "options": [
+      "colonial",
+      "helmet",
+      "colonel",
+      "velvet"
+    ],
+    "ans": 2,
+    "exp": "সামরিক পদবি 'colonel'-এর প্রমিত উচ্চারণ হুবহু 'kernel' (/ˈkɜː.nəl/)-এর মতো — এখানে প্রথম 'l' অনুচ্চারিত এবং এর জায়গায় /r/ বা দীর্ঘ /ɜː/ ধ্বনি হয়!"
+  },
+  {
+    "id": "en36_020",
+    "q": "Which word has a SILENT 'p'?",
+    "options": [
+      "clapboard",
+      "clipboard",
+      "keyboard",
+      "cupboard"
+    ],
+    "ans": 3,
+    "exp": "'cupboard' শব্দটির প্রমিত উচ্চারণ /ˈkʌb.əd/ ('কাবাড') — এখানে 'p' সম্পূর্ণ অনুচ্চারিত হয়ে 'b'-এর সাথে মিশে যায়। বিপরীতে 'clipboard'-এ 'p' উচ্চারিত হয়।"
+  },
+  {
+    "id": "en36_021",
+    "q": "Which word contains a SILENT 'g'?",
+    "options": [
+      "phlegm",
+      "signal",
+      "signature",
+      "magnetic"
+    ],
+    "ans": 0,
+    "exp": "'phlegm (/flem/), diaphragm (/ˈdaɪ.ə.fræm/), paradigm (/ˈpær.ə.daɪm/)'-এ 'g' অনুচ্চারিত। কিন্তু 'signal, signature, magnetic'-এ 'g' স্পষ্ট উচ্চারিত হয়!"
+  },
+  {
+    "id": "en36_022",
+    "q": "Which letters are SILENT in 'asthma' and 'isthmus' in traditional British pronunciation?",
+    "options": [
+      "s",
+      "th",
+      "m",
+      "a"
+    ],
+    "ans": 1,
+    "exp": "প্রমিত ব্রিটিশ উচ্চারণে 'asthma (/ˈæs.mə/)' এবং 'isthmus (/ˈɪs.məs/)'-এ 'th' অনুচ্চারিত থাকে (আমেরিকান ইংরেজিতে 'asthma'-তে /z/ ধ্বনি শোনা যায়)।"
+  },
+  {
+    "id": "en36_023",
+    "q": "Which word contains a SILENT 'w'?",
+    "options": [
+      "waiter",
+      "window",
+      "playwright",
+      "whisper"
+    ],
+    "ans": 2,
+    "exp": "'wright' (= নির্মাতা) অংশটি 'wr-' দিয়ে শুরু হওয়ায় 'playwright (/ˈpleɪ.raɪt/ = নাট্যকার)' ও 'shipwright'-এ 'w' সম্পূর্ণ অনুচ্চারিত থাকে।"
+  },
+  {
+    "id": "en36_024",
+    "q": "Which letter is SILENT in the word 'mnemonic' (a memory aid)?",
+    "options": [
+      "n",
+      "c",
+      "o",
+      "m"
+    ],
+    "ans": 3,
+    "exp": "ইংরেজিতে 'mn-' দিয়ে শুরু হওয়া বিরল গ্রিক শব্দ 'mnemonic (/nɪˈmɒn.ɪk/ = স্মৃতিসহায়ক কৌশল)'-এ প্রথম অক্ষর 'm' সম্পূর্ণ অনুচ্চারিত থাকে।"
+  },
+  {
+    "id": "en36_025",
+    "q": "Which word has a SILENT 'c'?",
+    "options": [
+      "indict",
+      "predict",
+      "verdict",
+      "addict"
+    ],
+    "ans": 0,
+    "exp": "'predict, verdict, addict'-এ 'c' স্পষ্ট /k/ হিসেবে উচ্চারিত হয়; কিন্তু আইনি শব্দ 'indict' (= আনুষ্ঠানিকভাবে অভিযুক্ত করা)-এর উচ্চারণ /ɪnˈdaɪt/ ('ইনডাইট') — 'c' সম্পূর্ণ অনুচ্চারিত!"
+  },
+  {
+    "id": "en36_026",
+    "q": "Which letter is SILENT in 'mortgage' and 'apostle'?",
+    "options": [
+      "g",
+      "t",
+      "r",
+      "p"
+    ],
+    "ans": 1,
+    "exp": "ফরাসি উৎসজাত 'mortgage (/ˈmɔː.ɡɪdʒ/ = বন্ধক)' এবং 'apostle (/əˈpɒs.əl/), bristle, hustle, nestle' — এই সব শব্দেই মাঝখানের 't' সম্পূর্ণ অনুচ্চারিত থাকে।"
+  },
+  {
+    "id": "en36_027",
+    "q": "Which word contains a SILENT 's'?",
+    "options": [
+      "discount",
+      "account",
+      "viscount",
+      "recount"
+    ],
+    "ans": 2,
+    "exp": "ব্রিটিশ অভিজাত উপাধি 'viscount'-এর প্রমিত উচ্চারণ /ˈvaɪ.kaʊnt/ ('ভাইকাউন্ট') — এখানে 's' অনুচ্চারিত। বিপরীতে 'discount'-এ 's' স্পষ্ট উচ্চারিত হয়।"
+  },
+  {
+    "id": "en36_028",
+    "q": "Which letter is SILENT in 'epitome'?",
+    "options": [
+      "The final 'e' is silent",
+      "The letter 'p' is silent",
+      "The letter 't' is silent",
+      "None — all letters correspond to pronounced sounds including final 'e'"
+    ],
+    "ans": 3,
+    "exp": "'epitome' (= মূর্ত প্রতীক)-এর উচ্চারণ /ɪˈpɪt.ə.mi/ ('ইপিটমি', ৪ সিলেবল) — শেষের 'e' অনুচ্চারিত নয় বরং /i/ হিসেবে উচ্চারিত হয়! ('hyperbole' ও 'apostrophe'-ও একই নিয়ম।)"
+  },
+  {
+    "id": "en36_029",
+    "q": "Which letter is SILENT in 'depot' (a storage warehouse or bus station)?",
+    "options": [
+      "t",
+      "p",
+      "d",
+      "o"
+    ],
+    "ans": 0,
+    "exp": "ফরাসি উৎসজাত 'depot'-এর উচ্চারণ /ˈdep.əʊ/ (UK) বা /ˈdiː.poʊ/ (US) — উভয় প্রমিত ধারাতেই শেষের 't' সম্পূর্ণ অনুচ্চারিত থাকে (একইভাবে 'ricochet, crochet')।"
+  },
+  {
+    "id": "en36_030",
+    "q": "Which letter is SILENT in singular 'chassis' (the base frame of a vehicle)?",
+    "options": [
+      "c",
+      "s (the final 's')",
+      "h",
+      "a"
+    ],
+    "ans": 1,
+    "exp": "'chassis'-এর প্রমিত উচ্চারণ /ˈʃæs.i/ ('শ্যাসি') — এখানে 'ch' = /ʃ/ এবং শেষের 's' সম্পূর্ণ অনুচ্চারিত (তবে বহুবচনে উচ্চারিত হয় /ˈʃæs.iz/)।"
+  },
+  {
+    "id": "en36_031",
+    "q": "How many syllables are in the word 'UNIVERSITY'?",
+    "options": [
+      "3",
+      "4",
+      "5 (u-ni-ver-si-ty)",
+      "6"
+    ],
+    "ans": 2,
+    "exp": "প্রতিটি স্বরধ্বনি-কেন্দ্র (vowel sound) একটি সিলেবল তৈরি করে। 'u-ni-ver-si-ty' (/ˌjuː.nɪˈvɜː.sə.ti/) = ৫টি সিলেবল (Polysyllabic word, প্রধান Stress 'ver'-এ)।"
+  },
+  {
+    "id": "en36_032",
+    "q": "How many syllables are in the word 'BEAUTIFUL'?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "3 (beau-ti-ful)"
+    ],
+    "ans": 3,
+    "exp": "'beau' অংশে ৩টি vowel অক্ষর থাকলেও তা মিলে একটিই ধ্বনি (/bjuː/) তৈরি করে! তাই 'beau-ti-ful' = ৩টি সিলেবল (Trisyllabic word)।"
+  },
+  {
+    "id": "en36_033",
+    "q": "How many syllables are in the word 'CHOCOLATE' in standard modern pronunciation?",
+    "options": [
+      "2 (choc-late)",
+      "4",
+      "5",
+      "1"
+    ],
+    "ans": 0,
+    "exp": "বানান দেখে ৪ বা ৩ মনে হলেও আধুনিক ব্রিটিশ ও আমেরিকান প্রমিত উচ্চারণে মাঝের 'o' লুপ্ত হয়ে 'chocolate' (/ˈtʃɒk.lət/) সাধারণত ২ সিলেবলে উচ্চারিত হয় (বা ধীর উচ্চারণে ৩)।"
+  },
+  {
+    "id": "en36_034",
+    "q": "How many syllables are in the word 'RHYTHM'?",
+    "options": [
+      "1",
+      "2 (rhy-thm)",
+      "3",
+      "4"
+    ],
+    "ans": 1,
+    "exp": "'rhythm' (/ˈrɪð.əm/) শব্দে দ্বিতীয় vowel অক্ষর না থাকলেও শেষে Syllabic 'm' (/əm/) একটি আলাদা সিলেবল তৈরি করে; তাই 'rhy-thm' = ২টি সিলেবল (Disyllabic)।"
+  },
+  {
+    "id": "en36_035",
+    "q": "Which of the following is a MONOSYLLABIC (one-syllable) word?",
+    "options": [
+      "Quiet",
+      "Poet",
+      "Strengths",
+      "Table"
+    ],
+    "ans": 2,
+    "exp": "৯ অক্ষরের হওয়া সত্ত্বেও 'strengths' (/streŋθs/) শব্দে মাত্র একটিই স্বরধ্বনি (/e/) আছে — তাই এটি ইংরেজির দীর্ঘতম এক-সিলেবল শব্দগুলোর একটি! বিপরীতে 'qui-et, po-et, ta-ble' ২ সিলেবলের।"
+  },
+  {
+    "id": "en36_036",
+    "q": "How many syllables are in the word 'VEGETABLE' in standard natural English?",
+    "options": [
+      "5",
+      "2",
+      "1",
+      "3 (veg-ta-ble)"
+    ],
+    "ans": 3,
+    "exp": "'vegetable' (/ˈvedʒ.tə.bəl/) শব্দে দ্বিতীয় 'e' অনুচ্চারিত (elided) হওয়ায় প্রমিত ইংরেজিতে এটি ৩ সিলেবলে উচ্চারিত হয় (৪ সিলেবল 'ভে-জে-টে-বল' অপ্রমিত)।"
+  },
+  {
+    "id": "en36_037",
+    "q": "How many syllables are in the word 'HYPERBOLE'?",
+    "options": [
+      "4 (hy-per-bo-le)",
+      "2",
+      "3",
+      "5"
+    ],
+    "ans": 0,
+    "exp": "গ্রিক উৎসজাত 'hy-per-bo-le' (/haɪˈpɜː.bə.li/) শব্দের শেষের 'e' উচ্চারিত হয়; তাই এতে ৪টি সিলেবল রয়েছে (একইভাবে 'e-pi-to-me' = ৪, 'ca-tas-tro-phe' = ৪)।"
+  },
+  {
+    "id": "en36_038",
+    "q": "How many syllables are in the word 'EXAMINATION'?",
+    "options": [
+      "3",
+      "5 (ex-am-i-na-tion)",
+      "4",
+      "6"
+    ],
+    "ans": 1,
+    "exp": "'ex-am-i-na-tion' (/ɪɡˌzæm.ɪˈneɪ.ʃən/) শব্দে মোট ৫টি স্বরধ্বনি-কেন্দ্র রয়েছে; তাই এটি ৫-সিলেবলযুক্ত Polysyllabic word (প্রধান Stress পড়ে ৪র্থ সিলেবল 'na'-এর ওপর)।"
+  },
+  {
+    "id": "en36_039",
+    "q": "How many syllables are in the past tense verb 'WALKED'?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "ans": 2,
+    "exp": "'walked' (/wɔːkt/)-এ '-ed' আলাদা কোনো সিলেবল যোগ করে না, কেবল /t/ ধ্বনি হয়; তাই এটি ১ সিলেবলের! (কেবল '/t/' বা '/d/' দিয়ে শেষ হওয়া Verb যেমন 'wan-ted, nee-ded'-এ '-ed' নতুন সিলেবল যোগ করে।)"
+  },
+  {
+    "id": "en36_040",
+    "q": "In which past tense verb does the '-ed' ending add an EXTRA syllable (/ɪd/)?",
+    "options": [
+      "Stopped",
+      "Laughed",
+      "Played",
+      "Decided"
+    ],
+    "ans": 3,
+    "exp": "মূল Verb-এর শেষ ধ্বনি /t/ বা /d/ হলেই কেবল '-ed' যুক্ত হয়ে অতিরিক্ত সিলেবল (/ɪd/) তৈরি হয় — যেমন 'de-ci-ded' (৩ সিলেবল), 'wan-ted' (২)। কিন্তু 'stopped, laughed, played'-এ অতিরিক্ত সিলেবল হয় না।"
+  },
+  {
+    "id": "en36_041",
+    "q": "Which of the following words has exactly FOUR syllables?",
+    "options": [
+      "Photography",
+      "Photograph",
+      "Photo",
+      "Photographically"
+    ],
+    "ans": 0,
+    "exp": "'pho-to' (২ সিলেবল), 'pho-to-graph' (৩ সিলেবল), 'pho-tog-ra-phy' (৪ সিলেবল), এবং 'pho-to-graph-i-cal-ly' (৬ সিলেবল)। তাই 'Photography' একমাত্র ৪-সিলেবলের শব্দ।"
+  },
+  {
+    "id": "en36_042",
+    "q": "Which word is DISYLLABIC (exactly two syllables)?",
+    "options": [
+      "Honestly",
+      "Honest",
+      "Dishonesty",
+      "Dishonest"
+    ],
+    "ans": 1,
+    "exp": "'hon-est' (/ˈɒn.ɪst/) = ২ সিলেবল (Disyllabic)। বিপরীতে 'hon-est-ly' (৩ সিলেবল), 'dis-hon-est' (৩ সিলেবল) এবং 'dis-hon-es-ty' (৪ সিলেবল)।"
+  },
+  {
+    "id": "en36_043",
+    "q": "Which word is TRISYLLABIC (exactly three syllables)?",
+    "options": [
+      "Today",
+      "Tonight",
+      "Tomorrow",
+      "Immediately"
+    ],
+    "ans": 2,
+    "exp": "'to-mor-row' (/təˈmɒr.əʊ/) = ৩ সিলেবল (Trisyllabic)। বিপরীতে 'to-day' (২ সিলেবল), 'to-night' (২ সিলেবল) এবং 'im-me-di-ate-ly' (৫ সিলেবল)।"
+  },
+  {
+    "id": "en36_044",
+    "q": "In English word stress, where does the primary stress fall in two-syllable noun-verb pairs like 'RECORD' (noun) vs 'RECORD' (verb)?",
+    "options": [
+      "Second syllable for the noun; first syllable for the verb",
+      "First syllable for both noun and verb",
+      "Second syllable for both noun and verb",
+      "First syllable for the noun ('RE-cord'); second syllable for the verb (re-'CORD)"
+    ],
+    "ans": 3,
+    "exp": "ইংরেজির বহু ২-সিলেবলের শব্দে Noun হলে ১ম সিলেবলে Stress এবং Verb হলে ২য় সিলেবলে Stress পড়ে — যেমন 'PRE-sent (N) / pre-SENT (V)', 'PRO-duce / pro-DUCE', 'EX-port / ex-PORT', 'RE-cord / re-CORD'!"
+  },
+  {
+    "id": "en36_045",
+    "q": "Where does the primary word stress fall in words ending in '-tion' or '-sion', such as 'eduCAtion' and 'deCIsion'?",
+    "options": [
+      "On the syllable immediately BEFORE '-tion / -sion'",
+      "On the very first syllable always",
+      "On the '-tion / -sion' syllable itself",
+      "On the second syllable from the start always"
+    ],
+    "ans": 0,
+    "exp": "ইংরেজিতে '-tion, -sion, -ic, -ical' Suffix-যুক্ত শব্দের প্রধান শ্বাসাঘাত (Primary Stress) সর্বদা Suffix-টির ঠিক আগের সিলেবলে পড়ে — যেমন 'in-for-MA-tion', 'de-CI-sion', 'e-co-NOM-ic'।"
+  },
+  {
+    "id": "en36_046",
+    "q": "Where does the primary stress fall in the word 'PHOTOGRAPHY'?",
+    "options": [
+      "On the first syllable (PHO-to-gra-phy)",
+      "On the second syllable (pho-TOG-ra-phy)",
+      "On the third syllable (pho-to-GRA-phy)",
+      "On the fourth syllable (pho-to-gra-PHY)"
+    ],
+    "ans": 1,
+    "exp": "'PHO-to-graph' (১ম সিলেবলে Stress), কিন্তু '-y' যুক্ত 'pho-TOG-ra-phy' (২য় সিলেবলে Stress) এবং 'pho-to-GRAPH-ic' (৩য় সিলেবলে Stress)! এই নিয়মটি উচ্চতর উচ্চারণে অত্যন্ত গুরুত্বপূর্ণ।"
+  },
+  {
+    "id": "en36_047",
+    "q": "Where does the primary stress fall in the noun 'DESERT' (dry arid land) versus the verb 'DESERT' (to abandon)?",
+    "options": [
+      "Second syllable for both",
+      "First syllable for both",
+      "First syllable for the noun ('DE-sert); second syllable for the verb (de-'SERT)",
+      "Second syllable for the noun; first for the verb"
+    ],
+    "ans": 2,
+    "exp": "'DES-ert' (/ˈdez.ət/) = মরুভূমি (১ম সিলেবলে Stress); আর 'de-SERT' (/dɪˈzɜːt/) = ত্যাগ করা (Verb) এবং 'des-SERT' (/dɪˈzɜːt/) = মিষ্টান্ন (২য় সিলেবলে Stress)!"
+  },
+  {
+    "id": "en36_048",
+    "q": "Where does the primary stress fall in words ending in '-ic', such as 'scientific' and 'geographic'?",
+    "options": [
+      "On the final syllable '-ic'",
+      "Always on the first syllable",
+      "On the third syllable from the end",
+      "On the syllable immediately preceding '-ic' (scien-TI-fic)"
+    ],
+    "ans": 3,
+    "exp": "'-ic' প্রত্যয়যুক্ত প্রায় সব শব্দের (ব্যতিক্রম: 'Arabic, Catholic, politics') প্রধান Stress বসে '-ic'-এর ঠিক আগের সিলেবলে — 'e-co-NOM-ic', 'scien-TIF-ic', 'geo-GRAPH-ic'।"
+  },
+  {
+    "id": "en36_049",
+    "q": "Which word has its primary stress on the FIRST syllable?",
+    "options": [
+      "CON-duct (as a noun meaning behavior)",
+      "con-DUCT (as a verb meaning to lead)",
+      "ho-TEL",
+      "en-gi-NEER"
+    ],
+    "ans": 0,
+    "exp": "Noun হিসেবে 'CON-duct' (/ˈkɒn.dʌkt/ = আচরণ)-এ প্রথম সিলেবলে Stress পড়ে। বিপরীতে 'con-DUCT' (Verb), 'ho-TEL' ও 'en-gi-NEER'-এ শেষের সিলেবলে Stress পড়ে।"
+  },
+  {
+    "id": "en36_050",
+    "q": "How many syllables are in the word 'AREA'?",
+    "options": [
+      "1",
+      "3 (a-re-a)",
+      "2",
+      "4"
+    ],
+    "ans": 1,
+    "exp": "'a-re-a' (/ˈeə.ri.ə/) শব্দে তিনটি স্পষ্ট স্বরধ্বনি আছে ('এআ-রি-আ'); তাই এটি ৩-সিলেবলযুক্ত Trisyllabic word (একইভাবে 'i-de-a' = ৩ সিলেবল)।"
+  },
+  {
+    "id": "en36_051",
+    "q": "How many syllables are in the word 'COMFORTABLE' in standard modern English?",
+    "options": [
+      "5",
+      "2",
+      "3 (comf-ta-ble)",
+      "1"
+    ],
+    "ans": 2,
+    "exp": "বানানে ৪টি অংশ মনে হলেও প্রমিত ব্রিটিশ ও আমেরিকান উচ্চারণে মাঝের 'or' সংকুচিত হয়ে 'comfortable' (/ˈkʌmf.tə.bəl/) ৩ সিলেবলে উচ্চারিত হয়।"
+  },
+  {
+    "id": "en36_052",
+    "q": "Which word correctly places primary stress on the final syllable because of the '-ee' suffix?",
+    "options": [
+      "EMployee",
+      "EmPLOYee",
+      "EmpLOyee",
+      "EmployEE"
+    ],
+    "ans": 3,
+    "exp": "'-ee, -eer, -ese, -ette, -ique' যুক্ত শব্দে সাধারণত শেষ সিলেবলের ওপর প্রধান Stress পড়ে — যেমন 'employ-EE', 'train-EE', 'engin-EER', 'Japan-ESE', 'tech-NIQUE'।"
+  },
+  {
+    "id": "en36_053",
+    "q": "What is the syllable division of the word 'IMPORTANT'?",
+    "options": [
+      "im-por-tant (3 syllables)",
+      "imp-ort-ant (3 syllables)",
+      "im-port-a-nt (4 syllables)",
+      "impor-tant (2 syllables)"
+    ],
+    "ans": 0,
+    "exp": "দুটি ব্যঞ্জনবর্ণের মাঝে (im-por-tant, /ɪmˈpɔː.tənt/) সঠিক বিভাজন হয়, এতে ৩টি সিলেবল আছে এবং প্রধান শ্বাসাঘাত দ্বিতীয় সিলেবল 'por'-এর ওপর পড়ে।"
+  },
+  {
+    "id": "en36_054",
+    "q": "In the sentence \"The invalid's ticket was invalid,\" how does the stress differ between the two occurrences of 'invalid'?",
+    "options": [
+      "Both are stressed identically on the first syllable",
+      "IN-va-lid (noun: sick person) vs in-VA-lid (adjective: legally void)",
+      "in-VA-lid (noun) vs IN-va-lid (adjective)",
+      "Both are stressed on the final syllable"
+    ],
+    "ans": 1,
+    "exp": "'IN-va-lid' (/ˈɪn.və.lɪd/, ১ম সিলেবলে Stress) = অসুস্থ বা অক্ষম ব্যক্তি (Noun); আর 'in-VA-lid' (/ɪnˈvæl.ɪd/, ২য় সিলেবলে Stress) = অবৈধ বা বাতিল (Adjective)।"
+  },
+  {
+    "id": "en36_055",
+    "q": "How many syllables are in the word 'QUEUE'?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "ans": 2,
+    "exp": "৫টি অক্ষরের মধ্যে ৪টি vowel ('u-e-u-e') থাকা সত্ত্বেও 'queue'-এর প্রমিত উচ্চারণ মাত্র একটিই ধ্বনি /kjuː/ ('কিউ') — তাই এটি ১-সিলেবল (Monosyllabic) শব্দ!"
+  },
+  {
+    "id": "en36_056",
+    "q": "What are words like 'sea / see', 'flower / flour', and 'knight / night' (same pronunciation, different spelling and meaning) called?",
+    "options": [
+      "Homographs",
+      "Synonyms",
+      "Acronyms",
+      "Homophones"
+    ],
+    "ans": 3,
+    "exp": "'Homo' (একই) + 'phone' (ধ্বনি) = Homophones (উচ্চারণ এক, কিন্তু বানান ও অর্থ ভিন্ন: 'piece/peace', 'break/brake', 'pair/pear', 'knight/night')।"
+  },
+  {
+    "id": "en36_057",
+    "q": "What are words like 'lead' (metal /led/) and 'lead' (to guide /liːd/) — identical spelling, different pronunciation and meaning — called?",
+    "options": [
+      "Homographs",
+      "Homophones",
+      "Antonyms",
+      "Palindromes"
+    ],
+    "ans": 0,
+    "exp": "'Homo' (একই) + 'graph' (লেখা/বানান) = Homographs (বানান হুবহু এক, কিন্তু অর্থ ও অনেক ক্ষেত্রে উচ্চারণ ভিন্ন: 'tear' [অশ্রু বনাম ছেঁড়া], 'wind' [বাতাস বনাম প্যাঁচানো], 'bow' [ধনুক বনাম মাথা নত করা])।"
+  },
+  {
+    "id": "en36_058",
+    "q": "What are words like 'bank' (riverbank vs financial institution) and 'bat' (flying mammal vs cricket bat) — same spelling AND same pronunciation, different meanings — called?",
+    "options": [
+      "Antonyms",
+      "Homonyms",
+      "Portmanteaus",
+      "Eponyms"
+    ],
+    "ans": 1,
+    "exp": "যেসব শব্দের বানান ও উচ্চারণ দুটিই হুবহু এক, কিন্তু অর্থ সম্পূর্ণ ভিন্ন ('bank, bat, bark, match, fair, right, spring'), তাদের ইংরেজি ভাষাবিজ্ঞানে Homonyms বলে।"
+  },
+  {
+    "id": "en36_059",
+    "q": "Choose the correct homophone pair: \"The bride walked slowly down the _____ toward the sunny _____ in the bay.\"",
+    "options": [
+      "isle, aisle",
+      "aisle, aisle",
+      "aisle, isle",
+      "oil, isle"
+    ],
+    "ans": 2,
+    "exp": "উভয়ের উচ্চারণ /aɪl/ ('আইল')। 'aisle' = আসনের সারির মাঝের হাঁটার পথ; আর 'isle' = ছোট দ্বীপ ('the British Isles', 'the sunny isle')।"
+  },
+  {
+    "id": "en36_060",
+    "q": "Choose the correct homophone pair: \"The farmer could not _____ to see the _____ orchard after the cyclone.\"",
+    "options": [
+      "bare, bear",
+      "bier, bare",
+      "bear, bier",
+      "bear, bare"
+    ],
+    "ans": 3,
+    "exp": "উভয়ের উচ্চারণ /beər/। 'bear' = সহ্য করা/বহন করা (বা ভালুক); আর 'bare' = শূন্য, নগ্ন বা বৃক্ষহীন ('bare hands, bare orchard')।"
+  },
+  {
+    "id": "en36_061",
+    "q": "Choose the correct homophone pair: \"We need to apply the emergency _____ before the glass panels _____.\"",
+    "options": [
+      "brake, break",
+      "break, brake",
+      "brake, brake",
+      "break, break"
+    ],
+    "ans": 0,
+    "exp": "উভয়ের উচ্চারণ /breɪk/। 'brake' = যানবাহন থামানোর যন্ত্র ('apply the brake'); আর 'break' = ভেঙে যাওয়া বা বিরতি ('glass panels break')।"
+  },
+  {
+    "id": "en36_062",
+    "q": "Choose the correct homophone pair: \"The antique brass _____ stood outside the fort, while scholars debated the literary _____.\"",
+    "options": [
+      "canon, cannon",
+      "cannon, canon",
+      "canyon, canon",
+      "cannon, canyon"
+    ],
+    "ans": 1,
+    "exp": "উভয়ের উচ্চারণ /ˈkæn.ən/। 'cannon' (দুটি n) = কামান; আর 'canon' (একটি n) = ধর্মীয় বা সাহিত্যিক প্রামাণ্য বিধি বা রচনাতালিকা।"
+  },
+  {
+    "id": "en36_063",
+    "q": "Choose the correct homophone pair: \"She wore a _____ linen shawl while completing her advanced history _____.\"",
+    "options": [
+      "course, coarse",
+      "corps, course",
+      "coarse, course",
+      "coarse, corpse"
+    ],
+    "ans": 2,
+    "exp": "উভয়ের উচ্চারণ /kɔːs/। 'coarse' = খসখসে বা অমসৃণ ('coarse fabric, coarse salt'); আর 'course' = পাঠ্যক্রম, গতিপথ বা খাবারের পদ।"
+  },
+  {
+    "id": "en36_064",
+    "q": "Choose the correct homophone pair: \"The municipal _____ hired external legal _____ to draft the river treaty.\"",
+    "options": [
+      "counsel, council",
+      "consul, council",
+      "council, consul",
+      "council, counsel"
+    ],
+    "ans": 3,
+    "exp": "'council' = পরিষদ বা সভা ('city council'); আর 'counsel' = পরামর্শ বা আইনি উপদেষ্টা/আইনজীবী ('legal counsel')। (আর 'consul' = বিদেশে নিযুক্ত রাষ্ট্রের কনসাল।)"
+  },
+  {
+    "id": "en36_065",
+    "q": "Choose the correct homophone pair: \"The municipality voted to _____ funds to rebuild the school after the storm threatened to _____ the old annex.\"",
+    "options": [
+      "raise, raze",
+      "raze, raise",
+      "rays, raze",
+      "raise, rays"
+    ],
+    "ans": 0,
+    "exp": "উভয়ের উচ্চারণ /reɪz/। 'raise' = তোলা বা সংগ্রহ করা ('raise funds'); আর 'raze' = মাটির সাথে মিশিয়ে দেওয়া বা সম্পূর্ণ ধ্বংস করা ('raze a building to the ground')।"
+  },
+  {
+    "id": "en36_066",
+    "q": "Choose the correct homophone pair: \"Every banknote carries a unique _____ number, while farmers harvested a record _____ crop.\"",
+    "options": [
+      "cereal, serial",
+      "serial, cereal",
+      "serial, serial",
+      "cereal, cereal"
+    ],
+    "ans": 1,
+    "exp": "উভয়ের উচ্চারণ /ˈsɪə.ri.əl/। 'serial' = ক্রমিক বা ধারাবাহিক ('serial number'); আর 'cereal' = খাদ্যশস্য (ধান, গম, ভুট্টা, যব ইত্যাদি)।"
+  },
+  {
+    "id": "en36_067",
+    "q": "Choose the correct homophone pair: \"The bus remained completely _____ outside the crowded _____ shop.\"",
+    "options": [
+      "stationery, stationary",
+      "stationary, stationary",
+      "stationary, stationery",
+      "stationery, stationery"
+    ],
+    "ans": 2,
+    "exp": "'stationary' (-ary) = স্থির/নিশ্চল (অর্থাৎ নড়ছে না); আর 'stationery' (-ery, 'e' for envelope/paper) = কাগজ-কলম ও খাতাপত্রের সামগ্রী!"
+  },
+  {
+    "id": "en36_068",
+    "q": "Choose the correct homophone pair: \"The school _____ reminded every student to uphold the _____ of honesty.\"",
+    "options": [
+      "principle, principal",
+      "principal, principal",
+      "principle, principle",
+      "principal, principle"
+    ],
+    "ans": 3,
+    "exp": "'principal' (-pal = প্রধান/অধ্যক্ষ/আসল টাকা: 'school principal'); আর 'principle' (-ple = নীতি বা আদর্শ: 'principle of honesty')।"
+  },
+  {
+    "id": "en36_069",
+    "q": "Choose the correct homophone pair: \"During his twenty-year _____, the monarch kept a tight _____ on royal spending.\"",
+    "options": [
+      "reign, rein",
+      "rein, reign",
+      "rain, rein",
+      "reign, rain"
+    ],
+    "ans": 0,
+    "exp": "তিনটিরই উচ্চারণ /reɪn/। 'reign' = শাসনকাল; 'rein' = ঘোড়ার লাগাম বা নিয়ন্ত্রণ ('keep a tight rein on'); আর 'rain' = বৃষ্টি।"
+  },
+  {
+    "id": "en36_070",
+    "q": "Choose the correct homophone pair: \"The tailor used fine silk thread to _____ the hem after farmers finished _____ sesame seeds.\"",
+    "options": [
+      "sow, sewing",
+      "sew, sowing",
+      "so, sowing",
+      "sew, sewing"
+    ],
+    "ans": 1,
+    "exp": "'sew' (/səʊ/) = সেলাই করা; 'sow' (/səʊ/) = বীজ বপন করা ('sowing seeds'); আর 'so' = তাই। বানান ও অর্থের পার্থক্য মনে রাখুন!"
+  },
+  {
+    "id": "en36_071",
+    "q": "Choose the correct homophone pair: \"They visited the ancient temple _____ and marveled at the breathtaking _____ of the valley.\"",
+    "options": [
+      "sight, site",
+      "cite, sight",
+      "site, sight",
+      "site, cite"
+    ],
+    "ans": 2,
+    "exp": "তিনটিরই উচ্চারণ /saɪt/। 'site' = স্থান বা এলাকা; 'sight' = দৃশ্য বা দৃষ্টিশক্তি; আর 'cite' = উদ্ধৃত করা বা প্রমাণ হিসেবে উল্লেখ করা।"
+  },
+  {
+    "id": "en36_072",
+    "q": "Choose the correct homophone pair: \"The ferry crew checked the stormy _____ forecast before deciding _____ to set sail.\"",
+    "options": [
+      "whether, weather",
+      "wether, whether",
+      "weather, weather",
+      "weather, whether"
+    ],
+    "ans": 3,
+    "exp": "উভয়ের উচ্চারণ /ˈweð.ər/। 'weather' = আবহাওয়া; আর 'whether' = কিনা (Conjunction, যা বিকল্প বা অনিশ্চয়তা বোঝায়)।"
+  },
+  {
+    "id": "en36_073",
+    "q": "Choose the correct homophone pair: \"The knight fought a fierce _____ armed with a _____ set of steel blades.\"",
+    "options": [
+      "duel, dual",
+      "dual, duel",
+      "duel, duel",
+      "dual, dual"
+    ],
+    "ans": 0,
+    "exp": "'duel' (-el) = দুজনের মধ্যে দ্বন্দ্বযুদ্ধ বা প্রতিদ্বন্দ্বিতা; আর 'dual' (-al) = দ্বৈত বা দুই অংশবিশিষ্ট ('dual citizenship, dual purpose')।"
+  },
+  {
+    "id": "en36_074",
+    "q": "Choose the correct homophone pair: \"After a long _____ at the cargo counter, the clerk finally recorded the crate's exact _____.\"",
+    "options": [
+      "weight, wait",
+      "wait, weight",
+      "wait, wait",
+      "weight, weight"
+    ],
+    "ans": 1,
+    "exp": "উভয়ের উচ্চারণ /weɪt/। 'wait' = অপেক্ষা ('after a long wait'); আর 'weight' = ওজন ('the crate's exact weight')।"
+  },
+  {
+    "id": "en36_075",
+    "q": "Choose the correct homophone pair: \"The exhausted mountaineer took a quick _____ at the rocky _____ hidden in the mist.\"",
+    "options": [
+      "peak, peek",
+      "pique, peak",
+      "peek, peak",
+      "peek, pique"
+    ],
+    "ans": 2,
+    "exp": "তিনটিরই উচ্চারণ /piːk/। 'peek' = উঁকি দিয়ে দেখা; 'peak' = পর্বতশৃঙ্গ বা চূড়া; আর 'pique' = কৌতূহল জাগানো বা অভিমান/বিরক্তি।"
+  },
+  {
+    "id": "en36_076",
+    "q": "Choose the correct homophone pair: \"Floral garlands adorned the stone _____, and strict heritage laws forbid anyone to _____ its carvings.\"",
+    "options": [
+      "alter, altar",
+      "altar, altar",
+      "alter, alter",
+      "altar, alter"
+    ],
+    "ans": 3,
+    "exp": "উভয়ের উচ্চারণ /ˈɔːl.tər/। 'altar' (-ar, Noun) = পূজা বা উপাসনার বেদি; আর 'alter' (-er, Verb) = পরিবর্তন বা রদবদল করা।"
+  },
+  {
+    "id": "en36_077",
+    "q": "Choose the correct homophone pair: \"The designer displayed an unmistakable _____ for minimalism just as a rescue _____ lit up the harbor sky.\"",
+    "options": [
+      "flair, flare",
+      "flare, flair",
+      "flair, flair",
+      "flare, flare"
+    ],
+    "ans": 0,
+    "exp": "উভয়ের উচ্চারণ /fleər/। 'flair' = সহজাত প্রতিভা বা নৈপুণ্য ('a flair for writing'); আর 'flare' = আলোক-সংকেত বা হঠাৎ জ্বলে ওঠা ('rescue flare, flare up')।"
+  },
+  {
+    "id": "en36_078",
+    "q": "Choose the correct homophone pair: \"The committee offered a polite _____ on how the blue curtains _____ the teak furniture.\"",
+    "options": [
+      "complement, compliment",
+      "compliment, complement",
+      "compliment, compliment",
+      "complement, complement"
+    ],
+    "ans": 1,
+    "exp": "'compliment' ('i') = প্রশংসা বা শ্রদ্ধাবাক্য; আর 'complement' ('e' = complete) = পরিপূরক হওয়া বা পূর্ণতা দেওয়া!"
+  },
+  {
+    "id": "en36_079",
+    "q": "Choose the correct homophone pair: \"Standing on the wooden river _____, the biologist tried to _____ through the early morning mist.\"",
+    "options": [
+      "peer, pier",
+      "pier, pier",
+      "pier, peer",
+      "peer, peer"
+    ],
+    "ans": 2,
+    "exp": "উভয়ের উচ্চারণ /pɪər/। 'pier' = জাহাজ বা নৌকা ভেড়ার কাঠের জেটি/ঘাট; আর 'peer' = মনোযোগ দিয়ে তাকানো (Verb) অথবা সমকক্ষ ব্যক্তি ('peer review')।"
+  },
+  {
+    "id": "en36_080",
+    "q": "In the sentence \"The dove dove swiftly into the dense canopy,\" what are the two uses of 'dove' an example of?",
+    "options": [
+      "Homophones",
+      "Synonyms",
+      "Acronyms",
+      "Homographs (pronounced /dʌv/ for the bird and /dəʊv/ for the verb)"
+    ],
+    "ans": 3,
+    "exp": "প্রথম 'dove' (/dʌv/) = ঘুঘু পাখি (Noun); দ্বিতীয় 'dove' (/dəʊv/) = আমেরিকান ইংরেজিতে 'dive'-এর Past Tense (ঝাঁপ দিল)। বানান এক কিন্তু উচ্চারণ ও অর্থ ভিন্ন বলে এরা Homographs!"
+  },
+  {
+    "id": "en36_081",
+    "q": "How many distinctive speech sounds (phonemes) are generally recognized in standard British English (RP), despite having only 26 alphabet letters?",
+    "options": [
+      "44 phonemes (20 vowel sounds and 24 consonant sounds)",
+      "26 phonemes (5 vowels and 21 consonants)",
+      "36 phonemes (12 vowels and 24 consonants)",
+      "52 phonemes (26 vowels and 26 consonants)"
+    ],
+    "ans": 0,
+    "exp": "ইংরেজি বর্ণমালায় ২৬টি অক্ষর (5 vowels + 21 consonants) থাকলেও প্রমিত ব্রিটিশ ইংরেজিতে (RP) মোট ৪৪টি ধ্বনি (Phonemes) রয়েছে — ২০টি Vowel sounds (১২টি Monophthongs + ৮টি Diphthongs) এবং ২৪টি Consonant sounds!"
+  },
+  {
+    "id": "en36_082",
+    "q": "What is a 'DIPHTHONG' in English phonetics?",
+    "options": [
+      "A silent consonant placed at the start of a word",
+      "A gliding vowel sound that moves from one vowel quality to another within a single syllable (as in 'coin', 'time', 'house')",
+      "Two identical consonant letters written side by side",
+      "A stressed syllable at the end of a verb"
+    ],
+    "ans": 1,
+    "exp": "একই সিলেবলের ভেতর একটি স্বরধ্বনি থেকে আরেকটি স্বরধ্বনিতে গড়িয়ে যাওয়াকে Diphthong বলে। ইংরেজিতে ৮টি Diphthong আছে — যেমন /aɪ/ ('time'), /ɔɪ/ ('coin'), /aʊ/ ('house'), /eɪ/ ('rain')।"
+  },
+  {
+    "id": "en36_083",
+    "q": "Which vowel sound is the most common vowel in English, represented by the IPA symbol /ə/ (as in 'about' and 'sofa')?",
+    "options": [
+      "Glottal stop",
+      "Fricative",
+      "Schwa",
+      "Diphthong"
+    ],
+    "ans": 2,
+    "exp": "ইংরেজি ভাষার সবচেয়ে বহুল ব্যবহৃত অশ্বাসাঘাতযুক্ত (unstressed) কেন্দ্রীয় স্বরধ্বনি হলো 'Schwa' (/ə/), যা 'a-bout', 'so-fa', 'ba-na-na', 'doc-tor'-এর মতো অসংখ্য শব্দে শোনা যায়।"
+  },
+  {
+    "id": "en36_084",
+    "q": "In which word is the digraph 'ch' pronounced as /k/ (like 'k' in 'kite')?",
+    "options": [
+      "Church",
+      "Chef",
+      "Champagne",
+      "Chaos"
+    ],
+    "ans": 3,
+    "exp": "সাধারণ ইংরেজিতে 'ch' = /tʃ/ ('church, chair'); ফরাসি ঋণশব্দে 'ch' = /ʃ/ ('chef, champagne, machine'); আর গ্রিক ঋণশব্দে 'ch' = /k/ ('chaos, chorus, echo, chemistry, architect')!"
+  },
+  {
+    "id": "en36_085",
+    "q": "In which word is the digraph 'ch' pronounced as /ʃ/ (like 'sh' in 'ship')?",
+    "options": [
+      "Chauffeur",
+      "Choir",
+      "Chapter",
+      "Chronicle"
+    ],
+    "ans": 0,
+    "exp": "ফরাসি উৎসজাত 'chauffeur (/ˈʃəʊ.fər/), chef, brochure, machine, mustache, champagne, chalet' শব্দগুলোতে 'ch'-এর উচ্চারণ 'শ' (/ʃ/)। বিপরীতে 'choir/chronicle'-এ /k/ এবং 'chapter'-এ /tʃ/।"
+  },
+  {
+    "id": "en36_086",
+    "q": "Which word contains a VOICED 'th' sound (/ð/, as in 'this' and 'mother') rather than a voiceless 'th' (/θ/, as in 'think')?",
+    "options": [
+      "Breath",
+      "Breathe",
+      "Bath",
+      "Path"
+    ],
+    "ans": 1,
+    "exp": "Noun 'breath' (/breθ/), 'bath', 'path'-এ 'th' অঘোষ (/θ/, কণ্ঠনালী কাঁপে না); কিন্তু Verb 'breathe' (/briːð/), 'bathe', 'this', 'mother'-এ 'th' ঘোষ (/ð/, কণ্ঠনালী কাঁপে)!"
+  },
+  {
+    "id": "en36_087",
+    "q": "Which word has a DIFFERENT vowel sound from the other three?",
+    "options": [
+      "Food",
+      "Mood",
+      "Blood",
+      "Brood"
+    ],
+    "ans": 2,
+    "exp": "'food, mood, brood' তিনটিতে 'oo'-এর উচ্চারণ দীর্ঘ /uː/ ('উ'); কিন্তু 'blood (/blʌd/)' ও 'flood (/flʌd/)'-এ 'oo'-এর উচ্চারণ /ʌ/ ('আ')!"
+  },
+  {
+    "id": "en36_088",
+    "q": "Which word has a DIFFERENT pronunciation of the '-ough' ending from the other three?",
+    "options": [
+      "Though",
+      "Dough",
+      "Furlough",
+      "Cough"
+    ],
+    "ans": 3,
+    "exp": "'though (/ðəʊ/), dough (/dəʊ/), furlough (/ˈfɜː.ləʊ/)'—তিনটিরই শেষে /əʊ/ ধ্বনি। কিন্তু 'cough' (/kɒf/)-এর শেষে /ɒf/ ধ্বনি হয় (আর 'tough/rough'=/ʌf/, 'through'=/uː/, 'bough'=/aʊ/)!"
+  },
+  {
+    "id": "en36_089",
+    "q": "Which pair of words are TRUE homophones in standard English?",
+    "options": [
+      "Flower and Flour",
+      "Quiet and Quite",
+      "Desert and Dessert",
+      "Lose and Loose"
+    ],
+    "ans": 0,
+    "exp": "'flower' ও 'flour' উভয়ের উচ্চারণ হুবহু এক (/ˈflaʊ.ər/)! বিপরীতে 'quiet' (/ˈkwaɪ.ət/) বনাম 'quite' (/kwaɪt/), 'lose' (/luːz/) বনাম 'loose' (/luːs/) এক নয়।"
+  },
+  {
+    "id": "en36_090",
+    "q": "How is the word 'BURY' pronounced in standard English?",
+    "options": [
+      "Exactly like 'furry' (/ˈfɜː.ri/)",
+      "Exactly like 'berry' (/ˈber.i/)",
+      "Exactly like 'fury' (/ˈfjʊə.ri/)",
+      "Exactly like 'hurry' (/ˈhʌr.i/)"
+    ],
+    "ans": 1,
+    "exp": "বানান 'u' থাকলেও 'bury' (= কবর দেওয়া)-এর প্রমিত উচ্চারণ হুবহু 'berry' (/ˈber.i/ = 'বেরি')-র মতো — কখনোই 'বারি' বা 'বিউরি' নয়!"
+  },
+  {
+    "id": "en36_091",
+    "q": "What is the standard pronunciation of the word 'GAUGE' (a measuring instrument)?",
+    "options": [
+      "Rhymes with 'gouge' (/ɡaʊdʒ/)",
+      "Rhymes with 'gorge' (/ɡɔːdʒ/)",
+      "Rhymes with 'page' (/ɡeɪdʒ/)",
+      "Rhymes with 'fudge' (/ɡʌdʒ/)"
+    ],
+    "ans": 2,
+    "exp": "'gauge' (= পরিমাপক যন্ত্র বা অনুমান করা)-এর সঠিক উচ্চারণ /ɡeɪdʒ/ ('গেইজ', ঠিক 'page/cage'-এর মতো) — 'গজ' বা 'গাউজ' ভুল উচ্চারণ!"
+  },
+  {
+    "id": "en36_092",
+    "q": "Which plural noun is pronounced with the /ɪz/ ending (adding an extra syllable)?",
+    "options": [
+      "Books",
+      "Bags",
+      "Dogs",
+      "Watches"
+    ],
+    "ans": 3,
+    "exp": "'s, z, sh, ch, x, j' (Sibilant sounds) দিয়ে শেষ হওয়া শব্দের পর '-es' বসলে তা /ɪz/ হিসেবে আলাদা সিলেবল তৈরি করে ('watch-es, box-es, bush-es, judg-es')। 'books'=/s/, 'bags/dogs'=/z/।"
+  },
+  {
+    "id": "en36_093",
+    "q": "In the word 'CHAOS', which sound does the 'ao' vowel sequence produce?",
+    "options": [
+      "Two syllables: /eɪ.ɒ/ ('KAY-oss')",
+      "One syllable: /aʊ/ ('kows')",
+      "One syllable: /ɔː/ ('kaws')",
+      "One syllable: /ɑː/ ('kass')"
+    ],
+    "ans": 0,
+    "exp": "গ্রিক উৎসজাত 'chaos'-এর প্রমিত উচ্চারণ ২ সিলেবলে /ˈkeɪ.ɒs/ ('কেই-অস'), আর এর Adjective 'chaotic'-এর উচ্চারণ /keɪˈɒt.ɪk/ ('কেই-অটিক')।"
+  },
+  {
+    "id": "en36_094",
+    "q": "What is the standard pronunciation of the noun 'SUITE' (a set of connected hotel rooms)?",
+    "options": [
+      "Exactly like 'suit' (/suːt/)",
+      "Exactly like 'sweet' (/swiːt/)",
+      "Exactly like 'soot' (/sʊt/)",
+      "Exactly like 'sweat' (/swet/)"
+    ],
+    "ans": 1,
+    "exp": "ফরাসি ঋণশব্দ 'suite' (= হোটেলের কক্ষশ্রেণি বা সফটওয়্যার প্যাকেজ)-এর প্রমিত উচ্চারণ হুবহু 'sweet' (/swiːt/)-এর মতো, 'suit' (/suːt/) নয়!"
+  },
+  {
+    "id": "en36_095",
+    "q": "In which word is the letter 's' pronounced as /ʒ/ (the voiced sound in 'measure' and 'vision')?",
+    "options": [
+      "Pressure",
+      "Mission",
+      "Treasure",
+      "Classic"
+    ],
+    "ans": 2,
+    "exp": "'measure, treasure, pleasure, leisure, vision, decision, usual, genre, beige' শব্দগুলোতে মাঝখানের 's/g'-এর ধ্বনি হলো ঘোষ /ʒ/। বিপরীতে 'pressure/mission'-এ অঘোষ /ʃ/।"
+  },
+  {
+    "id": "en36_096",
+    "q": "Which word has a DIFFERENT initial consonant sound from the other three?",
+    "options": [
+      "Geyser",
+      "Gear",
+      "Guest",
+      "Gentle"
+    ],
+    "ans": 3,
+    "exp": "'e, i, y'-এর আগে সাধারণত 'g' নরম /dʒ/ ('জ') হয় — যেমন 'gentle, giant, gym'। কিন্তু 'gear, get, give, girl, guest, geyser'-এ 'g' শক্ত /ɡ/ ('গ') হিসেবে উচ্চারিত হয়!"
+  },
+  {
+    "id": "en36_097",
+    "q": "How is the word 'DEBRIS' (scattered broken fragments) pronounced in standard English?",
+    "options": [
+      "DAY-bree or DEB-ree (silent final 's')",
+      "DEB-riss (pronounced 's')",
+      "DEE-briss (pronounced 's')",
+      "DAY-briss (pronounced 's')"
+    ],
+    "ans": 0,
+    "exp": "ফরাসি উৎসজাত 'debris'-এর প্রমিত উচ্চারণ ব্রিটিশে /ˈdeb.riː/ এবং আমেরিকানে /dəˈbriː/ — উভয় ক্ষেত্রেই শেষের 's' সম্পূর্ণ অনুচ্চারিত!"
+  },
+  {
+    "id": "en36_098",
+    "q": "Which word is pronounced identically to 'QUAY' (a stone platform alongside water for loading ships)?",
+    "options": [
+      "Kway (/kweɪ/)",
+      "Key (/kiː/)",
+      "Cue (/kjuː/)",
+      "Koi (/kɔɪ/)"
+    ],
+    "ans": 1,
+    "exp": "বন্দর বা ঘাটের পাড় বোঝানো 'quay' শব্দটির প্রমিত ব্রিটিশ ও আন্তর্জাতিক উচ্চারণ হুবহু 'key' (/kiː/ = 'কি')-এর মতো — 'কোয়ে' নয়!"
+  },
+  {
+    "id": "en36_099",
+    "q": "Which of the following is a 'minimal pair' in English phonetics (differing by only ONE single phoneme)?",
+    "options": [
+      "Cat and Dog",
+      "Table and Chair",
+      "Ship and Sheep (/ʃɪp/ vs /ʃiːp/)",
+      "House and Building"
+    ],
+    "ans": 2,
+    "exp": "যে দুটি শব্দের উচ্চারণে কেবল একটিমাত্র ধ্বনির (phoneme) পার্থক্য থাকে এবং সেই এক ধ্বনির বদলে অর্থ বদলে যায় ('ship/sheep', 'pin/bin', 'bat/bad'), তাকে Minimal Pair বলে।"
+  },
+  {
+    "id": "en36_100",
+    "q": "Which letter combination represents the single velar nasal sound /ŋ/ (as at the end of 'sing' and 'ring')?",
+    "options": [
+      "nk (both sounds /ŋk/)",
+      "kn",
+      "gn",
+      "ng"
+    ],
+    "ans": 3,
+    "exp": "'sing, ring, song, king, long' শব্দের শেষে 'ng' মিলে একটি একক নাসিক্য ব্যঞ্জনধ্বনি /ŋ/ ('ঙ') তৈরি করে — এখানে শেষের 'g' আলাদা করে উচ্চারিত হয় না! (কিন্তু 'finger'-এ /ŋɡ/ ও 'sink'-এ /ŋk/ হয়।)"
+  }
+]

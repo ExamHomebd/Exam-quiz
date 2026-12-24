@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "en35_001",
+    "q": "The sudden coastal storm brought _____ rain that flooded three markets within an hour.",
+    "options": [
+      "heavy",
+      "strong",
+      "tall",
+      "thick"
+    ],
+    "ans": 0,
+    "exp": "প্রবল বৃষ্টি বোঝাতে ইংরেজিতে সর্বদা 'heavy rain' (বা 'torrential rain') বসে — কখনোই 'strong rain' বা 'thick rain' বসে না। (তবে বাতাসের ক্ষেত্রে 'strong wind' বসে!)"
+  },
+  {
+    "id": "en35_002",
+    "q": "My grandfather always prefers _____ tea with ginger after his morning walk.",
+    "options": [
+      "powerful",
+      "strong",
+      "heavy",
+      "muscular"
+    ],
+    "ans": 1,
+    "exp": "কড়া চা বা কফি বোঝাতে 'strong tea / strong coffee' বসে ('powerful tea' বা 'heavy tea' অপ্রমিত)। বিপরীতে হালকা চা = 'weak tea'।"
+  },
+  {
+    "id": "en35_003",
+    "q": "After reviewing the CCTV footage, the magistrate concluded that the guard had _____ a serious crime.",
+    "options": [
+      "made",
+      "did",
+      "committed",
+      "performed"
+    ],
+    "ans": 2,
+    "exp": "অপরাধ, আত্মহত্যা বা পাপ করা অর্থে সর্বদা 'commit' Verb বসে ('commit a crime, commit suicide, commit perjury, commit a blunder') — 'do/make a crime' ভুল!"
+  },
+  {
+    "id": "en35_004",
+    "q": "All newly elected councilors must _____ an oath of secrecy before attending cabinet sessions.",
+    "options": [
+      "do",
+      "play",
+      "build",
+      "take"
+    ],
+    "ans": 3,
+    "exp": "শপথ গ্রহণ করা অর্থে 'take an oath' বা 'swear an oath' প্রমিত Collocation ('do an oath' বা 'build an oath' অশুদ্ধ)।"
+  },
+  {
+    "id": "en35_005",
+    "q": "The visiting surgeon will _____ a complex heart operation early tomorrow morning.",
+    "options": [
+      "perform",
+      "make",
+      "create",
+      "commit"
+    ],
+    "ans": 0,
+    "exp": "অস্ত্রোপচার, পরীক্ষা বা নাটক মঞ্চস্থ করা অর্থে 'perform' বসে ('perform surgery / an operation / an experiment') — 'make/commit an operation' ভুল।"
+  },
+  {
+    "id": "en35_006",
+    "q": "Before signing the lease, please _____ close attention to the maintenance clauses.",
+    "options": [
+      "spend",
+      "pay",
+      "put",
+      "do"
+    ],
+    "ans": 1,
+    "exp": "মনোযোগ দেওয়া অর্থে সর্বদা 'pay attention (to)' বসে; একইভাবে 'pay a visit', 'pay a compliment', 'pay tribute', 'pay respect'।"
+  },
+  {
+    "id": "en35_007",
+    "q": "Although the budget talks grew heated, both delegates managed to _____ their temper.",
+    "options": [
+      "hold",
+      "save",
+      "keep",
+      "guard"
+    ],
+    "ans": 2,
+    "exp": "মেজাজ শান্ত রাখা = 'keep one's temper'; মেজাজ হারানো = 'lose one's temper' ('save/guard one's temper' অপ্রমিত)।"
+  },
+  {
+    "id": "en35_008",
+    "q": "The rural clinic was forced to _____ severe losses after the backup freezer failed.",
+    "options": [
+      "commit",
+      "do",
+      "make",
+      "suffer"
+    ],
+    "ans": 3,
+    "exp": "আর্থিক ক্ষতি, পরাজয় বা আঘাত সহ্য করা অর্থে 'suffer losses / suffer a defeat / suffer injuries' (বা 'incur losses') বসে — 'do/make losses' ভুল।"
+  },
+  {
+    "id": "en35_009",
+    "q": "Walking home without an umbrella in December drizzle caused him to _____ a bad cold.",
+    "options": [
+      "catch",
+      "grab",
+      "seize",
+      "earn"
+    ],
+    "ans": 0,
+    "exp": "ঠান্ডা লাগা বা জ্বর বাঁধানো অর্থে 'catch a cold / catch the flu' বসে ('grab/seize/earn a cold' অপ্রমিত)। একইভাবে 'catch fire' ও 'catch someone's eye'।"
+  },
+  {
+    "id": "en35_010",
+    "q": "The senior editor asked the intern to _____ a careful note of every date mentioned in the briefing.",
+    "options": [
+      "do",
+      "make",
+      "commit",
+      "perform"
+    ],
+    "ans": 1,
+    "exp": "কোনো কিছু টুকে রাখা বা খেয়াল রাখা অর্থে 'make a note of' (বা 'take notes') প্রমিত; 'do/commit a note' অশুদ্ধ।"
+  },
+  {
+    "id": "en35_011",
+    "q": "Because the bridge was under repair, commuters encountered _____ traffic along the bypass.",
+    "options": [
+      "strong",
+      "fat",
+      "heavy",
+      "tall"
+    ],
+    "ans": 2,
+    "exp": "তীব্র যানজট বা ঘন যানবাহন বোঝাতে সর্বদা 'heavy traffic' (বা 'dense traffic') বসে — 'strong traffic' বা 'fat traffic' সম্পূর্ণ অপ্রমিত।"
+  },
+  {
+    "id": "en35_012",
+    "q": "The keynote speaker _____ a compelling speech on deltaic climate adaptation.",
+    "options": [
+      "spoke",
+      "told",
+      "did",
+      "delivered"
+    ],
+    "ans": 3,
+    "exp": "আনুষ্ঠানিকভাবে বক্তৃতা দেওয়া অর্থে 'deliver a speech' সবচেয়ে প্রমিত ('spoke a speech' বা 'told a speech' মারাত্মক ভুল)।"
+  },
+  {
+    "id": "en35_013",
+    "q": "Every applicant must _____ an effort to arrive at the viva board fifteen minutes early.",
+    "options": [
+      "make",
+      "do",
+      "commit",
+      "cause"
+    ],
+    "ans": 0,
+    "exp": "চেষ্টা করা অর্থে সর্বদা 'make an effort / make an attempt' বসে ('do an effort' বহুল প্রচলিত ভুল!)। একইভাবে 'make progress' ও 'make a mistake'।"
+  },
+  {
+    "id": "en35_014",
+    "q": "The pharmaceutical firm plans to _____ clinical research on dengue vaccines next quarter.",
+    "options": [
+      "make",
+      "conduct",
+      "create",
+      "commit"
+    ],
+    "ans": 1,
+    "exp": "গবেষণা পরিচালনা করা অর্থে 'conduct research' (আনুষ্ঠানিক) বা 'do research' বসে — কখনোই 'make research' বসে না!"
+  },
+  {
+    "id": "en35_015",
+    "q": "The sudden power surge caused the old warehouse wiring to _____ fire.",
+    "options": [
+      "take",
+      "get",
+      "catch",
+      "make"
+    ],
+    "ans": 2,
+    "exp": "হঠাৎ আগুন ধরে যাওয়া অর্থে সর্বদা 'catch fire' বসে ('take fire / make fire' ভিন্ন বা অপ্রমিত অর্থ দেয়; ইচ্ছাকৃত আগুন লাগানো = 'set fire to')।"
+  },
+  {
+    "id": "en35_016",
+    "q": "She felt a _____ sense of relief when her mother's biopsy report came back clear.",
+    "options": [
+      "high",
+      "tall",
+      "heavy",
+      "deep"
+    ],
+    "ans": 3,
+    "exp": "গভীর স্বস্তি বা কৃতজ্ঞতাবোধ প্রকাশে 'a deep sense of relief / pride / gratitude' বসে ('high/tall sense of relief' অপ্রমিত)।"
+  },
+  {
+    "id": "en35_017",
+    "q": "The parliamentary subcommittee failed to _____ a consensus on the coastal tariff bill.",
+    "options": [
+      "reach",
+      "arrive",
+      "touch",
+      "catch"
+    ],
+    "ans": 0,
+    "exp": "ঐকমত্য বা সিদ্ধান্তে পৌঁছানো অর্থে সর্বদা 'reach' বসে ('reach a consensus / a decision / a compromise') — 'arrive a consensus' ভুল!"
+  },
+  {
+    "id": "en35_018",
+    "q": "Even under intense cross-examination, the forensic analyst refused to _____ his stance.",
+    "options": [
+      "drop off",
+      "abandon",
+      "break out",
+      "fall over"
+    ],
+    "ans": 1,
+    "exp": "নিজের অবস্থান বা নীতি ত্যাগ করা অর্থে 'abandon one's stance / position' প্রমিত Collocation।"
+  },
+  {
+    "id": "en35_019",
+    "q": "The investigative journalist _____ serious allegations of bribery against the port contractor.",
+    "options": [
+      "built",
+      "did",
+      "leveled",
+      "performed"
+    ],
+    "ans": 2,
+    "exp": "কারো বিরুদ্ধে আনুষ্ঠানিকভাবে অভিযোগ তোলা অর্থে 'level allegations / accusations / criticism against someone' উচ্চমানের প্রমিত Collocation।"
+  },
+  {
+    "id": "en35_020",
+    "q": "He was deeply moved by the villagers' _____ hospitality during the winter survey.",
+    "options": [
+      "hot",
+      "boiled",
+      "burning",
+      "warm"
+    ],
+    "ans": 3,
+    "exp": "আন্তরিক আতিথেয়তা বা অভ্যর্থনা বোঝাতে সর্বদা 'warm hospitality / warm welcome' বসে ('hot/burning hospitality' অশুদ্ধ)।"
+  },
+  {
+    "id": "en35_021",
+    "q": "The new expressway is expected to _____ a major boost to agricultural exports from Dinajpur.",
+    "options": [
+      "give",
+      "do",
+      "perform",
+      "commit"
+    ],
+    "ans": 0,
+    "exp": "কোনো খাতে বড় গতি বা উৎসাহ যোগানো অর্থে 'give a boost to' (বা 'provide a boost to') বসে — 'do/commit a boost' অপ্রমিত।"
+  },
+  {
+    "id": "en35_022",
+    "q": "The treasurer took _____ exception to the insinuation that vouchers had been altered.",
+    "options": [
+      "heavy",
+      "strong",
+      "high",
+      "tall"
+    ],
+    "ans": 1,
+    "exp": "কোনো মন্তব্য বা অভিযোগে তীব্র আপত্তি জানানো অর্থে 'take strong / great exception to something' একটি স্থায়ী আনুষ্ঠানিক Collocation।"
+  },
+  {
+    "id": "en35_023",
+    "q": "Local volunteers worked round the clock to _____ relief to families marooned by the flood.",
+    "options": [
+      "do",
+      "say",
+      "provide",
+      "make"
+    ],
+    "ans": 2,
+    "exp": "দুর্গতদের ত্রাণ বা সহায়তা পৌঁছে দেওয়া অর্থে 'provide relief / deliver relief / bring relief' বসে ('do relief' ভুল)।"
+  },
+  {
+    "id": "en35_024",
+    "q": "The court decided to _____ a heavy fine on the factory for dumping untreated dye into the river.",
+    "options": [
+      "make",
+      "do",
+      "commit",
+      "impose"
+    ],
+    "ans": 3,
+    "exp": "জরিমানা, কর বা নিষেধাজ্ঞা আরোপ করা অর্থে সর্বদা 'impose' বসে ('impose a heavy fine on someone')।"
+  },
+  {
+    "id": "en35_025",
+    "q": "Despite having a busy clinical schedule, Dr. Karim always _____ time for his students.",
+    "options": [
+      "makes",
+      "does",
+      "builds",
+      "commits"
+    ],
+    "ans": 0,
+    "exp": "ব্যস্ততার মাঝেও কারো জন্য সময় বের করা অর্থে 'make time for' (বা 'find time for') বসে — 'do time' মানে কারাদণ্ড ভোগ করা!"
+  },
+  {
+    "id": "en35_026",
+    "q": "The central bank intervened swiftly to _____ public panic after false rumors went viral.",
+    "options": [
+      "cure",
+      "allay",
+      "mend",
+      "wash"
+    ],
+    "ans": 1,
+    "exp": "ভয়, আতঙ্ক বা উদ্বেগ প্রশমিত করা অর্থে আনুষ্ঠানিক ইংরেজিতে 'allay fears / allay panic / allay doubts' বসে।"
+  },
+  {
+    "id": "en35_027",
+    "q": "Her concise rebuttal completely _____ the prosecutor's weak circumstantial theory.",
+    "options": [
+      "sliced",
+      "chopped",
+      "shattered",
+      "spilled"
+    ],
+    "ans": 2,
+    "exp": "কোনো ভ্রান্ত যুক্তি বা ধারণা চূর্ণবিচূর্ণ করে দেওয়া অর্থে 'shatter' (বা 'demolish') বসে ('chopped/spilled a theory' অপ্রমিত)।"
+  },
+  {
+    "id": "en35_028",
+    "q": "The hikers were trapped on the ridge by _____ fog that reduced visibility to five paces.",
+    "options": [
+      "heavy-weight",
+      "strong",
+      "fat",
+      "dense"
+    ],
+    "ans": 3,
+    "exp": "ঘন কুয়াশা বোঝাতে সর্বদা 'dense fog' বা 'thick fog' বসে ('strong fog' বা 'fat fog' অপ্রমিত)।"
+  },
+  {
+    "id": "en35_029",
+    "q": "Both ministries agreed to _____ a joint inquiry into the bridge pillar cracks.",
+    "options": [
+      "launch",
+      "shoot",
+      "throw",
+      "drive"
+    ],
+    "ans": 0,
+    "exp": "কোনো তদন্ত বা অভিযান শুরু করা অর্থে 'launch an inquiry / investigation' প্রমিত Collocation।"
+  },
+  {
+    "id": "en35_030",
+    "q": "The apprentice listened with _____ attention as the master weaver explained the Jamdani pattern.",
+    "options": [
+      "loud",
+      "rapt",
+      "tall",
+      "sharp-edged"
+    ],
+    "ans": 1,
+    "exp": "গভীর ও মন্ত্রমুগ্ধ মনোযোগ দিয়ে শোনা অর্থে 'listen with rapt attention' (বা 'undivided attention') একটি ধ্রুপদী Collocation।"
+  },
+  {
+    "id": "en35_031",
+    "q": "He was forced to _____ his pride and ask his former rival for emergency funding.",
+    "options": [
+      "drink",
+      "chew",
+      "swallow",
+      "sip"
+    ],
+    "ans": 2,
+    "exp": "অহংকার বা আত্মাভিমান বিসর্জন দিয়ে সাহায্য চাওয়া অর্থে 'swallow one's pride' একটি স্থায়ী ইংরেজি Idiomatic Collocation।"
+  },
+  {
+    "id": "en35_032",
+    "q": "The ambassador _____ sincere condolences to the families of the ferry accident victims.",
+    "options": [
+      "did",
+      "told",
+      "made",
+      "expressed"
+    ],
+    "ans": 3,
+    "exp": "শোক ও সমবেদনা জানানো অর্থে 'express / offer / extend condolences' বসে ('told/did condolences' অশুদ্ধ)।"
+  },
+  {
+    "id": "en35_033",
+    "q": "Because of her _____ accent, few listeners realized that Bangla was her third language.",
+    "options": [
+      "slight",
+      "short",
+      "narrow",
+      "thin"
+    ],
+    "ans": 0,
+    "exp": "সামান্য উচ্চারণ-টান বোঝাতে 'a slight accent' এবং স্পষ্ট টান বোঝাতে 'a strong / heavy accent' বসে ('thin/narrow accent' ভুল)।"
+  },
+  {
+    "id": "en35_034",
+    "q": "The watchdog group warned that lax oversight could _____ widespread corruption.",
+    "options": [
+      "cook",
+      "breed",
+      "paint",
+      "sew"
+    ],
+    "ans": 1,
+    "exp": "দুর্নীতি, ক্ষোভ বা অবজ্ঞা জন্ম দেওয়া অর্থে রূপকভাবে 'breed' বসে ('Familiarity breeds contempt', 'breed corruption')।"
+  },
+  {
+    "id": "en35_035",
+    "q": "After three sleepless nights before finals, Tariq fell into a _____ sleep on the train.",
+    "options": [
+      "tall",
+      "high",
+      "deep",
+      "strong"
+    ],
+    "ans": 2,
+    "exp": "গভীর ঘুম বোঝাতে 'a deep sleep' বা 'a sound sleep' বসে ('a strong sleep' বা 'a high sleep' সম্পূর্ণ অপ্রমিত)।"
+  },
+  {
+    "id": "en35_036",
+    "q": "The municipal ordinance places a _____ ban on single-use polythene bags in wet markets.",
+    "options": [
+      "hard",
+      "steep",
+      "heavy-handed",
+      "strict"
+    ],
+    "ans": 3,
+    "exp": "কঠোর বা সম্পূর্ণ নিষেধাজ্ঞা বোঝাতে 'a strict ban / a total ban' বসে ('a hard ban' বা 'a steep ban' অপ্রমিত)।"
+  },
+  {
+    "id": "en35_037",
+    "q": "Please _____ your seatbelt securely whenever the cabin warning light turns on.",
+    "options": [
+      "fasten",
+      "glue",
+      "tie up",
+      "nail"
+    ],
+    "ans": 0,
+    "exp": "সিটবেল্ট বাঁধা অর্থে সর্বদা 'fasten your seatbelt' (বা 'buckle your seatbelt') ব্যবহৃত হয় ('tie up/glue' অশুদ্ধ)।"
+  },
+  {
+    "id": "en35_038",
+    "q": "The board asked the auditor to _____ light on the unexplained warehouse shortfall.",
+    "options": [
+      "pour",
+      "shed",
+      "drop",
+      "throw"
+    ],
+    "ans": 1,
+    "exp": "কোনো রহস্য বা অস্পষ্ট বিষয় পরিষ্কার করা অর্থে সর্বদা 'shed light on' (বা 'cast light on') বসে ('pour/drop light' ভুল)।"
+  },
+  {
+    "id": "en35_039",
+    "q": "A sudden diplomatic rift _____ a shadow over the regional trade summit.",
+    "options": [
+      "built",
+      "did",
+      "cast",
+      "made"
+    ],
+    "ans": 2,
+    "exp": "কোনো অনুষ্ঠান বা সাফল্যের ওপর বিষাদ বা অনিশ্চয়তার ছায়া ফেলা অর্থে 'cast a shadow over' বসে।"
+  },
+  {
+    "id": "en35_040",
+    "q": "The defense attorney argued that the police had _____ a confession under duress.",
+    "options": [
+      "pulled out",
+      "mined",
+      "dug",
+      "extracted"
+    ],
+    "ans": 3,
+    "exp": "চাপ বা জেরার মুখে স্বীকারোক্তি আদায় করা অর্থে আনুষ্ঠানিক ইংরেজিতে 'extract a confession' বসে।"
+  },
+  {
+    "id": "en35_041",
+    "q": "Years of diligent practice enabled her to _____ fluency in both French and Arabic.",
+    "options": [
+      "achieve",
+      "catch",
+      "grab",
+      "invent"
+    ],
+    "ans": 0,
+    "exp": "কোনো ভাষায় সাবলীলতা অর্জন করা অর্থে 'achieve fluency' বা 'attain fluency' প্রমিত Collocation।"
+  },
+  {
+    "id": "en35_042",
+    "q": "The opposition vowed to _____ fierce resistance against the proposed river-diversion bill.",
+    "options": [
+      "climb",
+      "mount",
+      "ride",
+      "lift"
+    ],
+    "ans": 1,
+    "exp": "জোরালো প্রতিরোধ বা প্রচারণা গড়ে তোলা অর্থে 'mount resistance / mount a campaign' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en35_043",
+    "q": "The witness's detailed calendar entries _____ strong credence to his alibi.",
+    "options": [
+      "borrowed",
+      "rented",
+      "lent",
+      "sold"
+    ],
+    "ans": 2,
+    "exp": "কোনো দাবি বা বক্তব্যকে বিশ্বাসযোগ্যতা বা শক্তি জোগানো অর্থে সর্বদা 'lend credence to' বসে।"
+  },
+  {
+    "id": "en35_044",
+    "q": "Unseasonal hailstorms _____ havoc on ripe mango blossoms across Rajshahi and Chapainawabganj.",
+    "options": [
+      "made",
+      "did",
+      "built",
+      "wreaked"
+    ],
+    "ans": 3,
+    "exp": "ব্যাপক ধ্বংসযজ্ঞ চালানো অর্থে স্থায়ী ও উচ্চমানের Collocation হলো 'wreak havoc on' (Past: 'wreaked', উচ্চারণ 'রিক্ট' — 'wrecked' নয়!)।"
+  },
+  {
+    "id": "en35_045",
+    "q": "The chief justice urged lawyers not to _____ frivolous petitions that clog court dockets.",
+    "options": [
+      "file",
+      "do",
+      "cook",
+      "perform"
+    ],
+    "ans": 0,
+    "exp": "আদালতে আবেদন, মামলা বা অভিযোগ দায়ের করা অর্থে সর্বদা 'file' বসে।"
+  },
+  {
+    "id": "en35_046",
+    "q": "A _____ majority of coastal residents supported expanding the cyclone shelter network.",
+    "options": [
+      "tall",
+      "vast",
+      "thick",
+      "deep"
+    ],
+    "ans": 1,
+    "exp": "বিপুল সংখ্যাগরিষ্ঠতা বোঝাতে 'a vast majority' বা 'an overwhelming majority' বসে ('tall/thick majority' অপ্রমিত)।"
+  },
+  {
+    "id": "en35_047",
+    "q": "His careless leak of confidential exam drafts _____ a serious breach of institutional trust.",
+    "options": [
+      "built",
+      "cooked",
+      "constituted",
+      "repaired"
+    ],
+    "ans": 2,
+    "exp": "কোনো কাজ বিশ্বাসভঙ্গ বা নিয়মলঙ্ঘন হিসেবে গণ্য হওয়া অর্থে আনুষ্ঠানিক ইংরেজিতে 'constitute a breach' বসে।"
+  },
+  {
+    "id": "en35_048",
+    "q": "The seasoned diplomat knew exactly when to _____ a compromise without sacrificing core principles.",
+    "options": [
+      "punch",
+      "kick",
+      "slap",
+      "strike"
+    ],
+    "ans": 3,
+    "exp": "সমঝোতা, ভারসাম্য বা চুক্তিতে উপনীত হওয়া অর্থে 'strike a compromise / strike a balance / strike a deal' বসে।"
+  },
+  {
+    "id": "en35_049",
+    "q": "We must _____ every precaution to keep drinking water safe during the flood season.",
+    "options": [
+      "take",
+      "do",
+      "make",
+      "commit"
+    ],
+    "ans": 0,
+    "exp": "সতর্কতামূলক ব্যবস্থা গ্রহণ করা অর্থে সর্বদা 'take precautions' (বা 'take measures') বসে — 'make/do precautions' ভুল!"
+  },
+  {
+    "id": "en35_050",
+    "q": "The sudden closure of the ferry ghat _____ severe hardship on daily vegetable growers.",
+    "options": [
+      "donated",
+      "inflicted",
+      "offered",
+      "gifted"
+    ],
+    "ans": 1,
+    "exp": "কারো ওপর দুর্ভোগ, ক্ষতি বা কষ্ট চাপিয়ে দেওয়া অর্থে 'inflict ... on' প্রমিত Collocation।"
+  },
+  {
+    "id": "en35_051",
+    "q": "Before submitting your manuscript, please _____ a thorough check of all numerical tables.",
+    "options": [
+      "jump",
+      "walk",
+      "run",
+      "swim"
+    ],
+    "ans": 2,
+    "exp": "ডেটা, টেবিল বা সিস্টেমে যাচাই-পরীক্ষা চালানো অর্থে আধুনিক ইংরেজিতে 'run a check' বা 'carry out a check' বসে।"
+  },
+  {
+    "id": "en35_052",
+    "q": "The elderly artisan still _____ a sharp eye for microscopic flaws in woven silk.",
+    "options": [
+      "does",
+      "makes",
+      "commits",
+      "has"
+    ],
+    "ans": 3,
+    "exp": "সূক্ষ্ম ত্রুটি বা সৌন্দর্য চেনার তীক্ষ্ণ দৃষ্টি থাকা অর্থে 'have a keen / sharp eye for' ব্যবহৃত হয়।"
+  },
+  {
+    "id": "en35_053",
+    "q": "Critics argued that the hurriedly drafted tariff would _____ counterproductive results.",
+    "options": [
+      "yield",
+      "do",
+      "say",
+      "tell"
+    ],
+    "ans": 0,
+    "exp": "কোনো নীতি বা গবেষণার ফলাফল বয়ে আনা অর্থে 'yield results / produce results' বসে ('do/say results' অশুদ্ধ)।"
+  },
+  {
+    "id": "en35_054",
+    "q": "The university senate decided to _____ an honorary doctorate on the pioneering hydrologist.",
+    "options": [
+      "lend",
+      "confer",
+      "rent",
+      "sell"
+    ],
+    "ans": 1,
+    "exp": "সম্মানসূচক উপাধি বা ডিগ্রি প্রদান করা অর্থে আনুষ্ঠানিক ইংরেজিতে 'confer ... on' বসে।"
+  },
+  {
+    "id": "en35_055",
+    "q": "Despite fierce market competition, the cooperative managed to _____ a steady profit.",
+    "options": [
+      "roll",
+      "spin",
+      "turn",
+      "bend"
+    ],
+    "ans": 2,
+    "exp": "ব্যবসায় মুনাফা অর্জন করা অর্থে 'turn a profit' বা 'make a profit' প্রমিত Collocation ('roll/spin a profit' ভুল)।"
+  },
+  {
+    "id": "en35_056",
+    "q": "The museum director _____ tribute to the nineteenth-century scholars who archived Bengali folk ballads.",
+    "options": [
+      "spent",
+      "bought",
+      "sold",
+      "paid"
+    ],
+    "ans": 3,
+    "exp": "কারো অবদানের প্রতি শ্রদ্ধা নিবেদন করা অর্থে সর্বদা 'pay tribute to' বসে ('spend/buy tribute' সম্পূর্ণ অশুদ্ধ)।"
+  },
+  {
+    "id": "en35_057",
+    "q": "Unverified rumors online can _____ irreparable damage to an innocent citizen's reputation.",
+    "options": [
+      "cause",
+      "commit",
+      "perform",
+      "build"
+    ],
+    "ans": 0,
+    "exp": "ক্ষতি সাধন করা অর্থে 'cause damage' বা 'do damage' বসে — কখনোই 'make damage' বা 'commit damage' বসে না!"
+  },
+  {
+    "id": "en35_058",
+    "q": "The arbitrator listened patiently before _____ her final ruling on the port contract.",
+    "options": [
+      "cooking",
+      "issuing",
+      "sewing",
+      "borrowing"
+    ],
+    "ans": 1,
+    "exp": "বিচারিক রায় বা নির্দেশনা জারি করা অর্থে 'issue a ruling / deliver a verdict' প্রমিত।"
+  },
+  {
+    "id": "en35_059",
+    "q": "Students who _____ regular revision schedules rarely feel overwhelmed the night before exams.",
+    "options": [
+      "glue on",
+      "paste up",
+      "stick to",
+      "tape off"
+    ],
+    "ans": 2,
+    "exp": "কোনো রুটিন বা সময়সূচি নিষ্ঠার সাথে মেনে চলা অর্থে 'stick to a schedule / plan / budget' স্বাভাবিক ও প্রমিত।"
+  },
+  {
+    "id": "en35_060",
+    "q": "The coastal survey team _____ across an intact sixteenth-century stone anchor near the estuary.",
+    "options": [
+      "tripped over",
+      "stepped up",
+      "jumped in",
+      "stumbled"
+    ],
+    "ans": 3,
+    "exp": "আকস্মিকভাবে বা হঠাৎ কোনো দুর্লভ জিনিস খুঁজে পাওয়া অর্থে 'stumble across / upon' প্রমিত Phrase।"
+  },
+  {
+    "id": "en35_061",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Garrulous",
+      "Taciturn",
+      "Reticent",
+      "Laconic"
+    ],
+    "ans": 0,
+    "exp": "'Taciturn', 'Reticent' এবং 'Laconic'—তিনটিরই অর্থ স্বল্পভাষী বা মিতভাষী। বিপরীতে 'Garrulous' অর্থ অতিরিক্ত বাচাল/অতিরিক্ত কথা বলে এমন — তাই এটিই ভিন্ন।"
+  },
+  {
+    "id": "en35_062",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Parsimonious",
+      "Munificent",
+      "Stingy",
+      "Miserly"
+    ],
+    "ans": 1,
+    "exp": "'Parsimonious', 'Stingy' এবং 'Miserly'—তিনটিই কৃপণ (নেতিবাচক) অর্থে সমার্থক। বিপরীতে 'Munificent' অর্থ অতি দানশীল/উদার — তাই এটিই ভিন্ন।"
+  },
+  {
+    "id": "en35_063",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Ephemeral",
+      "Transient",
+      "Perpetual",
+      "Fleeting"
+    ],
+    "ans": 2,
+    "exp": "'Ephemeral', 'Transient' এবং 'Fleeting'—তিনটিরই অর্থ ক্ষণস্থায়ী বা অল্পস্থায়ী। বিপরীতে 'Perpetual' অর্থ চিরস্থায়ী/অবিরাম — তাই এটিই ভিন্ন।"
+  },
+  {
+    "id": "en35_064",
+    "q": "Choose the ODD one out based on grammatical category (Countable vs Uncountable):",
+    "options": [
+      "Advice",
+      "Information",
+      "Equipment",
+      "Suggestion"
+    ],
+    "ans": 3,
+    "exp": "'Advice', 'Information' এবং 'Equipment'—তিনটিই সর্বদা Uncountable Noun। বিপরীতে 'Suggestion' হলো Countable Noun ('a suggestion / two suggestions')!"
+  },
+  {
+    "id": "en35_065",
+    "q": "Choose the ODD one out based on parts of speech:",
+    "options": [
+      "Friendly",
+      "Promptly",
+      "Swiftly",
+      "Carefully"
+    ],
+    "ans": 0,
+    "exp": "'Promptly', 'Swiftly' এবং 'Carefully'—তিনটিই Adverb of Manner। কিন্তু 'Friendly' (Noun 'friend' + '-ly') দেখতে Adverb মনে হলেও এটি একটি Adjective!"
+  },
+  {
+    "id": "en35_066",
+    "q": "Choose the ODD one out based on verb transitivity (cannot take a direct object):",
+    "options": [
+      "Reach",
+      "Arrive",
+      "Enter",
+      "Discuss"
+    ],
+    "ans": 1,
+    "exp": "'Reach', 'Enter' এবং 'Discuss'—তিনটিই Transitive Verb (সরাসরি Object নেয়, Preposition ছাড়া)। কিন্তু 'Arrive' সর্বদা Intransitive ('arrive at/in')!"
+  },
+  {
+    "id": "en35_067",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Alleviate",
+      "Mitigate",
+      "Exacerbate",
+      "Assuage"
+    ],
+    "ans": 2,
+    "exp": "'Alleviate', 'Mitigate' এবং 'Assuage'—তিনটিরই অর্থ ব্যথা, দুঃখ বা তীব্রতা কমানো/উপশম করা। বিপরীতে 'Exacerbate' অর্থ পরিস্থিতিকে আরও খারাপ বা তীব্রতর করা!"
+  },
+  {
+    "id": "en35_068",
+    "q": "Choose the ODD one out based on verb type (Stative vs Dynamic):",
+    "options": [
+      "Belong",
+      "Resemble",
+      "Contain",
+      "Negotiate"
+    ],
+    "ans": 3,
+    "exp": "'Belong', 'Resemble' এবং 'Contain'—তিনটিই Stative Verb (সাধারণত Continuous Tense হয় না)। বিপরীতে 'Negotiate' একটি Dynamic Action Verb ('is negotiating')।"
+  },
+  {
+    "id": "en35_069",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Lucid",
+      "Obscure",
+      "Ambiguous",
+      "Cryptic"
+    ],
+    "ans": 0,
+    "exp": "'Obscure', 'Ambiguous' এবং 'Cryptic'—তিনটিরই অর্থ অস্পষ্ট, দুর্বোধ্য বা রহস্যময়। বিপরীতে 'Lucid' অর্থ অত্যন্ত স্বচ্ছ, স্পষ্ট ও প্রাঞ্জল!"
+  },
+  {
+    "id": "en35_070",
+    "q": "Choose the ODD one out based on irregular plural formation:",
+    "options": [
+      "Calf",
+      "Roof",
+      "Wolf",
+      "Knife"
+    ],
+    "ans": 1,
+    "exp": "'Calf → calves', 'Wolf → wolves', 'Knife → knives' (শেষে '-ves' হয়)। কিন্তু 'Roof'-এর প্রমিত Plural হলো শুধু '-s' যুক্ত 'roofs' ('rooves' অপ্রমিত)!"
+  },
+  {
+    "id": "en35_071",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Disparage",
+      "Belittle",
+      "Venerate",
+      "Denigrate"
+    ],
+    "ans": 2,
+    "exp": "'Disparage', 'Belittle' এবং 'Denigrate'—তিনটিরই অর্থ হেয় করা, নিন্দা করা বা ছোট করা। বিপরীতে 'Venerate' অর্থ গভীর শ্রদ্ধা বা সম্মান করা!"
+  },
+  {
+    "id": "en35_072",
+    "q": "Choose the ODD one out based on verb pattern (Gerund vs Infinitive):",
+    "options": [
+      "Avoid",
+      "Postpone",
+      "Deny",
+      "Afford"
+    ],
+    "ans": 3,
+    "exp": "'Avoid', 'Postpone' এবং 'Deny'—তিনটিই কেবল Gerund ('V-ing') নেয়। বিপরীতে 'Afford'-এর পর সর্বদা To-Infinitive ('afford to buy') বসে!"
+  },
+  {
+    "id": "en35_073",
+    "q": "Choose the ODD one out based on gender classification:",
+    "options": [
+      "Vixen",
+      "Sibling",
+      "Spouse",
+      "Orphan"
+    ],
+    "ans": 0,
+    "exp": "'Sibling', 'Spouse' এবং 'Orphan'—তিনটিই Common Gender (পুরুষ ও নারী উভয়কেই বোঝায়)। বিপরীতে 'Vixen' (= স্ত্রী খেঁকশিয়াল) নির্দিষ্টভাবে Feminine Gender!"
+  },
+  {
+    "id": "en35_074",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Timid",
+      "Intrepid",
+      "Pusillanimous",
+      "Cowardly"
+    ],
+    "ans": 1,
+    "exp": "'Timid', 'Pusillanimous' এবং 'Cowardly'—তিনটিরই অর্থ ভীরু বা কাপুরুষ। বিপরীতে 'Intrepid' অর্থ নির্ভীক, অকুতোভয় ও সাহসী!"
+  },
+  {
+    "id": "en35_075",
+    "q": "Choose the ODD one out based on preposition requirement after comparative:",
+    "options": [
+      "Superior",
+      "Inferior",
+      "Older",
+      "Senior"
+    ],
+    "ans": 2,
+    "exp": "'Superior', 'Inferior' এবং 'Senior' ল্যাটিন '-ior' যুক্ত হওয়ায় এদের পর 'than' নয় বরং 'to' বসে। বিপরীতে 'Older'-এর পর সর্বদা 'than' বসে!"
+  },
+  {
+    "id": "en35_076",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Obstinate",
+      "Recalcitrant",
+      "Intransigent",
+      "Docile"
+    ],
+    "ans": 3,
+    "exp": "'Obstinate', 'Recalcitrant' এবং 'Intransigent'—তিনটিরই অর্থ একগুঁয়ে, অবাধ্য ও অনমনীয়। বিপরীতে 'Docile' অর্থ শান্ত, নম্র ও সহজে বশ মানে এমন!"
+  },
+  {
+    "id": "en35_077",
+    "q": "Choose the ODD one out based on literary genre:",
+    "options": [
+      "The Tempest",
+      "Hamlet",
+      "Othello",
+      "Macbeth"
+    ],
+    "ans": 0,
+    "exp": "'Hamlet', 'Othello' এবং 'Macbeth'—তিনটিই শেক্সপিয়ারের Four Great Tragedies-এর অন্তর্ভুক্ত। বিপরীতে 'The Tempest' একটি Romantic Comedy / Tragicomedy (তাঁর Swan Song)!"
+  },
+  {
+    "id": "en35_078",
+    "q": "Choose the ODD one out based on word-formation process:",
+    "options": [
+      "Smog",
+      "Exam",
+      "Brunch",
+      "Motel"
+    ],
+    "ans": 1,
+    "exp": "'Smog' (smoke+fog), 'Brunch' (breakfast+lunch) ও 'Motel' (motor+hotel) — তিনটিই Blending (Portmanteau)। কিন্তু 'Exam' ('examination' থেকে ছাঁটা) হলো Clipping!"
+  },
+  {
+    "id": "en35_079",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Malevolent",
+      "Malicious",
+      "Benevolent",
+      "Vindictive"
+    ],
+    "ans": 2,
+    "exp": "'Malevolent', 'Malicious' এবং 'Vindictive'—তিনটিরই অর্থ বিদ্বেষপরায়ণ, ক্ষতিকর বা প্রতিহিংসাপরায়ণ। বিপরীতে 'Benevolent' অর্থ পরোপকারী ও দয়ালু!"
+  },
+  {
+    "id": "en35_080",
+    "q": "Choose the ODD one out based on singular/plural verb agreement:",
+    "options": [
+      "News",
+      "Measles",
+      "Billiards",
+      "Cattle"
+    ],
+    "ans": 3,
+    "exp": "'News', 'Measles' এবং 'Billiards' দেখতে '-s' যুক্ত Plural মনে হলেও সর্বদা Singular Verb নেয়। বিপরীতে 'Cattle' দেখতে একবচন মনে হলেও সর্বদা Plural Verb ('Cattle are') নেয়!"
+  },
+  {
+    "id": "en35_081",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Candid",
+      "Mendacious",
+      "Duplicitous",
+      "Deceitful"
+    ],
+    "ans": 0,
+    "exp": "'Mendacious', 'Duplicitous' এবং 'Deceitful'—তিনটিরই অর্থ মিথ্যাবাদী বা প্রতারণাপূর্ণ। বিপরীতে 'Candid' অর্থ অকপট, স্পষ্টভাষী ও আন্তরিক!"
+  },
+  {
+    "id": "en35_082",
+    "q": "Choose the ODD one out based on English literary period:",
+    "options": [
+      "William Wordsworth",
+      "Charles Dickens",
+      "P.B. Shelley",
+      "John Keats"
+    ],
+    "ans": 1,
+    "exp": "Wordsworth, Shelley ও Keats—তিনজনই Romantic Period (1798–1832)-এর মহাকবি। বিপরীতে Charles Dickens হলেন Victorian Period (1832–1901)-এর শ্রেষ্ঠ ঔপন্যাসিক!"
+  },
+  {
+    "id": "en35_083",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Profligate",
+      "Extravagant",
+      "Frugal",
+      "Spendthrift"
+    ],
+    "ans": 2,
+    "exp": "'Profligate', 'Extravagant' এবং 'Spendthrift'—তিনটিরই অর্থ অপব্যয়ী বা অমিতব্যয়ী। বিপরীতে 'Frugal' অর্থ মিতব্যয়ী ও হিসেবি!"
+  },
+  {
+    "id": "en35_084",
+    "q": "Choose the ODD one out based on article sound ('a' vs 'an'):",
+    "options": [
+      "University",
+      "Unanimous",
+      "European",
+      "Umbrella"
+    ],
+    "ans": 3,
+    "exp": "'University', 'Unanimous' ও 'European' তিনটিই ব্যঞ্জনধ্বনি /j/ ('ইউ') দিয়ে শুরু হয় বলে 'a' নেয়। কিন্তু 'Umbrella' স্বরধ্বনি /ʌ/ ('আ') দিয়ে শুরু হওয়ায় 'an umbrella' বসে!"
+  },
+  {
+    "id": "en35_085",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Gregarious",
+      "Reclusive",
+      "Solitary",
+      "Aloof"
+    ],
+    "ans": 0,
+    "exp": "'Reclusive', 'Solitary' এবং 'Aloof'—তিনটিরই অর্থ নির্জনতাপ্রিয়, একাকী বা সমাজবিমুখ। বিপরীতে 'Gregarious' অর্থ মিশুক ও সঙ্গপ্রিয়!"
+  },
+  {
+    "id": "en35_086",
+    "q": "Choose the ODD one out based on adjective position (Predicative vs Attributive):",
+    "options": [
+      "Asleep",
+      "Former",
+      "Alive",
+      "Afraid"
+    ],
+    "ans": 1,
+    "exp": "'Asleep', 'Alive' ও 'Afraid' হলো Predicative-only Adjective (Noun-এর আগে বসে না)। বিপরীতে 'Former' হলো Attributive-only Adjective (কেবল Noun-এর আগে বসে: 'former president')!"
+  },
+  {
+    "id": "en35_087",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Scant",
+      "Meager",
+      "Abundant",
+      "Sparse"
+    ],
+    "ans": 2,
+    "exp": "'Scant', 'Meager' এবং 'Sparse'—তিনটিরই অর্থ অপ্রতুল, স্বল্প বা বিরল। বিপরীতে 'Abundant' অর্থ প্রচুর বা প্রাচুর্যপূর্ণ!"
+  },
+  {
+    "id": "en35_088",
+    "q": "Choose the ODD one out based on scientific discipline:",
+    "options": [
+      "Ornithologist",
+      "Entomologist",
+      "Ichthyologist",
+      "Cartographer"
+    ],
+    "ans": 3,
+    "exp": "Ornithologist (পাখি), Entomologist (পতঙ্গ) ও Ichthyologist (মাছ) — তিনজনই প্রাণিবিজ্ঞানী। বিপরীতে 'Cartographer' হলেন মানচিত্র নির্মাতা!"
+  },
+  {
+    "id": "en35_089",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Prudent",
+      "Reckless",
+      "Impetuous",
+      "Rash"
+    ],
+    "ans": 0,
+    "exp": "'Reckless', 'Impetuous' এবং 'Rash'—তিনটিরই অর্থ বেপরোয়া, হঠকারী বা অবিবেচক। বিপরীতে 'Prudent' অর্থ দূরদর্শী, সতর্ক ও বিচক্ষণ!"
+  },
+  {
+    "id": "en35_090",
+    "q": "Choose the ODD one out based on poetic form:",
+    "options": [
+      "Elegy",
+      "Satire",
+      "Sonnet",
+      "Ode"
+    ],
+    "ans": 1,
+    "exp": "'Elegy', 'Sonnet' এবং 'Ode'—তিনটিই নির্দিষ্ট গীতিকবিতার (Lyric Poetry) রূপ। বিপরীতে 'Satire' কোনো নির্দিষ্ট কাব্যরূপ নয়, বরং গদ্য-পদ্য-নাটক সর্বত্র ব্যবহৃত ব্যঙ্গাত্মক রচনারীতি!"
+  },
+  {
+    "id": "en35_091",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Zeal",
+      "Fervor",
+      "Apathy",
+      "Ardor"
+    ],
+    "ans": 2,
+    "exp": "'Zeal', 'Fervor' এবং 'Ardor'—তিনটিরই অর্থ প্রবল উৎসাহ, উদ্দীপনা বা আবেগ। বিপরীতে 'Apathy' অর্থ চরম উদাসীনতা বা আগ্রহহীনতা!"
+  },
+  {
+    "id": "en35_092",
+    "q": "Choose the ODD one out based on Latin/Greek plural ending:",
+    "options": [
+      "Datum",
+      "Bacterium",
+      "Stratum",
+      "Crisis"
+    ],
+    "ans": 3,
+    "exp": "'Datum → data', 'Bacterium → bacteria', 'Stratum → strata' (ল্যাটিন '-um → -a')। বিপরীতে 'Crisis → crises' (গ্রিক '-is → -es')!"
+  },
+  {
+    "id": "en35_093",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Eulogize",
+      "Castigate",
+      "Rebuke",
+      "Censure"
+    ],
+    "ans": 0,
+    "exp": "'Castigate', 'Rebuke' এবং 'Censure'—তিনটিরই অর্থ তীব্র ভর্ৎসনা বা সমালোচনা করা। বিপরীতে 'Eulogize' অর্থ উচ্চকণ্ঠে প্রশংসা করা!"
+  },
+  {
+    "id": "en35_094",
+    "q": "Choose the ODD one out based on conjunction type:",
+    "options": [
+      "And",
+      "Although",
+      "But",
+      "Yet"
+    ],
+    "ans": 1,
+    "exp": "'And', 'But' এবং 'Yet'—তিনটিই Coordinating Conjunction (FANBOYS)। বিপরীতে 'Although' একটি Subordinating Conjunction যা Complex Sentence তৈরি করে!"
+  },
+  {
+    "id": "en35_095",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Capricious",
+      "Volatile",
+      "Immutable",
+      "Mercurial"
+    ],
+    "ans": 2,
+    "exp": "'Capricious', 'Volatile' এবং 'Mercurial'—তিনটিরই অর্থ পরিবর্তনশীল, অস্থির বা খামখেয়ালি। বিপরীতে 'Immutable' অর্থ অপরিবর্তনীয় বা চিরস্থির!"
+  },
+  {
+    "id": "en35_096",
+    "q": "Choose the ODD one out based on verb past tense invariance:",
+    "options": [
+      "Cut",
+      "Cost",
+      "Put",
+      "Buy"
+    ],
+    "ans": 3,
+    "exp": "'Cut-cut-cut', 'Cost-cost-cost' ও 'Put-put-put'—তিনটিরই Present, Past ও Past Participle রূপ অভিন্ন। বিপরীতে 'Buy → bought → bought'-এর রূপ পরিবর্তিত হয়!"
+  },
+  {
+    "id": "en35_097",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Novice",
+      "Veteran",
+      "Virtuoso",
+      "Maestro"
+    ],
+    "ans": 0,
+    "exp": "'Veteran', 'Virtuoso' এবং 'Maestro'—তিনটিই অত্যন্ত অভিজ্ঞ বা উচ্চদক্ষতাসম্পন্ন শিল্পী/বিশেষজ্ঞ বোঝায়। বিপরীতে 'Novice' অর্থ শিক্ষানবিশ বা অনভিজ্ঞ নতুন শিক্ষার্থী!"
+  },
+  {
+    "id": "en35_098",
+    "q": "Choose the ODD one out based on mandatory reflexive verbs:",
+    "options": [
+      "Avail",
+      "Concentrate",
+      "Pride",
+      "Acquit"
+    ],
+    "ans": 1,
+    "exp": "'Avail oneself of', 'Pride oneself on' ও 'Acquit oneself well'—তিনটির পর Reflexive Pronoun বাধ্যতামূলক। বিপরীতে 'Concentrate'-এর পর Reflexive Pronoun বসানো ভুল!"
+  },
+  {
+    "id": "en35_099",
+    "q": "Choose the ODD one out based on meaning:",
+    "options": [
+      "Overt",
+      "Blatant",
+      "Clandestine",
+      "Conspicuous"
+    ],
+    "ans": 2,
+    "exp": "'Overt', 'Blatant' এবং 'Conspicuous'—তিনটিরই অর্থ প্রকাশ্য, খোলামেলা বা সহজেই চোখে পড়ে এমন। বিপরীতে 'Clandestine' অর্থ গোপন বা গুপ্ত!"
+  },
+  {
+    "id": "en35_100",
+    "q": "Choose the ODD one out based on animal young names:",
+    "options": [
+      "Colt",
+      "Fawn",
+      "Calf",
+      "Cygnet"
+    ],
+    "ans": 3,
+    "exp": "'Colt' (ঘোড়া), 'Fawn' (হরিণ) এবং 'Calf' (গরু/হাতি)—তিনটিই স্তন্যপায়ী প্রাণীর শাবক। বিপরীতে 'Cygnet' হলো রাজহংস (swan — পাখি)-এর শাবক!"
+  }
+]

@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "en33_001",
+    "q": "Although the newly appointed director appeared _____ during press briefings, her internal memos revealed a _____ grasp of fiscal risk.",
+    "options": [
+      "diffident ... shrewd",
+      "arrogant ... superficial",
+      "boisterous ... negligent",
+      "hesitant ... reckless"
+    ],
+    "ans": 0,
+    "exp": "প্রথম অংশে সংযত/লাজুক ('diffident') আচরণের বিপরীতে দ্বিতীয় অংশে তীক্ষ্ণ ও বিচক্ষণ ('shrewd') অর্থনৈতিক দক্ষতা বোঝাচ্ছে। বিপরীত ভাবের কারণে 'diffident ... shrewd' একমাত্র যুক্তিসঙ্গত জোড়া।"
+  },
+  {
+    "id": "en33_002",
+    "q": "Because the river delta receives heavy monsoon silt every summer, its soil remains remarkably _____ even without _____ chemical fertilizers.",
+    "options": [
+      "arid ... organic",
+      "fertile ... synthetic",
+      "barren ... artificial",
+      "sterile ... expensive"
+    ],
+    "ans": 1,
+    "exp": "বর্ষার পলি মাটিকে স্বাভাবিক ভাবেই অত্যন্ত উর্বর ('fertile') রাখে, ফলে কৃত্রিম ('synthetic') রাসায়নিক সার ছাড়াই ফসল ভালো হয়। 'arid/barren/sterile' সবই বিপরীত অর্থ দেয়।"
+  },
+  {
+    "id": "en33_003",
+    "q": "Far from _____ the dispute between the port union and shipping agents, the minister's blunt remarks only _____ tensions further.",
+    "options": [
+      "escalating ... soothed",
+      "resolving ... diminished",
+      "placating ... exacerbated",
+      "aggravating ... pacified"
+    ],
+    "ans": 2,
+    "exp": "বিরোধ শান্ত ('placating') করার বদলে মন্ত্রীর রূঢ় মন্তব্য উত্তেজনা আরও বাড়িয়ে ('exacerbated') তুলেছে। 'Far from X, only Y' কাঠামোতে X ও Y পরস্পর বিপরীত হয়।"
+  },
+  {
+    "id": "en33_004",
+    "q": "The manuscript was so _____ by centuries of coastal humidity that historians could decipher only a few _____ fragments.",
+    "options": [
+      "preserved ... illegible",
+      "damaged ... intactly",
+      "strengthened ... faded",
+      "deteriorated ... legible"
+    ],
+    "ans": 3,
+    "exp": "শতাব্দীর আর্দ্রতায় পাণ্ডুলিপিটি এতটাই ক্ষয়প্রাপ্ত ('deteriorated') হয়েছিল যে ঐতিহাসিকেরা মাত্র কয়েকটি পাঠযোগ্য ('legible') অংশ উদ্ধার করতে পেরেছিলেন।"
+  },
+  {
+    "id": "en33_005",
+    "q": "While his early novels were criticized for their _____ prose, his latest work is praised for its _____ clarity and restraint.",
+    "options": [
+      "convoluted ... lucid",
+      "succinct ... verbose",
+      "transparent ... murky",
+      "eloquent ... clumsy"
+    ],
+    "ans": 0,
+    "exp": "আগের উপন্যাসগুলোর জটিল ও প্যাঁচানো ('convoluted') গদ্যশৈলীর সাথে নতুন বইয়ের স্বচ্ছ ও প্রাঞ্জল ('lucid') শৈলীর স্পষ্ট বৈপরীত্য তুলে ধরা হয়েছে।"
+  },
+  {
+    "id": "en33_006",
+    "q": "The central bank raised benchmark rates not to _____ legitimate business expansion, but to _____ runaway consumer inflation.",
+    "options": [
+      "encourage ... fuel",
+      "stifle ... curb",
+      "accelerate ... halt",
+      "promote ... worsen"
+    ],
+    "ans": 1,
+    "exp": "বৈধ ব্যবসায়িক প্রসারকে দমিয়ে রাখতে ('stifle') নয়, বরং লাগামহীন মূল্যস্ফীতি নিয়ন্ত্রণ করতে ('curb') কেন্দ্রীয় ব্যাংক সুদের হার বাড়িয়েছে।"
+  },
+  {
+    "id": "en33_007",
+    "q": "Despite facing _____ skepticism from senior geologists, the young researcher remained _____ in defending her seismic model.",
+    "options": [
+      "unanimous ... wavering",
+      "enthusiastic ... timid",
+      "widespread ... steadfast",
+      "mild ... fickle"
+    ],
+    "ans": 2,
+    "exp": "জ্যেষ্ঠ ভূতাত্ত্বিকদের ব্যাপক সংশয়ের ('widespread skepticism') মুখোমুখি হয়েও তরুণ গবেষক নিজের তত্ত্বে অবিচল ('steadfast') ছিলেন। 'wavering/fickle' মানে দোদুল্যমান।"
+  },
+  {
+    "id": "en33_008",
+    "q": "Rather than issuing a _____ apology, the airline offered every stranded passenger a full refund and _____ hotel vouchers.",
+    "options": [
+      "sincere ... costly",
+      "heartfelt ... reluctant",
+      "genuine ... mandatory",
+      "perfunctory ... complimentary"
+    ],
+    "ans": 3,
+    "exp": "দায়সারা ও আনুষ্ঠানিক ('perfunctory') ক্ষমা চাওয়ার বদলে বিমান সংস্থাটি পুরো টাকা ফেরত ও বিনা মূল্যের ('complimentary') হোটেল ভাউচার দিয়েছে।"
+  },
+  {
+    "id": "en33_009",
+    "q": "The witness's account was so _____ with internal contradictions that the magistrate dismissed it as entirely _____.",
+    "options": [
+      "riddled ... unreliable",
+      "devoid ... credible",
+      "consistent ... fabricated",
+      "aligned ... fraudulent"
+    ],
+    "ans": 0,
+    "exp": "সাক্ষীর জবানবন্দি স্ববিরোধিতায় এতটাই ভরা ('riddled') ছিল যে ম্যাজিস্ট্রেট তা সম্পূর্ণ অবিশ্বাস্য ('unreliable') বলে নাকচ করে দেন।"
+  },
+  {
+    "id": "en33_010",
+    "q": "Though the coastal highway was built to _____ travel times, unplanned roadside encroachments have ironically _____ daily commutes.",
+    "options": [
+      "extend ... quickened",
+      "shorten ... prolonged",
+      "reduce ... expedited",
+      "delay ... accelerated"
+    ],
+    "ans": 1,
+    "exp": "যাত্রার সময় কমানোর ('shorten') উদ্দেশ্যে সড়কটি তৈরি হলেও অবৈধ দখলের কারণে পরিহাসমূলকভাবে দৈনন্দিন যাতায়াত আরও দীর্ঘায়িত ('prolonged') হয়েছে।"
+  },
+  {
+    "id": "en33_011",
+    "q": "A truly _____ judge refuses to let personal sympathies _____ an impartial reading of the statute.",
+    "options": [
+      "biased ... clarify",
+      "prejudiced ... protect",
+      "objective ... distort",
+      "partial ... guide"
+    ],
+    "ans": 2,
+    "exp": "প্রকৃত নিরপেক্ষ ('objective') বিচারক ব্যক্তিগত সহানুভূতিকে আইনের নিরপেক্ষ ব্যাখ্যা বিকৃত ('distort') করতে দেন না। 'biased/prejudiced/partial' মানে পক্ষপাতদুষ্ট।"
+  },
+  {
+    "id": "en33_012",
+    "q": "Because the archival ledger had been stored in a sealed copper chest, the nineteenth-century ink remained _____ despite _____ tropical storms.",
+    "options": [
+      "faded ... rare",
+      "erased ... mild",
+      "invisible ... gentle",
+      "vivid ... recurrent"
+    ],
+    "ans": 3,
+    "exp": "সিল করা তামার বাক্সে থাকায় বারবার ঘটা ('recurrent') ঝড় সত্ত্বেও উনিশ শতকের কালি এখনো উজ্জ্বল ও স্পষ্ট ('vivid') রয়েছে।"
+  },
+  {
+    "id": "en33_013",
+    "q": "What began as a _____ disagreement over parking permits soon _____ into a bitter citywide boycott.",
+    "options": [
+      "trivial ... escalated",
+      "monumental ... shrank",
+      "minor ... subsided",
+      "bitter ... calmed"
+    ],
+    "ans": 0,
+    "exp": "সামান্য ও তুচ্ছ ('trivial') মতবিরোধ দিয়ে শুরু হয়ে তা দ্রুত তীব্র শহরব্যাপী বয়কটে গড়িয়ে ('escalated') গেল। 'subsided' মানে কমে যাওয়া।"
+  },
+  {
+    "id": "en33_014",
+    "q": "The botanist warned that clearing mangrove saplings would not merely _____ shoreline beauty; it would critically _____ cyclone defenses.",
+    "options": [
+      "enhance ... bolster",
+      "diminish ... weaken",
+      "ruin ... fortify",
+      "beautify ... erode"
+    ],
+    "ans": 1,
+    "exp": "ম্যানগ্রোভ চারা কাটলে কেবল তীরের সৌন্দর্যই কমবে ('diminish') না, বরং ঘূর্ণিঝড় প্রতিরোধ ব্যবস্থাও মারাত্মকভাবে দুর্বল ('weaken') হয়ে পড়বে।"
+  },
+  {
+    "id": "en33_015",
+    "q": "Unlike his _____ predecessor, who rarely spoke during board meetings, the new chairperson is remarkably _____ and persuasive.",
+    "options": [
+      "loquacious ... silent",
+      "voluble ... tongue-tied",
+      "taciturn ... articulate",
+      "garrulous ... mute"
+    ],
+    "ans": 2,
+    "exp": "পূর্বসূরি ছিলেন স্বল্পভাষী ('taciturn' = 'rarely spoke'), তাঁর বিপরীতে নতুন চেয়ারম্যান অত্যন্ত স্পষ্টভাষী ও বাগ্মী ('articulate')। 'loquacious/voluble/garrulous' মানে বাচাল।"
+  },
+  {
+    "id": "en33_016",
+    "q": "When raw materials grew scarce, the factory shifted from _____ production lines to a far more _____ recycling process.",
+    "options": [
+      "economical ... extravagant",
+      "thrifty ... lavish",
+      "efficient ... reckless",
+      "wasteful ... frugal"
+    ],
+    "ans": 3,
+    "exp": "কাঁচামালের সংকট দেখা দেওয়ায় কারখানাটি অপচয়মূলক ('wasteful') উৎপাদন পদ্ধতি ছেড়ে অনেক বেশি মিতব্যয়ী ('frugal') পুনর্ব্যবহার প্রক্রিয়ায় চলে গেছে।"
+  },
+  {
+    "id": "en33_017",
+    "q": "The investigative journalist's _____ scrutiny of municipal tenders eventually _____ a network of shell contractors.",
+    "options": [
+      "relentless ... exposed",
+      "casual ... concealed",
+      "superficial ... hid",
+      "indifferent ... buried"
+    ],
+    "ans": 0,
+    "exp": "অনুসন্ধানী সাংবাদিকের নিরলস ও কঠোর ('relentless') যাচাই-বাছাই শেষ পর্যন্ত ভুয়া ঠিকাদারদের চক্রটি উন্মোচন ('exposed') করে দিয়েছে।"
+  },
+  {
+    "id": "en33_018",
+    "q": "Even though the antique violin looked _____ on the outside, its acoustic resonance proved _____ to every concert hall.",
+    "options": [
+      "ornate ... dismal",
+      "unremarkable ... extraordinary",
+      "flawless ... inferior",
+      "splendid ... mediocre"
+    ],
+    "ans": 1,
+    "exp": "বাইরে থেকে সাধারণ বা চোখে না পড়ার মতো ('unremarkable') দেখালেও বেহালাটির সুরের ঝংকার ছিল অসাধারণ ('extraordinary')।"
+  },
+  {
+    "id": "en33_019",
+    "q": "The committee chose to _____ the controversial clause until independent economists could _____ its long-term impact on farmers.",
+    "options": [
+      "enforce ... ignore",
+      "ratify ... disregard",
+      "defer ... evaluate",
+      "hasten ... neglect"
+    ],
+    "ans": 2,
+    "exp": "নিরপেক্ষ অর্থনীতিবিদেরা কৃষকদের ওপর দীর্ঘমেয়াদি প্রভাব মূল্যায়ন ('evaluate') না করা পর্যন্ত কমিটি বিতর্কিত ধারাটি স্থগিত ('defer') রাখার সিদ্ধান্ত নিয়েছে।"
+  },
+  {
+    "id": "en33_020",
+    "q": "His _____ demeanor during the crisis calmed panicked commuters and _____ an orderly evacuation of the terminal.",
+    "options": [
+      "frantic ... hindered",
+      "agitated ... obstructed",
+      "hysterical ... blocked",
+      "composed ... facilitated"
+    ],
+    "ans": 3,
+    "exp": "সংকটের সময় তাঁর শান্ত ও সংযত ('composed') আচরণ আতঙ্কিত যাত্রীদের শান্ত করেছে এবং সুশৃঙ্খল অপসারণ সহজতর ('facilitated') করেছে।"
+  },
+  {
+    "id": "en33_021",
+    "q": "Because the vaccine loses potency if exposed to heat, maintaining an _____ cold chain is _____ for rural immunization drives.",
+    "options": [
+      "unbroken ... indispensable",
+      "intermittent ... optional",
+      "erratic ... trivial",
+      "sporadic ... redundant"
+    ],
+    "ans": 0,
+    "exp": "তাপে টিকার কার্যকারিতা নষ্ট হয়ে যায় বলে নিরবচ্ছিন্ন ('unbroken') কোল্ড চেইন বজায় রাখা গ্রামীণ টিকাদান কর্মসূচির জন্য অপরিহার্য ('indispensable')।"
+  },
+  {
+    "id": "en33_022",
+    "q": "The playwright's dialogue was lauded for its _____ wit, yet critics noted that the third act felt rushed and _____.",
+    "options": [
+      "dull ... seamless",
+      "incisive ... disjointed",
+      "tedious ... cohesive",
+      "banal ... unified"
+    ],
+    "ans": 1,
+    "exp": "সংলাপের তীক্ষ্ণ ('incisive') রসবোধ প্রশংসিত হলেও সমালোচকেরা বলেছেন তৃতীয় অঙ্কটি তাড়াহুড়ো করা ও অসংলগ্ন ('disjointed') ছিল।"
+  },
+  {
+    "id": "en33_023",
+    "q": "Instead of _____ his critics with hostile rebuttals, the governor invited them to _____ on a bipartisan drainage plan.",
+    "options": [
+      "embracing ... clash",
+      "welcoming ... feud",
+      "alienating ... collaborate",
+      "befriending ... quarrel"
+    ],
+    "ans": 2,
+    "exp": "আক্রমণাত্মক জবাব দিয়ে সমালোচকদের দূরে সরিয়ে ('alienating') না দিয়ে গভর্নর তাঁদের যৌথভাবে কাজ ('collaborate') করার আমন্ত্রণ জানিয়েছেন।"
+  },
+  {
+    "id": "en33_024",
+    "q": "Years of unchecked groundwater extraction have _____ the coastal aquifer and _____ salinity across neighboring rice fields.",
+    "options": [
+      "replenished ... reduced",
+      "restored ... lowered",
+      "enriched ... halted",
+      "depleted ... intensified"
+    ],
+    "ans": 3,
+    "exp": "বছরের পর বছর অনিয়ন্ত্রিত ভূগর্ভস্থ পানি উত্তোলন জলাধারকে নিঃশেষ ('depleted') করেছে এবং পাশের ধানের জমিতে লবণাক্ততা তীব্র ('intensified') করেছে।"
+  },
+  {
+    "id": "en33_025",
+    "q": "Although the rookie bowler appeared _____ in his opening over, he quickly _____ his nerves and claimed three crucial wickets.",
+    "options": [
+      "jittery ... steadied",
+      "serene ... shattered",
+      "confident ... panicked",
+      "poised ... lost"
+    ],
+    "ans": 0,
+    "exp": "প্রথম ওভারে স্নায়ুচাপে অস্থির ('jittery') দেখালেও নবাগত বোলার দ্রুত নিজেকে স্থির ('steadied') করে তিনটি গুরুত্বপূর্ণ উইকেট তুলে নেন।"
+  },
+  {
+    "id": "en33_026",
+    "q": "The historian cautioned readers not to _____ ancient chronicles at face value without _____ them against archaeological coins.",
+    "options": [
+      "reject ... ignoring",
+      "accept ... corroborating",
+      "dismiss ... fabricating",
+      "doubt ... concealing"
+    ],
+    "ans": 1,
+    "exp": "প্রত্নতাত্ত্বিক মুদ্রার সাথে মিলিয়ে সত্যতা যাচাই ('corroborating') না করেই প্রাচীন বিবরণগুলো নির্বিচারে গ্রহণ ('accept') না করতে ঐতিহাসিক সতর্ক করেছেন।"
+  },
+  {
+    "id": "en33_027",
+    "q": "A sudden surge in shipping insurance premiums has _____ export margins, leaving smaller garment workshops particularly _____.",
+    "options": [
+      "boosted ... exposed",
+      "widened ... fragile",
+      "eroded ... vulnerable",
+      "inflated ... secure"
+    ],
+    "ans": 2,
+    "exp": "জাহাজভাড়ার বিমা প্রিমিয়াম বেড়ে যাওয়ায় রপ্তানি মুনাফা ক্ষয়প্রাপ্ত ('eroded') হয়েছে এবং ছোট পোশাক কারখানাগুলো বিশেষভাবে ঝুঁকিপূর্ণ ('vulnerable') হয়ে পড়েছে।"
+  },
+  {
+    "id": "en33_028",
+    "q": "Far from being a _____ pastime, competitive chess demands _____ concentration and rigorous calculation.",
+    "options": [
+      "serious ... fleeting",
+      "demanding ... casual",
+      "strenuous ... brief",
+      "frivolous ... sustained"
+    ],
+    "ans": 3,
+    "exp": "হালকা বা তুচ্ছ ('frivolous') বিনোদন তো নয়ই, বরং প্রতিযোগিতামূলক দাবায় দীর্ঘস্থায়ী ও নিরবচ্ছিন্ন ('sustained') মনোযোগ ও সূক্ষ্ম হিসাব প্রয়োজন।"
+  },
+  {
+    "id": "en33_029",
+    "q": "The curator's _____ restoration preserved every brushstroke of the faded mural without introducing _____ modern pigments.",
+    "options": [
+      "meticulous ... anachronistic",
+      "careless ... authentic",
+      "hasty ... genuine",
+      "sloppy ... original"
+    ],
+    "ans": 0,
+    "exp": "কিউরেটরের সূক্ষ্ম ও যত্নশীল ('meticulous') সংস্কারকাজ কাল-বেমানান ('anachronistic') আধুনিক রঙ ব্যবহার না করেই ম্লান ম্যুরালের প্রতিটি তুলির আঁচড় রক্ষা করেছে।"
+  },
+  {
+    "id": "en33_030",
+    "q": "Because the committee's mandate remained _____, rival agencies soon began _____ over overlapping jurisdictions.",
+    "options": [
+      "explicit ... harmonizing",
+      "ambiguous ... squabbling",
+      "crystal-clear ... feuding",
+      "precise ... uniting"
+    ],
+    "ans": 1,
+    "exp": "কমিটির কার্যপরিধি অস্পষ্ট ('ambiguous') থাকায় প্রতিদ্বন্দ্বী সংস্থাগুলো এখতিয়ার নিয়ে শীঘ্রই কলহে ('squabbling') জড়িয়ে পড়ে।"
+  },
+  {
+    "id": "en33_031",
+    "q": "Her keynote speech was praised not for rhetorical _____, but for its _____ reliance on verifiable field data.",
+    "options": [
+      "simplicity ... reckless",
+      "modesty ... careless",
+      "flamboyance ... disciplined",
+      "restraint ... erratic"
+    ],
+    "ans": 2,
+    "exp": "বাগাড়ম্বরপূর্ণ চমকের ('flamboyance') জন্য নয়, বরং যাচাইযোগ্য মাঠপর্যায়ের তথ্যের ওপর সুশৃঙ্খল ('disciplined') নির্ভরতার জন্য তাঁর মূল প্রবন্ধটি প্রশংসিত হয়েছে।"
+  },
+  {
+    "id": "en33_032",
+    "q": "While urban planners once viewed wetlands as _____ swamps to be drained, modern ecologists recognize them as _____ flood buffers.",
+    "options": [
+      "precious ... useless",
+      "valuable ... redundant",
+      "essential ... trivial",
+      "nuisance ... vital"
+    ],
+    "ans": 3,
+    "exp": "একসময় নগর পরিকল্পনাবিদরা জলাভূমিকে বিরক্তিকর ('nuisance') জঞ্জাল ভাবলেও আধুনিক পরিবেশবিদেরা একে অপরিহার্য ('vital') বন্যা প্রতিরোধক হিসেবে মানেন।"
+  },
+  {
+    "id": "en33_033",
+    "q": "The diplomat's _____ refusal to disclose treaty drafts _____ rumors of secret trade concessions.",
+    "options": [
+      "adamant ... fueled",
+      "eager ... quelled",
+      "willing ... silenced",
+      "flexible ... ended"
+    ],
+    "ans": 0,
+    "exp": "চুক্তির খসড়া প্রকাশে কূটনীতিকের অনড় ('adamant') অস্বীকৃতি গোপন বাণিজ্য ছাড়ের গুজবকে আরও উসকে ('fueled') দিয়েছে।"
+  },
+  {
+    "id": "en33_034",
+    "q": "Though the ferry appeared _____ from the crowded pier, closer inspection revealed _____ rust along its steel hull.",
+    "options": [
+      "rickety ... spotless",
+      "seaworthy ... pervasive",
+      "fragile ... negligible",
+      "dilapidated ... minimal"
+    ],
+    "ans": 1,
+    "exp": "দূর থেকে ফেরিটিকে নৌচলাচলের উপযোগী ('seaworthy') মনে হলেও কাছ থেকে পরীক্ষায় এর লোহার কাঠামোজুড়ে ব্যাপক ('pervasive') মরিচা ধরা পড়েছে।"
+  },
+  {
+    "id": "en33_035",
+    "q": "To prevent a _____ of last year's liquidity crunch, regulators mandated higher cash reserves and _____ quarterly stress tests.",
+    "options": [
+      "prevention ... lax",
+      "cessation ... lenient",
+      "recurrence ... stringent",
+      "halt ... casual"
+    ],
+    "ans": 2,
+    "exp": "গত বছরের তারল্য সংকটের পুনরাবৃত্তি ('recurrence') ঠেকাতে নিয়ন্ত্রক সংস্থা বেশি নগদ রিজার্ভ এবং কঠোর ('stringent') ত্রৈমাসিক স্ট্রেস টেস্ট বাধ্যতামূলক করেছে।"
+  },
+  {
+    "id": "en33_036",
+    "q": "Even _____ readers of classical poetry may find the archaic syntax _____ without explanatory footnotes.",
+    "options": [
+      "reluctant ... effortless",
+      "indifferent ... trivial",
+      "casual ... transparent",
+      "avid ... daunting"
+    ],
+    "ans": 3,
+    "exp": "ধ্রুপদী কবিতার অত্যন্ত আগ্রহী ('avid') পাঠকেরাও ব্যাখ্যামূলক পাদটীকা ছাড়া প্রাচীন বাক্যগঠনকে ভীতিকর বা কঠিন ('daunting') মনে করতে পারেন।"
+  },
+  {
+    "id": "en33_037",
+    "q": "The audit uncovered a _____ discrepancy between reported fuel deliveries and actual generator hours, prompting an immediate _____.",
+    "options": [
+      "glaring ... inquiry",
+      "subtle ... celebration",
+      "negligible ... suspension",
+      "invisible ... reward"
+    ],
+    "ans": 0,
+    "exp": "জ্বালানি সরবরাহ ও জেনারেটর চলার সময়ের মধ্যে সুস্পষ্ট ও চোখে লাগার মতো ('glaring') গরমিল ধরা পড়ায় তাৎক্ষণিক তদন্ত ('inquiry') শুরু হয়েছে।"
+  },
+  {
+    "id": "en33_038",
+    "q": "Rather than _____ traditional weavers, the new cooperative trains them to _____ heritage motifs for global buyers.",
+    "options": [
+      "empowering ... abandon",
+      "displacing ... adapt",
+      "supporting ... erase",
+      "retaining ... discard"
+    ],
+    "ans": 1,
+    "exp": "ঐতিহ্যবাহী তাঁতিদের কাজচ্যুত ('displacing') না করে নতুন সমবায়টি বিশ্ববাজারের উপযোগী করে ঐতিহ্যবাহী নকশা রূপান্তর ('adapt') করার প্রশিক্ষণ দিচ্ছে।"
+  },
+  {
+    "id": "en33_039",
+    "q": "Because the mountain pass becomes _____ after November snowstorms, villagers stock _____ supplies of lentils and kerosene in October.",
+    "options": [
+      "accessible ... meager",
+      "navigable ... scarce",
+      "impassable ... ample",
+      "open ... insufficient"
+    ],
+    "ans": 2,
+    "exp": "নভেম্বরের তুষারঝড়ের পর গিরিপথটি দুর্গম ও অগম্য ('impassable') হয়ে পড়ে বলে গ্রামবাসীরা অক্টোবরেই পর্যাপ্ত ('ample') ডাল ও কেরোসিন মজুত করে রাখে।"
+  },
+  {
+    "id": "en33_040",
+    "q": "The scientist remained _____ about early lab triumphs, insisting that only multi-year clinical trials could _____ the drug's efficacy.",
+    "options": [
+      "overconfident ... disprove",
+      "euphoric ... refute",
+      "boastful ... undermine",
+      "cautious ... validate"
+    ],
+    "ans": 3,
+    "exp": "প্রাথমিক ল্যাব সাফল্যে বিজ্ঞানী সতর্ক ('cautious') ছিলেন এবং জোর দিয়েছিলেন যে কেবল বহুবর্ষীয় ক্লিনিক্যাল ট্রায়ালই ওষুধের কার্যকারিতা প্রমাণ ('validate') করতে পারে।"
+  },
+  {
+    "id": "en33_041",
+    "q": "Though the comedian's tone sounded _____, his sharp satire exposed _____ flaws in municipal governance.",
+    "options": [
+      "lighthearted ... systemic",
+      "solemn ... trivial",
+      "grave ... minor",
+      "somber ... negligible"
+    ],
+    "ans": 0,
+    "exp": "কৌতুকশিল্পীর বলার ভঙ্গি হালকা ও হাস্যরসাত্মক ('lighthearted') শোনালেও তাঁর তীক্ষ্ণ ব্যঙ্গ নগর প্রশাসনের গভীর ও প্রাতিষ্ঠানিক ('systemic') ত্রুটিগুলো উন্মোচন করেছে।"
+  },
+  {
+    "id": "en33_042",
+    "q": "The treasurer's _____ record-keeping won praise from external auditors who were accustomed to _____ municipal ledgers.",
+    "options": [
+      "sloppy ... orderly",
+      "impeccable ... chaotic",
+      "erratic ... tidy",
+      "careless ... pristine"
+    ],
+    "ans": 1,
+    "exp": "বিশৃঙ্খল ('chaotic') পৌর হিসাববই দেখে অভ্যস্ত বহিরাগত নিরীক্ষকেরা কোষাধ্যক্ষের নিখুঁত ও ত্রুটিহীন ('impeccable') হিসাবরক্ষণের ভূয়সী প্রশংসা করেছেন।"
+  },
+  {
+    "id": "en33_043",
+    "q": "When the drought persisted for a third month, initial optimism gave way to _____ concern over _____ grain harvests.",
+    "options": [
+      "mild ... booming",
+      "playful ... abundant",
+      "grave ... dwindling",
+      "casual ... surging"
+    ],
+    "ans": 2,
+    "exp": "খরা তৃতীয় মাসে গড়ানোয় প্রাথমিক আশাবাদ দূর হয়ে ক্রমহ্রাসমান ('dwindling') শস্যফলন নিয়ে গভীর ও গুরুতর ('grave') উদ্বেগে রূপ নেয়।"
+  },
+  {
+    "id": "en33_044",
+    "q": "Unlike _____ media headlines that chase clicks, peer-reviewed journals prioritize _____ methodology and reproducible results.",
+    "options": [
+      "sober ... sloppy",
+      "measured ... reckless",
+      "restrained ... haphazard",
+      "sensational ... rigorous"
+    ],
+    "ans": 3,
+    "exp": "ক্লিক শিকারি চটকদার ('sensational') শিরোনামের বিপরীতে পিয়ার-রিভিউড জার্নালগুলো কঠোর ও সুশৃঙ্খল ('rigorous') গবেষণা পদ্ধতিকে অগ্রাধিকার দেয়।"
+  },
+  {
+    "id": "en33_045",
+    "q": "The veteran mediator's _____ humor helped _____ the icy hostility between the two negotiating delegations.",
+    "options": [
+      "disarming ... thaw",
+      "caustic ... freeze",
+      "abrasive ... deepen",
+      "bitter ... harden"
+    ],
+    "ans": 0,
+    "exp": "অভিজ্ঞ মধ্যস্থতাকারীর আন্তরিক ও রাগ-ভাঙানো ('disarming') রসবোধ দুই পক্ষের বরফশীতল বৈরিতা গলাতে ('thaw') সাহায্য করেছে।"
+  },
+  {
+    "id": "en33_046",
+    "q": "Although the bridge looks _____ in architectural sketches, heavy monsoon currents will test whether it is truly _____.",
+    "options": [
+      "fragile ... brittle",
+      "sturdy ... durable",
+      "flimsy ... weak",
+      "delicate ... unstable"
+    ],
+    "ans": 1,
+    "exp": "নকশায় সেতুটিকে মজবুত ('sturdy') দেখালেও প্রবল বর্ষার স্রোত পরীক্ষা করবে এটি বাস্তবে সত্যিই টেকসই ('durable') কি না।"
+  },
+  {
+    "id": "en33_047",
+    "q": "The biographer refused to _____ his subject's blunders, choosing instead to write a _____ portrait that balanced achievement with folly.",
+    "options": [
+      "expose ... biased",
+      "highlight ... deceitful",
+      "whitewash ... candid",
+      "criticize ... flattering"
+    ],
+    "ans": 2,
+    "exp": "জীবনীকার তাঁর বিষয়ের ভুলগুলো ধামাচাপা দিতে ('whitewash') অস্বীকার করে সাফল্য ও ত্রুটির ভারসাম্যপূর্ণ অকপট ('candid') প্রতিকৃতি রচনা করেছেন।"
+  },
+  {
+    "id": "en33_048",
+    "q": "Because rural broadband remains _____, offline dictionary apps that store data locally are _____ for exam candidates.",
+    "options": [
+      "flawless ... obsolete",
+      "uninterrupted ... useless",
+      "seamless ... harmful",
+      "intermittent ... invaluable"
+    ],
+    "ans": 3,
+    "exp": "গ্রামীণ ইন্টারনেট সংযোগ অনিয়মিত ও থেমে থেমে আসে ('intermittent') বলে ডিভাইসে সংরক্ষিত অফলাইন অভিধান অ্যাপগুলো পরীক্ষার্থীদের জন্য অমূল্য ('invaluable')।"
+  },
+  {
+    "id": "en33_049",
+    "q": "The novelist's _____ style strips away ornate adjectives, allowing stark dialogue to carry the _____ weight of each scene.",
+    "options": [
+      "spare ... emotional",
+      "ornate ... trivial",
+      "verbose ... superficial",
+      "flowery ... negligible"
+    ],
+    "ans": 0,
+    "exp": "অলংকারবহুল বিশেষণ বাদ দেওয়া সংযত ও মিতভাষী ('spare') শৈলী প্রতিটি দৃশ্যের আবেগঘন ('emotional') ভার বহন করতে সংলাপকে সুযোগ দেয়।"
+  },
+  {
+    "id": "en33_050",
+    "q": "Far from _____ public trust, the agency's decision to publish every procurement bid online greatly _____ its credibility.",
+    "options": [
+      "strengthening ... damaged",
+      "undermining ... bolstered",
+      "boosting ... eroded",
+      "enhancing ... weakened"
+    ],
+    "ans": 1,
+    "exp": "জনআস্থা ক্ষুণ্ণ ('undermining') করা তো দূরের কথা, অনলাইনে প্রতিটি দরপত্র প্রকাশের সিদ্ধান্ত সংস্থাটির বিশ্বাসযোগ্যতা বহুলাংশে সুদৃঢ় ('bolstered') করেছে।"
+  },
+  {
+    "id": "en33_051",
+    "q": "Since the old lighthouse lens was _____, maritime engineers had to _____ a custom replacement from optical glass.",
+    "options": [
+      "flawless ... shatter",
+      "intact ... discard",
+      "irreparable ... fabricate",
+      "commonplace ... demolish"
+    ],
+    "ans": 2,
+    "exp": "বাতিঘরের পুরোনো লেন্সটি মেরামতের অযোগ্য ('irreparable') হয়ে পড়ায় প্রকৌশলীদের অপটিক্যাল কাচ দিয়ে নতুন একটি বিকল্প তৈরি ('fabricate') করতে হয়েছে।"
+  },
+  {
+    "id": "en33_052",
+    "q": "The panel warned that _____ borrowing to fund routine deficits would eventually _____ the municipality's credit rating.",
+    "options": [
+      "prudent ... destroy",
+      "cautious ... ruin",
+      "disciplined ... wreck",
+      "imprudent ... jeopardize"
+    ],
+    "ans": 3,
+    "exp": "দৈনন্দিন ঘাটতি মেটাতে অবিবেচক ('imprudent') ঋণ গ্রহণ শেষ পর্যন্ত পৌরসভার ক্রেডিট রেটিংকে বিপন্ন ('jeopardize') করবে।"
+  },
+  {
+    "id": "en33_053",
+    "q": "While the prologue promises a _____ thriller, the middle chapters meander through _____ family trivia.",
+    "options": [
+      "riveting ... mundane",
+      "tedious ... gripping",
+      "dull ... thrilling",
+      "boring ... electrifying"
+    ],
+    "ans": 0,
+    "exp": "প্রস্তাবনাটি শ্বাসরুদ্ধকর ও আকর্ষণীয় ('riveting') থ্রিলারের ইঙ্গিত দিলেও মাঝের অধ্যায়গুলো একঘেয়ে ও সাধারণ ('mundane') পারিবারিক গল্পে ঘুরপাক খায়।"
+  },
+  {
+    "id": "en33_054",
+    "q": "The doctor advised that _____ antibiotics for viral colds is not only _____ against the virus but also breeds resistant bacteria.",
+    "options": [
+      "avoiding ... lethal",
+      "prescribing ... ineffective",
+      "banning ... potent",
+      "halting ... powerful"
+    ],
+    "ans": 1,
+    "exp": "ভাইরাসজনিত সর্দিতে অ্যান্টিবায়োটিক দেওয়া ('prescribing') ভাইরাসের বিরুদ্ধে নিষ্ফল ('ineffective') তো বটেই, উপরন্তু প্রতিরোধী ব্যাকটেরিয়া তৈরি করে।"
+  },
+  {
+    "id": "en33_055",
+    "q": "Despite his _____ reputation as a stern disciplinarian, the headmaster showed _____ warmth toward struggling scholarship students.",
+    "options": [
+      "amiable ... predictable",
+      "gentle ... harsh",
+      "forbidding ... unexpected",
+      "affable ... cruel"
+    ],
+    "ans": 2,
+    "exp": "কঠোর ও গম্ভীর ('forbidding') ভাবমূর্তি সত্ত্বেও প্রধান শিক্ষক সংগ্রামী বৃত্তিপ্রাপ্ত শিক্ষার্থীদের প্রতি অপ্রত্যাশিত ('unexpected') আন্তরিকতা দেখিয়েছেন।"
+  },
+  {
+    "id": "en33_056",
+    "q": "The treaty's _____ wording allowed each signatory to interpret the border clause in a way that _____ its own domestic audience.",
+    "options": [
+      "explicit ... angered",
+      "precise ... provoked",
+      "unambiguous ... alienated",
+      "vague ... appeased"
+    ],
+    "ans": 3,
+    "exp": "চুক্তির অস্পষ্ট ('vague') ভাষা প্রতিটি স্বাক্ষরকারী দেশকে নিজ দেশের জনগণকে শান্ত বা তুষ্ট ('appeased') করার মতো ব্যাখ্যা দেওয়ার সুযোগ করে দিয়েছে।"
+  },
+  {
+    "id": "en33_057",
+    "q": "Because the witness refused to _____ his earlier testimony under fierce cross-examination, the defense case quickly _____.",
+    "options": [
+      "recant ... unraveled",
+      "confirm ... triumphed",
+      "uphold ... flourished",
+      "repeat ... strengthened"
+    ],
+    "ans": 0,
+    "exp": "কঠোর জেরার মুখেও সাক্ষী তাঁর আগের সাক্ষ্য প্রত্যাহার ('recant') করতে অস্বীকার করায় আসামিপক্ষের যুক্তি দ্রুত ভেঙে পড়ে ('unraveled')।"
+  },
+  {
+    "id": "en33_058",
+    "q": "What struck visitors most about the ancient courtyard home was how _____ design achieved cool ventilation without _____ electricity.",
+    "options": [
+      "clumsy ... saving",
+      "ingenious ... consuming",
+      "primitive ... conserving",
+      "flawed ... generating"
+    ],
+    "ans": 1,
+    "exp": "ঐতিহ্যবাহী উঠোন-বাড়ির বুদ্ধিদীপ্ত ('ingenious') নকশা বিদ্যুৎ খরচ ('consuming') না করেই প্রাকৃতিকভাবে ঘর ঠান্ডা রাখত।"
+  },
+  {
+    "id": "en33_059",
+    "q": "Though the startup's prototype drew _____ applause at the expo, skeptical investors questioned whether its unit costs were _____.",
+    "options": [
+      "lukewarm ... impossible",
+      "hostile ... profitable",
+      "rapturous ... viable",
+      "icy ... affordable"
+    ],
+    "ans": 2,
+    "exp": "প্রদর্শনীতে স্টার্টআপটির প্রোটোটাইপ উচ্ছ্বসিত ('rapturous') করতালি পেলেও সংশয়ী বিনিয়োগকারীরা এর উৎপাদন ব্যয় বাস্তবসম্মত ও টেকসই ('viable') কি না তা নিয়ে প্রশ্ন তুলেছেন।"
+  },
+  {
+    "id": "en33_060",
+    "q": "The librarian's _____ memory for call numbers made her an _____ guide for graduate researchers racing against deadlines.",
+    "options": [
+      "faulty ... essential",
+      "erratic ... invaluable",
+      "fragile ... vital",
+      "encyclopedic ... indispensable"
+    ],
+    "ans": 3,
+    "exp": "বইয়ের কল-নম্বরের ক্ষেত্রে গ্রন্থাগারিকের বিশ্বকোষতুল্য ('encyclopedic') স্মৃতিশক্তি তাঁকে গবেষকদের জন্য অপরিহার্য ('indispensable') পথপ্রদর্শকে পরিণত করেছে।"
+  },
+  {
+    "id": "en33_061",
+    "q": "When the coastal embankment was _____ by the tidal surge, volunteers worked through the night to _____ the breach with sandbags.",
+    "options": [
+      "breached ... plug",
+      "fortified ... widen",
+      "sealed ... tear",
+      "reinforced ... split"
+    ],
+    "ans": 0,
+    "exp": "জলোচ্ছ্বাসে উপকূলীয় বাঁধ ভেঙে গেলে ('breached') স্বেচ্ছাসেবীরা বালুর বস্তা দিয়ে ফাটলটি বন্ধ ('plug') করতে সারা রাত কাজ করেছেন।"
+  },
+  {
+    "id": "en33_062",
+    "q": "Unlike _____ critics who merely point out flaws from the sidelines, constructive reviewers offer _____ revisions.",
+    "options": [
+      "supportive ... vague",
+      "cynical ... actionable",
+      "generous ... impossible",
+      "encouraging ... useless"
+    ],
+    "ans": 1,
+    "exp": "বাইরে থেকে শুধু দোষ ধরা নিন্দুক ('cynical') সমালোচকদের বিপরীতে গঠনমূলক পর্যালোচকেরা কার্যকর ও বাস্তবায়নযোগ্য ('actionable') সংশোধনী প্রস্তাব করেন।"
+  },
+  {
+    "id": "en33_063",
+    "q": "The expedition's success hinged less on expensive gear than on the guides' _____ knowledge of _____ river sandbars.",
+    "options": [
+      "superficial ... fixed",
+      "shallow ... permanent",
+      "intimate ... shifting",
+      "scant ... stationary"
+    ],
+    "ans": 2,
+    "exp": "দামি যন্ত্রপাতির চেয়ে পরিবর্তনশীল ('shifting') নদীর চরের ওপর স্থানীয় গাইডদের গভীর ও নিবিড় ('intimate') জ্ঞানের ওপরই অভিযানের সাফল্য বেশি নির্ভর করেছিল।"
+  },
+  {
+    "id": "en33_064",
+    "q": "Because the merger documents were drafted in haste, several _____ clauses had to be _____ before final signing.",
+    "options": [
+      "harmonious ... disputed",
+      "consistent ... deleted",
+      "aligned ... confused",
+      "contradictory ... reconciled"
+    ],
+    "ans": 3,
+    "exp": "তাড়াহুড়ো করে খসড়া তৈরি করায় কয়েকটি পরস্পরবিরোধী ('contradictory') ধারার মধ্যে চূড়ান্ত স্বাক্ষরের আগে সমন্বয় ('reconciled') করতে হয়েছে।"
+  },
+  {
+    "id": "en33_065",
+    "q": "The elderly poet lived a remarkably _____ life, giving away his royalties while keeping only a _____ wooden desk and bookshelves.",
+    "options": [
+      "austere ... modest",
+      "opulent ... grand",
+      "lavish ... ornate",
+      "extravagant ... luxurious"
+    ],
+    "ans": 0,
+    "exp": "রয়্যালটির টাকা দান করে কেবল একটি সাধারণ ('modest') কাঠের টেবিল ও বইয়ের তাক নিয়ে থাকা স্পষ্টতই তাঁর অনাড়ম্বর ও সংযমী ('austere') জীবনযাপনের পরিচায়ক।"
+  },
+  {
+    "id": "en33_066",
+    "q": "Although the policy appeared _____ on paper, uneven enforcement across districts rendered its outcomes deeply _____.",
+    "options": [
+      "unfair ... balanced",
+      "equitable ... lopsided",
+      "biased ... uniform",
+      "partial ... harmonious"
+    ],
+    "ans": 1,
+    "exp": "কাগজে-কলমে নীতিটিকে ন্যায়সঙ্গত ও সুষম ('equitable') মনে হলেও জেলাভেদে অসম প্রয়োগের কারণে এর ফলাফল অত্যন্ত ভারসাম্যহীন ('lopsided') হয়ে পড়েছে।"
+  },
+  {
+    "id": "en33_067",
+    "q": "The orchestra's _____ rehearsal schedule paid off when their opening symphony received a _____ standing ovation.",
+    "options": [
+      "relaxed ... hostile",
+      "casual ... muted",
+      "grueling ... thunderous",
+      "sporadic ... icy"
+    ],
+    "ans": 2,
+    "exp": "অর্কেস্ট্রার কঠোর ও ক্লান্তিকর ('grueling') মহড়ার সূচি সার্থক হয়েছে যখন উদ্বোধনী সিম্ফনি বিপুল ও বজ্রনির্ঘোষ ('thunderous') করতালি লাভ করে।"
+  },
+  {
+    "id": "en33_068",
+    "q": "Rather than letting the setback _____ her ambition, Nadia used the rejection letter to _____ her research methodology.",
+    "options": [
+      "ignite ... blunt",
+      "inspire ... weaken",
+      "boost ... ruin",
+      "dampen ... sharpen"
+    ],
+    "ans": 3,
+    "exp": "ব্যর্থতাকে নিজের উচ্চাকাঙ্ক্ষা নিস্তেজ ('dampen') করতে না দিয়ে নাদিয়া প্রত্যাখ্যানপত্রটি কাজে লাগিয়ে তাঁর গবেষণা পদ্ধতি আরও শাণিত ('sharpen') করেছেন।"
+  },
+  {
+    "id": "en33_069",
+    "q": "The geologist noted that while volcanic ash initially _____ nearby farmland, its minerals eventually _____ soil fertility over decades.",
+    "options": [
+      "devastates ... enrich",
+      "nourishes ... ruin",
+      "fertilizes ... destroy",
+      "protects ... deplete"
+    ],
+    "ans": 0,
+    "exp": "আগ্নেয়গিরির ছাই প্রথমে কাছাকাছি কৃষিজমি ধ্বংস ('devastates') করলেও দশকের পর দশক ধরে এর খনিজ উপাদান মাটির উর্বরতা সমৃদ্ধ ('enrich') করে।"
+  },
+  {
+    "id": "en33_070",
+    "q": "When corporate leaders surround themselves solely with _____, minor operational blind spots can quietly _____ into major crises.",
+    "options": [
+      "skeptics ... vanish",
+      "sycophants ... compound",
+      "critics ... shrink",
+      "dissidents ... evaporate"
+    ],
+    "ans": 1,
+    "exp": "নেতারা কেবল চাটুকার ('sycophants') পরিবেষ্টিত থাকলে ছোটখাটো ত্রুটিগুলো নীরবে পুঞ্জীভূত হয়ে ('compound') বড় সংকটে রূপ নেয়।"
+  },
+  {
+    "id": "en33_071",
+    "q": "The museum's new audio tour is neither overly _____ nor patronizingly simplistic; it strikes an _____ balance for general visitors.",
+    "options": [
+      "accessible ... dull",
+      "lively ... tedious",
+      "pedantic ... engaging",
+      "plain ... obscure"
+    ],
+    "ans": 2,
+    "exp": "অডিও ট্যুরটি অতিরিক্ত পাণ্ডিত্যপূর্ণ ও নিরস ('pedantic') নয় আবার অতিরিক্ত সরলও নয়; এটি সাধারণ দর্শনার্থীদের জন্য চমৎকার আকর্ষণীয় ('engaging') ভারসাম্য রক্ষা করে।"
+  },
+  {
+    "id": "en33_072",
+    "q": "Because the monsoon forecast predicted _____ rainfall, reservoir engineers began a _____ release of water two days early.",
+    "options": [
+      "scant ... reckless",
+      "negligible ... sudden",
+      "minimal ... chaotic",
+      "torrential ... controlled"
+    ],
+    "ans": 3,
+    "exp": "পূর্বাভাসে প্রবল ও মুষলধারে ('torrential') বৃষ্টির ইঙ্গিত থাকায় জলাধারের প্রকৌশলীরা দুই দিন আগেই নিয়ন্ত্রিত ('controlled') উপায়ে পানি ছাড়া শুরু করেন।"
+  },
+  {
+    "id": "en33_073",
+    "q": "Cloze Passage: \"Mobile financial services have _____ rural commerce in Bangladesh by allowing farmers and artisans to receive instant payments without traveling miles to a brick-and-mortar branch.\" Choose the best word for the blank.",
+    "options": [
+      "transformed",
+      "obstructed",
+      "retracted",
+      "postponed"
+    ],
+    "ans": 0,
+    "exp": "গ্রামীণ কৃষক ও কারিগরদের তাৎক্ষণিক লেনদেনের সুযোগ দিয়ে মোবাইল আর্থিক সেবা গ্রামীণ বাণিজ্যকে আমূল রূপান্তরিত ('transformed') করেছে।"
+  },
+  {
+    "id": "en33_074",
+    "q": "Cloze Passage: \"However, rapid digital adoption also introduces new fraud risks; regulators must therefore balance user convenience with _____ identity verification protocols.\" Choose the best word for the blank.",
+    "options": [
+      "negligent",
+      "stringent",
+      "fragile",
+      "arbitrary"
+    ],
+    "ans": 1,
+    "exp": "প্রতারণার ঝুঁকি মোকাবিলায় গ্রাহক-সুবিধার পাশাপাশি কঠোর ও সুদৃঢ় ('stringent') পরিচয় যাচাইকরণ নীতিমালার ভারসাম্য রক্ষা করা জরুরি।"
+  },
+  {
+    "id": "en33_075",
+    "q": "Cloze Passage: \"When small merchants gain a verifiable digital transaction history, commercial banks are far more _____ to extend affordable working-capital loans.\" Choose the best word for the blank.",
+    "options": [
+      "reluctant",
+      "hostile",
+      "inclined",
+      "oblivious"
+    ],
+    "ans": 2,
+    "exp": "যাচাইযোগ্য ডিজিটাল লেনদেনের রেকর্ড থাকলে বাণিজ্যিক ব্যাংকগুলো সাশ্রয়ী ঋণ দিতে অনেক বেশি আগ্রহী বা প্রবণ ('inclined') হয়। ('reluctant' = অনিচ্ছুক।)"
+  },
+  {
+    "id": "en33_076",
+    "q": "Cloze Passage: \"Ultimately, financial inclusion succeeds not merely when accounts are opened, _____ when low-income households actively use them to save and build resilience.\" Choose the best linker for the blank.",
+    "options": [
+      "or",
+      "lest",
+      "whereas",
+      "but"
+    ],
+    "ans": 3,
+    "exp": "'not merely / not only'-এর প্রমিত Correlative সঙ্গী হলো 'but (also)'। তাই 'not merely when ..., but when ...' একমাত্র ব্যাকরণসম্মত রূপ।"
+  },
+  {
+    "id": "en33_077",
+    "q": "Cloze Passage: \"Stretching across the southwestern delta, the Sundarbans serves as a natural living barrier that _____ incoming cyclone winds before they strike densely populated towns.\" Choose the best verb.",
+    "options": [
+      "attenuates",
+      "amplifies",
+      "provokes",
+      "accelerates"
+    ],
+    "ans": 0,
+    "exp": "সুন্দরবন প্রাকৃতিক ঢাল হিসেবে আগত ঘূর্ণিঝড়ের গতিবেগ প্রশমিত বা দুর্বল ('attenuates') করে। বিপরীতে 'amplifies/accelerates' মানে তীব্রতর করা।"
+  },
+  {
+    "id": "en33_078",
+    "q": "Cloze Passage: \"Beyond storm protection, its submerged root networks provide a crucial nursery _____ juvenile fish, crabs, and shrimp can mature safely away from open-sea predators.\" Choose the best relative word.",
+    "options": [
+      "whom",
+      "where",
+      "which",
+      "whose"
+    ],
+    "ans": 1,
+    "exp": "পূর্ববর্তী স্থানবাচক Noun 'nursery'-কে নির্দেশ করে পরের পূর্ণ Clause-এর ('juvenile fish ... can mature') সাথে যুক্ত করতে Relative Adverb 'where' (= 'in which') বসে।"
+  },
+  {
+    "id": "en33_079",
+    "q": "Cloze Passage: \"Yet rising sea levels and reduced upstream freshwater flow are gradually _____ salinity inside deeper forest channels.\" Choose the best verb.",
+    "options": [
+      "curbing",
+      "halving",
+      "elevating",
+      "eradicating"
+    ],
+    "ans": 2,
+    "exp": "সমুদ্রপৃষ্ঠের উচ্চতা বৃদ্ধি ও উজানের মিঠাপানির প্রবাহ কমে যাওয়ায় বনের ভেতরের খালগুলোতে লবণাক্ততা ক্রমশ বাড়ছে ('elevating')।"
+  },
+  {
+    "id": "en33_080",
+    "q": "Cloze Passage: \"Conservationists emphasize that protecting the forest requires _____ local honey collectors and fishers into co-management committees rather than excluding them.\" Choose the best word.",
+    "options": [
+      "banishing",
+      "isolating",
+      "deterring",
+      "integrating"
+    ],
+    "ans": 3,
+    "exp": "স্থানীয় মৌয়াল ও জেলেদের বাদ দেওয়ার ('excluding') বদলে যৌথ ব্যবস্থাপনা কমিটিতে সম্পৃক্ত ('integrating') করাই সংরক্ষণের চাবিকাঠি।"
+  },
+  {
+    "id": "en33_081",
+    "q": "Cloze Passage: \"For decades, Dhaka commuters endured unpredictable road gridlock that _____ hours of productive work every single week.\" Choose the best verb.",
+    "options": [
+      "consumed",
+      "preserved",
+      "restored",
+      "multiplied"
+    ],
+    "ans": 0,
+    "exp": "দীর্ঘ যানজট প্রতি সপ্তাহে কর্মঘণ্টার পর কর্মঘণ্টা গ্রাস বা নষ্ট ('consumed') করেছে। 'preserved/restored' বিপরীত ইতিবাচক অর্থ দেয়।"
+  },
+  {
+    "id": "en33_082",
+    "q": "Cloze Passage: \"The launch of elevated electric rail has offered a _____ alternative, turning ninety-minute bumper-to-bumper commutes into twenty-minute rides.\" Choose the best adjective.",
+    "options": [
+      "erratic",
+      "dependable",
+      "precarious",
+      "tedious"
+    ],
+    "ans": 1,
+    "exp": "৯০ মিনিটের অনিশ্চিত যাত্রাকে ২০ মিনিটে নামিয়ে আনায় মেট্রোরেল একটি নির্ভরযোগ্য ('dependable') বিকল্প হয়ে উঠেছে।"
+  },
+  {
+    "id": "en33_083",
+    "q": "Cloze Passage: \"To maximize ridership, however, city planners must ensure that sidewalks and feeder buses seamlessly _____ residential neighborhoods with every rail station.\" Choose the best verb.",
+    "options": [
+      "sever",
+      "impede",
+      "link",
+      "detach"
+    ],
+    "ans": 2,
+    "exp": "যাত্রীসংখ্যা সর্বাধিক করতে ফুটপাত ও ফিডার বাসের মাধ্যমে আবাসিক এলাকাকে প্রতিটি স্টেশনের সাথে নিরবচ্ছিন্নভাবে যুক্ত ('link') করতে হবে।"
+  },
+  {
+    "id": "en33_084",
+    "q": "Cloze Passage: \"Without safe pedestrian access for the final kilometer, many office workers remain reluctant to _____ their private cars at home.\" Choose the best verb.",
+    "options": [
+      "borrow",
+      "abandoning",
+      "left",
+      "leave"
+    ],
+    "ans": 3,
+    "exp": "'reluctant to'-এর পর Base Verb (V1) বসে এবং নির্দিষ্ট স্থানে ('at home') গাড়ি রেখে আসা অর্থে 'leave' প্রমিত ('abandoning/left' ব্যাকরণগতভাবে অশুদ্ধ)।"
+  },
+  {
+    "id": "en33_085",
+    "q": "Cloze Passage: \"Since the discovery of penicillin in 1928, antibiotics have saved millions of lives by turning once-fatal bacterial infections into _____ conditions.\" Choose the best adjective.",
+    "options": [
+      "treatable",
+      "incurable",
+      "terminal",
+      "chronic"
+    ],
+    "ans": 0,
+    "exp": "একসময় প্রাণঘাতী ('once-fatal') ব্যাকটেরিয়াজনিত সংক্রমণকে অ্যান্টিবায়োটিক নিরাময়যোগ্য ('treatable') অবস্থায় পরিণত করেছে।"
+  },
+  {
+    "id": "en33_086",
+    "q": "Cloze Passage: \"Unfortunately, selling potent antibiotics over the counter without a physician's prescription has _____ the rise of drug-resistant superbugs.\" Choose the best verb.",
+    "options": [
+      "arrested",
+      "accelerated",
+      "mitigated",
+      "reversed"
+    ],
+    "ans": 1,
+    "exp": "চিকিৎসকের ব্যবস্থাপত্র ছাড়া শক্তিশালী অ্যান্টিবায়োটিক বিক্রি ওষুধ-প্রতিরোধী জীবাণুর উত্থানকে ত্বরান্বিত ('accelerated') করেছে।"
+  },
+  {
+    "id": "en33_087",
+    "q": "Cloze Passage: \"Patients also contribute inadvertently to resistance whenever they _____ a prescribed course early simply because their fever subsides.\" Choose the best verb.",
+    "options": [
+      "complete",
+      "fulfill",
+      "discontinue",
+      "maintain"
+    ],
+    "ans": 2,
+    "exp": "জ্বর কমে যাওয়ার সাথে সাথেই নির্ধারিত কোর্স মাঝপথে বন্ধ ('discontinue') করে দিলে ব্যাকটেরিয়া ওষুধ-প্রতিরোধী হয়ে ওঠে।"
+  },
+  {
+    "id": "en33_088",
+    "q": "Cloze Passage: \"Halting this silent epidemic demands _____ action: stricter pharmacy audits, public awareness campaigns, and rapid diagnostic testing.\" Choose the best adjective.",
+    "options": [
+      "fragmented",
+      "isolated",
+      "haphazard",
+      "concerted"
+    ],
+    "ans": 3,
+    "exp": "তিনটি সমন্বিত পদক্ষেপের তালিকা ('audits, campaigns, testing') স্পষ্ট করছে যে এখানে সম্মিলিত ও সমন্বিত ('concerted') উদ্যোগ প্রয়োজন।"
+  },
+  {
+    "id": "en33_089",
+    "q": "Cloze Passage: \"Woven entirely by hand on traditional pit looms along the Shitalakshya River, fine Jamdani fabric is celebrated worldwide for its _____ geometric motifs.\" Choose the best adjective.",
+    "options": [
+      "intricate",
+      "crude",
+      "clumsy",
+      "monotonous"
+    ],
+    "ans": 0,
+    "exp": "হাতে বোনা ঢাকাই জামদানি এর সূক্ষ্ম ও নিখুঁত জটিল ('intricate') জ্যামিতিক নকশার জন্য বিশ্বজুড়ে সমাদৃত।"
+  },
+  {
+    "id": "en33_090",
+    "q": "Cloze Passage: \"Because a single masterwork saree can take two weavers several months to complete, rising thread prices often squeeze their _____.\" Choose the best noun.",
+    "options": [
+      "monopolies",
+      "livelihoods",
+      "surpluses",
+      "edicts"
+    ],
+    "ans": 1,
+    "exp": "একটি শাড়ি বুনতে দুইজন তাঁতির কয়েক মাস সময় লাগে; তাই সুতার দাম বাড়লে তাঁদের জীবিকা ('livelihoods') মারাত্মক চাপের মুখে পড়ে।"
+  },
+  {
+    "id": "en33_091",
+    "q": "Cloze Passage: \"Geographical Indication (GI) registration has helped _____ authentic Dhakai Jamdani from cheap power-loom imitations in overseas markets.\" Choose the best verb.",
+    "options": [
+      "confuse",
+      "merge",
+      "distinguish",
+      "blur"
+    ],
+    "ans": 2,
+    "exp": "ভৌগোলিক নির্দেশক (GI) নিবন্ধন বিদেশের বাজারে আসল ঢাকাই জামদানিকে সস্তা পাওয়ার-লুম নকল থেকে আলাদাভাবে চিনতে ('distinguish') সাহায্য করেছে।"
+  },
+  {
+    "id": "en33_092",
+    "q": "Cloze Passage: \"Still, preserving the craft for the next generation depends _____ ensuring fair wages that encourage young apprentices to learn the loom.\" Choose the best preposition.",
+    "options": [
+      "at",
+      "with",
+      "over",
+      "on"
+    ],
+    "ans": 3,
+    "exp": "'depend' Verb-এর পর সর্বদা Appropriate Preposition 'on' (বা 'upon') বসে ('depends on ensuring fair wages')।"
+  },
+  {
+    "id": "en33_093",
+    "q": "Cloze Passage: \"Before a scientific discovery is accepted by the wider community, independent specialists scrutinize the paper's data and methods in a process _____ peer review.\" Choose the best wording.",
+    "options": [
+      "known as",
+      "knowing as",
+      "known by",
+      "knew as"
+    ],
+    "ans": 0,
+    "exp": "'[which is] known as peer review' — কোনো নামে পরিচিত বোঝাতে সর্বদা Past Participle 'known as' বসে ('known by' মানে উপায় দ্বারা চেনা)।"
+  },
+  {
+    "id": "en33_094",
+    "q": "Cloze Passage: \"Although peer review is neither infallible _____ instantaneous, it filters out obvious experimental errors and unsupported statistical leaps.\" Choose the best correlative.",
+    "options": [
+      "or",
+      "nor",
+      "but",
+      "and"
+    ],
+    "ans": 1,
+    "exp": "Correlative নিয়ম অনুযায়ী 'neither'-এর সঙ্গী সর্বদা 'nor' হয় ('neither infallible nor instantaneous')।"
+  },
+  {
+    "id": "en33_095",
+    "q": "Cloze Passage: \"Equally important is replication: if a second laboratory following the exact same steps cannot _____ the result, the original claim is reconsidered.\" Choose the best verb.",
+    "options": [
+      "fabricate",
+      "conceal",
+      "reproduce",
+      "discard"
+    ],
+    "ans": 2,
+    "exp": "একই ধাপ অনুসরণ করে দ্বিতীয় কোনো ল্যাবরেটরি যদি ফলাফলটির পুনরাবৃত্তি বা পুনরুৎপাদন ('reproduce') করতে না পারে, তবে মূল দাবিটি পুনর্বিবেচনা করা হয়।"
+  },
+  {
+    "id": "en33_096",
+    "q": "Cloze Passage: \"In this way, science advances not through unquestioned authority, but through continuous self-correction and _____ debate.\" Choose the best adjective.",
+    "options": [
+      "secretive",
+      "dogmatic",
+      "coercive",
+      "transparent"
+    ],
+    "ans": 3,
+    "exp": "অন্ধ আনুগত্য নয়, বরং নিরন্তর আত্মসংশোধন ও স্বচ্ছ ('transparent') যুক্তিতর্কের মাধ্যমেই বিজ্ঞান এগিয়ে যায়।"
+  },
+  {
+    "id": "en33_097",
+    "q": "Cloze Passage: \"Students who read diverse nonfiction and literature daily acquire vocabulary far more naturally than those who rely solely on _____ flashcard drills.\" Choose the best adjective.",
+    "options": [
+      "isolated",
+      "contextual",
+      "immersive",
+      "integrated"
+    ],
+    "ans": 0,
+    "exp": "বৈচিত্র্যময় বই পড়ার বিপরীতে প্রসঙ্গবিহীন বিচ্ছিন্ন ('isolated') ফ্ল্যাশকার্ড মুখস্থ করলে শব্দের স্বাভাবিক প্রয়োগ আয়ত্ত হয় না।"
+  },
+  {
+    "id": "en33_098",
+    "q": "Cloze Passage: \"Encountering an unfamiliar word across three different essays helps the brain infer not only its dictionary definition, _____ its subtle tone and register.\" Choose the best completion.",
+    "options": [
+      "as well",
+      "but also",
+      "nor also",
+      "or even"
+    ],
+    "ans": 1,
+    "exp": "'not only its dictionary definition, but also its subtle tone' — প্রমিত Correlative জোড়া বজায় রাখছে।"
+  },
+  {
+    "id": "en33_099",
+    "q": "Cloze Passage: \"Moreover, reading aloud at a measured pace strengthens vocal articulation and trains the eye to _____ complex grammatical clauses effortlessly.\" Choose the best verb.",
+    "options": [
+      "distort",
+      "ignore",
+      "parse",
+      "fracture"
+    ],
+    "ans": 2,
+    "exp": "ধীর ও পরিমিত গতিতে সরব পাঠ উচ্চারণ স্পষ্ট করে এবং জটিল ব্যাকরণগত বাক্যাংশ দ্রুত বিশ্লেষণ করে বুঝতে ('parse') চোখকে অভ্যস্ত করে।"
+  },
+  {
+    "id": "en33_100",
+    "q": "Cloze Passage: \"Over a single year, even twenty minutes of focused daily reading accumulates into a _____ advantage in both written and analytical exams.\" Choose the best adjective.",
+    "options": [
+      "negligible",
+      "fleeting",
+      "trivial",
+      "formidable"
+    ],
+    "ans": 3,
+    "exp": "প্রতিদিন মাত্র ২০ মিনিট মনোযোগী পাঠ এক বছরে লিখিত ও বিশ্লেষণধর্মী পরীক্ষায় বিশাল ও দুর্দান্ত ('formidable') সুবিধা গড়ে তোলে।"
+  }
+]
