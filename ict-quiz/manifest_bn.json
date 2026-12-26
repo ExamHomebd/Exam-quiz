@@ -1,0 +1,298 @@
+{
+  "site": "Exam Home BD",
+  "subject": "ICT (Computer & Information Technology)",
+  "language": "Bangla (bn)",
+  "target_exams": [
+    "Bangladesh BCS Preliminary (15 Marks)",
+    "Bangladesh Bank AD & Combined Bank (General)",
+    "Ministry, Primary, NTRCA & 9th-16th Grade Govt Jobs"
+  ],
+  "schema_rules": {
+    "keys": [
+      "id",
+      "q",
+      "options",
+      "ans",
+      "exp"
+    ],
+    "ans_distribution": "Balanced 25% each across 0, 1, 2, 3 in randomized order",
+    "explanation_language": "Bengali (direct start, no English prefix, technical terms in single quotes)"
+  },
+  "total_chapters": 12,
+  "total_mcqs": 1030,
+  "chapters": [
+    {
+      "prefix": "ict01",
+      "chapter_no": 1,
+      "title": "Computer Fundamentals, History & Architecture",
+      "subtopics": [
+        "History & Pioneers",
+        "Generations",
+        "Classification",
+        "CPU & Registers",
+        "System Bus",
+        "Motherboard/BIOS/SMPS/UPS",
+        "I/O Devices",
+        "Ports & Interfaces"
+      ],
+      "tier": "Tier 1 (Must)",
+      "priority": {
+        "BCS": "High",
+        "Bank": "High",
+        "Govt_Job": "Very High"
+      },
+      "target_mcqs": 100,
+      "status": "completed",
+      "file": "ict01_computer_fundamentals_bn.json",
+      "question_count": 100
+    },
+    {
+      "prefix": "ict02",
+      "chapter_no": 2,
+      "title": "Computer Memory & Storage",
+      "subtopics": [
+        "RAM/ROM/SRAM/DRAM",
+        "Cache & Register Hierarchy",
+        "Virtual Memory",
+        "SSD vs HDD",
+        "Optical & Flash Storage",
+        "Memory Units (Bit to Yottabyte)"
+      ],
+      "tier": "Tier 1 (Must)",
+      "priority": {
+        "BCS": "Very High",
+        "Bank": "Very High",
+        "Govt_Job": "High"
+      },
+      "target_mcqs": 80,
+      "status": "completed",
+      "file": "ict02_memory_storage_bn.json",
+      "question_count": 80
+    },
+    {
+      "prefix": "ict03",
+      "chapter_no": 3,
+      "title": "Number Systems, Binary Arithmetic & Digital Logic Gates",
+      "subtopics": [
+        "Binary/Octal/Decimal/Hex Conversions",
+        "1's & 2's Complement",
+        "ASCII/BCD/Unicode",
+        "Boolean Algebra & De Morgan's Laws",
+        "Basic, Universal & Special Logic Gates",
+        "Half/Full Adder, Flip-Flops"
+      ],
+      "tier": "Tier 1 (Must)",
+      "priority": {
+        "BCS": "Very High",
+        "Bank": "High",
+        "Govt_Job": "Medium"
+      },
+      "target_mcqs": 100,
+      "status": "completed",
+      "file": "ict03_number_systems_logic_gates_bn.json",
+      "question_count": 100
+    },
+    {
+      "prefix": "ict04",
+      "chapter_no": 4,
+      "title": "Operating Systems & Software",
+      "subtopics": [
+        "System vs Application Software",
+        "OS Functions & Scheduling",
+        "Deadlock & Paging",
+        "Windows/Linux/Android",
+        "Compiler, Interpreter & Assembler",
+        "Booting & File Systems"
+      ],
+      "tier": "Tier 1 (Must)",
+      "priority": {
+        "BCS": "High",
+        "Bank": "Very High",
+        "Govt_Job": "High"
+      },
+      "target_mcqs": 80,
+      "status": "completed",
+      "file": "ict04_operating_systems_software_bn.json",
+      "question_count": 80
+    },
+    {
+      "prefix": "ict05",
+      "chapter_no": 5,
+      "title": "Data Communication & Networking",
+      "subtopics": [
+        "Transmission Modes & Media",
+        "Fiber Optics & Wireless",
+        "OSI & TCP/IP Layers",
+        "Topologies",
+        "Hub/Switch/Router/Gateway",
+        "IPv4/IPv6, MAC, Subnetting",
+        "HTTP/FTP/SMTP/TCP/UDP/DNS"
+      ],
+      "tier": "Tier 1 (Must)",
+      "priority": {
+        "BCS": "Very High",
+        "Bank": "Very High",
+        "Govt_Job": "High"
+      },
+      "target_mcqs": 120,
+      "status": "completed",
+      "file": "ict05_networking_data_comm_bn.json",
+      "question_count": 120
+    },
+    {
+      "prefix": "ict06",
+      "chapter_no": 6,
+      "title": "Internet, Web Technologies & Email",
+      "subtopics": [
+        "WWW, URL, DNS & Browsers",
+        "Search Engines & Cookies",
+        "HTML/CSS/XML Basics",
+        "Cloud Computing (IaaS/PaaS/SaaS)",
+        "Email Protocols (SMTP/POP3/IMAP), CC/BCC",
+        "E-Commerce Models"
+      ],
+      "tier": "Tier 2 (Core)",
+      "priority": {
+        "BCS": "High",
+        "Bank": "High",
+        "Govt_Job": "High"
+      },
+      "target_mcqs": 80,
+      "status": "completed",
+      "file": "ict06_internet_web_email_bn.json",
+      "question_count": 80
+    },
+    {
+      "prefix": "ict07",
+      "chapter_no": 7,
+      "title": "Database Management System (DBMS)",
+      "subtopics": [
+        "RDBMS Concepts",
+        "Primary/Foreign/Candidate/Composite Keys",
+        "ER Model",
+        "Normalization (1NF-3NF)",
+        "ACID Properties",
+        "Basic SQL (SELECT, JOIN, DDL/DML)"
+      ],
+      "tier": "Tier 2 (Core)",
+      "priority": {
+        "BCS": "Medium",
+        "Bank": "Very High",
+        "Govt_Job": "Low"
+      },
+      "target_mcqs": 70,
+      "status": "completed",
+      "file": "ict07_dbms_sql_bn.json",
+      "question_count": 70
+    },
+    {
+      "prefix": "ict08",
+      "chapter_no": 8,
+      "title": "MS Office & Practical Shortcuts",
+      "subtopics": [
+        "MS Word Formatting & Shortcuts",
+        "MS Excel Formulas, Functions & Cell Referencing",
+        "MS PowerPoint Slides & Views",
+        "File Extensions (.docx, .xlsx, .pptx)",
+        "Windows Universal Shortcuts"
+      ],
+      "tier": "Tier 2 (Core)",
+      "priority": {
+        "BCS": "Low",
+        "Bank": "Very High",
+        "Govt_Job": "Very High"
+      },
+      "target_mcqs": 100,
+      "status": "completed",
+      "file": "ict08_ms_office_shortcuts_bn.json",
+      "question_count": 100
+    },
+    {
+      "prefix": "ict09",
+      "chapter_no": 9,
+      "title": "Cyber Security, Malware & Digital Banking",
+      "subtopics": [
+        "Virus, Worm, Trojan, Ransomware, Spyware",
+        "Phishing, DoS/DDoS, SQL Injection",
+        "Encryption, SSL/TLS, Digital Signature, Firewall",
+        "2FA & Cyber Law",
+        "RTGS, BEFTN, NPSB, SWIFT, BACH, MFS"
+      ],
+      "tier": "Tier 2 (Core)",
+      "priority": {
+        "BCS": "Medium",
+        "Bank": "Very High",
+        "Govt_Job": "Medium"
+      },
+      "target_mcqs": 80,
+      "status": "completed",
+      "file": "ict09_cyber_security_digital_banking_bn.json",
+      "question_count": 80
+    },
+    {
+      "prefix": "ict10",
+      "chapter_no": 10,
+      "title": "Programming & Data Structure Basics",
+      "subtopics": [
+        "Algorithm & Flowchart Symbols",
+        "Low-level vs High-level Languages",
+        "C & Python Basics",
+        "OOP Concepts (Encapsulation, Inheritance, Polymorphism)",
+        "Array, Stack (LIFO), Queue (FIFO), Linked List, Tree"
+      ],
+      "tier": "Tier 3 (Bonus)",
+      "priority": {
+        "BCS": "Medium",
+        "Bank": "Medium",
+        "Govt_Job": "Low"
+      },
+      "target_mcqs": 60,
+      "status": "completed",
+      "file": "ict10_programming_data_structures_bn.json",
+      "question_count": 60
+    },
+    {
+      "prefix": "ict11",
+      "chapter_no": 11,
+      "title": "Emerging Tech & Mobile Networks",
+      "subtopics": [
+        "1G-5G & Cellular Architecture",
+        "Wi-Fi, Bluetooth, NFC, WiMAX",
+        "AI, Machine Learning & Robotics",
+        "IoT, Big Data & Blockchain",
+        "Biometrics, Nanotechnology, GIS & GPS"
+      ],
+      "tier": "Tier 3 (Bonus)",
+      "priority": {
+        "BCS": "High",
+        "Bank": "Medium",
+        "Govt_Job": "Medium"
+      },
+      "target_mcqs": 60,
+      "status": "completed",
+      "file": "ict11_emerging_tech_mobile_bn.json",
+      "question_count": 60
+    },
+    {
+      "prefix": "ict12",
+      "chapter_no": 12,
+      "title": "High-Yield Abbreviations, Inventors & Repeat One-Liners",
+      "subtopics": [
+        "Most Repeated BCS & Bank Full Forms",
+        "Tech Pioneers & Founders",
+        "Important Years & Milestones",
+        "Common Exam Traps & Rapid Revision"
+      ],
+      "tier": "Tier 3 (Bonus)",
+      "priority": {
+        "BCS": "High",
+        "Bank": "High",
+        "Govt_Job": "Very High"
+      },
+      "target_mcqs": 100,
+      "status": "completed",
+      "file": "ict12_abbreviations_oneliners_bn.json",
+      "question_count": 100
+    }
+  ]
+}
