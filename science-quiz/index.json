@@ -1,1 +1,21 @@
-
+{
+  "subject": "সাধারণ বিজ্ঞান",
+  "edition": "Standard v1.0",
+  "updated": "2026-12-26",
+  "total_chapters": 12,
+  "total_questions": 1150,
+  "chapters": [
+    { "ch": 1, "part": "ভৌত বিজ্ঞান", "title": "ভৌত রাশি, পরিমাপ, বল, গতি, শক্তি ও পদার্থের অবস্থা", "file": "sci01_podartho_bol_goti.json", "count": 100 },
+    { "ch": 2, "part": "ভৌত বিজ্ঞান", "title": "তাপ, শব্দ ও আলোকবিজ্ঞান", "file": "sci02_tap_shobdo_alo.json", "count": 100 },
+    { "ch": 3, "part": "ভৌত বিজ্ঞান", "title": "তড়িৎ, চুম্বকত্ব ও আধুনিক পদার্থবিজ্ঞান", "file": "sci03_torit_chumbok_adhunik.json", "count": 90 },
+    { "ch": 4, "part": "ভৌত বিজ্ঞান", "title": "পরমাণুর গঠন, পর্যায় সারণি, রাসায়নিক বন্ধন ও ধাতু-অধাতু", "file": "sci04_poromanu_porjay_dhatu.json", "count": 100 },
+    { "ch": 5, "part": "ভৌত বিজ্ঞান", "title": "এসিড, ক্ষার, লবণ ও দৈনন্দিন জীবনের রসায়ন", "file": "sci05_acid_khar_roshoyon.json", "count": 100 },
+    { "ch": 6, "part": "জীববিজ্ঞান", "title": "কোষ, টিস্যু, উদ্ভিদবিজ্ঞান ও প্রাণিজগৎ", "file": "sci06_kosh_udvid_prani.json", "count": 100 },
+    { "ch": 7, "part": "জীববিজ্ঞান", "title": "মানবদেহ ও শারীরবৃত্তীয় তন্ত্রসমূহ", "file": "sci07_manobdeho_tontro.json", "count": 110 },
+    { "ch": 8, "part": "জীববিজ্ঞান", "title": "খাদ্য, পুষ্টি, ভিটামিন ও খনিজ লবণ", "file": "sci08_khaddo_pushti_vitamin.json", "count": 90 },
+    { "ch": 9, "part": "জীববিজ্ঞান", "title": "জীবাণু, রোগব্যাধি ও চিকিৎসাবিজ্ঞান", "file": "sci09_jibanu_rog_chikitsa.json", "count": 100 },
+    { "ch": 10, "part": "জীববিজ্ঞান", "title": "জিনতত্ত্ব, বংশগতি ও জৈবপ্রযুক্তি", "file": "sci10_jintotto_biotech.json", "count": 70 },
+    { "ch": 11, "part": "আধুনিক বিজ্ঞান ও পরিবেশ", "title": "পৃথিবী, বায়ুমণ্ডল, জলবায়ু ও পরিবেশবিজ্ঞান", "file": "sci11_prithibi_bayumondol_poribesh.json", "count": 90 },
+    { "ch": 12, "part": "আধুনিক বিজ্ঞান ও পরিবেশ", "title": "মহাকাশ বিজ্ঞান, বৈজ্ঞানিক যন্ত্রপাতি ও আবিষ্কার-আবিষ্কারক", "file": "sci12_mohakash_jontro_abishkar.json", "count": 100 }
+  ]
+}
