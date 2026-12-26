@@ -1,1 +1,22 @@
 
+{
+  "subject": "তথ্য ও যোগাযোগ প্রযুক্তি (ICT)",
+  "edition": "Standard v1.0",
+  "updated": "2026-12-26",
+  "total_chapters": 12,
+  "total_questions": 1030,
+  "chapters": [
+    { "ch": 1, "part": "কম্পিউটার আর্কিটেকচার ও সিস্টেম", "title": "কম্পিউটার মৌলিক ধারণা, ইতিহাস ও আর্কিটেকচার", "file": "ict01_computer_fundamentals_bn.json", "count": 100 },
+    { "ch": 2, "part": "কম্পিউটার আর্কিটেকচার ও সিস্টেম", "title": "কম্পিউটার মেমোরি ও স্টোরেজ", "file": "ict02_memory_storage_bn.json", "count": 80 },
+    { "ch": 3, "part": "কম্পিউটার আর্কিটেকচার ও সিস্টেম", "title": "সংখ্যা পদ্ধতি, বাইনারি গাণিতিক প্রক্রিয়া ও ডিজিটাল লজিক গেট", "file": "ict03_number_systems_logic_gates_bn.json", "count": 100 },
+    { "ch": 4, "part": "কম্পিউটার আর্কিটেকচার ও সিস্টেম", "title": "অপারেটিং সিস্টেম ও সফটওয়্যার", "file": "ict04_operating_systems_software_bn.json", "count": 80 },
+    { "ch": 5, "part": "নেটওয়ার্কিং ও ইন্টারনেট", "title": "ডেটা কমিউনিকেশন ও কম্পিউটার নেটওয়ার্কিং", "file": "ict05_networking_data_comm_bn.json", "count": 120 },
+    { "ch": 6, "part": "নেটওয়ার্কিং ও ইন্টারনেট", "title": "ইন্টারনেট, ওয়েব প্রযুক্তি ও ইমেইল", "file": "ict06_internet_web_email_bn.json", "count": 80 },
+    { "ch": 7, "part": "ডেটাবেস, অফিস ও সাইবার নিরাপত্তা", "title": "ডেটাবেস ম্যানেজমেন্ট সিস্টেম (DBMS) ও SQL", "file": "ict07_dbms_sql_bn.json", "count": 70 },
+    { "ch": 8, "part": "ডেটাবেস, অফিস ও সাইবার নিরাপত্তা", "title": "এমএস অফিস ও ব্যবহারিক শর্টকাট", "file": "ict08_ms_office_shortcuts_bn.json", "count": 100 },
+    { "ch": 9, "part": "ডেটাবেস, অফিস ও সাইবার নিরাপত্তা", "title": "সাইবার নিরাপত্তা, ম্যালওয়্যার ও ডিজিটাল ব্যাংকিং", "file": "ict09_cyber_security_digital_banking_bn.json", "count": 80 },
+    { "ch": 10, "part": "প্রোগ্রামিং, আধুনিক প্রযুক্তি ও রিভিশন", "title": "প্রোগ্রামিং ও ডেটা স্ট্রাকচার মৌলিক ধারণা", "file": "ict10_programming_data_structures_bn.json", "count": 60 },
+    { "ch": 11, "part": "প্রোগ্রামিং, আধুনিক প্রযুক্তি ও রিভিশন", "title": "আধুনিক প্রযুক্তি ও মোবাইল নেটওয়ার্ক", "file": "ict11_emerging_tech_mobile_bn.json", "count": 60 },
+    { "ch": 12, "part": "প্রোগ্রামিং, আধুনিক প্রযুক্তি ও রিভিশন", "title": "গুরুত্বপূর্ণ পূর্ণরূপ, উদ্ভাবক ও পরীক্ষার পুনরাবৃত্ত প্রশ্ন", "file": "ict12_abbreviations_oneliners_bn.json", "count": 100 }
+  ]
+}
