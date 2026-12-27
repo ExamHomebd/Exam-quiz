@@ -1,0 +1,131 @@
+{
+  "subject": "সাধারণ জ্ঞান: আন্তর্জাতিক বিষয়াবলি (BCS, Bank & Job Exams)",
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "বিশ্ব ভূগোল, মহাদেশ, সাগর-মহাসাগর, প্রণালি, নদ-নদী ও পর্বতমালা",
+      "file": "intl01_bishwo_bhugol_mohadesh.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 2,
+      "title": "প্রাচীন সভ্যতা, বিশ্ব ইতিহাস, বিপ্লব, বিশ্বযুদ্ধ ও স্নায়ুযুদ্ধ",
+      "file": "intl02_prachin_sobhyota_itihas.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 3,
+      "title": "জাতিসংঘ (UN), প্রধান অঙ্গসংস্থা ও বিশেষায়িত সংস্থাসমূহ",
+      "file": "intl03_jatishongho_un.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 4,
+      "title": "আন্তর্জাতিক আর্থিক ও বাণিজ্য সংস্থা (IMF, World Bank, WTO, BRICS, G7, G20)",
+      "file": "intl04_arthik_protishthan_banijyo.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 5,
+      "title": "আঞ্চলিক ও সামরিক জোট (EU, ASEAN, NATO, OIC, AU, Arab League)",
+      "file": "intl05_ancholik_o_samorik_jot.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 6,
+      "title": "বিশ্ব পরিচিতি: দেশ, রাজধানী, মুদ্রা, জাতীয় সংসদ ও ভাষা",
+      "file": "intl06_desh_rajdhani_mudra_sangsad.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 7,
+      "title": "আন্তর্জাতিক সীমারেখা, বিরোধপূর্ণ অঞ্চল ও বৈশ্বিক ভূ-রাজনীতি",
+      "file": "intl07_sima_rekha_bhumi_rajniti.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 8,
+      "title": "আন্তর্জাতিক চুক্তি, সনদ, সম্মেলন ও নিরস্ত্রীকরণ",
+      "file": "intl08_chuktishomuho_o_sonod.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 9,
+      "title": "বৈশ্বিক পরিবেশ, জলবায়ু পরিবর্তন, কপ (COP) সম্মেলন ও টেকসই উন্নয়ন (SDG)",
+      "file": "intl09_poribesh_o_jolobayu.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 10,
+      "title": "নোবেল পুরস্কার, অস্কার, বুকার, পুলিৎজার ও আন্তর্জাতিক সম্মাননা",
+      "file": "intl10_nobel_o_puroshkar.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 11,
+      "title": "আন্তর্জাতিক ক্রীড়াঙ্গন (অলিম্পিক, ফিফা, আইসিসি), গণমাধ্যম ও ভৌগোলিক উপনাম",
+      "file": "intl11_antorsongbad_krira_sohor.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 12,
+      "title": "একনজরে বিশ্ব: আন্তর্জাতিক দিবস, প্রথম–বৃহত্তম–ক্ষুদ্রতম ও কুইক রিভিশন",
+      "file": "intl12_eknojore_bishwo_revision.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 13,
+      "title": "আন্তর্জাতিক সম্পর্ক তত্ত্ব, রাষ্ট্রব্যবস্থা, মতবাদ ও কূটনীতি",
+      "file": "intl13_ir_tottwo_rashtro_kutniti.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 14,
+      "title": "বৃহৎ পরাশক্তি ও প্রতিবেশী বিশেষ (যুক্তরাষ্ট্র, ভারত, চীন, রাশিয়া, যুক্তরাজ্য ও মধ্যপ্রাচ্য)",
+      "file": "intl14_porashokti_o_protibeshi.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 15,
+      "title": "বিশ্ব অর্থনীতি, খনিজ-জ্বালানি, বহুজাতিক কোম্পানি ও আন্তর্জাতিক ব্যাংকিং",
+      "file": "intl15_bishwo_orthoniti_khonij_banking.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 16,
+      "title": "মহাকাশ অভিযান, কৃত্রিম বুদ্ধিমত্তা (AI), বৈশ্বিক বিজ্ঞান-প্রযুক্তি ও আবিষ্কার",
+      "file": "intl16_mohakash_ai_biggan_projukti.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 17,
+      "title": "বিশ্বসাহিত্য, দর্শন, ধর্ম, শিল্পকলা ও বরেণ্য বিশ্বব্যক্তিত্ব",
+      "file": "intl17_bishwoshahitto_dorshon_byaktitto.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 18,
+      "title": "বৈশ্বিক সূচক-প্রতিবেদন ও সমসাময়িক বিশ্ব",
+      "file": "intl18_boishwik_suchok_samprotik.json",
+      "count": 80,
+      "ready": true
+    }
+  ]
+}
