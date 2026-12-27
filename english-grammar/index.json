@@ -224,7 +224,7 @@
       "file": "ch32_error_detection.json",
       "count": 112,
       "ready": true
-    }
+    },
         {
       "ch": 32,
       "title": "Pinpoint Error Detection / Spot the Error",
