@@ -1,0 +1,131 @@
+{
+  "subject": "Mathematics (BCS, Bank & IBA)",
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "Number System, Divisibility, LCM & HCF",
+      "file": "ch01_number_lcm_hcf.json",
+      "count": 96,
+      "ready": true
+    },
+    {
+      "ch": 2,
+      "title": "Percentage, Profit, Loss & Discount",
+      "file": "ch02_percentage_profit_loss.json",
+      "count": 90,
+      "ready": true
+    },
+    {
+      "ch": 3,
+      "title": "Simple & Compound Interest and Installments",
+      "file": "ch03_interest_installment.json",
+      "count": 72,
+      "ready": true
+    },
+    {
+      "ch": 4,
+      "title": "Ratio, Proportion, Mixture & Partnership",
+      "file": "ch04_ratio_mixture_partnership.json",
+      "count": 84,
+      "ready": true
+    },
+    {
+      "ch": 5,
+      "title": "Average, Age Problems & Alligation",
+      "file": "ch05_average_age_allegation.json",
+      "count": 76,
+      "ready": true
+    },
+    {
+      "ch": 6,
+      "title": "Time, Work, Wages & Pipes-Cisterns",
+      "file": "ch06_time_work_pipes.json",
+      "count": 83,
+      "ready": true
+    },
+    {
+      "ch": 7,
+      "title": "Time, Speed, Distance, Trains & Boats",
+      "file": "ch07_speed_trains_boats.json",
+      "count": 79,
+      "ready": true
+    },
+    {
+      "ch": 8,
+      "title": "Algebraic Identities, Indices & Logarithms",
+      "file": "ch08_algebra_identities_surds.json",
+      "count": 86,
+      "ready": true
+    },
+    {
+      "ch": 9,
+      "title": "Linear & Quadratic Equations and Inequalities",
+      "file": "ch09_equations_inequalities.json",
+      "count": 82,
+      "ready": true
+    },
+    {
+      "ch": 10,
+      "title": "Series, Permutation, Combination & Probability",
+      "file": "ch10_series_permutation_prob.json",
+      "count": 88,
+      "ready": true
+    },
+    {
+      "ch": 11,
+      "title": "Geometry, Mensuration & Coordinate Geometry",
+      "file": "ch11_geometry_mensuration.json",
+      "count": 93,
+      "ready": true
+    },
+    {
+      "ch": 12,
+      "title": "Trigonometry, Heights-Distances & Data Interpretation",
+      "file": "ch12_trigonometry_data_interp.json",
+      "count": 88,
+      "ready": true
+    },
+    {
+      "ch": 13,
+      "title": "Sets, Venn Diagrams & Functions",
+      "file": "ch13_sets_venn_functions.json",
+      "count": 86,
+      "ready": true
+    },
+    {
+      "ch": 14,
+      "title": "Clocks, Calendars & Quantitative Mental Math",
+      "file": "ch14_clocks_calendars_mental_math.json",
+      "count": 84,
+      "ready": true
+    },
+    {
+      "ch": 15,
+      "title": "Simplification (BODMAS), Unitary Method & Number Series",
+      "file": "ch15_simplification_unitary_series.json",
+      "count": 71,
+      "ready": true
+    },
+    {
+      "ch": 16,
+      "title": "Units, Land Measurement & Banking Math (True Discount, Stocks)",
+      "file": "ch16_units_land_banking_math.json",
+      "count": 90,
+      "ready": true
+    },
+    {
+      "ch": 17,
+      "title": "IBA & BIBM Hard Word Problems and Quantitative Comparison",
+      "file": "ch17_iba_bibm_hard_word_qc.json",
+      "count": 90,
+      "ready": true
+    },
+    {
+      "ch": 18,
+      "title": "Matrices, Determinants, Binomial Theorem & Calculus Basics",
+      "file": "ch18_matrices_binomial_calculus_basics.json",
+      "count": 91,
+      "ready": true
+    }
+  ]
+}
