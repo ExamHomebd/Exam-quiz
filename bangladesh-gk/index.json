@@ -1,0 +1,131 @@
+{
+  "subject": "সাধারণ জ্ঞান: বাংলাদেশ বিষয়াবলি (BCS, Bank & Job Exams)",
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "বাংলাদেশের ভৌগোলিক অবস্থান, সীমানা, ভূ-প্রকৃতি, নদ-নদী ও জলবায়ু",
+      "file": "bd01_bhougolik_simana_nodnodi.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 2,
+      "title": "প্রাচীন জনপদ, প্রাচীন ও মধ্যযুগের বাংলা এবং ব্রিটিশ শাসনামল",
+      "file": "bd02_prachin_modhyojug_british.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 3,
+      "title": "১৯৪৭–১৯৭০: ভাষা আন্দোলন, যুক্তফ্রন্ট, ৬ দফা, গণঅভ্যুত্থান ও ৭০-এর নির্বাচন",
+      "file": "bd03_bhasha_1947_1970.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 4,
+      "title": "মহান মুক্তিযুদ্ধ ১৯৭১: মুজিবনগর সরকার, সেক্টর, বীরশ্রেষ্ঠ ও স্বীকৃতি",
+      "file": "bd04_muktijuddho_1971.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 5,
+      "title": "বাংলাদেশের সংবিধান, গুরুত্বপূর্ণ অনুচ্ছেদ, সংশোধনী ও বিচারব্যবস্থা",
+      "file": "bd05_songbidhan_shasonbyabostha.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 6,
+      "title": "প্রশাসনিক কাঠামো, বিভাগ-জেলা, স্থানীয় সরকার ও সাংবিধানিক প্রতিষ্ঠান",
+      "file": "bd06_proshason_sthanio_sorkar.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 7,
+      "title": "বাংলাদেশের অর্থনীতি, কৃষি, শিল্প, জিআই পণ্য, বাণিজ্য ও বাজেট",
+      "file": "bd07_orthoniti_krishi_shilpo.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 8,
+      "title": "ব্যাংকিং ব্যবস্থা, বাংলাদেশ ব্যাংক, মুদ্রানীতি, পুঁজিবাজার ও আর্থিক প্রতিষ্ঠান",
+      "file": "bd08_banking_arthik_protishthan.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 9,
+      "title": "জনসংখ্যা, জনশুমারি, ক্ষুদ্র নৃ-গোষ্ঠী ও সমাজব্যবস্থা",
+      "file": "bd09_jonoshonkha_khudro_nrigoshthi.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 10,
+      "title": "বাংলাদেশের সংস্কৃতি, স্থাপত্য, প্রত্নতত্ত্ব, ভাস্কর্য, চলচ্চিত্র ও জাদুঘর",
+      "file": "bd10_shilpo_shongskriti_oitijho.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 11,
+      "title": "শিক্ষা, স্বাস্থ্য, যোগাযোগ (মেগা প্রকল্প), জ্বালানি, বিজ্ঞান ও ক্রীড়াঙ্গন",
+      "file": "bd11_shikkha_shastho_krira.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 12,
+      "title": "পররাষ্ট্রনীতি, জাতিসংঘ শান্তিরক্ষা, আন্তর্জাতিক সংস্থা ও পুরস্কার-সম্মাননা",
+      "file": "bd12_pororashtro_antorsongothon.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 13,
+      "title": "স্বাধীনোত্তর বাংলাদেশের রাজনৈতিক ইতিহাস (১৯৭২–২০২৪+)",
+      "file": "bd13_shwadhinottor_itihas.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 14,
+      "title": "বাংলাদেশের গুরুত্বপূর্ণ আইন, নীতিমালা ও ভূমি-শ্রম-আর্থিক বিধি",
+      "file": "bd14_ain_nitimala_bhumi.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 15,
+      "title": "পরিবেশ, জলবায়ু পরিবর্তন, দুর্যোগ ব্যবস্থাপনা ও জীববৈচিত্র্য",
+      "file": "bd15_poribesh_durjog_jiboboichitro.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 16,
+      "title": "৬৪ জেলার ব্র্যান্ডিং, ভৌগোলিক উপনাম, ঐতিহ্য ও দর্শনীয় স্থান",
+      "file": "bd16_64_jela_branding_upnam.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 17,
+      "title": "বরেণ্য ব্যক্তিত্ব, ইতিহাস ও মুক্তিযুদ্ধভিত্তিক গ্রন্থ, পত্রিকা ও উক্তি",
+      "file": "bd17_byaktitto_grontho_ukti.json",
+      "count": 80,
+      "ready": true
+    },
+    {
+      "ch": 18,
+      "title": "একনজরে বাংলাদেশ: জাতীয় দিবস, প্রথম–বৃহত্তম–ক্ষুদ্রতম ও রিভিশন",
+      "file": "bd18_dibosh_prothom_brihottom.json",
+      "count": 80,
+      "ready": true
+    }
+  ]
+}
